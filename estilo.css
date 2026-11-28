@@ -110,8 +110,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--azul); outline-
 }
 .secao > h2::after { content: ''; flex: 1; height: 1px; background: linear-gradient(90deg, var(--vidro-borda), transparent); }
 
-/* Destaques: três cartões grandes, cada um na identidade do seu app */
-.destaques { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); }
+/* Destaques: cartões grandes, cada um na identidade do seu app */
+.destaques { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); }
 .cartao {
   position: relative; overflow: hidden; border-radius: var(--raio); padding: 28px 24px 24px;
   background: var(--vidro); border: 1px solid var(--vidro-borda);
@@ -148,6 +148,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--azul); outline-
 .cartao .jogar:hover span { transform: translateX(3px); }
 .consenso { --botao1: #f0b94a; --botao2: #c88bff; }
 .escala { --botao1: #1fb8c1; --botao2: #f0a43c; }
+.cronos { --botao1: #e3b04e; --botao2: #df6656; }
 .cartao .detalhe a:hover { color: var(--texto); }
 
 /* Terço: azul-mariano e dourado, serifa de livro de orações */
@@ -161,7 +162,10 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--azul); outline-
 /* Escala: verde-água ao âmbar */
 .escala { --brilho: #0f8f99; --lema: #8fe3e8; --borda-cor: rgba(31, 184, 193, 0.45); --sombra: rgba(15, 143, 153, 0.7); --selo-fundo: rgba(18, 58, 63, 0.7);
   background: linear-gradient(160deg, rgba(18, 58, 63, 0.6), rgba(10, 19, 21, 0.6)); }
-.consenso h3, .escala h3 { font-family: 'Fraunces', Georgia, serif; font-weight: 700; }
+/* Cronos: âmbar ao terracota, a linha do tempo em "S" */
+.cronos { --brilho: #b8692c; --lema: #f0c98a; --borda-cor: rgba(217, 132, 72, 0.45); --sombra: rgba(150, 82, 36, 0.75); --selo-fundo: rgba(66, 40, 22, 0.7);
+  background: linear-gradient(160deg, rgba(66, 40, 22, 0.6), rgba(15, 14, 23, 0.6)); }
+.consenso h3, .escala h3, .cronos h3 { font-family: 'Fraunces', Georgia, serif; font-weight: 700; }
 .letras span { display: inline; }
 
 /* Em breve: pequenos, sem detalhe */
