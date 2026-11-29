@@ -112,6 +112,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--azul); outline-
 
 /* Destaques: cartões grandes, cada um na identidade do seu app */
 .destaques { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); }
+/* Odd number of cards: the first one (Terço, the only app) takes the whole row, the games stay in pairs. */
+.destaques > .cartao:first-child:nth-last-child(odd) { grid-column: 1 / -1; }
 .cartao {
   position: relative; overflow: hidden; border-radius: var(--raio); padding: 28px 24px 24px;
   background: var(--vidro); border: 1px solid var(--vidro-borda);
