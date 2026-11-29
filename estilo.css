@@ -149,6 +149,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--azul); outline-
 .consenso { --botao1: #f0b94a; --botao2: #c88bff; }
 .escala { --botao1: #1fb8c1; --botao2: #f0a43c; }
 .cronos { --botao1: #e3b04e; --botao2: #df6656; }
+.chutometro { --botao1: #4f8bff; --botao2: #ff4f7b; }
 .cartao .detalhe a:hover { color: var(--texto); }
 
 /* Terço: azul-mariano e dourado, serifa de livro de orações */
@@ -165,7 +166,10 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--azul); outline-
 /* Cronos: âmbar ao terracota, a linha do tempo em "S" */
 .cronos { --brilho: #b8692c; --lema: #f0c98a; --borda-cor: rgba(217, 132, 72, 0.45); --sombra: rgba(150, 82, 36, 0.75); --selo-fundo: rgba(66, 40, 22, 0.7);
   background: linear-gradient(160deg, rgba(66, 40, 22, 0.6), rgba(15, 14, 23, 0.6)); }
-.consenso h3, .escala h3, .cronos h3 { font-family: 'Fraunces', Georgia, serif; font-weight: 700; }
+/* Chutômetro: do azul frio ao rosa quente, ponteiro dourado */
+.chutometro { --brilho: #2f5bd8; --lema: #ff9fb8; --borda-cor: rgba(255, 79, 123, 0.42); --sombra: rgba(47, 91, 216, 0.75); --selo-fundo: rgba(30, 37, 64, 0.75);
+  background: linear-gradient(160deg, rgba(30, 37, 64, 0.65), rgba(12, 15, 29, 0.6)); }
+.consenso h3, .escala h3, .cronos h3, .chutometro h3 { font-family: 'Fraunces', Georgia, serif; font-weight: 700; }
 .letras span { display: inline; }
 
 /* Em breve: pequenos, sem detalhe */
