@@ -227,3 +227,6 @@ html { scroll-behavior: smooth; }
   body::after { animation: none; }
   .cartao { transition: none; }
 }
+
+/* Intro line under a section title (Novos jogos, 2026-12-01) */
+.secao > .intro { margin: -6px 0 20px; color: var(--texto2); max-width: 62ch; }
