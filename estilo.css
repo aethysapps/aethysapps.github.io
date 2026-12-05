@@ -142,7 +142,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--azul); outline-
   display: inline-flex; align-items: center; justify-content: center; gap: 8px; align-self: stretch;
   padding: 12px 18px; border-radius: 14px; text-decoration: none;
   font: 600 0.98rem/1 var(--marca); color: var(--ceu);
-  background: linear-gradient(90deg, var(--botao1), var(--botao2));
+  background: linear-gradient(90deg, var(--botao1, #7d5cff), var(--botao2, #4f8bff));
   box-shadow: 0 10px 26px -12px var(--sombra); transition: transform 0.15s ease, filter 0.15s ease;
 }
 .cartao .jogar:hover { color: var(--ceu); filter: brightness(1.08); transform: translateY(-1px); }
@@ -153,6 +153,12 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--azul); outline-
 .cronos { --botao1: #e3b04e; --botao2: #df6656; }
 .chutometro { --botao1: #4f8bff; --botao2: #ff4f7b; }
 .cartao .detalhe a:hover { color: var(--texto); }
+/* Android closed test (2026-12-05): Google Group, Play opt-in, Play Store. */
+.cartao .android { display: flex; flex-direction: column; gap: 4px; padding: 10px 14px; border-radius: 12px;
+  border: 1px dashed var(--borda-cor, rgba(255, 255, 255, 0.2)); font-size: 0.86rem; color: var(--texto3); }
+.cartao .android .titulo { font-weight: 600; color: var(--texto2); }
+.cartao .android a { color: var(--texto2); }
+.cartao .android a:hover { color: var(--texto); }
 
 /* Terço: azul-mariano e dourado, serifa de livro de orações */
 .terco { --brilho: #2b5bb8; --lema: #e9cf8a; --borda-cor: rgba(233, 207, 138, 0.45); --sombra: rgba(30, 63, 122, 0.9); --selo-fundo: rgba(30, 63, 122, 0.6);
