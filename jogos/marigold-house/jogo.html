@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Marigold House</title>
+<meta name="claude:search" content="Marigold House is a cozy restoration game set in one house cut open like a dollhouse, all in 3D. Wipe walls, wash windows, arrange furniture around a cat that hunts for sun, clean old paintings, stock a living fish tank and mix rain, fire and records at the desk. Everything you finish stays alive in the house.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="estilo.css">
+<style>#bast,#basti,#bBastidores,#bastidores,.basti{display:none!important}</style></head>
+<body>
+<canvas id="mundo" aria-label="Marigold House"></canvas><canvas id="troca" aria-hidden="true"></canvas>
+<main id="casa" class="tela">
+  <h1><span>Marigold</span> <span>House</span></h1>
+  <p id="comeco" hidden data-t="comeco"></p>
+  <button id="vez" class="placa" hidden></button>
+  <button id="lojaCasa" class="redondo" hidden style="top:64px;left:10px"><svg viewBox="0 0 24 24"><path d="M4 8h16l1 13H3L4 8zm4 1V6a4 4 0 0 1 8 0v3"/></svg></button>
+  <button id="eng"  class="redondo" data-t-aria="ajustes"><svg viewBox="0 0 24 24"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/></svg></button>
+  <button id="dia" class="redondo" hidden aria-label="Day / night"><svg viewBox="0 0 24 24"><path d="M19.5 14.5A8 8 0 0 1 9.5 4.5a8 8 0 1 0 10 10z"/></svg></button>
+  <div id="cuidar"></div><div id="trilha" hidden></div>
+  <button id="bast" hidden>Bastidores</button>
+</main>
+<main id="comodo" class="tela" hidden>
+  <button id="sair" class="redondo" data-t-aria="voltarCasa"><svg viewBox="0 0 24 24"><path d="M14.5 5.5L8 12l6.5 6.5"/></svg></button>
+  <div id="meta" role="status" hidden><b></b><u></u></div>
+  <div id="dica" role="status"></div>
+  <div id="mexer" hidden><button data-m="r" data-t-aria="girar"><svg viewBox="0 0 24 24"><path d="M19 12a7 7 0 1 1-2.3-5.2M19.5 3.5v4.2h-4.2"/></svg></button><button data-m="x" data-t-aria="guardar"><svg viewBox="0 0 24 24"><path d="M5 9l1.5 10h11L19 9M4 9h16M12 3v9M9 9.5l3 3 3-3"/></svg></button></div>
+  <button id="luzB" class="placa" hidden></button><button id="assim" class="linha" data-t="assim" hidden></button>
+  <div id="baloes"></div><button id="centro" class="redondo" data-t-aria="centro" hidden><svg viewBox="0 0 24 24"><path d="M4 9V5a1 1 0 0 1 1-1h4M15 4h4a1 1 0 0 1 1 1v4M20 15v4a1 1 0 0 1-1 1h-4M9 20H5a1 1 0 0 1-1-1v-4"/></svg></button>
+  <div id="bandeja"></div>
+</main>
+<main id="objeto" class="tela" hidden>
+  <div id="oQuadro" class="obj"><canvas id="efeitos"></canvas></div>
+  <div id="oAquario" class="obj"><canvas id="tanque"></canvas></div>
+  <div id="oMesa" class="obj"><canvas id="mesaC"></canvas><canvas id="janelaC"></canvas><canvas id="mesaF"></canvas></div>
+  <div id="oTerrario" class="obj"></div>
+  <div id="oGrua" class="obj"><canvas id="gruaC"></canvas><b id="fichas"></b></div>
+  <button id="oSair" class="redondo" data-t-aria="voltar"><svg viewBox="0 0 24 24"><path d="M14.5 5.5L8 12l6.5 6.5"/></svg></button>
+  <div id="oDica" role="status"></div>
+  <div id="oBarra"></div>
+</main>
+<div id="aviso" role="status"></div>
+<section id="folha" hidden role="dialog" aria-modal="true"><div id="papel"></div></section>
+<div id="veu" class="sim" aria-hidden="true"></div>
+<script src="comum.js"></script><script src="amostras.js"></script><script src="sons.js"></script><script src="three.min.js"></script><script src="modelos.js"></script><script src="texturas.js"></script>
+<script src="imagens.js"></script><script src="regras.js"></script><script src="dados.js"></script><script src="motor.js"></script><script src="mundo.js"></script><script src="som.js"></script>
+<script src="estado.js"></script><script src="vivos.js"></script><script src="pelo.js"></script><script src="quartos.js"></script><script src="gato.js"></script><script src="comodo.js"></script><script src="casa.js"></script>
+<script src="quadro-regras.js"></script><script src="quadro-tela.js"></script><script src="quadro.js"></script><script src="aquario.js"></script><script src="areia.js"></script><script src="janela.js"></script>
+<script src="mesa.js"></script><script src="pote-regras.js"></script><script src="jarro.js"></script><script src="terrario.js"></script><script src="grua-fisica.js"></script><script src="grua-regras.js"></script>
+<script src="grua-partida.js"></script><script src="grua-modelos.js"></script><script src="grua-cena.js"></script><script src="grua.js"></script><script src="jogo.js"></script>
+</body>
+</html>

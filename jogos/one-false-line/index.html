@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<title>One False Line</title>
+<meta name="claude:search" content="A trivia game dressed as an old illustrated encyclopedia. Each entry has four sentences and one is false: strike it out, betting one to three wax seals, then read the correction with its source. Eight editions of five entries, from easy to hard, in English and Portuguese.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0;overflow:hidden;background:#23262b;color:#f3f1ec;font:16px/1.45 system-ui,"Segoe UI",Roboto,sans-serif}
+button,input,textarea{font:inherit;color:inherit}
+#palco{position:fixed;inset:0 380px 0 0;display:grid;place-items:center}
+#cel{position:absolute;left:50%;top:50%;background:#000;border-radius:44px;box-shadow:0 0 0 10px #0d0e10,0 0 0 12px #474b52,0 24px 60px #0008;overflow:hidden}
+#cel iframe{border:0;width:100%;height:100%;display:block}
+#painel{position:fixed;inset:0 0 0 auto;width:380px;background:#2f333a;display:flex;flex-direction:column}
+header{padding:18px 18px 10px;display:flex;align-items:center;gap:8px}
+h1{font-size:20px;line-height:1.2;margin:0;flex:1}
+nav{display:flex;gap:4px;padding:0 18px 10px}
+nav button{flex:1;min-height:44px;border:0;border-radius:10px;background:none;cursor:pointer;color:#c4c8ce}
+nav button[aria-selected=true]{background:#454b55;color:#fff;font-weight:600}
+section{flex:1;overflow:auto;padding:4px 18px 24px}section[hidden]{display:none}
+p{margin:6px 0 14px;color:#c9cdd3}
+.som{padding:12px 0 14px;border-top:1px solid #464c56}
+.som h2{font-size:16px;margin:0 0 8px;display:flex;gap:8px;align-items:center}
+.som.tocou h2::after{content:"tocou agora";font-size:13px;font-weight:600;background:#ffd257;color:#2a2100;border-radius:99px;padding:1px 9px}
+#agora{padding:0 18px 10px;min-height:74px}#agora b{display:block;font-size:13px;color:#aeb4bc;font-weight:600;margin-bottom:5px}
+#chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:2px}#chips button{flex:none;min-height:44px;max-width:240px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;border:0;border-radius:12px;background:#454b55;padding:6px 12px;cursor:pointer}#chips button.laco{background:#ffd257;color:#2a2100;font-weight:600}#chips button.novo{background:#6a7280}#chips span{color:#aeb4bc;font-size:14px;line-height:44px}
+.som.alvo{outline:2px solid #ffd257;outline-offset:8px;border-radius:4px}
+.ops{display:flex;flex-wrap:wrap;gap:6px}
+.ops button{min-height:44px;padding:6px 13px;border:2px solid #5b626e;border-radius:12px;background:none;cursor:pointer;text-align:start}
+.ops button[aria-pressed=true]{background:#ffd257;border-color:#ffd257;color:#2a2100;font-weight:600}
+.vol{display:flex;gap:10px;align-items:center;margin-top:8px;font-size:14px;color:#c9cdd3}.vol input{flex:1;accent-color:#ffd257;height:28px}
+textarea{width:100%;min-height:110px;background:#22252a;border:2px solid #5b626e;border-radius:12px;padding:10px 12px;resize:vertical;font-size:16px}
+.notas{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:4px;margin:6px 0 16px}
+.notas button{min-height:44px;border:0;border-radius:8px;background:#454b55;cursor:pointer}.notas button[aria-pressed=true]{background:#ffd257;color:#2a2100;font-weight:700}
+.cheio{width:100%;min-height:48px;border:0;border-radius:12px;background:#ffd257;color:#2a2100;font-weight:700;cursor:pointer;margin-top:8px}
+.liso{min-height:44px;border:0;background:none;text-decoration:underline;cursor:pointer;color:#c9cdd3;padding:0 6px}
+li{margin:0 0 12px;list-style:none;background:#262a30;border-radius:12px;padding:10px 12px;overflow-wrap:anywhere;white-space:pre-wrap}ul{padding:0;margin:14px 0}li small{display:block;color:#aeb4bc;font-size:13px}
+#estado{font-size:14px;min-height:20px;color:#c9cdd3}
+#aba,#fechar{display:none}
+:focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media(max-width:760px){
+#palco{inset:0;display:block}#cel{left:0;top:0;border-radius:0;box-shadow:none;width:100%!important;height:100%!important;transform:none!important}
+#painel{width:100%;inset:22% 0 0;border-radius:20px 20px 0 0;display:none;box-shadow:0 -10px 40px #000a}
+.aberto #painel{display:flex}#tela{display:none}
+#aba{display:grid;place-items:center;position:fixed;right:0;top:42%;width:30px;height:86px;border:0;border-radius:12px 0 0 12px;background:#2f333ad9;color:#fff;cursor:pointer;touch-action:none}
+#aba span{writing-mode:vertical-rl;font-size:13px}#fechar{display:block}}
+</style>
+</head>
+<body>
+<div id="palco"><div id="cel"><iframe id="jogo" src="jogo.html" title="One False Line" allow="autoplay; fullscreen; vibrate"></iframe></div></div>
+<button id="aba" aria-label="Abrir o feedback"><span>Sons e notas</span></button>
+<aside id="painel" aria-label="Feedback">
+<header><h1>One False Line</h1><button class="liso" id="tela">Tela média</button><button class="liso" id="fechar">Fechar</button></header>
+<nav role="tablist"><button role="tab" id="tabC" aria-selected="true">Notas locais</button><button role="tab" id="tabS" aria-selected="false">Sons</button></nav>
+<div id="agora"><b>Tocando agora</b><div id="chips"><span>Nada ainda. Comece a jogar.</span></div></div>
+<section id="pC">
+<label for="texto">Anotações salvas neste navegador</label>
+<textarea id="texto" placeholder="Pode mandar um comentário de cada vez, enquanto joga."></textarea>
+<button class="cheio" id="enviar">Guardar neste aparelho</button>
+<div id="estado" role="status"></div>
+<div>Nota de 0 a 10</div><div class="notas" id="notas"></div>
+<ul id="lista"></ul>
+<button class="liso" id="copiar">Copiar tudo</button>
+</section>
+<section id="pS" hidden><p>Toque numa opção para ouvir. Ela passa a valer no jogo e a escolha fica salva para mim.</p><div id="sons"></div></section>
+</aside>
+<script>
+{
+const $=(i)=>document.getElementById(i),ls={ler(k,p){try{return JSON.parse(localStorage.getItem(k))??p}catch{return p}},gravar(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+const J='one-false-line',K='of-'+J;const VER='7',NOVOS=[];let db=null,onde='',pref=ls.ler(K+'-pv','')===VER?ls.ler(K+'-pref',{}):{},nota=ls.ler(K+'-nota',null),coms=ls.ler(K+'-coms',[]),sujo=false;
+/* tela */
+const TELAS=[['Tela média',390,844],['Tela baixa',360,640],['Tela alta',412,915]];let qual=ls.ler('of-tela',0);
+const medir=()=>{const [n,w,h]=TELAS[qual],c=$('cel'),e=Math.min(1,(innerHeight-36)/h,(innerWidth-420)/w);$('tela').textContent=n;c.style.width=w+'px';c.style.height=h+'px';c.style.transform=`translate(-50%,-50%) scale(${e})`};
+$('tela').onclick=()=>{qual=(qual+1)%3;ls.gravar('of-tela',qual);medir()};addEventListener('resize',medir);medir();
+/* abas */
+const aba=(s)=>{$('pC').hidden=s;$('pS').hidden=!s;$('tabS').setAttribute('aria-selected',s);$('tabC').setAttribute('aria-selected',!s);if(s)montarSons()};$('tabC').onclick=()=>aba(false);$('tabS').onclick=()=>aba(true);
+$('fechar').onclick=()=>document.body.classList.remove('aberto');
+{let y0=null,topo=0,andou=false;const b=$('aba');b.onpointerdown=(e)=>{y0=e.clientY;topo=b.offsetTop;andou=false;b.setPointerCapture(e.pointerId)};b.onpointermove=(e)=>{if(y0==null)return;if(Math.abs(e.clientY-y0)>8)andou=true;if(andou)b.style.top=Math.max(60,Math.min(innerHeight-150,topo+e.clientY-y0))+'px'};b.onpointerup=()=>{y0=null};b.onclick=()=>{if(!andou)document.body.classList.add('aberto')}}
+/* conversa com o jogo */
+const jogo=()=>$('jogo').contentWindow,mandar=()=>jogo()?.postMessage({oficinaPref:pref},'*');
+addEventListener('message',(e)=>{if(e.source!==jogo()||!e.data?.oficina)return;onde=String(e.data.onde||'').slice(0,120);if(e.data.pronto)mandar();ouvi(e.data);if(e.data.tocou){const d=[...document.querySelectorAll('.som')].find((x)=>x.dataset.n===e.data.tocou);if(d){d.classList.add('tocou');clearTimeout(d.t);d.t=setTimeout(()=>d.classList.remove('tocou'),1800)}}});
+$('jogo').addEventListener('load',mandar);
+/* tocando agora: lacos (musica e ambiente) em amarelo, depois os ultimos sons, o mais novo primeiro */
+let nos=[],ult=[],feitoC='';
+function ouvi(m){if(m.lacos)nos=m.lacos;if(m.tocou&&!nos.includes(m.tocou)){ult=[{n:m.tocou,t:Date.now()},...ult.filter((x)=>x.n!==m.tocou)].slice(0,6)}ult=ult.filter((x)=>!nos.includes(x.n));carregar().then(pintarAgora)}
+function pintarAgora(){const it=[...nos.map((n)=>[n,'laco']),...ult.map((x)=>[x.n,Date.now()-x.t<1600?'novo':''])],c=JSON.stringify([it,it.map(([n])=>pref[n]?.o)]);if(c===feitoC||!it.length)return;feitoC=c;
+$('chips').replaceChildren(...it.map(([n,k])=>{const b=document.createElement('button'),d=O()[n],o=pref[n]?.o??0;b.className=k;b.textContent=(k==='laco'?'♪ ':'')+(d?.titulo??n)+(d&&k==='laco'?': '+(d.opcoes[o]??''):'');b.onclick=async()=>{aba(true);await carregar();const x=[...document.querySelectorAll('.som')].find((q)=>q.dataset.n===n);if(!x)return;document.querySelectorAll('.som.alvo').forEach((q)=>q.classList.remove('alvo'));x.classList.add('alvo');x.scrollIntoView({block:'center',behavior:'smooth'});setTimeout(()=>x.classList.remove('alvo'),4000)};return b}))}
+/* sons */
+let ac=null,parar=null;const S=()=>window.SONS||{},O=()=>window.SONS_OPCOES||{};
+async function ouvir(n){const p=pref[n]||{},o=p.o??0;parar?.();if(o<0)return;const s=S()[o?`${n}@${o}`:n];if(!s)return;ac||=new AudioContext();ac.resume();const b=atob(s.b[Math.floor(Math.random()*s.b.length)]),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);const x=ac.createBufferSource(),g=ac.createGain();x.buffer=await ac.decodeAudioData(u.buffer);g.gain.value=.6*(p.v??1);x.connect(g);g.connect(ac.destination);x.start();const fim=x.buffer.duration>6?6:0;if(fim)x.stop(ac.currentTime+fim);parar=()=>{try{x.stop()}catch{}}}
+let carga=null;
+const carregar=()=>carga||=new Promise((ok)=>{const s=document.createElement('script');s.src='sons.js';s.onload=s.onerror=ok;document.body.append(s)});
+function montarSons(){carregar().then(pintarSons)}
+/* outra versão pode ter outras opções: a escolha antiga vale pelo nome; som refeito volta para a opção nova */
+async function trazer(d){const velha=d.versao!==VER,p={};if(velha)await carregar();for(const n in d.sons||{}){let {o,v,escolhida}=d.sons[n];if(velha){if(NOVOS.includes(n))o=v=null;else if(o>=0&&escolhida!=null){const i=O()[n]?.opcoes.indexOf(escolhida)??-1;o=i>=0?i:null}}if(o!=null||v!=null)p[n]={...(o!=null&&{o}),...(v!=null&&{v})}}return p}
+function pintarSons(){if($('sons').childElementCount)return;const E=Object.entries(O());if(!E.length){$('sons').textContent='Este jogo ainda não tem opções de som.';return}
+for(const [n,d] of E){const x=document.createElement('div');x.className='som';x.dataset.n=n;const h=document.createElement('h2');h.textContent=d.titulo;const ops=document.createElement('div');ops.className='ops';
+const marcar=()=>[...ops.children].forEach((b)=>b.setAttribute('aria-pressed',+b.dataset.o===(pref[n]?.o??0)));
+[...d.opcoes.map((r,i)=>[i,r]),[-1,'Sem som']].forEach(([i,r])=>{const b=document.createElement('button');b.dataset.o=i;b.textContent=r;b.onclick=()=>{pref[n]={...pref[n],o:i};marcar();ouvir(n);guardar()};ops.append(b)});
+const v=document.createElement('label');v.className='vol';v.textContent='Volume';const r=document.createElement('input');r.type='range';r.min=0;r.max=1.5;r.step=.05;r.value=pref[n]?.v??1;r.setAttribute('aria-label','Volume de '+d.titulo);r.onchange=()=>{pref[n]={...pref[n],v:+r.value};ouvir(n);guardar()};v.append(r);x.append(h,ops,v);$('sons').append(x);marcar()}}
+/* guardar: banco do artefato e, sem ele, só neste navegador */
+let tempo,fila=Promise.resolve();
+function guardar(){ls.gravar(K+'-pref',pref);ls.gravar(K+'-pv',VER);ls.gravar(K+'-nota',nota);mandar();sujo=true;clearTimeout(tempo);tempo=setTimeout(()=>{if(!db)return;const nomes={};for(const n in pref)nomes[n]={...pref[n],escolhida:pref[n].o<0?'Sem som':O()[n]?.opcoes[pref[n].o??0]??null};fila=fila.then(()=>db.doc('escolhas/atual').set({versao:'7',nota,sons:nomes,quando:new Date().toISOString()})).catch(()=>{$('estado').textContent='Não consegui salvar agora. Use Copiar tudo.'})},700)}
+const pintarNotas=()=>[...$('notas').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===nota));
+for(let i=0;i<=10;i++){const b=document.createElement('button');b.textContent=i;b.onclick=()=>{nota=nota===i?null:i;pintarNotas();guardar()};$('notas').append(b)}pintarNotas();
+function pintarLista(){$('lista').replaceChildren(...[...coms].reverse().map((c)=>{const l=document.createElement('li');l.textContent=c.texto;const s=document.createElement('small');s.textContent=[c.onde,c.id?'enviado':'só neste aparelho'].filter(Boolean).join(' · ');l.append(s);return l}))}pintarLista();
+const T=$('texto');T.value=ls.ler(K+'-rascunho','');T.oninput=()=>ls.gravar(K+'-rascunho',T.value);
+$('enviar').onclick=async()=>{const texto=T.value.trim();if(!texto)return;const c={texto,onde,versao:'7',quando:new Date().toISOString()};coms.push(c);T.value='';ls.gravar(K+'-rascunho','');ls.gravar(K+'-coms',coms);pintarLista();$('estado').textContent='Enviando…';await subir()};
+async function subir(){let falhou=false;for(const c of coms.filter((x)=>!x.id)){if(!db){falhou=true;break}const id='c'+c.quando.replace(/\D/g,'');try{await db.doc('comentarios/'+id).set({texto:c.texto,onde:c.onde,versao:c.versao,quando:c.quando});c.id=id}catch{falhou=true}}ls.gravar(K+'-coms',coms);pintarLista();$('estado').textContent=falhou?'Ficou guardado neste aparelho. Use Copiar tudo para compartilhar.':coms.length?'Enviado. Eu leio daqui.':''}
+$('copiar').onclick=()=>{const l=[`${document.title} (versão 7)`,nota!=null?`Nota: ${nota}`:'',...coms.map((c)=>`- ${c.texto}${c.onde?` [${c.onde}]`:''}`)];for(const n in pref)l.push(`Som "${O()[n]?.titulo??n}": ${pref[n].o<0?'sem som':O()[n]?.opcoes[pref[n].o??0]??'opção '+pref[n].o}, volume ${Math.round((pref[n].v??1)*100)}%`);navigator.clipboard.writeText(l.filter(Boolean).join('\n')).then(()=>{$('estado').textContent='Copiado.'},()=>{$('estado').textContent='O navegador não deixou copiar.'})};
+(async()=>{db=await window.claude?.use?.('db')??null;if(!db)return;try{const s=await db.doc('escolhas/atual').get();if(s.exists&&!sujo){const d=s.data();pref=await trazer(d);nota=d.versao===VER?d.nota??null:null;pintarNotas();$('sons').replaceChildren();if(!$('pS').hidden)montarSons();ls.gravar(K+'-pref',pref);ls.gravar(K+'-pv',VER);mandar()}
+const r=await db.collection('comentarios').get(),tem=new Set(coms.map((c)=>c.quando));r.docs.forEach((x)=>{const d=x.data();if(!tem.has(d.quando))coms.push({...d,id:x.id})});coms.sort((a,b)=>a.quando<b.quando?-1:1)}catch{}if(coms.length){pintarLista();if(coms.some((c)=>!c.id))await subir()}if(sujo)guardar()})();
+}
+</script>
+</body>
+</html>

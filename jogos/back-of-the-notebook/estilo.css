@@ -1,0 +1,62 @@
+@font-face { font-family: Mao; src: url(mao.woff2) format('woff2'); font-display: block; }
+@font-face { font-family: Theo; src: url(theo.woff2) format('woff2'); font-display: block; }
+@font-face { font-family: Bea; src: url(bea.woff2) format('woff2'); font-display: block; }
+@font-face { font-family: Otto; src: url(otto.woff2) format('woff2'); font-display: block; }
+* { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+html, body { height: 100%; overflow: hidden; background: #f6f7f4; }
+body.larga { background: #9a6b43; }
+body { font: 20px/1.2 Mao, "Segoe Print", cursive; color: #2a2c36; user-select: none; -webkit-user-select: none; touch-action: none; }
+#c { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+#folha { position: fixed; pointer-events: none; overflow: hidden; }
+[hidden] { display: none !important; }
+.oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.tela { position: absolute; inset: 0; animation: surge .3s .3s both; }
+@keyframes surge { from { opacity: 0; } }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; pointer-events: auto; transition: transform .09s; min-height: 44px; }
+button:active { transform: translateY(2px) scale(.97); }
+button:focus-visible { outline: 3px dashed #1f4fa8; outline-offset: 2px; border-radius: 8px; }
+.papel { background-size: 100% 100%; background-repeat: no-repeat; padding: 6px 20px 8px; min-height: 50px; min-width: 110px; font-size: 24px; white-space: nowrap; }
+.grande { font-size: 38px; min-height: 74px; width: 210px; }
+.icone { width: 46px; height: 46px; display: grid; place-items: center; flex: none; }
+.icone svg { width: 30px; height: 30px; fill: none; stroke: #34363f; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.discreto { font-size: 16px; color: #6d7180; padding: 0 12px; }
+header { display: flex; align-items: center; gap: 6px; padding: 28px 8px 0 16px; height: 80px; }
+h2 { font-weight: 400; font-size: 32px; line-height: 1.05; }
+/* caderno: as páginas são desenhadas no papel; aqui só os lugares de toque */
+#livro { animation: none; } #alvos { position: absolute; inset: 0; transition: opacity .1s; } #alvos.fora { display: none; }
+#alvos button { position: absolute; min-height: 0; padding: 0; border-radius: 10px; } #alvos button:active { transform: none; background: rgba(255,223,69,.4); }
+/* partida */
+#nomeFolha { font-size: 28px; white-space: nowrap; } #nomeFolha b { font-weight: 400; color: #1f4fa8; } #conta { font-size: 24px; color: #cf3b30; white-space: nowrap; }
+#jogo header { justify-content: space-between; }
+#placar { flex: 1; display: flex; justify-content: center; align-items: center; gap: 22px; min-width: 0; }
+.lado { position: relative; display: flex; align-items: baseline; gap: 9px; padding: 0 4px 4px; opacity: .55; transition: opacity .2s; white-space: nowrap; }
+.lado.vez { opacity: 1; }
+.lado span { font-size: 25px; } .lado b { font-weight: 400; font: 32px/1 Mao; font-variant-numeric: tabular-nums; }
+.lado svg { position: absolute; left: -2px; right: -2px; bottom: -6px; width: calc(100% + 4px); height: 9px; fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 130; stroke-dashoffset: 130; transition: stroke-dashoffset .28s; overflow: visible; }
+.lado.vez svg { stroke-dashoffset: 0; }
+#resultado { font-size: 38px; line-height: 1; transform: rotate(-3deg); animation: carimbo .4s cubic-bezier(.2,1.6,.4,1) both; white-space: nowrap; }
+@keyframes carimbo { from { transform: rotate(-9deg) scale(1.7); opacity: 0; } }
+#rodape { position: absolute; left: 0; right: 0; bottom: 0; height: 118px; padding: 0 16px 12px 24px; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 6px; }
+#margem { text-align: center; font-size: 23px; line-height: 1.1; min-height: 40px; display: grid; place-items: center; transform: rotate(-1.5deg); }
+#margem.escreve { animation: escreve var(--t, .8s) linear both; }
+@keyframes escreve { from { clip-path: inset(-10px 100% -10px 0); } to { clip-path: inset(-10px -10px -10px 0); } }
+.Theo { font-family: Theo; font-size: 33px !important; line-height: .85 !important; } .Bea { font-family: Bea; font-size: 25px !important; } .Otto { font-family: Otto; font-size: 30px !important; }
+.lado .Theo { font-size: 36px !important; } .lado .Bea { font-size: 27px !important; } .lado .Otto { font-size: 32px !important; }
+#acoes { display: flex; gap: 12px; }
+/* bilhete */
+#aviso { position: fixed; inset: 0; display: grid; place-items: center; background: rgba(42,30,20,.42); padding: 14px; z-index: 5; }
+.bilhete { background: #fff3a3; box-shadow: 3px 8px 18px rgba(42,30,20,.35); padding: 20px 22px; width: min(400px, 100%); max-height: 100%; overflow-y: auto; touch-action: pan-y; animation: cola .35s cubic-bezier(.2,1.4,.4,1); display: flex; flex-direction: column; gap: 12px; }
+@keyframes cola { from { transform: rotate(3deg) translateY(30px); opacity: 0; } }
+.bilhete p { font-size: 21px; line-height: 1.28; }
+.bilhete .op { display: flex; justify-content: space-between; align-items: center; min-height: 46px; width: 100%; font-size: 22px; text-align: left; border-bottom: 1.5px solid rgba(42,44,54,.18); }
+.bilhete .op span:last-child { color: #1f4fa8; }
+.bilhete .papel { align-self: center; }
+
+.pequeno { font-size: 17px !important; color: #5a5d69; }
+/* celular deitado */
+.deitado #jogo header { width: 214px; height: auto; flex-wrap: wrap; } .deitado #placar { order: 3; flex: 0 0 100%; flex-direction: column; gap: 12px; align-items: flex-start; padding: 6px 12px; }
+.deitado #rodape { right: auto; width: 214px; height: auto; padding: 0 8px 12px 20px; } .deitado #acoes { flex-direction: column; gap: 4px; } .deitado #margem { font-size: 20px; } .deitado #resultado { white-space: normal; font-size: 32px; }
+@media (max-width: 380px) { #placar { gap: 14px; } .lado span { font-size: 22px; } .lado .Theo { font-size: 31px !important; } #resultado { font-size: 32px; } }
+@media (prefers-reduced-motion: reduce) { *, *::before { animation: none !important; transition: none !important; } }
+
+.figura { display: block; width: 150px; height: 150px; margin: 0 auto 8px; } .credito { font-size: 17px !important; color: #55575f; } .credito a { color: #1f4fa8; }

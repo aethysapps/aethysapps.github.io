@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>One False Line</title>
+<meta name="claude:search" content="A trivia game dressed as an old illustrated encyclopedia. Each entry has four sentences and one is false: strike it out, betting one to three wax seals, then read the correction with its source. Eight editions of five entries, from easy to hard, in English and Portuguese.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="estilo.css">
+<style>#bast,#basti,#bBastidores,#bastidores,.basti{display:none!important}</style></head>
+<body>
+<main id="app">
+  <!-- capa -->
+  <section id="capa" class="tela">
+    <div class="folha rosto">
+      <div class="cantos">
+        <button class="mini" id="bAjustes" data-t-aria="ajustes"></button>
+      </div>
+      <h1><span class="one">One</span><span class="false"><s>False</s></span><span class="line">Line</span></h1>
+      <p class="sub" data-t="sub"></p>
+      <figure class="frontis"><img src="img/capa.webp" alt="" onerror="this.parentNode.classList.add('sem')"></figure>
+      <button class="cargo" id="bCargo"><span class="linhac"><b id="cargoNome"></b><i id="cargoConta"></i></span><span class="barra"><i id="cargoBarra"></i></span><small id="cargoProx"></small></button>
+      <p class="edicao" id="edicaoTxt"></p>
+      <button class="principal" id="bHoje"></button>
+      <div class="secundarios">
+        <button class="ligado" id="bIndice" data-t="album"></button>
+      </div>
+      <button class="ligado bast" id="bBastidores">Bastidores</button>
+    </div>
+  </section>
+
+  <!-- verbete -->
+  <section id="verbete" class="tela" hidden>
+    <div class="folha livro">
+      <header>
+        <button class="mini" id="bSair" data-t-aria="voltar"></button>
+        <div class="guia"><span id="guiaCat"></span><span id="guiaNum"></span></div>
+        <div class="bolsa" id="bolsa" aria-live="polite"><i></i><b id="nSelos">5</b></div>
+      </header>
+      <div class="pagina esq">
+        <h2 id="titulo"></h2>
+        <figure class="prancha" id="prancha"><div class="est" id="est"><img id="img" alt=""><img id="imgCor" class="cor" alt=""></div><div id="ornamento" aria-hidden="true"></div><figcaption id="legenda"></figcaption></figure>
+      </div>
+      <div class="pagina dir">
+        <ol id="frases"></ol>
+        <div id="rodape">
+          <button id="bLupa" class="lupa" hidden></button>
+          <p class="pede" id="pede" data-t="pede"></p>
+          <div id="aposta" hidden>
+            <div class="selos" role="radiogroup" id="selos"></div>
+            <button class="principal" id="bRiscar" data-t="riscar"></button>
+          </div>
+        </div>
+      </div>
+      <div id="errata" hidden>
+        <div class="tira">
+          <div class="rolo">
+            <div class="veredito" id="veredito"></div>
+            <h3 data-t="errata"></h3>
+            <p id="correcao"></p>
+            <blockquote id="trecho" lang="en"></blockquote>
+            <div id="fontes"></div>
+          </div>
+          <div class="acoes">
+            <button class="ligado" id="bRever" data-t="rever"></button>
+            <button class="principal" id="bProx"></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- fim da edição -->
+  <section id="fim" class="tela" hidden>
+    <div class="folha rosto colofao">
+      <h2 id="fimTitulo"></h2>
+      <div class="medalha" id="medalha"><b id="fimSelos"></b><span data-t="selos"></span></div>
+      <p id="fimTexto"></p>
+      <div id="fimGravuras"></div>
+      <div id="fimCargo"></div>
+      <p class="rec" id="fimRec"></p>
+      <button class="principal" id="bDeNovo"></button>
+      <div class="secundarios">
+        <button class="ligado" id="bCopiar" data-t="copiar"></button>
+        <button class="ligado" id="bCapa" data-t="capa"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- índice -->
+  <section id="indice" class="tela" hidden>
+    <div class="folha rosto lista">
+      <header><button class="mini" id="bFechaIndice" data-t-aria="voltar"></button><h2 data-t="album"></h2><span id="contagem"></span></header>
+      <div class="rolo" id="listaIndice"></div>
+    </div>
+  </section>
+
+  <!-- só para o dono: todas as respostas -->
+  <section id="bastidores" class="tela" hidden>
+    <div class="folha rosto lista">
+      <header><button class="mini" id="bFechaBast" data-t-aria="voltar"></button><h2>Bastidores</h2><span></span></header>
+      <div class="rolo" id="listaBast"></div>
+    </div>
+  </section>
+
+  <div id="premio" class="modal" hidden>
+    <div class="folha cartao">
+      <p class="sub2" id="prAntes"></p>
+      <div class="figura" id="prFig"></div>
+      <h2 id="prNome"></h2>
+      <p id="prTexto"></p>
+      <button class="principal" id="bFechaPremio"></button>
+    </div>
+  </div>
+  <div id="ajustes" class="modal" hidden>
+    <div class="folha cartao">
+      <h2 data-t="ajustes"></h2>
+      <div class="linhas">
+        <button id="bSom"><span data-t="som"></span><b id="vSom"></b></button>
+        <button id="bAmbiente"><span data-t="ambiente"></span><b id="vAmbiente"></b></button>
+        <button id="bMusica"><span data-t="musica"></span><b id="vMusica"></b></button>
+        <button id="bFaixa"><span id="tFaixa"></span><b id="vFaixa"></b></button>
+        <button id="bIdioma"><span data-t="idioma"></span><b id="vIdioma"></b></button>
+        <button id="bAjuda"><span data-t="comoJogar"></span><b>?</b></button>
+        <p data-t="versao"></p>
+        <p class="credito">Música: Kevin MacLeod (incompetech.com), <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>: Gymnopedie No. 1 (Satie), Thinking Music, Reawakening. Trechos adaptados.</p>
+      </div>
+      <button class="principal" id="bFechaAjustes" data-t="pronto"></button>
+    </div>
+  </div>
+  <div id="ajuda" class="modal" hidden>
+    <div class="folha cartao">
+      <h2 data-t="comoJogar"></h2>
+      <ul><li data-t="r1"></li><li data-t="r2"></li><li data-t="r3"></li></ul>
+      <button class="principal" id="bFechaAjuda" data-t="entendi"></button>
+    </div>
+  </div>
+</main>
+<script src="comum.js"></script>
+<script src="sons.js"></script>
+<script src="amostras.js"></script>
+<script src="verbetes.js"></script>
+<script src="pranchas.js"></script>
+<script src="ornamento.js"></script>
+<script src="regras.js"></script>
+<script src="jogo.js"></script>
+</body>
+</html>

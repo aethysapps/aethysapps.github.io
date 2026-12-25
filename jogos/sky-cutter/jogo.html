@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sky Cutter</title>
+<meta name="claude:search" content="Sky Cutter is an offline kite fighting game painted in warm gouache. Hold and drag to fly, let go to give line, run your line across a rival's to cut it and catch the loose kites. Ten hills, six rival flyers, a wall of kites to win and swap, each with its own trick, real rope and wind physics. Arcade sports game.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="estilo.css">
+<style>#bast,#basti,#bBastidores,#bastidores,.basti{display:none!important}</style></head>
+<body>
+<canvas id="c"></canvas>
+
+<div id="hud" hidden>
+  <div class="ficha" id="hTempo">90</div>
+  <div class="meio"><div id="hMeta"></div><div id="hPipas"></div><div id="hDeles" hidden></div></div>
+  <button class="redondo" id="bPausa" data-t-aria="pausa"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg></button>
+</div>
+<button id="hab" hidden><canvas></canvas><b></b></button>
+<div id="dica" hidden></div>
+
+<canvas id="cMapa"></canvas>
+<section id="inicio" class="cena">
+  <h1>Sky Cutter</h1>
+  <button id="bPipa"><span id="chipPipa"></span></button>
+  <div id="nos"></div>
+  <div class="pe">
+    <button class="grande" id="bJogar"><b data-t="jogar"></b><small id="jOnde"></small></button>
+    <div class="linhaBotoes">
+      <button class="medio" id="bParede"><b data-t="parede"></b><small id="jPegas"></small></button>
+      <button class="medio" id="bTroca"><b data-t="troca"></b><small id="jTroca"></small></button>
+      <button class="redondo" id="bAjuda" data-t-aria="ajuda"><svg viewBox="0 0 24 24"><path d="M9 9a3 3 0 1 1 4.500 2.600c-1 .600-1.500 1.200-1.500 2.400M12 18v.100"/></svg></button>
+      <button class="redondo" id="bAjustes" data-t-aria="ajustes"><svg viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.300"/><circle cx="9" cy="17" r="2.300"/></svg></button>
+    </div>
+  </div>
+  <button id="bBastidores">Bastidores</button>
+</section>
+
+<section id="ficha" class="cena folha" hidden><div class="papel"><img id="cRosto" alt=""><h2 id="cNome"></h2><p id="cSub"></p><p id="cMelhor"></p><div id="cCai"></div>
+  <button class="grande" id="cJogar" data-t="jogar"></button><button class="medio" data-volta data-t="voltar"></button></div></section>
+
+<section id="parede" class="cena folha" hidden><div class="papel alta">
+  <div class="topo"><h2 data-t="parede"></h2><p id="pConta"></p></div>
+  <div id="pVer"><canvas id="cPrev"></canvas><b id="pNome"></b><div id="pBarras"></div><p id="pFrase"></p><button class="grande" id="bVoar"></button></div>
+  <div id="pGrade"></div>
+  <div class="dupla"><button class="medio" data-volta data-t="voltar"></button><button class="medio" id="bIrTroca" data-t="irTroca"></button></div></div></section>
+
+<section id="banca" class="cena folha" hidden><div class="papel alta">
+  <div class="toldo"></div>
+  <div class="topo"><img src="img/crianca-amarela.webp" alt=""><div><h2 data-t="bancaNome"></h2><p id="bFala"></p></div></div>
+  <div id="bLista"></div>
+  <div class="dupla"><button class="medio" data-volta data-t="voltar"></button><button class="medio" id="bIrParede" data-t="parede"></button></div></div>
+  <div id="aviso" hidden><div class="papel"><canvas id="cAviso"></canvas><h2 id="aTitulo"></h2><p id="aTexto"></p><button class="grande" id="aSim"></button><button class="medio" id="aNao"></button></div></div></section>
+
+<section id="bastidores" class="cena folha" hidden><div class="papel"><h2>Bastidores</h2><p>Contém as respostas. Aqui dá para pular para qualquer morro ou ver o robô jogando.</p><button class="medio" id="bEncher">Ganhar 5 pipas de cada, para testar a troca</button><ol id="fases"></ol><button class="medio" data-volta data-t="voltar"></button></div></section>
+
+<section id="ajuda" class="cena folha" hidden><div class="papel"><h2 data-t="ajuda"></h2><ul id="regras"></ul><button class="grande" data-volta data-t="entendi"></button></div></section>
+
+<section id="ajustes" class="cena folha" hidden><div class="papel"><h2 data-t="ajustes"></h2>
+  <button class="medio" id="bSom"></button>
+  <button class="medio" id="bMusica"></button>
+  <button class="medio" id="bIdioma"></button>
+  <p class="versao" data-t="versao"></p>
+  <p class="credito"><b data-t="musica"></b> “Bossa Antigua”, “Casa Bossa Nova”: Kevin MacLeod (incompetech.com), <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. “Nova Bossa Jazz Something”: Antti Luode, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>. <span data-t="cortes2"></span></p>
+  <button class="medio" data-volta data-t="voltar"></button></div></section>
+
+<section id="pausa" class="cena folha" hidden><div class="papel"><h2 data-t="pausa"></h2>
+  <button class="grande" id="bSeguir" data-t="seguir"></button>
+  <button class="medio" id="bSom2"></button>
+  <button class="medio" id="bMusica2"></button>
+  <button class="medio" id="bPular" data-t="pular"></button>
+  <button class="medio" id="bSair" data-t="sair"></button></div></section>
+
+<section id="fim" class="cena" hidden><div class="papel"><h2 id="fTitulo"></h2><img id="fVitoria" alt="" hidden><img id="fRosto" alt=""><p id="fTexto"></p><div id="fEstrelas"></div><div id="fPontos"></div><p id="fRecorde"></p><button id="fPegas" hidden></button>
+  <button class="grande" id="bProximo" data-t="proximo"></button>
+  <button class="medio" id="bDeNovo" data-t="denovo"></button>
+  <button class="medio" id="bMorros" data-t="verMorros"></button></div></section>
+
+<script src="comum.js"></script>
+<script src="sons.js"></script>
+<script src="amostras.js"></script>
+<script src="textos.js"></script>
+<script src="fisica.js"></script>
+<script src="regras.js"></script>
+<script src="colecao.js"></script>
+<script src="formas.js"></script>
+<script src="desenho.js"></script>
+<script src="jogo.js"></script>
+</body>
+</html>

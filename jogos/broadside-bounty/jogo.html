@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Broadside Bounty</title>
+<meta name="claude:search" content="Broadside Bounty is a naval hunting game played on an illustrated nautical chart seen from above. Hidden enemy ships sail in real curves, open their gun ports as a warning and shoot back. Read foam trails, cannon smoke, gulls and creaking wood, then fire ahead of the ship or steer out of the way. 24 stages plus an endless sea. Classic mode is true battleships: place your fleet, trade shots on a grid against four captains or a friend on the same phone. Classic with powers adds eight captain powers, ship abilities and its own campaign.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="estilo.css"><style>#bast,#basti,#bBastidores,#bastidores,.basti{display:none!important}</style></head>
+<body>
+<canvas id="cena"></canvas>
+<div id="hud" hidden>
+  <button class="ico" id="b-menu" data-t-aria="menu"><svg viewBox="0 0 24 24"><path d="M4 6c4-2 6 2 10 0s4-1 6 0M4 12c4-2 6 2 10 0s4-1 6 0M4 18c4-2 6 2 10 0s4-1 6 0"/></svg></button>
+  <div id="frota"></div><button id="casco"></button><p id="frase"></p><button id="b-pular" data-t="pular" hidden></button><div id="ferr"></div>
+</div>
+<svg id="mao" viewBox="0 0 60 76" hidden><path d="M21 44V13c0-9 13-9 13 0v19c2-5 11-4 11 2 4-3 10-1 10 5v14c0 13-8 20-19 20-10 0-15-5-19-12L6 44c-4-8 5-12 10-6z"/></svg>
+<div id="cla" hidden>
+  <button class="ico" id="c-menu" data-t-aria="menu"><svg viewBox="0 0 24 24"><path d="M4 6c4-2 6 2 10 0s4-1 6 0M4 12c4-2 6 2 10 0s4-1 6 0M4 18c4-2 6 2 10 0s4-1 6 0"/></svg></button>
+  <img id="c-cara" alt=""><b id="c-nome"></b><p id="c-frase" aria-live="polite"></p><button id="c-dele" hidden data-t-aria="poderes"></button><button id="c-placar" hidden></button><div id="c-aviso" hidden></div><div id="c-pe"></div>
+</div>
+<section id="tela" hidden></section>
+<div id="balao" hidden><div><p></p><b data-t="entendi"></b></div></div>
+<script src="arte/lista.js"></script><script src="comum.js"></script><script src="sons.js"></script><script src="amostras.js"></script><script src="regras.js"></script><script src="frota.js"></script><script src="textos.js"></script><script src="carta.js"></script><script src="navio.js"></script><script src="cena.js"></script><script src="poderes.js"></script><script src="arsenal.js"></script><script src="classico.js"></script><script src="jogo.js"></script>
+</body></html>
