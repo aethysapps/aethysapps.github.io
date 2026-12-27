@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Who Took the Cake</title>
+<meta name="claude:search" content="A daily deduction puzzle in a painted village square. Twenty dressed-up animals each give one true clue; decide who is a culprit and who is innocent, and the game accepts only what the clues prove. 240 archive cases in four levels plus a new case every day, with hints that show which clues to combine. Logic puzzle, gouache look, English and Portuguese.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="img/icone.webp">
+<link rel="stylesheet" href="estilo.css">
+<style>#bast,#basti,#bBastidores,#bastidores,.basti{display:none!important}</style></head>
+<body>
+<main id="app">
+  <section id="t-inicio" class="tela">
+    <div class="cartaz">
+      <h1><span>Who Took</span> <span>the Cake</span></h1>
+      <div class="fila" id="fila" aria-hidden="true"></div>
+      <div class="pe">
+        <button class="grande" id="b-principal"><b></b><small></small></button>
+        <nav>
+          <button class="chapa" data-ir="arquivo"><i data-i="grade"></i><span data-t="arquivo"></span></button>
+          <button class="chapa" data-ir="calendario"><i data-i="folhinha"></i><span data-t="calendario"></span></button>
+          <button class="chapa so" data-ir="regras" data-t-aria="regras"><i data-i="duvida"></i></button>
+          <button class="chapa so" data-ir="ajustes" data-t-aria="ajustes"><i data-i="ajuste"></i></button>
+        </nav>
+      </div>
+    </div>
+  </section>
+
+  <section id="t-jogo" class="tela" hidden>
+    <header>
+      <button class="ic" id="b-sair" data-t-aria="voltar"><i data-i="volta"></i></button>
+      <div class="titulo"><b id="j-nome"></b><small id="j-sub"></small></div>
+      <span class="conta" id="j-conta"><i data-i="fatia"></i><b>0</b></span>
+      <button class="ic" data-ir="regras" data-t-aria="regras"><i data-i="duvida"></i></button>
+    </header>
+    <aside id="ficha"><img id="fi-bolo" alt=""><b id="fi-nome"></b><small id="fi-sub"></small></aside>
+    <div id="praca"><div id="cols"></div><div id="rows"></div><div id="mesa"></div></div>
+    <div id="painel">
+      <p id="guia" hidden></p>
+      <div id="fala"><img id="fl-foto" alt=""><div><b id="fl-nome"></b><p id="fl-texto" aria-live="polite"></p></div></div>
+      <div id="acoes"></div>
+    </div>
+    <div id="lateral"><h2 data-t="caderno"></h2><div class="lista"></div></div>
+    <div id="recado" role="status"></div>
+    <div id="sumico" hidden><img alt=""><b></b><span></span></div>
+  </section>
+
+  <section id="t-fim" class="tela" hidden>
+    <div class="rolo">
+      <img id="f-cena" alt="">
+      <div class="miolo">
+        <span id="f-selo"></span>
+        <h2 id="f-titulo"></h2>
+        <p id="f-texto"></p>
+        <div id="f-bando"></div>
+        <div id="f-num"></div>
+        <button class="grande" id="b-prox"><b></b></button>
+        <nav>
+          <button class="chapa" id="b-comp"><i data-i="envia"></i><span data-t="compartilhar"></span></button>
+          <button class="chapa" id="b-ver"><i data-i="lupa"></i><span data-t="verPraca"></span></button>
+          <button class="chapa" id="b-casa"><i data-i="casa"></i><span data-t="inicio"></span></button>
+        </nav>
+      </div>
+    </div>
+  </section>
+
+  <section id="t-folha" class="tela" hidden>
+    <div class="folha"><header><button class="ic" id="b-fecha" data-t-aria="voltar"><i data-i="volta"></i></button><h2 id="fo-tit"></h2></header><div id="fo-corpo"></div></div>
+  </section>
+</main>
+<script src="comum.js"></script>
+<script src="regras.js"></script>
+<script src="casos.js"></script>
+<script src="textos.js"></script>
+<script src="jogo.js"></script>
+<script>window.ouvir=n=>{Comum.audio();Comum.tom({tipo:'triangle',...(n==='toque'?{f:300,ate:190,d:.07,v:.16}:{f:150,ate:85,d:.2,v:.3})})}</script></body>
+</html>

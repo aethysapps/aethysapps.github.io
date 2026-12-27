@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dust & Daylight</title>
+<meta name="claude:search" content="Dust & Daylight is a cozy cleaning and decorating game painted like a gouache picture book. Sweep leaves, wipe walls, squeegee windows, roll new paint, then unpack boxes and place furniture freely until the daylight comes in. Eight places on one village street, each hiding a note from two old lovers. No timer, no score, no wrong place.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="estilo.css">
+<style>#bast,#basti,#bBastidores,#bastidores,.basti{display:none!important}</style></head>
+<body>
+<main id="inicio" class="tela">
+  <img id="capa" src="arte/capa.webp" alt="">
+  <canvas id="poeira" aria-hidden="true"></canvas>
+  <h1><span>Dust</span><i>&amp;</i><span>Daylight</span></h1>
+  <div class="pe"><button id="entrar" class="placa" data-t="entrar"></button></div>
+  <button id="engI" class="redondo" data-t-aria="ajustes"><svg viewBox="0 0 24 24"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/></svg></button>
+</main>
+<main id="mapa" class="tela" hidden>
+  <canvas id="mapaC" aria-hidden="true"></canvas><div id="portas"></div>
+  <button id="albumB" class="redondo" data-t-aria="album"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="14" rx="1.5"/><path d="M4 16l5-5 4 4 2.5-2.5L20 17"/><circle cx="15.5" cy="9" r="1.3"/></svg></button>
+  <button id="engM" class="redondo" data-t-aria="ajustes"><svg viewBox="0 0 24 24"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/></svg></button>
+</main>
+<main id="lugar" class="tela" hidden>
+  <div id="quadro"><canvas id="palco"></canvas>
+    <button id="sair" class="redondo" data-t-aria="rua"><svg viewBox="0 0 24 24"><path d="M14.5 5.5L8 12l6.5 6.5"/></svg></button>
+    <button id="ajudaB" class="redondo" data-t-aria="ajuda"><svg viewBox="0 0 24 24"><path d="M9 9.2a3 3 0 1 1 4.3 2.7c-.9.5-1.3 1-1.3 2.100"/><path d="M12 17.5v.1"/></svg></button>
+    <p id="dica" aria-live="polite"></p>
+    <div id="mexer" hidden><button data-m="v" data-t-aria="virar"><svg viewBox="0 0 24 24"><path d="M12 4v16M9 8L4 12l5 4zM15 8l5 4-5 4z"/></svg></button><button data-m="-" data-t-aria="menor"><svg viewBox="0 0 24 24"><path d="M6 12h12"/></svg></button><button data-m="+" data-t-aria="maior"><svg viewBox="0 0 24 24"><path d="M6 12h12M12 6v12"/></svg></button><button data-m="x" data-t-aria="guardar"><svg viewBox="0 0 24 24"><path d="M4 9h16v10H4zM4 9l2.5-4h11L20 9M12 12v4M10 14.5l2 2 2-2"/></svg></button></div>
+    <button id="luzB" class="placa" hidden data-t="abrirLuz"></button>
+    <div id="tintas" hidden><div id="cores"></div><div id="papeis"></div><button id="manter" class="linha" data-t="manter"></button></div>
+  </div>
+  <div id="bandeja"></div>
+</main>
+<section id="folha" hidden role="dialog" aria-modal="true"><div id="papel"></div></section>
+<div id="veu" aria-hidden="true"></div>
+<script src="comum.js"></script><script src="regras.js"></script><script src="dados.js"></script><script src="mascaras.js"></script><script src="som.js"></script><script src="motor.js"></script><script src="jogo.js"></script>
+<script>window.ouvir=n=>{Comum.audio();Som.iniciar();Som[n]()}</script></body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Kitchen Table Cup</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="estilo.css">
+<style>#bast,#basti,#bBastidores,#bastidores,.basti{display:none!important}</style></head>
+<body>
+<canvas id="mesa"></canvas>
+<header id="placar" hidden>
+  <button id="bSair" class="ic" data-t-aria="sair"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <div id="pontos"><span class="t" id="t0"><i></i><b></b></span><span id="gols"></span><span class="t" id="t1"><b></b><i></i></span></div>
+  <div id="pips"><u></u><u></u><u></u></div>
+</header>
+<div id="forca" aria-hidden="true"><span data-t="fraco"></span><div><i></i></div><span data-t="forte"></span><p data-t="cancela"></p></div>
+<p id="frase" aria-live="polite"></p>
+<p id="gk" hidden><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg><span data-t="sozinho"></span><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></p>
+<p id="aviso" aria-live="polite"></p>
+<div id="confete" aria-hidden="true"></div>
+<svg id="mao" viewBox="0 0 64 64" hidden aria-hidden="true"><path d="M24 58c-6-6-14-14-15-19-1-4 4-6 7-3l6 6V12c0-6 9-6 9 0v16l14 3c5 1 7 4 6 9l-3 18z" fill="#fff8e8" stroke="#1c2b26" stroke-width="3" stroke-linejoin="round"/></svg>
+<div id="barra" hidden>
+  <button id="bEfeito" data-t-aria="efeito"><canvas width="150" height="150"></canvas></button>
+  <button id="bCava" data-t-aria="cava" aria-pressed="false"><svg viewBox="0 0 64 44"><path d="M8 34C16 6 42 4 54 30" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 8"/><circle cx="54" cy="33" r="6" fill="currentColor"/><ellipse cx="31" cy="35" rx="12" ry="5" fill="currentColor" opacity=".55"/></svg></button>
+  <button id="bPular" data-t="pular"></button>
+</div>
+<div id="kit" hidden></div>
+<main id="capa">
+  <h1>Kitchen<br>Table<br>Cup</h1>
+  <button id="bAjustes" class="ic" data-ir="ajustes" data-t-aria="ajustes"><svg viewBox="0 0 24 24"><path d="M4 7h9M18 7h2M4 17h2M11 17h9"/><circle cx="15.5" cy="7" r="2.4"/><circle cx="8.5" cy="17" r="2.4"/></svg></button>
+  <div id="ligas"></div>
+</main>
+<main id="parede" hidden></main>
+<div id="folha" hidden></div>
+<script src="comum.js"></script>
+<script src="sons.js"></script>
+<script src="amostras.js"></script>
+<script src="three.min.js"></script>
+<script src="arte.js"></script>
+<script src="motor.js"></script>
+<script src="regras.js"></script>
+<script src="ia.js"></script>
+<script src="fases.js"></script>
+<script src="dicas.js"></script>
+<script src="som.js"></script>
+<script src="emblemas.js"></script>
+<script src="tela3d.js"></script>
+<script src="copa.js"></script>
+<script src="jogo.js"></script>
+</body>
+</html>

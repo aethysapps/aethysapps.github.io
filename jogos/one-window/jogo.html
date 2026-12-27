@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>One Window</title>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="estilo.css">
+<style>#bast,#basti,#bBastidores,#bastidores,.basti{display:none!important}</style></head>
+<body>
+<canvas id="cena" aria-hidden="true"></canvas><div id="grao" aria-hidden="true"></div>
+
+<main id="inicio" class="tela">
+  <h1><span>One</span><span>Window</span></h1>
+  <div class="menu"><button id="bJanela" class="lamina" data-t="janela"></button><div class="dois"><button id="bDia" class="fita"></button><button id="bArquivo" class="fita" data-t="arquivo"></button></div></div>
+  <button id="bAjustes" class="redondo canto" data-t-aria="ajustes"><svg viewBox="0 0 24 24"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/></svg></button>
+
+</main>
+
+<section id="arquivoT" class="tela" hidden>
+  <header><button id="bVoltaA" class="redondo" data-t-aria="voltar"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><h2 data-t="arquivo"></h2></header>
+  <div id="tiras"></div><p id="arqFim" hidden data-t="arquivoFim"></p>
+</section>
+
+<section id="hud" hidden>
+  <button id="bPausa" class="redondo" data-t-aria="pausa"><svg viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></svg></button>
+  <canvas id="relogio" width="128" height="128" aria-hidden="true"></canvas>
+  <p id="dica" role="status"></p><i id="mao" aria-hidden="true"><svg viewBox="0 0 48 60"><path d="M17 30V9a4.5 4.5 0 0 1 9 0v17l12 3.4a5 5 0 0 1 3.6 5.6l-2 13a9 9 0 0 1-9 7.6h-8a9 9 0 0 1-7.4-4L6.500 38.500a4 4 0 0 1 6-5.200z"/></svg></i>
+  <div id="painel">
+    <div id="metais">
+      <button id="bDescartar" disabled><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg><span data-t="descartar"></span></button>
+      <div id="anel" role="slider" tabindex="0" data-t-aria="zoom" aria-valuemin="0" aria-valuemax="100"><i></i><b></b></div>
+      <button id="bFoto" data-t-aria="foto"><svg viewBox="0 0 80 80"><circle class="tr" cx="40" cy="40" r="35"/><circle class="ar" cx="40" cy="40" r="35" pathLength="100"/></svg><i></i></button>
+    </div>
+    <ol id="bilhete"></ol>
+  </div>
+</section>
+
+<section id="dossie" class="veu" hidden><article class="mesinha"><small id="dN"></small><h2 id="dT"></h2><div id="dP" class="recados"></div><small id="dNovo"></small><button id="bObservar" class="lamina" data-t="observar"></button></article></section>
+
+<section id="revela" class="veu" hidden>
+  <div class="mesa"><figure><canvas id="chapa" width="480" height="560"></canvas></figure>
+  <div class="lado"><h2 id="rT"></h2><ol id="rP"></ol><div id="rX" class="recados"></div><small id="rM"></small><div id="rB"></div></div></div>
+</section>
+
+<section id="parede" hidden><h2 id="pT"></h2><p id="pP" role="status"></p><div id="pMural"><div id="pFotos"></div><svg id="pFios" aria-hidden="true"></svg></div><article id="pPapel"><img id="pFinal" alt="" hidden><div id="pX" class="recados" role="status"></div><div id="pB"></div></article></section>
+
+
+
+<section id="rolo" hidden><h2 data-t="perdeu"></h2><p id="roloP"></p><button id="bPular" class="fita" data-t="pular"></button></section>
+
+<section id="opcoes" class="veu" hidden><article class="papel"><h2 id="oT"></h2>
+  <div class="linha"><span data-t="som"></span><button id="oSom" class="chave"></button></div>
+  <div class="linha"><span data-t="musica"></span><button id="oMusica" class="chave"></button></div>
+  <div class="linha"><span data-t="vibracao"></span><button id="oVibra" class="chave"></button></div>
+  <div class="linha"><span data-t="idioma"></span><button id="oIdioma" class="chave"></button></div>
+  <h3 data-t="comoJoga"></h3><div id="oAjuda"></div><p data-t="ajuda2"></p>
+  <button id="oVolta" class="lamina"></button><button id="oSai" class="fita escura" data-t="sair"></button><small id="oV" data-t="versao"></small><small class="credito">Kevin MacLeod (incompetech.com) · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · I Knew a Guy, Night on the Docks – Sax (<span data-t="trechos"></span>)<br>Limelight · Courier Prime · Reenie Beanie · SIL OFL 1.1<br><a data-t="privacidade" href="https://aethysapps.github.io/one-window/privacy.html"></a></small></article></section>
+<div id="clarao" aria-hidden="true"></div>
+<script src="comum.js"></script><script src="sons.js"></script><script src="amostras.js"></script><script src="textos.js"></script><script src="frases.js"></script><script src="regras.js"></script><script src="casos.js"></script><script src="sementes.js"></script><script src="gente.js"></script><script src="fachadas.js"></script><script src="novas.js"></script><script src="cena.js"></script><script src="som.js"></script><script src="jogo.js"></script>
+</body>
+</html>
