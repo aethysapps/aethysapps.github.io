@@ -1,30 +1,91 @@
-﻿<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ateliê de ícones · Aethys</title>
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ateliê de ícones · Aethys</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f7f5ef;color:#20203b;font:16px/1.45 system-ui}main,header>div{width:min(940px,92%);margin:auto}header{position:sticky;top:0;background:#201f3e;color:white;z-index:2}header div,.row{display:flex;gap:12px;align-items:center;justify-content:space-between}header div{padding:12px 0}header strong{font-size:13px;letter-spacing:2px}button,select{cursor:pointer;color:inherit;font:600 14px system-ui;border:none;background:#eae6fe;border-radius:30px;padding:11px 16px}header button,dialog button{background:#c6fabd;color:#162627}h1,h2{font-family:Georgia,serif;letter-spacing:-.04em;font-weight:500;line-height:1.04}h1{font-size:clamp(44px,7vw,78px);margin:40px 0 15px}h2{font-size:clamp(28px,4vw,42px);margin:8px 0 20px}p{max-width:620px;color:#53536a}section{padding:32px 0;border-top:1px solid #d5d1ca;scroll-margin-top:63px}small{color:#6444ba;font:bold 12px system-ui;letter-spacing:1px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(8px,2vw,26px)}.pick{border-radius:20px;padding:0;background:transparent;width:100%;line-height:1.25}.tile{display:block;aspect-ratio:1;overflow:hidden;border-radius:var(--r,23%);background:#deddea}.tile:before{content:"";display:block;height:100%;background:var(--url) var(--pos)/300% 500%;transform:scale(1.04)}.pick[aria-pressed=true] .tile{outline:4px solid #6b39df;outline-offset:3px}.pick[aria-pressed=true]{color:#6334c7}.pick b{display:block;margin:13px 0 5px;font-size:16px}.zoom{background:transparent;color:#695993;font-weight:500;text-decoration:underline;padding:8px}.grid>div{text-align:center}.phone{margin:18px auto 0;max-width:390px;padding:16px 8px 10px;background:linear-gradient(135deg,#211e38,#413969);border:4px solid #16142b;color:white;border-radius:26px;display:flex;justify-content:space-evenly;text-align:center;font-size:12px}.phone .tile{width:48px;height:48px;margin-bottom:6px}.phone img{object-fit:cover}select{max-width:56%;margin:12px 0 24px}.row label{font-size:14px}fieldset{border:0;margin:14px 0 0;background:#e9e4f9;padding:16px;border-radius:16px}fieldset label{display:inline-block;margin:8px}dialog{border:none;border-radius:24px;width:min(90%,480px);padding:20px;color:inherit}dialog::backdrop{background:#11112aaa}dialog .tile{margin:18px auto;max-width:330px}textarea{width:100%;height:260px;border:none;background:#f7f5ef;padding:10px;font:15px/1.6 system-ui;margin:15px 0}footer{padding:32px 0}a{color:#6043ae} @media(max-width:540px){.pick{font-size:12px}.grid{gap:12px}header strong{font-size:11px}header button{padding:10px}header div{gap:4px}.row label{font-size:12px}.zoom{font-size:12px}}
+*{box-sizing:border-box}body{margin:0;background:#f7f5ef;color:#20203b;font:16px/1.45 system-ui}main,header>div{width:min(940px,92%);margin:auto}header{position:sticky;top:0;background:#201f3e;color:white;z-index:2}header div,.row{display:flex;gap:12px;align-items:center;justify-content:space-between}header div{padding:12px 0}header strong{font-size:13px;letter-spacing:2px}button,select{cursor:pointer;color:inherit;font:600 14px system-ui;border:none;background:#eae6fe;border-radius:30px;padding:11px 16px}header button,dialog button{background:#c6fabd;color:#162627}h1,h2{font-family:Georgia,serif;letter-spacing:-.04em;font-weight:500;line-height:1.04}h1{font-size:clamp(44px,7vw,78px);margin:40px 0 15px}h2{font-size:clamp(28px,4vw,42px);margin:8px 0 20px}p{max-width:620px;color:#53536a}section{padding:32px 0;border-top:1px solid #d5d1ca;scroll-margin-top:63px}small{color:#6444ba;font:bold 12px system-ui;letter-spacing:1px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(8px,2vw,26px)}.pick{border-radius:20px;padding:0;background:transparent;width:100%;line-height:1.25}.tile{display:block;aspect-ratio:1;overflow:hidden;border-radius:var(--r,23%);background:#deddea}.tile:before{content:"";display:block;height:100%;background:var(--url) var(--pos)/300% var(--size);transform:scale(1.04)}.pick[aria-pressed=true] .tile{outline:4px solid #6b39df;outline-offset:3px}.pick[aria-pressed=true]{color:#6334c7}.pick b{display:block;margin:13px 0 5px;font-size:16px}.zoom{background:transparent;color:#695993;font-weight:500;text-decoration:underline;padding:8px}.grid>div{text-align:center}.phone{margin:18px auto 0;max-width:390px;padding:16px 8px 10px;background:linear-gradient(135deg,#211e38,#413969);border:4px solid #16142b;color:white;border-radius:26px;display:flex;justify-content:space-evenly;text-align:center;font-size:12px}.phone .tile{width:48px;height:48px;margin-bottom:6px}.phone img{object-fit:cover}select{max-width:56%;margin:12px 0 24px}.row label{font-size:14px}fieldset{border:0;margin:14px 0 0;background:#e9e4f9;padding:16px;border-radius:16px}fieldset label{display:inline-block;margin:8px}dialog{border:none;border-radius:24px;width:min(90%,480px);padding:20px;color:inherit}dialog::backdrop{background:#11112aaa}dialog .tile{margin:18px auto;max-width:330px}textarea{width:100%;height:260px;border:none;background:#f7f5ef;padding:10px;font:15px/1.6 system-ui;margin:15px 0}footer{padding:32px 0}a{color:#6043ae} @media(max-width:540px){.pick{font-size:12px}.grid{gap:12px}header strong{font-size:11px}header button{padding:10px}header div{gap:4px}.row label{font-size:12px}.zoom{font-size:12px}}
+.g4{grid-template-columns:repeat(4,1fr)}.approved{display:flex;align-items:center;gap:20px}.approved strong{color:#226446}@media(max-width:630px){.g4{grid-template-columns:repeat(2,1fr)}}
 </style>
 <header><div><strong>✳ AETHYS</strong><span id="count"></span><button id="summary">Ver escolhas ↗</button></div></header>
-<main><h1>Qual ícone fica?</h1><p>Toque na arte para escolher. Toque de novo para desmarcar. Compare as três versões com o ícone atual a 48 px na faixa escura.</p>
+<main><h1>Segunda rodada</h1><small>27 NOVAS ARTES · 2 FAVORITAS · 1 ESCOLHA</small><p>Toque na arte para escolher. Toque de novo para desmarcar. A faixa escura mostra os ícones a 48 px. Em Broadside Bounty e Estude e Libere, mantive a opção A da <a href="rodada-1.html">primeira rodada</a>.</p>
 <div class="row"><select id="jump" aria-label="Ir para um app"><option value="">Ir para um app…</option></select><label><input type="checkbox" id="round"> Ícones circulares</label></div>
-<div id="works"></div><footer>Suas escolhas ficam apenas neste navegador. <a href="prompts.txt">Ver instruções de criação</a></footer></main>
+<div id="works"></div><footer>Suas escolhas ficam apenas neste navegador. <a href="prompts-2.txt">Ver instruções de criação</a></footer></main>
 <dialog><div class="row"><strong id="title"></strong><button onclick="this.closest('dialog').close()">Fechar</button></div><div id="detail"></div></dialog>
 <script>
 const data=[
-['Back of the Notebook','Jogo da velha','Batalha no papel','Margarida'],
-['Bodymeter','Medidas do corpo','Cintura','Fita em coração'],
-['Broadside Bounty','Mira no convés','Batalha na grade','Cartas de canhão'],
-['Estude e Libere','Livro e cadeado','Resposta certa','Chave do saber'],
-['Ish · Chutômetro','Palpite 42','Dardo no alvo','Duelo de números'],
-['Kitchen Table Cup','Chute de botão','Campo de mesa','Gol de caixinha'],
-['One False Line','Lápis vermelho','Lupa na pista','Selo de cera'],
-['Passatempo','Tênis e relógio','Pegada do tempo','Passos que liberam'],
-['Sky Cutter','Linha rompida','Duelo no telhado','Céu do Rio'],
-['Snail Derby','Piloto de casco','Final apertado','Casca na pista']]
-const q=s=>document.querySelector(s),dlg=q('dialog'),letters='ABC',key='aethys-icon-v1',choices=JSON.parse(localStorage.getItem(key)||'{}')
-const tile=(i,j)=>'<span class="tile" style="--url:url('+ (1+Math.floor(i/5))+'.png);--pos:'+j*50+'% '+i%5*25+'%"></span>'
+ [
+  "Back of the Notebook",
+  "Folhas pautadas",
+  "Espiral e pena",
+  "Papel e clipe"
+ ],
+ [
+  "Bodymeter",
+  "Fita amarela",
+  "Curva em S",
+  "Preto e ouro"
+ ],
+ [
+  "Broadside Bounty",
+  "Mira no convés · original",
+  "Fragata",
+  "Radar",
+  "Salva de canhão"
+ ],
+ [
+  "Estude e Libere",
+  "Livro e cadeado · original",
+  "Livro e lápis",
+  "Formatura",
+  "Questões"
+ ],
+ [
+  "Ish · Chutômetro",
+  "Alvo verde"
+ ],
+ [
+  "Kitchen Table Cup",
+  "Gude e pregos",
+  "Botões na madeira",
+  "Escudo de clube"
+ ],
+ [
+  "One False Line",
+  "Selo de cera",
+  "Capa dourada",
+  "Tinta vermelha"
+ ],
+ [
+  "Passatempo",
+  "Caminhada",
+  "Tênis e horas",
+  "Ampulheta"
+ ],
+ [
+  "Sky Cutter",
+  "Corte no azul",
+  "Linhas cruzadas",
+  "Olhar de pipa"
+ ],
+ [
+  "Snail Derby",
+  "Arrancada",
+  "Casco quadriculado",
+  "Disputa acirrada"
+ ]
+]
+const q=s=>document.querySelector(s),dlg=q('dialog'),letters='ABCD',key='aethys-icon-v2',choices=JSON.parse(localStorage.getItem(key)||'{}')
+choices[4]=0
+const tile=(i,j)=>{
+ const keep=i===2||i===3,old=keep&&j===0
+ const sheet=old?1:i<4?3:4, row=i%5, col=old?0:keep?j-1:j, rows=sheet===3?4:5
+ return '<span class="tile" style="--url:url('+sheet+'.png);--pos:'+col*50+'% '+row*100/(rows-1)+'%;--size:'+rows*100+'%"></span>'
+}
 data.forEach(([name,...items],i)=>{
  let slug=i===4?'chutometro':name.toLowerCase().replaceAll(' ','-')
  q('#jump').add(new Option(name,slug))
- q('#works').insertAdjacentHTML('beforeend','<section id="'+slug+'"><small>0'+(i+1+'').padStart(2,'0')+' / 010</small><h2>'+name+'</h2><div class="grid">'+items.map((t,j)=>'<div><button class="pick" data-i="'+i+'" data-j="'+j+'">'+tile(i,j)+'<b>'+letters[j]+'</b>'+t+'</button><br><button class="zoom">Ampliar</button></div>').join('')+'</div><div class="phone"><div><img class="tile" src="../img/'+slug+([3,4,7].includes(i)?'.webp':'.png')+'" alt="">Atual</div>'+items.map((_,j)=>'<div>'+tile(i,j)+letters[j]+'</div>').join('')+'</div>'+(i===3?'<fieldset><strong>Nome do app</strong><p>“Acerte e Libere” destaca a mecânica e funciona para qualquer matéria ou prova.</p>'+['Estude e Libere','Acerte e Libere','Quiz Desbloqueia'].map(t=>'<label><input type="radio" name="nome" value="'+t+'">'+t+'</label>').join('')+'</fieldset>':'')+'</section>')
+ if(i===4){
+ q('#works').insertAdjacentHTML('beforeend','<section id="chutometro"><small>05 / 10 · ESCOLHIDO</small><h2>Ish · Chutômetro</h2><div class="approved"><img class="tile" width="92" src="../img/chutometro.webp" alt="Alvo verde"><strong>✓ Alvo verde</strong></div></section>')
+ return
+ }
+ q('#works').insertAdjacentHTML('beforeend','<section id="'+slug+'"><small>'+(i+1+'').padStart(2,'0')+' / 10</small><h2>'+name+'</h2><div class="grid g'+items.length+'">'+items.map((t,j)=>'<div><button class="pick" data-i="'+i+'" data-j="'+j+'">'+tile(i,j)+'<b>'+letters[j]+'</b>'+t+'</button><br><button class="zoom">Ampliar</button></div>').join('')+'</div><div class="phone"><div><img class="tile" src="../img/'+slug+([3,4,7].includes(i)?'.webp':'.png')+'" alt="">Atual</div>'+items.map((_,j)=>'<div>'+tile(i,j)+letters[j]+'</div>').join('')+'</div>'+(i===3?'<fieldset><strong>Nome do app</strong><p>“Acerte e Libere” destaca a mecânica e funciona para qualquer matéria ou prova.</p>'+['Estude e Libere','Acerte e Libere','Quiz Desbloqueia'].map(t=>'<label><input type="radio" name="nome" value="'+t+'">'+t+'</label>').join('')+'</fieldset>':'')+'</section>')
 })
 function update(){
  q('#count').textContent=data.filter((_,i)=>choices[i]!=null).length+' de 10'
@@ -42,7 +103,7 @@ q('#jump').onchange=e=>{if(e.target.value)document.getElementById(e.target.value
 q('#summary').onclick=()=>{
  q('#title').textContent='Minhas escolhas'
  q('#detail').innerHTML='<textarea readonly aria-label="Escolhas"></textarea><button>Copiar lista</button><p>Envie a lista para o Codex. Nenhum ícone é alterado automaticamente.</p>'
- let t=q('textarea');t.value=data.map(([name,...items],i)=>name+' — '+(choices[i]==null?'pendente':letters[choices[i]]+' · '+items[choices[i]])).join('\n')+'\nNome do app — '+(choices.nome||'pendente')
+ let t=q('textarea');t.value=data.map(([name,...items],i)=>name+' — '+(i===4?'Alvo verde':choices[i]==null?'pendente':letters[choices[i]]+' · '+items[choices[i]])).join('\n')+'\nNome do app — '+(choices.nome||'pendente')
  q('#detail button').onclick=async e=>{let b=e.target;t.select();try{await navigator.clipboard.writeText(t.value);b.textContent='Copiado ✓'}catch{b.textContent='Copie a seleção'}}
  dlg.showModal()
 }
