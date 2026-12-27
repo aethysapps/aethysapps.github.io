@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Jelly Rain</title>
+<meta name="claude:search" content="Jogo de quebra-cabeça em dupla: pares de gotas coloridas caem, quatro da mesma cor estouram e combos jogam pedras no tabuleiro do adversário. Joga-se contra o computador em cinco níveis ou com duas pessoas no mesmo aparelho, por teclado, gestos de toque ou botões na tela. Visual de céu de tempestade pintado, com gotas de gelatina de carinha, em três estilos à escolha. Do gênero dos puzzles de cair e combinar cores em versus.">
+<style>
+@font-face{font-family:Fredoka;font-weight:500;font-display:swap;src:url(fonte/Fredoka_500Medium.ttf)}
+@font-face{font-family:Fredoka;font-weight:600;font-display:swap;src:url(fonte/Fredoka_600SemiBold.ttf)}
+@font-face{font-family:Fredoka;font-weight:700;font-display:swap;src:url(fonte/Fredoka_700Bold.ttf)}
+:root{color-scheme:dark;--bg:#1a2230;--bg2:#2a3550;--ink:#f2f5fb;--muted:#aab6cc;--card:rgba(14,19,32,.78);--line:rgba(255,255,255,.12);--accent:#ff8a5c;--accent-ink:#2a1206}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:radial-gradient(120% 80% at 50% 0%,var(--bg2),var(--bg) 70%) fixed,var(--bg);color:var(--ink);font:16px/1.5 Fredoka,system-ui,sans-serif;overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+#app{height:100%;background:var(--sky,none) center/cover no-repeat;display:flex;flex-direction:column;padding:env(safe-area-inset-top,0) env(safe-area-inset-right,0) env(safe-area-inset-bottom,0) env(safe-area-inset-left,0)}
+header{display:flex;align-items:center;gap:8px;padding:4px 12px;min-height:44px;background:linear-gradient(rgba(8,12,22,.55),rgba(8,12,22,0))}
+header h1{text-shadow:0 2px 8px rgba(0,0,0,.6)}
+body[data-visual=gelatina]{--sky:linear-gradient(rgba(10,14,28,.25),rgba(10,14,28,.55)),url(img/gelatina/fundo-largo.jpg)}
+body[data-visual=guache]{--sky:linear-gradient(rgba(10,14,28,.25),rgba(10,14,28,.55)),url(img/guache/fundo-largo.jpg)}
+@media (max-aspect-ratio:1/1){body[data-visual=gelatina]{--sky:linear-gradient(rgba(10,14,28,.25),rgba(10,14,28,.55)),url(img/gelatina/fundo-alto.jpg)}body[data-visual=guache]{--sky:linear-gradient(rgba(10,14,28,.25),rgba(10,14,28,.55)),url(img/guache/fundo-alto.jpg)}}
+header h1{font-size:20px;font-weight:700;margin:0;flex:1;white-space:nowrap}
+#placar{font-size:18px;font-weight:600;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.small.icone{width:42px;padding:0;display:grid;place-items:center}
+.small.icone svg{width:22px;height:22px;fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#bSom .corte{display:none}#bSom.mudo .onda{display:none}#bSom.mudo .corte{display:inline}
+#placar b{color:var(--ink)}
+button{font:inherit;color:inherit;cursor:pointer;border:0}
+.small{background:rgba(255,255,255,.1);border-radius:10px;padding:6px 10px;min-height:38px;font-size:15px;white-space:nowrap}
+@media (max-width:640px){body.jogando header h1{display:none}#placar{flex:1;font-size:16px}}
+#app{position:relative}
+body.toque.deitado .pads.on{position:absolute;left:0;right:0;bottom:0;padding:8px 12px max(10px,env(safe-area-inset-bottom));pointer-events:none;z-index:4}
+body.toque.deitado .pad button{pointer-events:auto}
+body.toque.deitado .pad>div:first-child{display:grid;grid-template-areas:'l r' 'd d';gap:8px;justify-items:center}
+body.toque.deitado [data-a=left]{grid-area:l}body.toque.deitado [data-a=right]{grid-area:r}body.toque.deitado [data-a=down]{grid-area:d}
+body.toque.deitado .pad>div:last-child{align-self:flex-end}
+body.toque.deitado .pads.duo .pad{flex:0 0 auto;flex-direction:column;justify-content:flex-end;gap:10px}
+body.toque.deitado .pads.duo .pad:last-child{align-items:flex-end}
+body.toque.deitado .pads.duo{justify-content:space-between}
+/* Two players on a narrow upright screen: ten buttons do not fit in one row, so turning goes below. */
+@media (max-width:600px){body.toque:not(.deitado) .pads.duo .pad{flex-direction:column;align-items:center}}
+.small:focus-visible,.big:focus-visible,.seg button:focus-visible,.pad button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+#palco{flex:1;position:relative}
+#tela{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}
+.pads{display:none;gap:12px;padding:6px 12px 10px}
+body.toque .pads.on{display:flex}
+.pad{flex:1;display:flex;justify-content:space-between;gap:8px}
+.pad div{display:flex;gap:6px}
+.pad button{width:min(60px,15vw);height:min(60px,15vw);border-radius:50%;background:rgba(255,255,255,.1);display:grid;place-items:center;touch-action:none}
+.pad button.on{background:rgba(255,138,92,.45)}
+.pad svg{width:55%;height:55%;fill:none;stroke:var(--ink);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.duo .pad button{width:min(50px,11vw);height:min(50px,11vw)}
+.tela{position:absolute;inset:0;display:none;place-items:center;padding:16px;z-index:5;background:rgba(10,14,22,.3)}
+.tela.on .cartao{animation:entra .35s cubic-bezier(.2,1.4,.4,1)}
+@keyframes entra{from{transform:translateY(16px) scale(.96);opacity:0}}
+.tela.on{display:grid}
+.cartao{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;width:min(440px,100%);max-height:100%;overflow:auto;box-shadow:0 20px 60px rgba(0,0,0,.45);-webkit-user-select:text;user-select:text}
+.cartao h2{font-size:clamp(34px,9vw,48px);line-height:1.05;margin:0 0 6px;font-weight:700}
+.cartao h3{font-size:18px;margin:18px 0 4px}
+.cartao p{margin:0 0 10px;color:var(--muted)}
+.cartao p b{color:var(--ink);font-weight:600}
+.big{transition:transform .12s;display:block;width:100%;min-height:52px;border-radius:14px;background:var(--accent);color:var(--accent-ink);font-size:19px;font-weight:600;margin-top:10px}
+.big:active{transform:scale(.97)}
+.big.alt{background:rgba(255,255,255,.1);color:var(--ink)}
+.seg{display:flex;background:rgba(255,255,255,.07);border-radius:12px;padding:3px;margin-top:8px}
+.seg button{flex:1;min-height:44px;padding:0 2px;border-radius:9px;background:none;font-size:16px;color:var(--muted)}
+.seg button[aria-pressed=true]{background:rgba(255,255,255,.16);color:var(--ink);font-weight:600}
+/* Five level names: on a narrow phone they go to a second line instead of running over each other. */
+#nivel{flex-wrap:wrap}#nivel button{flex:1 0 auto;padding:0 6px}
+.rot{font-size:14px;color:var(--muted);margin-top:14px}
+#ajuda ul{margin:0 0 10px;padding-left:20px;color:var(--muted)}
+#ajuda li{margin:2px 0}
+.sel{display:block;width:100%;min-height:46px;margin-top:8px;border-radius:12px;border:0;padding:0 12px;background:rgba(255,255,255,.1);color:var(--ink);font:inherit;font-size:16px}
+.sel option{background:#1a2230;color:#f2f5fb}
+kbd{font:inherit;font-size:14px;background:rgba(255,255,255,.12);border-radius:6px;padding:1px 6px;color:var(--ink)}
+#licao{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 10px;margin:0 12px 6px;padding:10px 12px;border-radius:14px;background:var(--card);border:1px solid var(--line);height:158px;align-content:start}
+@media (min-width:640px){#licao{height:112px;width:min(620px,calc(100% - 24px));margin-inline:auto}}
+#licao[hidden]{display:none}
+#licaoN{font-weight:700;color:var(--accent)}
+#licaoT{grid-column:1/-1;margin:0;font-size:17px;line-height:1.3}
+#licao[data-fase=bom] #licaoT{color:#7ff0b4;font-weight:600;font-size:20px}
+#licao[data-fase=quase] #licaoT{color:#ffd98a;font-weight:600}
+.fig{margin:14px 0}
+.fig canvas{display:block;width:100%;height:190px}
+.fig canvas#fig4{height:56px}
+body.toque .tecla{display:none}
+.fig figcaption{text-align:center;margin-top:6px;line-height:1.35;color:var(--ink)}
+#ajuda ul.gestos{list-style:none;padding:0;display:grid;gap:8px}
+.gestos li{display:flex;align-items:center;gap:12px;color:var(--ink)}
+.gestos svg{width:40px;height:40px;flex:none;padding:7px;border-radius:12px;background:rgba(255,255,255,.1);fill:none;stroke:var(--accent);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.gestos circle{fill:var(--ink);stroke:none}
+#fim .stats{display:grid;grid-template-columns:1fr auto auto;gap:4px 16px;margin:12px 0;color:var(--muted)}
+#fim .stats b{color:var(--ink);text-align:right}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="app">
+  <header>
+    <h1 data-t="nome">Jelly Rain</h1>
+    <span id="placar"></span>
+    <button class="small icone" id="bSom" type="button" aria-label="Som: ligado" title="Som: ligado"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path class="onda" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/><path class="corte" d="M16 9l6 6M22 9l-6 6"/></svg></button>
+    <button class="small" id="bPausa" type="button" hidden data-t="pausar">Pausar</button>
+  </header>
+  <div id="licao" hidden>
+    <span id="licaoN"></span>
+    <button class="small" id="bPularLicao" type="button" data-t="pular">Pular</button>
+    <p id="licaoT" aria-live="polite"></p>
+  </div>
+  <div id="palco">
+    <canvas id="tela"></canvas>
+
+    <div class="tela on" id="menu">
+      <div class="cartao">
+        <h2 data-t="nome">Jelly Rain</h2>
+        <p data-t="intro">Junte 4 gotas da mesma cor para estourar. Grupos grandes e combos jogam pedras no tabuleiro do outro.</p>
+        <button class="big" id="bCpu" type="button" data-t="jogarCpu">Jogar contra o celular</button>
+        <div class="seg" id="nivel" role="group" data-a-l="a_nivel" aria-label="Nível do celular">
+          <button type="button" data-v="facil" data-t="lv_facil">Fácil</button>
+          <button type="button" data-v="normal" data-t="lv_normal">Normal</button>
+          <button type="button" data-v="medio" data-t="lv_medio">Médio</button>
+          <button type="button" data-v="dificil" data-t="lv_dificil">Difícil</button>
+          <button type="button" data-v="mestre" data-t="lv_mestre">Mestre</button>
+        </div>
+        <button class="big alt" id="bDuo" type="button" data-t="jogarDuo">Dois jogadores, mesmo aparelho</button>
+        <button class="big alt" id="bTreino" type="button" data-t="treinoBt">Treino de 1 minuto</button>
+        <button class="big alt" id="bAjuda" type="button" data-t="comoJogar">Como jogar</button>
+        <h3 data-t="cores">Cores</h3>
+        <div class="seg" id="cores" role="group" data-a-l="a_cores" aria-label="Quantidade de cores">
+          <button type="button" data-v="4" data-t="cores4">4 cores</button>
+          <button type="button" data-v="5" data-t="cores5">5 cores (mais difícil)</button>
+        </div>
+        <h3 data-t="tamanho">Tamanho do tabuleiro</h3>
+        <div class="seg" id="tamanho" role="group" data-a-l="a_tamanho" aria-label="Tamanho do tabuleiro">
+          <button type="button" data-v="classico">6 × 12</button>
+          <button type="button" data-v="grande">8 × 14</button>
+          <button type="button" data-v="enorme">10 × 16</button>
+        </div>
+        <h3 data-t="visual">Visual</h3>
+        <div class="seg" id="visual" role="group" data-a-l="a_visual" aria-label="Visual das peças">
+          <button type="button" data-v="gelatina" data-t="vis_gelatina">Gelatina</button>
+          <button type="button" data-v="guache" data-t="vis_guache">Guache</button>
+          <button type="button" data-v="desenho" data-t="vis_desenho">Desenho</button>
+        </div>
+        <h3 data-t="idioma">Idioma</h3>
+        <select id="idioma" class="sel" data-a-l="idioma"></select>
+      </div>
+    </div>
+
+    <div class="tela" id="ajuda">
+      <div class="cartao">
+        <h2 data-t="comoJogar">Como jogar</h2>
+        <p data-t="ajudaIntro">Pares de gotas caem do céu. Quatro ou mais da mesma cor encostadas (de lado ou em cima) estouram. O que sobra cai e pode estourar de novo: isso é um combo. Grupos grandes e combos mandam pedras para o adversário. Perde quem deixar a pilha chegar ao X.</p>
+        <figure class="fig"><canvas id="fig1" aria-hidden="true"></canvas><figcaption data-t="f1"></figcaption></figure>
+        <figure class="fig"><canvas id="fig2" aria-hidden="true"></canvas><figcaption data-t="f2"></figcaption></figure>
+        <figure class="fig"><canvas id="fig3" aria-hidden="true"></canvas><figcaption data-t="f3"></figcaption></figure>
+        <figure class="fig"><canvas id="fig4" aria-hidden="true"></canvas><figcaption data-t="f4"></figcaption></figure>
+        <h3 data-t="controles">Controles</h3>
+        <ul class="gestos">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8l-4 4 4 4M17 8l4 4-4 4M3 12h18"/><circle cx="12" cy="12" r="3.4"/></svg><span data-t="g1"></span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-3-6.2M20 3v5h-5"/><circle cx="12" cy="12" r="3.4"/></svg><span data-t="g2"></span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8v13M8 17l4 4 4-4"/><circle cx="12" cy="5.5" r="3.4"/></svg><span data-t="g3"></span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8v6M8 11l4 4 4-4M8 16l4 4 4-4"/><circle cx="12" cy="4.5" r="3.4"/></svg><span data-t="g4"></span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16v-6M8 13l4-4 4 4M8 8l4-4 4 4"/><circle cx="12" cy="19.5" r="3.4"/></svg><span data-t="g5"></span></li>
+        </ul>
+        <ul>
+          <li data-t="ctlToque"></li>
+          <li class="tecla" data-h="ctlCpu"></li>
+          <li class="tecla" data-h="ctlP1"></li>
+          <li class="tecla" data-h="ctlP2"></li>
+          <li class="tecla" data-h="ctlPausa"></li>
+        </ul>
+        <h3 data-t="pedras">Pedras</h3>
+        <ul>
+          <li data-t="pd1"></li>
+          <li data-t="pd2"></li>
+          <li data-t="pd3"></li>
+          <li data-t="pd4"></li>
+        </ul>
+        <h3 data-t="ritmo">Ritmo</h3>
+        <p data-t="ritmoTxt">A chuva acelera a cada 20 segundos.</p>
+        <button class="big" id="bAjudaOk" type="button" data-t="entendi">Entendi</button>
+      </div>
+    </div>
+
+    <div class="tela" id="boas">
+      <div class="cartao">
+        <h2 data-t="boasT">Primeira vez no Jelly Rain?</h2>
+        <p data-t="boasP"></p>
+        <button class="big" id="bBoas" type="button" data-t="comecarTreino">Começar o treino</button>
+        <button class="big alt" id="bPularBoas" type="button" data-t="pularTreino">Pular, já sei jogar</button>
+      </div>
+    </div>
+
+    <div class="tela" id="fimTreino">
+      <div class="cartao">
+        <h2 data-t="fimTreinoT">Treino completo!</h2>
+        <p data-t="fimTreinoP"></p>
+        <button class="big" id="bFacil" type="button" data-t="jogarFacil">Jogar no nível Fácil</button>
+        <button class="big alt" id="bFimMenu" type="button" data-t="menu">Menu</button>
+      </div>
+    </div>
+
+    <div class="tela" id="pausa">
+      <div class="cartao">
+        <h2 data-t="pausado">Pausado</h2>
+        <button class="big" id="bVolta" type="button" data-t="continuar">Continuar</button>
+        <button class="big alt" id="bSair" type="button" data-t="sairMenu">Sair para o menu</button>
+      </div>
+    </div>
+
+    <div class="tela" id="fim">
+      <div class="cartao">
+        <h2 id="fimT"></h2>
+        <div class="stats" id="fimS"></div>
+        <button class="big" id="bRev" type="button" data-t="revanche">Revanche</button>
+        <button class="big alt" id="bMenu" type="button" data-t="menu">Menu</button>
+      </div>
+    </div>
+  </div>
+  <div class="pads" id="pads"></div>
+</div>
+<script src="textos.js"></script>
+<script src="arte.js"></script>
+<script src="core.js"></script>
+<script src="jogo.js"></script>
+</body>
+</html>
