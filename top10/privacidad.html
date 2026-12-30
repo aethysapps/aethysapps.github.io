@@ -18,11 +18,15 @@
 <main class="texto">
 <nav><a href="../">Inicio</a> · <a href="terminos.html">Términos de uso</a> · <a href="privacidade.html" hreflang="pt-BR">Português</a> · <a href="privacy.html" hreflang="en">English</a></nav>
 <h1>Top 10: Política de privacidad</h1>
-<p class="meta">Actualizada el 29 de diciembre de 2026. Vale para el juego Top 10 en Android (<code>app.aethys.top10</code>) y en el navegador.</p>
+<p class="meta">Actualizada el 30 de diciembre de 2026. Vale para el juego Top 10 en Android (<code>app.aethys.top10</code>) y en el navegador.</p>
 
 <h2>Cuenta opcional</h2><p>Puedes jugar como invitado. Si accedes con Google, guardamos el identificador de tu cuenta, tu apodo, las sesiones y los días de actividad por juego. Tus amigos ven tu apodo y los totales de los juegos participantes. Las invitaciones caducan tras un uso o 15 minutos. Al eliminar tu cuenta se borran el historial y las amistades. Consulta la <a href="../conta/privacidade.html">política de la cuenta</a> o <a href="https://aethys-jogos.aethys.workers.dev/conta/excluir">elimina tu cuenta</a>. En Android, Play Games puede autenticar tu perfil de jugador por separado.</p>
 <h2>Resumen</h2>
-<p>Top 10 no requiere cuenta y no tiene anuncios ni herramientas de análisis de uso. En el modo en línea, tu apodo, el nombre de la sala, las respuestas escritas, las dudas y los puntos pasan por el servidor del juego y desaparecen cuando la sala se cierra. En el modo presencial, con un solo móvil, nada sale del dispositivo.</p>
+<p>Top 10 no requiere cuenta y no tiene anuncios ni herramientas propias de análisis de uso. En el modo en línea, tu apodo, el nombre de la sala, las respuestas escritas, las dudas y los puntos pasan por el servidor del juego y desaparecen cuando la sala se cierra. En el modo presencial, con un solo móvil, el juego en sí no envía nada fuera del dispositivo. La versión de prueba cerrada en Android también incluye un SDK de verificación, descrito en <a href="#twelvetesters">Prueba cerrada en Android</a>.</p>
+
+<h2 id="twelvetesters">Prueba cerrada en Android</h2>
+<p>La versión de prueba cerrada usa el SDK de Twelve Testers e internet para verificar la integración y permitir que vincules tu dispositivo mediante un código. Para confirmar la participación, envía por HTTPS el paquete y la versión del juego, datos del dispositivo y de Android, la zona horaria, un identificador aleatorio de sesión y el tiempo diario en primer plano. El SDK no captura la pantalla ni supervisa otras aplicaciones. La versión web no incluye el SDK.</p>
+<p>Twelve Testers guarda el historial mientras tu cuenta esté activa. Puedes solicitar su eliminación en la página de eliminación de la cuenta. Las copias de seguridad caducan en un plazo de 30 a 90 días. <a href="https://twelvetesters.com/account-deletion">Eliminar datos de Twelve Testers</a>.</p>
 
 <h2>Lo que queda en tu dispositivo</h2>
 <p>Tu apodo, un identificador aleatorio del jugador (para volver a la misma sala si se corta la conexión), el idioma, el tema de colores y, en el modo presencial, la partida en curso (nombres de los equipos y marcador). Nada de esto te identifica fuera del juego.</p>
@@ -39,7 +43,7 @@
 <p>Los apodos, los nombres de sala y las respuestas pasan por un filtro de palabrotas antes de que los vean los demás. Cuando alguien toca "Denunciar", el servidor registra el nombre de la sala, el apodo de quien denunció y el de quien fue denunciado, para revisión. Estos registros quedan en los logs de Cloudflare unos pocos días y no incluyen datos de fuera del juego.</p>
 
 <h2>Compartir datos</h2>
-<p>No vendemos ni compartimos datos personales. No hay anuncios.</p>
+<p>No vendemos datos personales. Twelve Testers procesa los datos de verificación durante la prueba cerrada. No hay anuncios.</p>
 
 <h2>Edad</h2>
 <p>El juego es para mayores de 13 años, porque los jugadores eligen apodos y juegan con personas que quizá no conocen.</p>
