@@ -10,7 +10,7 @@ const muda = (x) => { conta = { ...conta, ...x }; guardar(K, conta); };
 export const dentro = () => ligada && !!conta.sessao;
 export class Falha extends Error { constructor(c, s) { super(c); this.status = s; } }
 
-async function pede(m, rota, corpo, sessao = conta.sessao) {
+export async function pede(m, rota, corpo, sessao = conta.sessao) {
   const c = new AbortController(), t = setTimeout(() => c.abort(), 25000);
   try {
     const r = await fetch(SERVIDOR + rota, { method: m, signal: c.signal, cache: 'no-store', credentials: 'omit', headers: { ...(corpo ? { 'content-type': 'application/json' } : {}), ...(sessao ? { authorization: 'Bearer ' + sessao } : {}) }, body: corpo && JSON.stringify(corpo) });
@@ -32,6 +32,7 @@ export const deOutro = (r) => !!conta.dono && conta.dono !== r.conta.id;
 export const assumir = (r) => muda({ sessao: r.sessao, id: r.conta.id, dono: r.conta.id, nome: r.conta.nome, rev: 0, sujo: true, nova: true, em: 0 });
 export const largar = (r) => pede('POST', '/conta/sair', null, r.sessao).catch(() => {});
 const fora = () => muda({ sessao: '', id: '', nome: '', rev: 0, nova: false });
+export const vencida = fora;
 export async function sair() { const s = conta.sessao; fora(); await pede('POST', '/conta/sair', null, s).catch(() => {}); }
 export async function excluir() { await pede('DELETE', '/conta'); fora(); muda({ dono: '' }); }
 export const esquecer = () => { conta = {}; guardar(K); };

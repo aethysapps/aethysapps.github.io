@@ -1,4 +1,4 @@
-import * as D from './dados.js'; import * as A from './arte.js'; import { LINHAS, LISTAS, CONTADOS } from './catalogo.js'; import * as C from './conta.js'; import * as T from './temas.js'; import * as Etq from './tags.js';
+import * as D from './dados.js'; import * as A from './arte.js'; import { LINHAS, LISTAS, CONTADOS } from './catalogo.js'; import * as C from './conta.js'; import * as T from './temas.js'; import * as Etq from './tags.js'; import * as Op from './opinioes.js';
 const $ = (s, r = document) => r.querySelector(s), esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]), ic = A.icone;
 const cat = D.lerCatalogo(LINHAS), calmo = matchMedia('(prefers-reduced-motion: reduce)'), CHAVE = 'bookpaw';
 const tela = $('#tela'), folha = $('#folha'), leitura = $('#leitura');
@@ -157,7 +157,8 @@ function numeros() {
 }
 
 /* ---------- sheets ---------- */
-function abrir(html, fixa = false) { folha.innerHTML = html; folha.dataset.fixa = fixa ? 1 : ''; folha.tabIndex = -1; if (!folha.open) folha.showModal(); folha.focus({ preventScroll: true }); folha.scrollTop = 0; figuras(folha); ligarCapas(folha); }
+function abrir(html, fixa = false) { const av = $('#aviso'), on = av.classList.contains('on'); document.body.append(av); folha.innerHTML = html; if (on) folha.append(av); // the notice may be inside the sheet being replaced
+  folha.dataset.fixa = fixa ? 1 : ''; folha.tabIndex = -1; if (!folha.open) folha.showModal(); folha.focus({ preventScroll: true }); folha.scrollTop = 0; figuras(folha); ligarCapas(folha); }
 const fechar = () => { if (folha.open) folha.close(); }; const cab = (t, sub = '', antes = '') => `<div class="cab">${antes}<div><h2>${t}</h2>${sub ? `<p class="sub">${sub}</p>` : ''}</div>${`<button class="icb" data-a="fechar" aria-label="Fechar">${ic('fecha')}</button>`}</div>`;
 folha.addEventListener('cancel', (e) => { if (folha.dataset.fixa) e.preventDefault(); }); leitura.addEventListener('cancel', (e) => { e.preventDefault(); sairLeitura(); }); folha.addEventListener('click', (e) => { if (e.target === folha && !folha.dataset.fixa) { const r = folha.getBoundingClientRect(); if (e.clientY < r.top || e.clientX < r.left || e.clientX > r.right) fechar(); } });
 const estrelas = (n) => `<div class="estrelas" role="group" aria-label="Sua nota">${[1, 2, 3, 4, 5].map((i) => `<button type="button" class="${i <= n ? 'on' : ''}" data-a="nota" data-v="${i}" aria-label="${i} de 5" aria-pressed="${i === n}">${ic('estrela')}</button>`).join('')}</div>`;
@@ -171,7 +172,7 @@ function verLivro(b) {
   <div class="dois"><button class="b" data-a="foto">Foto da capa</button><button class="b" data-a="tirar">${ic('lixo')}Tirar</button></div>`);
 }
 let edic = null, lista = []; // the editions file is big: only read when someone asks for it
-const btEdicao = (b) => D.posicao(cat, b) < 0 ? '' : `<button class="b largo" data-a="edicoes">${ic('estante')}Trocar edição</button>`;
+const btEdicao = (b) => { const l = [D.posicao(cat, b) < 0 ? '' : `data-a="edicoes">${ic('estante')}Trocar edição`, C.ligada && Op.temChave(b) ? `data-a="oplivro">${ic('estrela')}Opiniões` : ''].filter(Boolean); return l.length === 2 ? `<div class="dois">${l.map((x) => `<button class="b" ${x}</button>`).join('')}</div>` : l.map((x) => `<button class="b largo" ${x}</button>`).join(''); };
 async function edicoes() {
   const b = previaDe || aberto, i = D.posicao(cat, b); try { edic ||= (await import('./edicoes.js')).EDICOES.split('\n'); } catch { return avisar('Não consegui abrir as edições.'); } if (!folha.open || (previaDe || aberto) !== b) return;
   lista = D.lerEdicoes(edic[i]); const nome = { br: '', pt: 'Portugal', en: 'em inglês' };
@@ -205,7 +206,7 @@ const estadoConta = () => `${C.conta.em ? `Atualizado ${hora(C.conta.em)}.` : 'A
 function telaConta() {
   const novato = !d.inicio; if (novato && $('#inicio')) { const f = $('#inicio'); come = { ...come, nome: f.nome.value, min: f.min.value }; }
   if (!C.dentro()) { abrir(`${novato ? '<h2>Entrar</h2>' : cab('Entrar')}<p class="sub">Seus livros, leituras, moedas e cômodo iguais em todos os aparelhos. É opcional.</p><div id="google"></div><p class="sub">Guardamos o primeiro nome e o código da sua conta Google, não o e-mail. <a href="privacidade.html">Privacidade</a>.</p>${novato ? '<button class="b largo" data-a="comeco">Voltar</button>' : ''}`, novato); prepararBotao(); return; }
-  abrir(`${cab(C.conta.nome ? 'Conta de ' + esc(C.conta.nome) : 'Sua conta')}<p class="sub" id="emdia">${estadoConta()}</p><button class="b acao largo" data-a="sincroniza">Atualizar agora</button><div class="dois"><button class="b" data-a="sair">Sair</button><button class="b" data-a="excluir">Excluir conta</button></div><p class="sub">Saindo, os livros continuam neste aparelho.</p>`);
+  abrir(`${cab(C.conta.nome ? 'Conta de ' + esc(C.conta.nome) : 'Sua conta')}<p class="sub" id="emdia">${estadoConta()}</p><button class="b acao largo" data-a="sincroniza">Atualizar agora</button><button class="b largo" data-a="comunidade">Comunidade</button><div class="dois"><button class="b" data-a="sair">Sair</button><button class="b" data-a="excluir">Excluir conta</button></div><p class="sub">Saindo, os livros continuam neste aparelho.</p>`);
 }
 /** Puts the joined data on screen, keeping the objects that open sheets point to. */
 function aplicar(n) {
@@ -287,11 +288,14 @@ const AC = {
   apagar: () => confirma('Apagar tudo?', `Livros, leituras, moedas e cômodo somem deste aparelho. ${C.dentro() ? 'A cópia da sua conta continua: entre de novo para trazer tudo.' : 'Não dá para desfazer.'}`, 'apagasim', 'Apagar'), apagasim: () => { if (C.dentro()) C.sair(); C.esquecer(); d = D.novo(); antes = D.retrato(d); localStorage.removeItem(CHAVE); localStorage.removeItem(CHAVE + '-ruim'); tema(); ir('casa'); boasVindas(); },
   escolhepet: (v) => { const f = $('#inicio'); come = { pet: v, nome: f.nome.value, min: f.min.value }; boasVindas(); },
 };
+const opin = Op.criar({ $, esc, ic, abrir, cab, avisar, C, dataPt, n1, dados: () => d, salvou: () => { salvar(); desenhar(); } }); Object.assign(AC, opin.acoes, { oplivro: () => opin.abrirLivro(previaDe || aberto) });
+folha.addEventListener('input', opin.digitou);
 let novoD; const refaz = () => { const y = tela.scrollTop; desenhar(); tela.scrollTop = y; }, fundoDe = (t, v, e) => { d[t] = v; salvar(); pintar(); const s = e.parentNode.scrollLeft; e.parentNode.querySelectorAll(`[data-a=${t}]`).forEach((x) => x.setAttribute('aria-pressed', x === e)); e.parentNode.scrollLeft = s; };
 document.addEventListener('click', (e) => { const b = e.target.closest('[data-a]'); if (b && !b.disabled) AC[b.dataset.a]?.(b.dataset.v, b); });
 document.addEventListener('change', (e) => { const c = e.target.dataset.campo; if (!c) return; const v = e.target.value; if (c === 'nomePet') d.nomePet = v.trim(); else if (c === 'genero') aberto.genero = v; else if (c === 'fim') aberto.fim = v > D.dia() ? D.dia() : v; else if (c === 'pct') { D.porPct(aberto, num(v) || 0); e.target.value = aberto.pct || ''; } else { aberto[c] = num(v) || 0; if (c === 'paginas' && aberto.modo === 'pct') D.porPct(aberto, aberto.pct); if (aberto.paginas && aberto.pagina > aberto.paginas) aberto.pagina = aberto.paginas; if (aberto.estado === 'lido') aberto.pagina = aberto.paginas; } salvar(); desenhar(); });
 document.addEventListener('submit', (e) => {
   e.preventDefault(); const f = e.target, v = (k) => f.elements[k]?.value ?? '';
+  if (['apelido', 'opiniao', 'resposta'].includes(f.id)) return opin.enviar(f);
   if (f.id === 'inicio') { d.pet = come.pet; d.pets = [...new Set([...d.pets, come.pet])]; d.nomePet = v('nome').trim(); d.metas.minutos = num(v('min'), 600) || 20; d.inicio = D.dia(); arrumar(); salvar(); folha.dataset.fixa = ''; fechar(); navigator.storage?.persist?.().catch(() => {}); ir('casa'); }
   if (f.id === 'metas') { d.metas = { minutos: num(v('minutos'), 600) || 20, livros: num(v('livros'), 999) || 12 }; salvar(); fechar(); desenhar(); }
   if (f.id === 'novo') { const t = v('titulo').trim(); if (t) previa({ titulo: t, autor: v('autor').trim(), paginas: num(v('paginas')) || 0, genero: v('genero'), temas: [] }); }
@@ -299,7 +303,7 @@ document.addEventListener('submit', (e) => {
 });
 window.addEventListener('storage', (e) => { if (e.key === CHAVE && e.newValue) { d = ler(); antes = D.retrato(d); arrumar(); if (!d.timer && leitura.open) leitura.close(); desenhar(); } });
 /** With an account, hears the other devices first: a day read there must not cost a day off here. */
-async function voltouAqui() { if (C.dentro()) await Promise.race([C.sincronizar().catch(() => {}), new Promise((r) => setTimeout(r, 6000))]); if (!d.inicio || document.hidden) return; const n = D.usarFolgas(d); if (n) { salvar(); avisar(n === 1 ? 'Uma folga salvou sua ofensiva.' : `${n} folgas salvaram sua ofensiva.`); } if (aba === 'casa' && !edita) desenhar(); if (leitura.open) relogio(); }
+async function voltouAqui() { if (C.dentro()) await Promise.race([C.sincronizar().catch(() => {}), new Promise((r) => setTimeout(r, 6000))]); if (!d.inicio || document.hidden) return; const n = D.usarFolgas(d); if (n) { salvar(); avisar(n === 1 ? 'Uma folga salvou sua ofensiva.' : `${n} folgas salvaram sua ofensiva.`); } if (aba === 'casa' && !edita) desenhar(); if (leitura.open) relogio(); opin.vigiar(); }
 document.addEventListener('visibilitychange', () => { if (!document.hidden) voltouAqui(); else if (C.conta.sujo) C.sincronizar().catch(() => {}); });
 window.voltar = () => { if (folha.open) { if (folha.dataset.fixa) return false; fechar(); return true; } if (leitura.open) { sairLeitura(); return true; } if (edita) { AC.pronto(); return true; } if (aba !== 'casa') { ir('casa'); return true; } return false; };
 let eBackup = false; window.salvou = (ok) => { if (ok && eBackup) { d.backup = Date.now(); salvar(); } avisar(ok ? 'Arquivo guardado.' : 'Não consegui guardar o arquivo.'); }; window.retomar = voltouAqui; window.pausar = () => {};
