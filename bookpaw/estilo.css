@@ -117,3 +117,9 @@ dialog { border: 0; padding: 0; color: inherit; background: none; max-width: non
 .pedido { overflow-wrap: anywhere; }
 .pedido p { white-space: pre-wrap; }
 .pedido button { min-height: 48px; }
+
+.atualizacao { display: grid; gap: 12px; overflow-wrap: anywhere; }
+.atualizacao .sub { display: grid; gap: 4px; }
+.atualizacao .sub:not(:has(p:not(:empty))), .atualizacao p:empty, #novaVersao:empty { display: none; }
+.atualizacao > p { font-weight: bold; }
+.atualizacao a { text-decoration: none; }

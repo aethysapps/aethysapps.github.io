@@ -37,22 +37,72 @@ export async function sair() { const s = conta.sessao; fora(); await pede('POST'
 export async function excluir() { await pede('DELETE', '/conta'); fora(); muda({ dono: '' }); }
 export const esquecer = () => { conta = {}; guardar(K); };
 
-let rodando = null, outra = false, espera = 0, app = null;
+let rodando = null, outra = false, espera = 0, app = null, alteracao = 0;
 /** app: { dados(), aplicar(d), pode(), saiu(), mudou() } */
 export const ligar = (a) => { app = a; };
-export function sujar() { if (!dentro()) return; if (!conta.sujo) muda({ sujo: true }); clearTimeout(espera); espera = setTimeout(() => sincronizar().catch(() => {}), 4000); }
-export function sincronizar() { if (!dentro()) return Promise.resolve(); if (rodando) { outra = true; return rodando; } clearTimeout(espera); return rodando = volta().finally(() => { rodando = null; app.mudou(); if (outra) { outra = false; sincronizar().catch(() => {}); } }); }
-async function volta() {
-  const s = conta.sessao, ainda = () => conta.sessao === s; // signed out in the meantime: drop everything
+export function sujar() { if (!dentro()) return; alteracao++; if (!conta.sujo) muda({ sujo: true }); clearTimeout(espera); espera = setTimeout(() => sincronizar().catch(() => {}), 4000); }
+export function sincronizar(confirmar = false) {
+  if (!dentro()) return Promise.resolve({ estado: 'fora' });
+  if (rodando) {
+    // Um toque durante a sincronização automática também precisa de uma confirmação nova.
+    if (confirmar) {
+      const s = conta.sessao;
+      return rodando.catch(() => {}).then(() => s === conta.sessao ? sincronizar(true) : { estado: 'fora' });
+    }
+    outra = true;
+    return rodando;
+  }
+  clearTimeout(espera);
+  return rodando = volta(confirmar).finally(() => {
+    rodando = null;
+    app.mudou();
+    if (outra) { outra = false; sincronizar().catch(() => {}); }
+  });
+}
+async function volta(confirmar) {
+  const s = conta.sessao, ainda = () => conta.sessao === s;
+  let recebeu = false, enviou = false;
+  const terminar = () => {
+    muda({ em: Date.now() });
+    return { estado: 'ok', recebeu, enviou };
+  };
   try {
     for (let i = 0; i < 5; i++) {
-      const r = await pede('GET', '/dados?rev=' + (conta.rev || 0)); if (!ainda()) return;
-      if (!app.pode()) { clearTimeout(espera); espera = setTimeout(() => sincronizar().catch(() => {}), 4000); return; } // in the middle of decorating
-      if (!r.igual && r.dados) app.aplicar(juntar(app.dados(), r.dados, conta.nova)); muda({ rev: r.rev, nova: false });
-      if (!conta.sujo) { muda({ em: Date.now() }); return; }
-      muda({ sujo: false });
-      try { const p = await pede('PUT', '/dados', { rev: conta.rev, dados: paraConta(app.dados()) }); if (ainda()) muda({ rev: p.rev, em: Date.now() }); return; } catch (e) { if (ainda()) muda({ sujo: true }); if (e.status !== 409) throw e; }
+      const rev = conta.rev || 0;
+      const r = await pede('GET', '/dados?rev=' + rev);
+      if (!ainda()) return { estado: 'fora' };
+      if (!app.pode()) {
+        clearTimeout(espera);
+        espera = setTimeout(() => sincronizar().catch(() => {}), 4000);
+        return { estado: 'adiada' };
+      }
+      if (!Number.isSafeInteger(r?.rev) || r.rev < rev ||
+          (r.igual === true ? r.rev !== rev : !(r.rev === 0 && r.dados === null) &&
+            !(Array.isArray(r.dados?.livros) && Array.isArray(r.dados?.sessoes)))) throw new Falha('resposta', 502);
+      if (r.igual !== true && r.dados) {
+        if (app.aplicar(juntar(app.dados(), r.dados, conta.nova)) === false) throw new Falha('espaco', 507);
+        recebeu = true;
+      }
+      muda({ rev: r.rev, nova: false });
+      if (!conta.sujo && r.rev !== 0) return terminar();
+      // Manter a pendência no aparelho até o servidor reconhecer esta gravação.
+      const enviada = alteracao;
+      try {
+        const p = await pede('PUT', '/dados', { rev: conta.rev, dados: paraConta(app.dados()) });
+        if (!ainda()) return { estado: 'fora' };
+        if (!Number.isSafeInteger(p?.rev) || p.rev !== r.rev + 1) throw new Falha('resposta', 502);
+        muda({ rev: p.rev, sujo: alteracao !== enviada });
+        enviou = true;
+        // Após um envio manual, ler a revisão de volta antes de informar sucesso.
+        if (!confirmar && !conta.sujo) return terminar();
+      } catch (e) {
+        if (ainda()) muda({ sujo: true });
+        if (e.status !== 409) throw e;
+      }
     }
     throw new Falha('mudou', 409);
-  } catch (e) { if (e.status === 401 && ainda()) { fora(); app.saiu(); } throw e; }
+  } catch (e) {
+    if (e.status === 401 && ainda()) { fora(); app.saiu(); }
+    throw e;
+  }
 }
