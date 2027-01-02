@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>Bookpaw: seu cantinho de leitura</title>
+<meta name="description" content="Timer de leitura, estante em pixel art, ofensiva de dias e um cômodo que você decora com as moedas que ganha lendo.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob: https://covers.openlibrary.org https://archive.org https://*.archive.org; connect-src 'self' https://openlibrary.org https://brasilapi.com.br https://aethys-leitura.aethys.workers.dev; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'">
+<meta name="theme-color" content="#f6ecd8">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Bookpaw">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" href="icone-180.png">
+<link rel="icon" href="icone-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main id="tela" tabindex="-1"></main>
+<nav id="abas" aria-label="Principal"></nav>
+<dialog id="folha"></dialog>
+<dialog id="leitura"></dialog>
+<div id="aviso" role="status" aria-live="polite"></div>
+<noscript>O Bookpaw precisa de JavaScript.</noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>
