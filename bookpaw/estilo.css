@@ -108,3 +108,12 @@ dialog { border: 0; padding: 0; color: inherit; background: none; max-width: non
 .versao-capa details, .sem-capa { padding: 0 10px; background: var(--ficha); }
 .versao-capa details .linha, .sem-capa .linha { grid-template-columns: minmax(0,1fr) auto; min-height: 56px; }
 .sem-foto { max-width: 64px; overflow-wrap: anywhere; }
+
+#sugestao, #pedidos, .pedido { display: grid; grid-template-columns: minmax(0,1fr); gap: 12px; }
+#sugestao textarea { height: clamp(88px, 22dvh, 184px); resize: vertical; }
+#sugestao textarea::placeholder { color: var(--tinta2); opacity: 1; }
+#sugestao button { scroll-margin-bottom: 12px; }
+.filtros-pedidos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr)); gap: 12px; }
+.pedido { overflow-wrap: anywhere; }
+.pedido p { white-space: pre-wrap; }
+.pedido button { min-height: 48px; }
