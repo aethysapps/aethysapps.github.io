@@ -1,3 +1,4 @@
+import { reliquias } from './reliquias.js';
 // Pixel art drawn by code. Every sprite is a small canvas with an automatic outline in a darker tone of its own colour.
 import { itensTema } from './temas.js'; import { itensMais } from './temas2.js';
 const H = (c) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16));
@@ -99,7 +100,7 @@ export const ITENS = {
   prateleira: { nome: 'Prateleira com plantas', preco: 80, onde: 'parede', f: () => J(44, 26, (g) => { const c = madeira.carvalho; g.r(0, 18, 44, 3, c); g.r(0, 18, 44, 1, tom(c, 0.3)); g.r(5, 21, 2, 4, tom(c, -0.3)); g.r(37, 21, 2, 4, tom(c, -0.3)); vaso(g, 4, 11, 9, 7, '#d8d0c4'); for (const [x, y] of [[3, 6], [6, 3], [10, 5], [8, 8], [12, 8]]) g.r(x, y, 3, 4, '#6f9a58'); g.r(18, 6, 4, 12, '#5b8fa8'); g.r(22, 8, 3, 10, '#d3a03e'); g.r(25, 5, 4, 13, '#8a5a86'); vaso(g, 32, 12, 8, 6, '#c96f4a'); g.r(34, 7, 4, 5, '#8fae6a'); g.r(40, 14, 2, 9, '#8fae6a'); }) },
   mapa: { nome: 'Mapa', preco: 90, onde: 'parede', f: () => moldura(40, 30, (g) => { g.r(3, 3, 34, 24, '#ecd9ae'); g.r(7, 7, 11, 9, '#a9bf86'); g.r(10, 15, 6, 7, '#a9bf86'); g.r(22, 6, 12, 8, '#a9bf86'); g.r(25, 14, 7, 7, '#a9bf86'); for (let i = 0; i < 9; i++) if (i % 3 !== 2) g.p(13 + i * 2, 18 - (i % 5 > 2 ? 1 : 0), '#d9573f'); g.r(30, 17, 3, 1, '#d9573f'); g.r(31, 16, 1, 3, '#d9573f'); }, '#7b4a35') },
 };
-for (const [k, v] of Object.entries({ ...itensTema({ J, moldura, tom }), ...itensMais({ J, moldura, tom, madeira, estante, sofa, poltrona, tapete, janela }) })) { ITENS[k] = v; if (v.anima) ANIMA.add(k); }
+for (const [k, v] of Object.entries({ ...reliquias({ J, moldura, tom }), ...itensTema({ J, moldura, tom }), ...itensMais({ J, moldura, tom, madeira, estante, sofa, poltrona, tapete, janela }) })) { ITENS[k] = v; if (v.anima) ANIMA.add(k); }
 export const PAREDES = {
   creme: { nome: 'Creme', preco: 0, c: '#efe1c6' }, lilas: { nome: 'Lilás listrado', preco: 90, c: '#d9c8dc', p: 'listra' }, salvia: { nome: 'Sálvia', preco: 90, c: '#c3cfae', p: 'folha' }, azul: { nome: 'Azul estrelado', preco: 120, c: '#5d6f95', p: 'estrela' }, rosa: { nome: 'Rosa de bolinha', preco: 90, c: '#eebfb4', p: 'bola' }, tijolo: { nome: 'Tijolinho', preco: 140, c: '#c98a70', p: 'tijolo' },
   castelo: { nome: 'Pedra de castelo', preco: 140, c: '#a7a3ad', p: 'tijolo' }, noite: { nome: 'Noite roxa', preco: 120, c: '#4b4674', p: 'estrela' },

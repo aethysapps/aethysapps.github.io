@@ -1,305 +1,305 @@
-// Gerado por ferramentas/acervo/4-catalogo.py (catalogo.txt + base da Open Library), do mais lido ao menos lido
-// título|autor|original|ano|páginas|gênero|temas|série#n|capa|cor
+// Gerado por ferramentas/acervo/4-catalogo.py (catalogo.txt + Open Library + edicoes-br.txt), do mais lido ao menos lido
+// título|autor|original|ano|páginas|gênero|temas|série#n|capa|cor|busca adicional|título traduzido
 export const LINHAS = `Hábitos atômicos|James Clear|Atomic Habits|2018|322|Autoajuda|hábitos,produtividade||15087154|
-As 48 leis do poder|Robert Greene|The 48 Laws of Power|2000|480|Autoajuda|psicologia,filosofia,trabalho,política||15265603|
-É assim que acaba|Colleen Hoover|It Ends with Us|2016|368|Romance|drama,superação,família|É assim que acaba#1|15267548|
+As 48 leis do poder|Robert Greene|The 48 Laws of Power|2000|460|Autoajuda|psicologia,filosofia,trabalho,política||9788532510488|
+É assim que acaba|Colleen Hoover|It Ends with Us|2016|368|Romance|drama,superação,família|É assim que acaba#1|9788501112514|
 Pai rico, pai pobre|Robert T. Kiyosaki|Rich Dad Poor Dad|1997|336|Autoajuda|dinheiro||1174758|a9925f
-A sutil arte de ligar o f*da-se|Mark Manson|The Subtle Art of Not Giving a F*ck|2016|224|Autoajuda|escolhas,humor||8231990|fc4f00
-Harry Potter e a pedra filosofal|J. K. Rowling|Harry Potter and the Philosopher's Stone|1997|263|Fantasia|magia,academia,amizade|Harry Potter#1|7356020|
-É assim que começa|Colleen Hoover|It Starts with Us|2022|336|Romance|drama,superação|É assim que acaba#2|12749873|21bcc6
+A sutil arte de ligar o f*da-se|Mark Manson|The Subtle Art of Not Giving a F*ck|2016|224|Autoajuda|escolhas,humor||9788551002490|
+Harry Potter e a pedra filosofal|J. K. Rowling|Harry Potter and the Philosopher's Stone|1997|264|Fantasia|magia,academia,amizade|Harry Potter#1|9788532511010|
+É assim que começa|Colleen Hoover|It Starts with Us|2022|336|Romance|drama,superação|É assim que acaba#2|9786559815067|
 Pense e enriqueça|Napoleon Hill|Think and Grow Rich|1937|306|Autoajuda|dinheiro,superação||12369677|
 Diário de um banana|Jeff Kinney|Diary of a Wimpy Kid|2007|217|Infantojuvenil|humor,infância|Diário de um banana#1|14859429|
 A psicologia financeira|Morgan Housel|The Psychology of Money|2020|304|Não ficção|dinheiro,psicologia||15218642|a09f9e
-Como fazer amigos e influenciar pessoas|Dale Carnegie|How to Win Friends and Influence People|1936|256|Autoajuda|relacionamentos,trabalho||14830233|
+Como fazer amigos e influenciar pessoas|Dale Carnegie|How to Win Friends and Influence People|1936|256|Autoajuda|relacionamentos,trabalho||9786555645590|
 Amor corrompido|Ana Huang|Twisted Love|2021|368|Romance|romance||15243951|
-A guerra dos tronos|George R. R. Martin|A Game of Thrones|1996|592|Fantasia|intriga,guerra,dragões|As crônicas de gelo e fogo#1|15139462|
+A guerra dos tronos|George R. R. Martin|A Game of Thrones|1996|592|Fantasia|intriga,guerra,dragões|As crônicas de gelo e fogo#1|9788556510785|
 Assombrando Adeline|H. D. Carlton|Haunting Adeline|2021|624|Terror|juventude,romance||15255434|
 It: a coisa|Stephen King|It|1986|1104|Terror|infância,sobrenatural,amizade||14563910|
 I Don't Love You Anymore|Rithvik Singh||2024|184|Poesia|||15116470|
-O alquimista|Paulo Coelho||1988|232|Contemporâneo|viagem,espiritualidade,brasil||10668393|
-O poder do subconsciente|Joseph Murphy||2019|308|Outro|escola||15157433|
-Quebrando o gelo|Hannah Grace|Icebreaker|2022|432|Romance|esporte,academia|Maple Hills#1|13180728|bfdee8
-A hipótese do amor|Ali Hazelwood|The Love Hypothesis|2021|344|Romance|comédia,ciência,academia||15163788|
-Corte de névoa e fúria|Sarah J. Maas|A Court of Mist and Fury|2016|656|Fantasia|romance,feericos,magia|Corte de espinhos e rosas#2|12370327|
+O alquimista|Paulo Coelho||1988|208|Contemporâneo|viagem,espiritualidade,brasil||12372777|
+O poder do subconsciente|Joseph Murphy||2019|192|Outro|escola||9786558371458|
+Quebrando o gelo|Hannah Grace|Icebreaker|2022|432|Romance|esporte,academia|Maple Hills#1|9786555951974|
+A hipótese do amor|Ali Hazelwood|The Love Hypothesis|2021|336|Romance|comédia,ciência,academia||9786555653304|
+Corte de névoa e fúria|Sarah J. Maas|A Court of Mist and Fury|2016|658|Fantasia|romance,feericos,magia|Corte de espinhos e rosas#2|9788501076601|
 Estilhaça-me|Tahereh Mafi|Shatter Me|2011|304|Ficção científica|distopia,romance,poderes|Estilhaça-me#1|13241669|7692a5
 1984|George Orwell|Nineteen Eighty-Four|1949|416|Clássico|distopia,política||8172473|
-Orgulho e preconceito|Jane Austen|Pride and Prejudice|1813|420|Clássico|romance,sociedade||15253181|
-Nada pode me ferir|David Goggins|Can't Hurt Me|2018|364|Autoajuda|psicologia,esporte||10425061|
-Os 7 hábitos das pessoas altamente eficazes|Stephen R. Covey|The 7 Habits of Highly Effective People|1989|400|Autoajuda|hábitos,trabalho||10858579|
-Jogos vorazes|Suzanne Collins|The Hunger Games|2008|400|Ficção científica|distopia,sobrevivência,juventude|Jogos vorazes#1|15167336|
-O ladrão de raios|Rick Riordan|The Lightning Thief|2005|400|Fantasia|mitologia,aventura,amizade|Percy Jackson#1|7357498|
+Orgulho e preconceito|Jane Austen|Pride and Prejudice|1813|424|Clássico|romance,sociedade||9788544001820|
+Nada pode me ferir|David Goggins|Can't Hurt Me|2018|320|Autoajuda|psicologia,esporte||9786555646139|
+Os 7 hábitos das pessoas altamente eficazes|Stephen R. Covey|The 7 Habits of Highly Effective People|1989|400|Autoajuda|hábitos,trabalho||14646922|
+Jogos vorazes|Suzanne Collins|The Hunger Games|2008|400|Ficção científica|distopia,sobrevivência,juventude|Jogos vorazes#1|9786555321449|
+O ladrão de raios|Rick Riordan|The Lightning Thief|2005|400|Fantasia|mitologia,aventura,amizade|Percy Jackson#1|9786555606539|
 Garota em pedaços|Kathleen Glasgow|Girl in Pieces|2017|384|Infantojuvenil|crime,família,juventude,sobrevivência||12396722|
-O lado feio do amor|Colleen Hoover|Ugly Love|2014|336|Romance|drama||15139092|
-Cinquenta tons de cinza|E. L. James|Fifty Shades of Grey|2000|480|Romance|romance,drama,adulto|Cinquenta tons#1|12648183|
-Harry Potter e a câmara secreta|J. K. Rowling|Harry Potter and the Chamber of Secrets|1998|252|Fantasia|magia,academia,amizade|Harry Potter#2|14512121|
-A arte da sedução|Robert Greene||2019|560|Outro|escola||13235170|
-Manual de assassinato para boas garotas|Holly Jackson|A Good Girl's Guide to Murder|2019|448|Suspense|investigação,juventude,crime|Manual de assassinato#1|14040614|
-Crepúsculo|Stephenie Meyer|Twilight|2005|355|Romance|vampiros,fantasia,juventude|Crepúsculo#1|15145139|
-Rápido e devagar|Daniel Kahneman|Thinking, Fast and Slow|2011|608|Não ficção|psicologia,ciência||15120821|fdfcf8
-O sol é para todos|Harper Lee|To Kill a Mockingbird|1960|364|Clássico|racismo,infância||12394034|987a43
-A arte da guerra|Sun Tzu|Sunzi bingfa|-500|128|Clássico|guerra,filosofia||14441542|
+O lado feio do amor|Colleen Hoover|Ugly Love|2014|336|Romance|drama||9788501105738|
+Cinquenta tons de cinza|E. L. James|Fifty Shades of Grey|2000|480|Romance|romance,drama,adulto|Cinquenta tons#1|9788580576207|
+Harry Potter e a câmara secreta|J. K. Rowling|Harry Potter and the Chamber of Secrets|1998|272|Fantasia|magia,academia,amizade|Harry Potter#2|9788532530554|
+A arte da sedução|Robert Greene||2019|508|Outro|escola||9788532516596|
+Manual de assassinato para boas garotas|Holly Jackson|A Good Girl's Guide to Murder|2019|448|Suspense|investigação,juventude,crime|Manual de assassinato#1|9786555604900|
+Crepúsculo|Stephenie Meyer|Twilight|2005|416|Romance|vampiros,fantasia,juventude|Crepúsculo#1|9788551012086|
+Rápido e devagar|Daniel Kahneman|Thinking, Fast and Slow|2011|608|Não ficção|psicologia,ciência||9788539003839|
+O sol é para todos|Harper Lee|To Kill a Mockingbird|1960|352|Clássico|racismo,infância||9788503013727|
+A arte da guerra|Sun Tzu|Sunzi bingfa|-500|146|Clássico|guerra,filosofia||9788593156632|
 Read People Like a Book|Patrick King||2020|276|Não ficção|psicologia||15269201|
-As leis da natureza humana|Robert Greene|Laws of Human Nature|2018|624|Autoajuda|psicologia||10170095|
+As leis da natureza humana|Robert Greene|Laws of Human Nature|2018|768|Autoajuda|psicologia||9786555353686|
 Sapiens|Yuval Noah Harari||2011|472|Não ficção|história,ciência||14540965|
-A paciente silenciosa|Alex Michaelides|The Silent Patient|2019|364|Suspense|reviravolta,psicológico||15244823|
+A paciente silenciosa|Alex Michaelides|The Silent Patient|2019|364|Suspense|reviravolta,psicológico||9788501116437|
 Harry Potter e as relíquias da morte|J. K. Rowling|Harry Potter and the Deathly Hallows|2007|590|Fantasia|magia,guerra,amizade|Harry Potter#7|15129597|
 Jogos corrompidos|Ana Huang|Twisted Games|2021|454|Suspense|romance||13311978|
 Mentiras corrompidas|Ana Huang|Twisted Lies|2022|576|Romance|família,romance||15170007|
-Harry Potter e o prisioneiro de Azkaban|J. K. Rowling|Harry Potter and the Prisoner of Azkaban|1999|348|Fantasia|magia,academia,amizade|Harry Potter#3|14844152|196f9e
-O príncipe cruel|Holly Black|The Cruel Prince|2018|322|Fantasia|feericos,intriga,romance|O povo do ar#1|8361789|cec7b8
-A revolução dos bichos|George Orwell|Animal Farm|1945|156|Clássico|política,sátira||12717321|
+Harry Potter e o prisioneiro de Azkaban|J. K. Rowling|Harry Potter and the Prisoner of Azkaban|1999|348|Fantasia|magia,academia,amizade|Harry Potter#3|9788532512062|
+O príncipe cruel|Holly Black|The Cruel Prince|2018|322|Fantasia|feericos,intriga,romance|O povo do ar#1|9788501115553|
+A revolução dos bichos|George Orwell|Animal Farm|1945|152|Clássico|política,sátira||9788535909555|
 O hobbit|J. R. R. Tolkien|The Hobbit|1937|336|Fantasia|aventura,dragões,clássico||15027388|
-Verity|Colleen Hoover||2018|320|Suspense|reviravolta,romance,livros||15261333|
-Os sete maridos de Evelyn Hugo|Taylor Jenkins Reid|The Seven Husbands of Evelyn Hugo|2017|360|Romance|hollywood,lgbt,fama||13151362|
-Ikigai|Héctor García||2016|208|Autoajuda|psicologia||13683282|
-Vermelho, branco e sangue azul|Casey McQuiston|Red, White & Royal Blue|2019|392|Romance|comédia,lgbt,política||12716038|
-Harry Potter e o cálice de fogo|J. K. Rowling|Harry Potter and the Goblet of Fire|2000|584|Fantasia|magia,academia,torneio|Harry Potter#4|8120001|
+Verity|Colleen Hoover||2018|320|Suspense|reviravolta,romance,livros||9788501117847|
+Os sete maridos de Evelyn Hugo|Taylor Jenkins Reid|The Seven Husbands of Evelyn Hugo|2017|360|Romance|hollywood,lgbt,fama||9788584391509|
+Ikigai|Héctor García||2016|208|Autoajuda|psicologia||9788551002797|
+Vermelho, branco e sangue azul|Casey McQuiston|Red, White & Royal Blue|2019|392|Romance|comédia,lgbt,política||9788555340949|
+Harry Potter e o cálice de fogo|J. K. Rowling|Harry Potter and the Goblet of Fire|2000|584|Fantasia|magia,academia,torneio|Harry Potter#4|9788532512529|
 O pequeno príncipe|Antoine de Saint-Exupéry|Le Petit Prince|1943|96|Infantojuvenil|clássico,amizade,infância||15162048|
-Uma vida pequena|Hanya Yanagihara|A Little Life|2015|784|Contemporâneo|drama,amizade,lgbt||8145941|
+Uma vida pequena|Hanya Yanagihara|A Little Life|2015|784|Contemporâneo|drama,amizade,lgbt||9788501071545|
 O poder do pensamento positivo|Norman Vincent Peale|The power of positive thinking|1952|258|Autoajuda|psicologia,religião||15023086|
-A teia de Charlotte|E. B. White|Charlotte's Web|1991|192|Fantasia|amizade||8140472|
+A teia de Charlotte|E. B. White|Charlotte's Web|1991|192|Fantasia|amizade||9786559800452|
 O investidor inteligente|Benjamin Graham|The intelligent investor|2005|269|Contemporâneo|dinheiro||34538|
-A metamorfose|Franz Kafka|Die Verwandlung|1915|96|Clássico|família,solidão||15135530|
+A metamorfose|Franz Kafka|Die Verwandlung|1915|96|Clássico|família,solidão||9788594318787|
 Trabalho focado|Cal Newport|Deep Work|2016|272|Autoajuda|trabalho,tecnologia||7988607|
-Harry Potter e a Ordem da Fênix|J. K. Rowling|Harry Potter and the Order of the Phoenix|2003|750|Fantasia|magia,academia,amizade|Harry Potter#5|8232726|
-O verão que mudou minha vida|Jenny Han|The Summer I Turned Pretty|2009|288|Romance|juventude,família|Verão#1|8783502|aad9d2
-A culpa é das estrelas|John Green|The Fault in Our Stars|2012|255|Romance|juventude,drama||15227482|
+Harry Potter e a Ordem da Fênix|J. K. Rowling|Harry Potter and the Order of the Phoenix|2003|704|Fantasia|magia,academia,amizade|Harry Potter#5|9788532516220|
+O verão que mudou minha vida|Jenny Han|The Summer I Turned Pretty|2009|288|Romance|juventude,família|Verão#1|9788501088628|
+A culpa é das estrelas|John Green|The Fault in Our Stars|2012|288|Romance|juventude,drama||9788580572261|
 Corte de espinhos e rosas|Sarah J. Maas|A Court of Thorns and Roses|2015|434|Fantasia|romance,feericos,magia|Corte de espinhos e rosas#1|12390538|
-Duna|Frank Herbert|Dune|1965|680|Ficção científica|espaço,política,clássico|Duna#1|15228506|
-Em busca de sentido|Viktor E. Frankl|Man's Search for Meaning|1946|184|Não ficção|psicologia,guerra,filosofia||11203708|e3957b
+Duna|Frank Herbert|Dune|1965|680|Ficção científica|espaço,política,clássico|Duna#1|9788576578970|
+Em busca de sentido|Viktor E. Frankl|Man's Search for Meaning|1946|184|Não ficção|psicologia,guerra,filosofia||9786587408606|
 Ódio corrompido|Ana Huang|Twisted Hate|2022|512|Romance|romance||13870257|
-Alice no país das maravilhas|Lewis Carroll|Alice's Adventures in Wonderland|1865|141|Infantojuvenil|clássico,magia,humor||15145253|
-Fahrenheit 451|Ray Bradbury||1953|216|Clássico|distopia,livros||10341811|
+Alice no país das maravilhas|Lewis Carroll|Alice's Adventures in Wonderland|1865|138|Infantojuvenil|clássico,magia,humor||9788572329804|
+Fahrenheit 451|Ray Bradbury||1953|216|Clássico|distopia,livros||9788525052247|
 Dog Man|Dav Pilkey||2015|240|Quadrinhos|investigação,crime,humor,aventura||12724145|
-O poder do agora|Eckhart Tolle|The Power of Now|1997|240|Autoajuda|filosofia,psicologia||551262|
+O poder do agora|Eckhart Tolle|The Power of Now|1997|240|Autoajuda|filosofia,psicologia||9788575420270|
 Caçando Adeline|H. D. Carlton|Hunting Adeline|2021|665|Terror|racismo||12992965|
 A Torre Negra|Stephen King|The Dark Tower|2004|528|Fantasia|aventura,sobrenatural,guerra|A Torre Negra#7|15129193|
 A Gentle Reminder|Bianca Sparacino||2020|146|Poesia|psicologia||14424196|
 Meditations|Marco Aurélio||1626|208|Autoajuda|filosofia,história,clássico||12368472|
-O homem mais rico da Babilônia|George S. Clason|The Richest Man in Babylon|1926|200|Autoajuda|dinheiro,clássico||15240021|
+O homem mais rico da Babilônia|George S. Clason|The Richest Man in Babylon|1926|200|Autoajuda|dinheiro,clássico||13790522|
 Estou feliz que minha mãe morreu|Jennette McCurdy|I'm Glad My Mom Died|2022|304|Biografia|família,fama,saúde mental||12855985|fbf49c
-101 reflexões que vão mudar sua forma de pensar|Brianna Wiest|101 Essays That Will Change the Way You Think|2018|448|Autoajuda|psicologia,filosofia||15102239|
+101 reflexões que vão mudar sua forma de pensar|Brianna Wiest|101 Essays That Will Change the Way You Think|2018|384|Autoajuda|psicologia,filosofia||9786555605273|
 Diário de uma garota nada popular|Rachel Renée Russell|Tales from a Not-So-Talented Pop Star|2012|320|Quadrinhos|amizade||15167841|
-O morro dos ventos uivantes|Emily Brontë|Wuthering Heights|1847|368|Clássico|romance,drama||12818862|1a1b27
+O morro dos ventos uivantes|Emily Brontë|Wuthering Heights|1847|398|Clássico|romance,drama||9788501040268|
 Como falar com qualquer pessoa|Leil Lowndes|How to Talk to Anyone|1999|368|Autoajuda|psicologia,trabalho||14860500|
 O iluminado|Stephen King|The Shining|1977|464|Terror|psicológico,família,sobrenatural|O iluminado#1|14834369|
-Harry Potter e o enigma do príncipe|J. K. Rowling|Harry Potter and the Half-Blood Prince|2005|512|Fantasia|magia,academia,mistério|Harry Potter#6|12728913|
+Harry Potter e o enigma do príncipe|J. K. Rowling|Harry Potter and the Half-Blood Prince|2005|512|Fantasia|magia,academia,mistério|Harry Potter#6|9788532519474|
 A canção de Aquiles|Madeline Miller|The Song of Achilles|2011|392|Histórico|mitologia,romance,lgbt||14812095|
-O diário de Anne Frank|Anne Frank|The Diary of a Young Girl|1947|349|Biografia|guerra,juventude||10449050|
-O estrangeiro|Albert Camus|L'Étranger|1942|126|Clássico|filosofia,crime||14573710|
+O diário de Anne Frank|Anne Frank|The Diary of a Young Girl|1947|352|Biografia|guerra,juventude||9788501044457|
+O estrangeiro|Albert Camus|L'Étranger|1942|128|Clássico|filosofia,crime||9788501101129|
 Crime e castigo|Fiódor Dostoiévski|Crime and Punishment|1866|592|Clássico|crime,psicológico,filosofia||15249723|
-Rei da ira|Ana Huang|King of Wrath|2022|416|Romance|romance||13588136|
+Rei da ira|Ana Huang|King of Wrath|2022|416|Romance|romance||9786555655629|
 The Summer I Turned Pretty Trilogy|Jenny Han||2009|874|Infantojuvenil|amizade||15269286|
-Melhor do que nos filmes|Lynn Painter|Better Than the Movies|2021|352|Romance|comédia,juventude|Melhor do que nos filmes#1|15140832|ffe500
-Extraordinário|R. J. Palacio|Wonder|2012|320|Infantojuvenil|amizade,família,superação||12373789|2aa3c7
-O grande Gatsby|F. Scott Fitzgerald|The Great Gatsby|1925|204|Clássico|sociedade,romance||8248011|
-O caçador de pipas|Khaled Hosseini|The Kite Runner|2003|368|Histórico|amizade,guerra,perdão||14846827|e6ebc4
+Melhor do que nos filmes|Lynn Painter|Better Than the Movies|2021|352|Romance|comédia,juventude|Melhor do que nos filmes#1|9786555607284|
+Extraordinário|R. J. Palacio|Wonder|2012|320|Infantojuvenil|amizade,família,superação||9788580573015|
+O grande Gatsby|F. Scott Fitzgerald|The Great Gatsby|1925|208|Clássico|sociedade,romance||9786559100699|
+O caçador de pipas|Khaled Hosseini|The Kite Runner|2003|352|Histórico|amizade,guerra,perdão||9788525054203|
 O código Da Vinci|Dan Brown|The Da Vinci Code|2003|428|Suspense|conspiração,história,arte||10578429|
-Admirável mundo novo|Aldous Huxley|Brave New World|1932|320|Clássico|distopia,ciência||12717219|
-Quarta asa|Rebecca Yarros|Fourth Wing|2023|544|Fantasia|romance,dragões,academia|O Empyriano#1|14407898|fbe6c7
-Lolita|Vladimir Nabokov||2001|392|Romance|família,juventude,romance||15135711|
-O Olho do Mundo|Robert Jordan|The Eye of the World|2013|688|Quadrinhos|||14569214|
-Coraline|Neil Gaiman||2002|224|Terror|infantojuvenil,mistério||14171421|bf7d26
+Admirável mundo novo|Aldous Huxley|Brave New World|1932|304|Clássico|distopia,ciência||9786558301660|
+Quarta asa|Rebecca Yarros|Fourth Wing|2023|544|Fantasia|romance,dragões,academia|O Empyriano#1|9788542225853|
+Lolita|Vladimir Nabokov||2001|392|Romance|família,juventude,romance||9788579620560|
+O Olho do Mundo|Robert Jordan|The Eye of the World|2013|800|Quadrinhos|||9788580573619|
+Coraline|Neil Gaiman||2002|224|Terror|infantojuvenil,mistério||9788551006757|
 Heartstopper: dois garotos, um encontro|Alice Oseman|Heartstopper Volume 1|2018|288|Quadrinhos|lgbt,juventude,romance|Heartstopper#1|9020805|5f817a
-O conto da aia|Margaret Atwood|The Handmaid's Tale|1985|368|Ficção científica|distopia,feminismo,política|O conto da aia#1|11405157|
-A montanha é você|Brianna Wiest|The Mountain Is You|2020|250|Autoajuda|psicologia||14832682|
-Novembro, 9|Colleen Hoover|November 9|2015|352|Romance|drama,livros||9219001|c47663
-Senhor das Moscas|William Golding|Lord of the Flies|2006|216|Contemporâneo|psicologia,trabalho,história,morte||15156023|
-Se ele estivesse comigo|Laura Nowlin|If He Had Been with Me|2013|400|Infantojuvenil|família,amizade,juventude,morte||15230388|
-O segredo|Rhonda Byrne|The Secret|2006|240|Autoajuda|filosofia,psicologia||845815|
+O conto da aia|Margaret Atwood|The Handmaid's Tale|1985|368|Ficção científica|distopia,feminismo,política|O conto da aia#1|9786555326024|
+A montanha é você|Brianna Wiest|The Mountain Is You|2020|208|Autoajuda|psicologia||9788551010129|
+Novembro, 9|Colleen Hoover|November 9|2015|352|Romance|drama,livros||9788501076250|
+Senhor das Moscas|William Golding|Lord of the Flies|2006|224|Contemporâneo|psicologia,trabalho,história,morte||9788579622878|
+Se ele estivesse comigo|Laura Nowlin|If He Had Been with Me|2013|400|Infantojuvenil|família,amizade,juventude,morte||9786555115048|
+O segredo|Rhonda Byrne|The Secret|2006|216|Autoajuda|filosofia,psicologia||9788543101965|
 Misery: louca obsessão|Stephen King|Misery|1987|328|Terror|psicológico,livros||15129204|
-Romeu e Julieta|William Shakespeare|Romeo and Juliet|1597|208|Clássico|romance,família||12370915|4b3922
+Romeu e Julieta|William Shakespeare|Romeo and Juliet|1597|208|Clássico|romance,família||9788594318398|
 12 regras para a vida|Jordan B. Peterson|12 Rules for Life|2018|448|Autoajuda|mitologia,psicologia,filosofia||15134652|
 As aventuras de Sherlock Holmes|Arthur Conan Doyle|The Adventures of Sherlock Holmes|1892|320|Suspense|investigação,contos,clássico||13469859|
-Carrie, a estranha|Stephen King|Carrie|1974|200|Terror|juventude,sobrenatural||15129546|
-Matilda|Roald Dahl||1988|264|Infantojuvenil|infância,humor,livros||12889769|a0793b
-O ódio que você semeia|Angie Thomas|The Hate U Give|2017|473|Infantojuvenil|investigação,juventude,racismo||12076094|
-Mulherzinhas|Louisa May Alcott|Little Women|1868|592|Clássico|família,juventude||12372763|9bbfb9
+Carrie, a estranha|Stephen King|Carrie|1974|200|Terror|juventude,sobrenatural||9788581050362|
+Matilda|Roald Dahl||1988|260|Infantojuvenil|infância,humor,livros||9788578272418|
+O ódio que você semeia|Angie Thomas|The Hate U Give|2017|378|Infantojuvenil|investigação,juventude,racismo||9788501116130|
+Mulherzinhas|Louisa May Alcott|Little Women|1868|680|Clássico|família,juventude||9788544002124|
 Drácula|Bram Stoker|Dracula|1897|580|Terror|vampiros,clássico||15123815|
 Frankenstein|Mary Shelley||1818|304|Terror|clássico,ciência||15127917|
-Uma segunda chance|Colleen Hoover|Reminders of Him|2022|335|Contemporâneo|||12567115|
+Uma segunda chance|Colleen Hoover|Reminders of Him|2022|368|Contemporâneo|||9786559811298|
 A coragem de não agradar|Ichiro Kishimi||2018|272|Não ficção|||13183055|
-O apanhador no campo de centeio|J. D. Salinger|The Catcher in the Rye|1951|256|Clássico|juventude,solidão||9273490|f03d13
+O apanhador no campo de centeio|J. D. Salinger|The Catcher in the Rye|1951|256|Clássico|juventude,solidão||9786580309030|
 O doador de memórias|Lois Lowry|The Giver|1993|208|Ficção científica|distopia,sociedade,juventude||8352502|
-A fantástica fábrica de chocolate|Roald Dahl|Charlie and the Chocolate Factory|1964|159|Infantojuvenil|infância,humor,magia||15166214|
-Inteligência emocional|Daniel Goleman|Emotional Intelligence|1995|360|Autoajuda|psicologia,trabalho||14532869|
+A fantástica fábrica de chocolate|Roald Dahl|Charlie and the Chocolate Factory|1964|160|Infantojuvenil|infância,humor,magia||9786584824010|
+Inteligência emocional|Daniel Goleman|Emotional Intelligence|1995|384|Autoajuda|psicologia,trabalho||9788573020809|
 As armas da persuasão|Robert B. Cialdini|Influence|1984|400|Autoajuda|psicologia,trabalho||14653926|
-Powerless|Lauren Roberts||2024|624|Fantasia|romance||15206955|
-Administração de Marketing|Philip Kotler||2005|775|Não ficção|||13096520|
-Trono de vidro|Sarah J. Maas|Throne of Glass|2012|392|Fantasia|magia,aventura,assassinos|Trono de vidro#1|12586231|
-A menina que roubava livros|Markus Zusak|The Book Thief|2005|480|Histórico|guerra,livros,infância||15155862|
-As vantagens de ser invisível|Stephen Chbosky|The Perks of Being a Wallflower|1999|224|Contemporâneo|juventude,saúde mental,amizade||14315052|
-Uma breve história do tempo|Stephen Hawking|A Brief History of Time|1988|256|Não ficção|ciência,espaço||15131920|
-Um de nós está mentindo|Karen M. McManus|One of Us Is Lying|2017|384|Suspense|investigação,juventude,segredos|Um de nós está mentindo#1|15130080|
+Powerless|Lauren Roberts||2024|464|Fantasia|romance||9786555324518|
+Administração de Marketing|Philip Kotler||2005|784|Não ficção|||12864884|
+Trono de vidro|Sarah J. Maas|Throne of Glass|2012|392|Fantasia|magia,aventura,assassinos|Trono de vidro#1|9788501401380|
+A menina que roubava livros|Markus Zusak|The Book Thief|2005|480|Histórico|guerra,livros,infância||9788580574517|
+As vantagens de ser invisível|Stephen Chbosky|The Perks of Being a Wallflower|1999|224|Contemporâneo|juventude,saúde mental,amizade||9788532522337|
+Uma breve história do tempo|Stephen Hawking|A Brief History of Time|1988|256|Não ficção|ciência,espaço||9788580576467|
+Um de nós está mentindo|Karen M. McManus|One of Us Is Lying|2017|384|Suspense|investigação,juventude,segredos|Um de nós está mentindo#1|9788501112521|
 Minha culpa|Mercedes Ron|My Fault|2014|416|Suspense|juventude||14369403|
-De zero a um|Peter Thiel|Zero to One|2014|320|Não ficção|trabalho,política||13174792|
+De zero a um|Peter Thiel|Zero to One|2014|253|Não ficção|trabalho,política||10205639|
 Um lugar bem longe daqui|Delia Owens|Where the Crawdads Sing|2018|400|Suspense|investigação,crime,juventude,romance||10671924|
-O cemitério|Stephen King|Pet Sematary|1983|424|Terror|família,sobrenatural||15129202|
+O cemitério|Stephen King|Pet Sematary|1983|424|Terror|família,sobrenatural||9047042|
 Big Nate|Lincoln Peirce||2007|216|Quadrinhos|magia,humor||13320758|
-A cidade do sol|Khaled Hosseini|A Thousand Splendid Suns|2007|364|Histórico|guerra,família,feminismo||15066338|
+A cidade do sol|Khaled Hosseini|A Thousand Splendid Suns|2007|364|Histórico|guerra,família,feminismo||9788520920107|
 Mindset|Carol S. Dweck||2006|312|Autoajuda|hábitos,psicologia||8571819|
-Cercado de idiotas|Thomas Erikson|Surrounded by Idiots|2014|304|Não ficção|psicologia||10142008|
+Cercado de idiotas|Thomas Erikson|Surrounded by Idiots|2014|304|Não ficção|psicologia||9786555600322|
 Os quatro compromissos|Don Miguel Ruiz|The Four Agreements|1997|160|Autoajuda|filosofia,psicologia||8598822|
 O guia do mochileiro das galáxias|Douglas Adams|The Hitchhiker's Guide to the Galaxy|1979|208|Ficção científica|humor,espaço,aventura|O mochileiro das galáxias#1|10455173|
-A redoma de vidro|Sylvia Plath|The Bell Jar|1963|256|Contemporâneo|saúde mental,juventude,psicológico||8477115|
-Fundação|Isaac Asimov|Foundation|1951|240|Ficção científica|espaço,política,clássico|Fundação#1|14612610|3e1c11
+A redoma de vidro|Sylvia Plath|The Bell Jar|1963|264|Contemporâneo|saúde mental,juventude,psicológico||9786558301851|
+Fundação|Isaac Asimov|Foundation|1951|240|Ficção científica|espaço,política,clássico|Fundação#1|9788576570660|
 O príncipe|Nicolau Maquiavel|Il Principe|1532|158|Não ficção|filosofia,política,história||15142439|
 Wings of Fire|A. P. J. Abdul Kalam||1999|180|Biografia|||15121728|
 Não acredite em tudo que você pensa|Joseph Nguyen|Don't Believe Everything You Think|2022|192|Autoajuda|religião||15158200|
-O herói perdido|Rick Riordan|The Lost Hero|2010|440|Fantasia|mitologia,aventura,amizade|Os heróis do Olimpo#1|6757582|
+O herói perdido|Rick Riordan|The Lost Hero|2010|440|Fantasia|mitologia,aventura,amizade|Os heróis do Olimpo#1|9788580570083|
 Dias de cão|Jeff Kinney|Dog Days|2009|224|Infantojuvenil|humor,infância,família|Diário de um banana#4||
 E não sobrou nenhum|Agatha Christie|And Then There Were None|1939|397|Suspense|investigação,crime,clássico||13665306|
 Kama Sutra|Vatsyāyana||1883|240|Romance|||12186838|
-A sociedade do anel|J. R. R. Tolkien|The Fellowship of the Ring|1954|576|Fantasia|aventura,magia,clássico|O senhor dos anéis#1|15129594|
-O poder do hábito|Charles Duhigg|The Power of Habit|2012|408|Autoajuda|hábitos,ciência||9698610|
-O retrato de Dorian Gray|Oscar Wilde|The Picture of Dorian Gray|1890|264|Clássico|sobrenatural,sociedade||12370632|
-A biblioteca da meia-noite|Matt Haig|The Midnight Library|2020|306|Contemporâneo|escolhas,saúde mental,livros||15236164|
+A sociedade do anel|J. R. R. Tolkien|The Fellowship of the Ring|1954|576|Fantasia|aventura,magia,clássico|O senhor dos anéis#1|9788595084759|
+O poder do hábito|Charles Duhigg|The Power of Habit|2012|408|Autoajuda|hábitos,ciência||9788539004119|
+O retrato de Dorian Gray|Oscar Wilde|The Picture of Dorian Gray|1890|254|Clássico|sobrenatural,sociedade||9788544000120|
+A biblioteca da meia-noite|Matt Haig|The Midnight Library|2020|308|Contemporâneo|escolhas,saúde mental,livros||9786558380542|
 Thank You for Leaving|Rithvik Singh||2025|200|Poesia|||14847895|
 Punk 57|Penelope Douglas||2016|341|Suspense|juventude,romance||15211057|
 Six of Crows: sangue e mentiras|Leigh Bardugo|Six of Crows|2015|480|Fantasia|aventura,crime,amizade|Six of Crows#1|12667417|3c3d3d
 Trading in the Zone|Mark Douglas||2000|240|Contemporâneo|psicologia,dinheiro,trabalho||460625|
-Noites brancas|Fiódor Dostoiévski|White Nights|1848|87|Clássico|romance,solidão||14364690|
-O velho e o mar|Ernest Hemingway|The Old Man and the Sea|1952|126|Clássico|mar,solidão||15163084|
-A empregada|Freida McFadden|The Housemaid|2022|304|Suspense|reviravolta,psicológico,segredos|A empregada#1|15222478|03398f
+Noites brancas|Fiódor Dostoiévski|White Nights|1848|104|Clássico|romance,solidão||9786556402079|
+O velho e o mar|Ernest Hemingway|The Old Man and the Sea|1952|128|Clássico|mar,solidão||7893781|
+A empregada|Freida McFadden|The Housemaid|2022|304|Suspense|reviravolta,psicológico,segredos|A empregada#1|9786555655063|
 Maze Runner: correr ou morrer|James Dashner|The Maze Runner|2009|426|Ficção científica|distopia,sobrevivência,juventude|Maze Runner#1|10464801|86923a
-Ratos e homens|John Steinbeck|Of Mice and Men|1937|208|Clássico|amizade,pobreza,drama|||
-Em chamas|Suzanne Collins|Catching Fire|2009|416|Ficção científica|distopia,revolução,juventude|Jogos vorazes#2|15168229|
+Ratos e homens|John Steinbeck|Of Mice and Men|1937|208|Clássico|amizade,pobreza,drama||8124083|
+Em chamas|Suzanne Collins|Catching Fire|2009|416|Ficção científica|distopia,revolução,juventude|Jogos vorazes#2|9786555321456|
 Outros jeitos de usar a boca|Rupi Kaur|Milk and Honey|2014|208|Poesia|feminismo,superação||15287894|231f20
 O Polegar de Deus|Louis Sachar|Holes||264|Infantojuvenil|família,amizade,aventura||15246843|
 Outsiders|S. E. Hinton|The Outsiders|1967|192|Infantojuvenil|família,amizade,juventude,infância||6458477|
-O mar de monstros|Rick Riordan|The Sea of Monsters|2006|304|Fantasia|mitologia,aventura,amizade|Percy Jackson#2|15129603|
-Para todos os garotos que já amei|Jenny Han|To All the Boys I've Loved Before|2014|322|Romance|juventude,família,cartas|Para todos os garotos#1|15155656|
-Os dois morrem no final|Adam Silvera|They Both Die at the End|2021|416|Infantojuvenil|amizade,juventude,aventura,lgbt||14627969|
-Uma farsa de amor na Espanha|Elena Armas|Spanish Love Deception|2021|480|Romance|romance||12649413|
+O mar de monstros|Rick Riordan|The Sea of Monsters|2006|304|Fantasia|mitologia,aventura,amizade|Percy Jackson#2|9786555606522|
+Para todos os garotos que já amei|Jenny Han|To All the Boys I've Loved Before|2014|320|Romance|juventude,família,cartas|Para todos os garotos#1|9788580577266|
+Os dois morrem no final|Adam Silvera|They Both Die at the End|2021|416|Infantojuvenil|amizade,juventude,aventura,lgbt||9786555603026|
+Uma farsa de amor na Espanha|Elena Armas|Spanish Love Deception|2021|480|Romance|romance||9786555652970|
 Hatchet|Gary Paulsen||1986|192|Infantojuvenil|juventude||2787746|
-Steve Jobs|Walter Isaacson||2011|624|Biografia|tecnologia,trabalho||12374726|a7a7a7
-Cem anos de solidão|Gabriel García Márquez|Cien años de soledad|1967|446|Clássico|família,magia,história||13162734|
-Moby Dick|Herman Melville||1851|648|Clássico|aventura,mar||10544254|d8b776
-O homem invisível|H. G. Wells|The Invisible Man|1897|224|Ficção científica|ciência,crime,clássico||12370125|
-O mundo se despedaça|Chinua Achebe|Things Fall Apart|1958|240|Contemporâneo|história,família,religião|Trilogia africana#1|15096535|
-Hamlet|William Shakespeare||1603|320|Clássico|família,vingança||8281954|fef5cc
-Divergente|Veronica Roth|Divergent|2011|502|Ficção científica|distopia,juventude,romance|Divergente#1|12371523|
-Boa garota, segredo mortal|Holly Jackson|Good Girl, Bad Blood|2020|400|Suspense|investigação,juventude,crime|Manual de assassinato#2|15612909|b62624
-A última grande lição|Mitch Albom|Tuesdays with Morrie|1994|192|Autoajuda|psicologia,filosofia,morte||8290874|
-Como eu era antes de você|Jojo Moyes|Me Before You|2012|320|Romance|drama,superação|Como eu era antes de você#1|12388031|dabbbb
+Steve Jobs|Walter Isaacson||2011|624|Biografia|tecnologia,trabalho||9788535919714|
+Cem anos de solidão|Gabriel García Márquez|Cien años de soledad|1967|448|Clássico|família,magia,história||9788501078896|
+Moby Dick|Herman Melville||1851|640|Clássico|aventura,mar||9786556401270|
+O homem invisível|H. G. Wells|The Invisible Man|1897|216|Ficção científica|ciência,crime,clássico||9788579620416|
+O mundo se despedaça|Chinua Achebe|Things Fall Apart|1958|240|Contemporâneo|história,família,religião|Trilogia africana#1|9788535915501|
+Hamlet|William Shakespeare||1603|320|Clássico|família,vingança||9788582852514|
+Divergente|Veronica Roth|Divergent|2011|502|Ficção científica|distopia,juventude,romance|Divergente#1|9788579801310|
+Boa garota, segredo mortal|Holly Jackson|Good Girl, Bad Blood|2020|432|Suspense|investigação,juventude,crime|Manual de assassinato#2|9786555603781|
+A última grande lição|Mitch Albom|Tuesdays with Morrie|1994|160|Autoajuda|psicologia,filosofia,morte||9788543106144|
+Como eu era antes de você|Jojo Moyes|Me Before You|2012|320|Romance|drama,superação|Como eu era antes de você#1|9788580579246|
 A teoria let them|Mel Robbins||2025|320|Outro|escola||15116761|
 The Secret Language of Birthdays|Gary Goldschneider||1992|832|Não ficção|psicologia||12545217|
-A maldição do titã|Rick Riordan|The Titan's Curse|2007|336|Fantasia|mitologia,aventura,amizade|Percy Jackson#3|12372733|
+A maldição do titã|Rick Riordan|The Titan's Curse|2007|336|Fantasia|mitologia,aventura,amizade|Percy Jackson#3|9786555606546|
 Os jogos da vida|Eric Berne|Games people play|1964|196|Contemporâneo|psicologia,política||14832560|
 A mágica de pensar grande|David J. Schwartz|The magic of thinking big|1900|309|Autoajuda|psicologia,trabalho||13206246|
 Fogo e sangue|George R. R. Martin|Fire and Blood|2018|664|Fantasia|magia,dragões,realeza,aventura||10328380|
-Homens são de Marte, mulheres são de Vênus|John Gray|Men Are from Mars, Women Are from Venus|1992|304|Romance|casamento,família,psicologia,romance||458901|
+Homens são de Marte, mulheres são de Vênus|John Gray|Men Are from Mars, Women Are from Venus|1992|304|Romance|casamento,família,psicologia,romance||9788532505170|
 O clube das 5 da manhã|Robin Sharma|The 5 AM Club|2018|336|Autoajuda|psicologia,hábitos,trabalho||14614079|
-A história secreta|Donna Tartt|The Secret History|1992|576|Contemporâneo|academia,crime,psicológico||744854|
-Comece pelo mais difícil|Brian Tracy|Eat That Frog!|2001|128|Autoajuda|psicologia,dinheiro,hábitos,trabalho||831414|
-A máquina do tempo|H. G. Wells|The Time Machine|1895|200|Ficção científica|história,ciência,clássico||12370174|
-A rainha vermelha|Victoria Aveyard|Red Queen|2015|448|Fantasia|distopia,romance,intriga|A rainha vermelha#1|12370579|
+A história secreta|Donna Tartt|The Secret History|1992|576|Contemporâneo|academia,crime,psicológico||9788543805023|
+Comece pelo mais difícil|Brian Tracy|Eat That Frog!|2001|112|Autoajuda|psicologia,dinheiro,hábitos,trabalho||9788543104881|
+A máquina do tempo|H. G. Wells|The Time Machine|1895|176|Ficção científica|história,ciência,clássico||9788556510686|
+A rainha vermelha|Victoria Aveyard|Red Queen|2015|424|Fantasia|distopia,romance,intriga|A rainha vermelha#1|9788565765695|
 Psicopata americano|Bret Easton Ellis|American Psycho|1991|416|Contemporâneo|crime,sociedade,adulto|||
 The way of the superior man|David Deida||1997|201|Autoajuda|psicologia,religião,romance||12196078|
 O acordo|Elle Kennedy|The Deal|2015|360|Romance|esporte,academia,comédia|Amores improváveis#1|15240020|
-O monge que vendeu sua Ferrari|Robin Sharma|The Monk Who Sold His Ferrari|1997|208|Autoajuda|hábitos,filosofia||48817|
-A cor púrpura|Alice Walker|The Color Purple|1982|285|Contemporâneo|racismo,família,feminismo||12769845|
-À espera de um milagre|Stephen King|The Green Mile|1996|400|Terror|drama,sobrenatural||9334567|657257
-Jane Eyre|Charlotte Brontë||1847|560|Clássico|romance,superação||8235363|b67947
-Pessoas normais|Sally Rooney|Normal People|2018|264|Contemporâneo|romance,juventude||8794265|7398c4
-Eu, robô|Isaac Asimov|I, Robot|1950|320|Ficção científica|robôs,ciência,clássico||8458608|
-O leão, a feiticeira e o guarda-roupa|C. S. Lewis|The Lion, the Witch and the Wardrobe|1950|192|Fantasia|magia,aventura,clássico|As crônicas de Nárnia#1|14844201|d3a865
-Você ligou para o Sam|Dustin Thao|You've Reached Sam|2021|296|Infantojuvenil|família,amizade,juventude,morte||14666085|
+O monge que vendeu sua Ferrari|Robin Sharma|The Monk Who Sold His Ferrari|1997|224|Autoajuda|hábitos,filosofia||9788539002085|
+A cor púrpura|Alice Walker|The Color Purple|1982|288|Contemporâneo|racismo,família,feminismo||9786558470427|
+À espera de um milagre|Stephen King|The Green Mile|1996|400|Terror|drama,sobrenatural||9788581050379|
+Jane Eyre|Charlotte Brontë||1847|630|Clássico|romance,superação||9788503013772|
+Pessoas normais|Sally Rooney|Normal People|2018|264|Contemporâneo|romance,juventude||9788535932560|
+Eu, robô|Isaac Asimov|I, Robot|1950|320|Ficção científica|robôs,ciência,clássico||9788576572008|
+O leão, a feiticeira e o guarda-roupa|C. S. Lewis|The Lion, the Witch and the Wardrobe|1950|192|Fantasia|magia,aventura,clássico|As crônicas de Nárnia#1|9786555114744|
+Você ligou para o Sam|Dustin Thao|You've Reached Sam|2021|336|Infantojuvenil|família,amizade,juventude,morte||9786588131459|
 Assassinato no Expresso do Oriente|Agatha Christie|Murder on the Orient Express|1934|240|Suspense|investigação,crime,clássico||11100465|917047
 Anjos e demônios|Dan Brown|Angels & Demons|2000|480|Suspense|conspiração,ciência,religião||8198813|
 Mein Kampf|Adolf Hitler||1922|615|Biografia|guerra,política,história||1046218|
 Os olhos da escuridão|Dean Koontz|The eyes of darkness|1981|369|Ficção científica|sobrenatural,família||4974046|
-Harry Potter e a criança amaldiçoada|J. K. Rowling|Harry Potter and the Cursed Child|2016|343|Fantasia|magia,viagem no tempo,amizade||8763851|
+Harry Potter e a criança amaldiçoada|J. K. Rowling|Harry Potter and the Cursed Child|2016|343|Fantasia|magia,viagem no tempo,amizade||10551120|
 Quebrando o hábito de ser você mesmo|Joe Dispenza|Breaking the Habit of Being Yourself|2012|360|Autoajuda|psicologia||8755922|
 Quem mexeu no meu queijo?|Spencer Johnson|Who Moved My Cheese?|1998|96|Autoajuda|trabalho,superação||15131563|
 O duque e eu|Julia Quinn|The Duke and I|2000|288|Romance|histórico,sociedade,família|Os Bridgertons#1|10535032|f3b6b1
-O ego é seu inimigo|Ryan Holiday|Ego Is the Enemy|2016|272|Autoajuda|psicologia,trabalho||12447129|
+O ego é seu inimigo|Ryan Holiday|Ego Is the Enemy|2016|272|Autoajuda|psicologia,trabalho||9788551002421|
 Forgotten Home Apothecary|Nicole Apelian||2024|288|Autoajuda|||15129769|
 O jogo do exterminador|Orson Scott Card|Ender's Game|1985|384|Ficção científica|juventude,guerra,espaço||8747527|
-Jurassic Park|Michael Crichton|Jurassic Park|1990|400|Ficção científica|ciência,aventura,tecnologia||12882940|
+Jurassic Park|Michael Crichton|Jurassic Park|1990|400|Ficção científica|ciência,aventura,tecnologia||9183020|
 O corpo guarda as marcas|Bessel van der Kolk|The Body Keeps the Score|2014|480|Não ficção|psicologia,saúde||12370531|
 A child called "it"|David J. Pelzer||1987|160|Autoajuda|família,religião||14559607|
 A hora do vampiro|Stephen King|'Salem's Lot|1975|464|Terror|vampiros,sobrenatural,drama||15127918|
-Quem é você, Alasca?|John Green|Looking for Alaska|2005|272|Infantojuvenil|juventude,morte||14429815|
-O estranho caso do cachorro morto|Mark Haddon|The Curious Incident of the Dog in the Night-Time|2004|242|Suspense|investigação,juventude||15163272|
+Quem é você, Alasca?|John Green|Looking for Alaska|2005|272|Infantojuvenil|juventude,morte||9788580575996|
+O estranho caso do cachorro morto|Mark Haddon|The Curious Incident of the Dog in the Night-Time|2004|251|Suspense|investigação,juventude||12628796|
 I Fell in Love with Hope|Lancali||2022|416|Autoajuda|religião,lgbt||13919519|
-Amada|Toni Morrison|Beloved|1987|368|Contemporâneo|racismo,família,história|||
-O nome do vento|Patrick Rothfuss|The Name of the Wind|2007|656|Fantasia|magia,academia,aventura|A crônica do matador do rei#1|11480483|4a3c34
-O médico e o monstro|Robert Louis Stevenson|Strange Case of Dr Jekyll and Mr Hyde|1886|112|Terror|clássico,psicológico||12370898|4f5856
+Amada|Toni Morrison|Beloved|1987|368|Contemporâneo|racismo,família,história||9788535910698|
+O nome do vento|Patrick Rothfuss|The Name of the Wind|2007|656|Fantasia|magia,academia,aventura|A crônica do matador do rei#1|8118041|
+O médico e o monstro|Robert Louis Stevenson|Strange Case of Dr Jekyll and Mr Hyde|1886|114|Terror|clássico,psicológico||9788572328449|
 Rich Dad Poor Dad for Teens|Robert T. Kiyosaki||2004|132|Infantojuvenil|juventude,dinheiro,trabalho||14844402|
 Rodrick é o cara|Jeff Kinney|Rodrick Rules|2008|224|Infantojuvenil|humor,infância,família|Diário de um banana#2||
-O conde de Monte Cristo|Alexandre Dumas|Le Comte de Monte-Cristo|1844|1304|Clássico|vingança,aventura||15156205|
-A batalha do labirinto|Rick Riordan|The Battle of the Labyrinth|2008|392|Fantasia|mitologia,aventura,amizade|Percy Jackson#4|12373116|
+O conde de Monte Cristo|Alexandre Dumas|Le Comte de Monte-Cristo|1844|1304|Clássico|vingança,aventura||9788544001516|
+A batalha do labirinto|Rick Riordan|The Battle of the Labyrinth|2008|392|Fantasia|mitologia,aventura,amizade|Percy Jackson#4|9786555606508|
 Mentirosos|E. Lockhart|We Were Liars|2014|242|Infantojuvenil|família,amizade,juventude,dinheiro||8409356|
 Diário de um banana 11: vai ou racha|Jeff Kinney|Double Down|2007|224|Quadrinhos|família,amizade,humor||15136951|
 Elon Musk|Ashlee Vance||2013|392|Biografia|espaço,trabalho,tecnologia||8563835|
-Pense como um monge|Jay Shetty|Think Like a Monk|2021|336|Autoajuda|psicologia,religião||15089677|
-O jardim secreto|Frances Hodgson Burnett|The Secret Garden|1911|288|Infantojuvenil|infância,família,superação||15271556|
-A cantiga dos pássaros e das serpentes|Suzanne Collins|The Ballad of Songbirds and Snakes|2020|576|Ficção científica|distopia,intriga,romance||14421833|1a4810
+Pense como um monge|Jay Shetty|Think Like a Monk|2021|368|Autoajuda|psicologia,religião||9786555641356|
+O jardim secreto|Frances Hodgson Burnett|The Secret Garden|1911|296|Infantojuvenil|infância,família,superação||9788544001738|
+A cantiga dos pássaros e das serpentes|Suzanne Collins|The Ballad of Songbirds and Snakes|2020|576|Ficção científica|distopia,intriga,romance||9786555323894|
 Negocie como se sua vida dependesse disso|Chris Voss|Never Split the Difference|2016|288|Biografia|psicologia,trabalho||15234586|
-Uma lagarta muito comilona|Eric Carle|The very hungry caterpillar|1969|32|Infantojuvenil|||14748974|
+Uma lagarta muito comilona|Eric Carle|The very hungry caterpillar|1969|32|Infantojuvenil|||9786554850926|
 Casa dos horrores|Jeff Kinney|Cabin Fever|2011|230|Infantojuvenil|humor,infância,família|Diário de um banana#6|14859420|
-O último olimpiano|Rick Riordan|The Last Olympian|2009|384|Fantasia|mitologia,guerra,amizade|Percy Jackson#5|12077067|
+O último olimpiano|Rick Riordan|The Last Olympian|2009|384|Fantasia|mitologia,guerra,amizade|Percy Jackson#5|9786555606515|
 Saboroso cadáver|Agustina Bazterrica|Tender Is the Flesh|2015|224|Ficção científica|distopia||10409671|
-O BGA: o bom gigante amigo|Roald Dahl|The BFG|1982|200|Infantojuvenil|magia,amizade,aventura||9176033|
+O BGA: o bom gigante amigo|Roald Dahl|The BFG|1982|200|Infantojuvenil|magia,amizade,aventura||13015723|
 A startup enxuta|Eric Ries|The Lean Startup|2011|304|Autoajuda|trabalho,tecnologia||7258484|
-O menino do pijama listrado|John Boyne|The Boy in the Striped Pyjamas|2006|192|Histórico|guerra,infância,amizade||12720687|7d9da7
+O menino do pijama listrado|John Boyne|The Boy in the Striped Pyjamas|2006|192|Histórico|guerra,infância,amizade||9788535911121|
 História de Duas Cidades|Monica Alonso|Tale of Two Cities|1996|424|Terror|guerra,família,história,clássico||14676734|
-Jogador nº 1|Ernest Cline|Ready Player One|2011|464|Ficção científica|jogos,aventura||8737626|bdaea2
-Jogos de herança|Jennifer Lynn Barnes|The Inheritance Games|2021|432|Suspense|investigação,juventude,romance||12917787|
-As aventuras de Huckleberry Finn|Mark Twain|Adventures of Huckleberry Finn|1884|368|Clássico|aventura,racismo,infância||8157718|
-O mágico de Oz|L. Frank Baum|The Wonderful Wizard of Oz|1900|200|Fantasia|magia,aventura,clássico||12370076|
+Jogador nº 1|Ernest Cline|Ready Player One|2011|464|Ficção científica|jogos,aventura||8494518|
+Jogos de herança|Jennifer Lynn Barnes|The Inheritance Games|2021|432|Suspense|investigação,juventude,romance||9786588131190|
+As aventuras de Huckleberry Finn|Mark Twain|Adventures of Huckleberry Finn|1884|363|Clássico|aventura,racismo,infância||9788572329385|
+O mágico de Oz|L. Frank Baum|The Wonderful Wizard of Oz|1900|200|Fantasia|magia,aventura,clássico||12370058|
 O império final|Brandon Sanderson|The Final Empire|2006|608|Fantasia|magia,crime,revolução|Mistborn#1|15089737|
 A divina comédia|Dante Alighieri|La divina commedia|1321|894|Clássico|religião,mitologia,filosofia||15135707|
-A esperança|Suzanne Collins|Mockingjay|2010|424|Ficção científica|distopia,guerra,juventude|Jogos vorazes#3|15168279|
+A esperança|Suzanne Collins|Mockingjay|2010|424|Ficção científica|distopia,guerra,juventude|Jogos vorazes#3|9786555321463|
 Autobiografia de um Iogue/Autobiography of a Yogi|Yogananda Paramahansa|Autobiography of a Yogi|1975|604|Biografia|religião||13168423|
 Wrecking Ball|Jeff Kinney||2019|224|Infantojuvenil|família,amizade,humor||10939551|
-Garota exemplar|Gillian Flynn|Gone Girl|2012|448|Suspense|reviravolta,casamento,psicológico||8368314|2d1a18
+Garota exemplar|Gillian Flynn|Gone Girl|2012|448|Suspense|reviravolta,casamento,psicológico||9788580572902|
 Diários do vampiro: o despertar|L. J. Smith|Vampire Diaries #1|1991|256|Terror|vampiros,sobrenatural,família,romance||15167876|
-Eragon|Christopher Paolini||2003|466|Fantasia|dragões,aventura,magia|Ciclo da herança#1|12372973|
+Eragon|Christopher Paolini||2003|468|Fantasia|dragões,aventura,magia|Ciclo da herança#1|9788532518484|
 Liberta-me|Tahereh Mafi|Unravel Me|2013|480|Ficção científica|guerra,romance||15176129|
 Macbeth|William Shakespeare|Macbeth|1606|160|Clássico|crime,intriga,política||872432|
-Sempre teremos o verão|Jenny Han|We'll Always Have Summer|2011|304|Infantojuvenil|família,romance||15278760|
-O filho de Netuno|Rick Riordan|The Son of Neptune|2011|516|Fantasia|mitologia,aventura,amizade|Os heróis do Olimpo#2|13012024|
+Sempre teremos o verão|Jenny Han|We'll Always Have Summer|2011|256|Infantojuvenil|família,romance||9788551004487|
+O filho de Netuno|Rick Riordan|The Son of Neptune|2011|516|Fantasia|mitologia,aventura,amizade|Os heróis do Olimpo#2|9788580571912|
 O problema dos três corpos|Liu Cixin|The Three-Body Problem|2008|320|Ficção científica|espaço,ciência,história|O problema dos três corpos#1|8435507|
 Não tenho boca e preciso gritar|Harlan Ellison|I Have No Mouth, and I Must Scream|1972|178|Ficção científica|||15159178|
 O homem é aquilo que ele pensa|James Allen|As a Man Thinketh|1902|61|Autoajuda|psicologia,filosofia,religião,trabalho||14134164|
 Uma dobra no tempo|Madeleine L'Engle|A Wrinkle in Time|1962|224|Ficção científica|magia,espaço,família,amizade||8732056|
 Credence|Penelope Douglas||2020|560|Romance|romance||14614764|
-Devoradores de estrelas|Andy Weir|Project Hail Mary|2021|424|Ficção científica|espaço,ciência,amizade||15133841|
+Devoradores de estrelas|Andy Weir|Project Hail Mary|2021|424|Ficção científica|espaço,ciência,amizade||9788556511218|
 A dança da morte|Stephen King|The Stand|1978|1248|Terror|sobrevivência,sobrenatural,política||10452820|
 Anne de Green Gables|L. M. Montgomery|Anne of Green Gables|1908|336|Infantojuvenil|clássico,infância,amizade|Anne#1|14641084|4e553d
-Matadouro-5|Kurt Vonnegut|Slaughterhouse-Five|1969|224|Contemporâneo|guerra,humor,viagem|||
-O gatola da cartola|Dr. Seuss|The cat in the hat|1957|61|Fantasia|||14419163|
+Matadouro-5|Kurt Vonnegut|Slaughterhouse-Five|1969|224|Contemporâneo|guerra,humor,viagem||12569011|
+O gatola da cartola|Dr. Seuss|The cat in the hat|1957|72|Fantasia|||9788574060859|
 Os segredos de Colin Bridgerton|Julia Quinn|Romancing Mister Bridgerton|2002|336|Romance|histórico,sociedade,família|Os Bridgertons#4|12369581|b78c93
 James e o pêssego gigante|Roald Dahl|James and the Giant Peach|1961|150|Infantojuvenil|aventura,magia,amizade||8252454|
 A leste do Éden|John Steinbeck|East of Eden|1952|601|Histórico|família,clássico||5158943|
 O fantástico Sr. Raposo|Roald Dahl|Fantastic Mr Fox|1970|100|Infantojuvenil|humor,aventura,família||6498519|
-Nunca minta|Freida McFadden|Never Lie|2025|280|Suspense|crime,psicologia||15121475|
+Nunca minta|Freida McFadden|Never Lie|2025|280|Suspense|crime,psicologia||9788501923288|
 As duas torres|J. R. R. Tolkien|The Two Towers|1954|464|Fantasia|aventura,guerra,clássico|O senhor dos anéis#2|15129593|
-A guerra dos mundos|H. G. Wells|The War of the Worlds|1898|320|Ficção científica|guerra,clássico,ciência||14436016|
+A guerra dos mundos|H. G. Wells|The War of the Worlds|1898|312|Ficção científica|guerra,clássico,ciência||9788556510099|
 Adivinha quanto eu te amo|Sam McBratney|Guess How Much I Love You|1994|32|Infantojuvenil|família||9139947|
 Incendeia-me|Tahereh Mafi|Ignite Me|2014|416|Ficção científica|guerra,romance||14858116|
-Todas as suas (im)perfeições|Colleen Hoover|All Your Perfects|2018|304|Romance|drama,casamento||10317914|a98939
+Todas as suas (im)perfeições|Colleen Hoover|All Your Perfects|2018|304|Romance|drama,casamento||9788501117687|
 The Way I Used to Be|Amber Smith||2016|384|Infantojuvenil|juventude||15137965|
 You Are a Badass|Jen Sincero||2013|272|Autoajuda|psicologia||14833430|
-Anna Kariênina|Liev Tolstói|Anna Karenina|1877|864|Clássico|casamento,sociedade,romance||2560652|2e2318
+Anna Kariênina|Liev Tolstói|Anna Karenina|1877|864|Clássico|casamento,sociedade,romance||9786555250572|
 Do Epic Shit|Ankur Warikoo||2021|312|Autoajuda|hábitos||12550538|
 O deus das pequenas coisas|Arundhati Roy|The God of Small Things|1997|336|Contemporâneo|família,infância,sociedade||14458000|
-Percy Jackson e Os Deuses Gregos|Rick Riordan|Percy Jackson's Greek Gods|2015|336|Infantojuvenil|mitologia,juventude,clássico||9372651|
+Percy Jackson e Os Deuses Gregos|Rick Riordan|Percy Jackson's Greek Gods|2015|336|Infantojuvenil|mitologia,juventude,clássico||9788580576337|
 Como se tornar sobrenatural|Joe Dispenza|Becoming Supernatural|2017|384|Autoajuda|psicologia||8802011|
 Perdido em Marte|Andy Weir|The Martian|2011|336|Ficção científica|espaço,sobrevivência,ciência||8137203|
-Toda luz que não podemos ver|Anthony Doerr|All the Light We Cannot See|2014|528|Histórico|guerra,infância||14559680|2f4468
-O pistoleiro|Stephen King|The Gunslinger|1982|0|Fantasia|aventura,sobrenatural,magia|A Torre Negra#1|12373794|
-Norwegian Wood|Haruki Murakami|Noruwei no mori|1987|356|Contemporâneo|romance,juventude,luto||14107453|
+Toda luz que não podemos ver|Anthony Doerr|All the Light We Cannot See|2014|528|Histórico|guerra,infância||12391501|
+O pistoleiro|Stephen King|The Gunslinger|1982||Fantasia|aventura,sobrenatural,magia|A Torre Negra#1|12373794|
+Norwegian Wood|Haruki Murakami|Noruwei no mori|1987|360|Contemporâneo|romance,juventude,luto||9788560281527|
 Me chame pelo seu nome|André Aciman|Call Me by Your Name|2007|288|Romance|lgbt,drama,viagem||15160797|
-Trabalhe 4 horas por semana|Timothy Ferriss|4-Hour Work Week|2006|308|Autoajuda|psicologia,dinheiro,trabalho||15155658|
-Sidarta|Hermann Hesse|Siddhartha|1922|162|Clássico|filosofia,religião,viagem||14517651|
-Manifesto do Partido Comunista|Karl Marx|Communist Manifesto|1974|112|Contemporâneo|filosofia,política,história,clássico||14538659|
-Confesse|Colleen Hoover|Confess|2015|320|Romance|romance||14803472|
+Trabalhe 4 horas por semana|Timothy Ferriss|4-Hour Work Week|2006|416|Autoajuda|psicologia,dinheiro,trabalho||9788542236316|
+Sidarta|Hermann Hesse|Siddhartha|1922|168|Clássico|filosofia,religião,viagem||9788501113863|
+Manifesto do Partido Comunista|Karl Marx|Communist Manifesto|1974|83|Contemporâneo|filosofia,política,história,clássico||9788572324182|
+Confesse|Colleen Hoover|Confess|2015|320|Romance|romance||9788501109323|
 Emma|Jane Austen||1815|536|Clássico|romance,comédia,sociedade||15161246|
-Os irmãos Karamázov|Fiódor Dostoiévski|The Brothers Karamazov|1880|1040|Clássico|família,religião,filosofia||8272336|cad2c2
-Freakonomics: o lado oculto e inesperado de tudo que nos afeta|Steven D. Levitt e Stephen J. Dubner|Freakonomics|2005|432|Não ficção|ciência,sociedade||11172914|
+Os irmãos Karamázov|Fiódor Dostoiévski|The Brothers Karamazov|1880|976|Clássico|família,religião,filosofia||9786556402208|
+Freakonomics: o lado oculto e inesperado de tudo que nos afeta|Steven D. Levitt e Stephen J. Dubner|Freakonomics|2005|432|Não ficção|ciência,sociedade||7352395|
 Eu sei por que o pássaro canta na gaiola|Maya Angelou|I Know Why the Caged Bird Sings|1969|281|Biografia|racismo,família,superação||9367075|
 Dark Psychology and Manipulation|William Cooper||2020|331|Outro|escola||15131420|
 Coisas que nunca superamos|Lucy Score|Things We Never Got Over|2022|560|Romance|família,romance||15134455|
@@ -307,229 +307,229 @@ Manual do CEO|Josh Kaufman|The personal MBA|2010|446|Não ficção|trabalho||152
 Breve história de quase tudo|Bill Bryson|A Short History of Nearly Everything|2003|560|Não ficção|ciência,história||12725620|
 Caraval|Stephanie Garber||2017|352|Fantasia|magia,romance,mistério|Caraval#1|7990753|122132
 A sangue frio|Truman Capote|In Cold Blood|1966|368|Não ficção|crime,jornalismo,adulto|||
-Amanhecer na colheita|Suzanne Collins|Sunrise on the Reaping|2025|400|Ficção científica|distopia,sobrevivência||14847911|3e204b
+Amanhecer na colheita|Suzanne Collins|Sunrise on the Reaping|2025|448|Ficção científica|distopia,sobrevivência||9786555325201|
 Immortals of Meluha|Amish Tripathi||2010|415|Fantasia|mitologia||13304517|
 This Earth of Mankind|Pramoedya Ananta Toer||1972|368|Contemporâneo|história||12727182|
 The Hired Girl|Laura Amy Schlitz||2015|392|Infantojuvenil|juventude,história||11610810|
 Talking with Psychopaths and Savages|Christopher Berry-Dee||2019|288|Contemporâneo|crime,psicologia||15208180|
-After|Anna Todd||2014|584|Romance|romance||15144059|
+After|Anna Todd||2014|528|Romance|romance||9788565530828|
 Dark Psychology|Modern Psychology Publishing||2017|484|Não ficção|psicologia||13262384|
-O castelo animado|Diana Wynne Jones|Howl's Moving Castle|1986|336|Ficção científica|magia,família,juventude,humor||13822438|
+O castelo animado|Diana Wynne Jones|Howl's Moving Castle|1986|320|Ficção científica|magia,família,juventude,humor||9788501075468|
 O jardim dos esquecidos|V. C. Andrews|Flowers in the Attic|1979|416|Terror|família,psicologia||12986919|
-Era uma vez um coração partido|Stephanie Garber|Once Upon a Broken Heart|2021|400|Fantasia|magia,romance|Era uma vez um coração partido#1|11427092|c09173
+Era uma vez um coração partido|Stephanie Garber|Once Upon a Broken Heart|2021|400|Fantasia|magia,romance|Era uma vez um coração partido#1|9788582356470|
 Boas vibrações, vida boa|Vex King|Good Vibes, Good Life|2015|304|Autoajuda|psicologia||15221224|
 Diários do Vampiro - Diários de Stefan|Lisa Jane Smith|Vampire Diaries : Stefan's Diaries #1|2011|192|Terror|vampiros,guerra,família,história||15167855|
 Arte de Amar|Erick Fromm|The art of loving|2016|133|Não ficção|psicologia,filosofia||15238078|
-As aventuras de Tom Sawyer|Mark Twain|The Adventures of Tom Sawyer|1876|288|Clássico|aventura,infância,amizade||11123954|
+As aventuras de Tom Sawyer|Mark Twain|The Adventures of Tom Sawyer|1876|280|Clássico|aventura,infância,amizade||9786584952034|
 Fale!|Laurie Halse Anderson|Speak|1999|198|Infantojuvenil|juventude||15153284|
-Como ler livros|Mortimer J. Adler|How to read a book|2010|448|Não ficção|psicologia||15264372|
-Deus, um delírio|Richard Dawkins|The God Delusion|2006|480|Não ficção|ciência,religião,filosofia||386467|
-As Good As Dead|Holly Jackson||2021|464|Suspense|crime,humor||13806725|
+Como ler livros|Mortimer J. Adler|How to read a book|2010|400|Não ficção|psicologia||10220253|
+Deus, um delírio|Richard Dawkins|The God Delusion|2006|528|Não ficção|ciência,religião,filosofia||9788535910704|
+Boa garota nunca mais|Holly Jackson|As Good As Dead|2021|496|Suspense|crime,humor||9786555604412|||s
 The Sweetest Oblivion|Danielle Lori||2018|384|Suspense|casamento||10831263|
 Ardil-22|Joseph Heller|Catch-22|1904|463|Histórico|guerra,psicologia||1529742|
 Belas maldições|Neil Gaiman e Terry Pratchett|Good Omens|1990|350|Fantasia|humor,anjos||10482258|6f6b69
-A marca de Atena|Rick Riordan|The Mark of Athena|2012|582|Fantasia|mitologia,aventura,amizade|Os heróis do Olimpo#3|12848680|
-A ilha do tesouro|Robert Louis Stevenson|Treasure Island|1883|250|Infantojuvenil|aventura,mistério,clássico||9221290|
+A marca de Atena|Rick Riordan|The Mark of Athena|2012|582|Fantasia|mitologia,aventura,amizade|Os heróis do Olimpo#3|9788580573114|
+A ilha do tesouro|Robert Louis Stevenson|Treasure Island|1883|262|Infantojuvenil|aventura,mistério,clássico||9788572329330|
 Biology|Neil Alexander Campbell||1987|928|Infantojuvenil|ciência,tecnologia||13614143|
-Razão e sensibilidade|Jane Austen|Sense and Sensibility|1811|400|Clássico|romance,família||12394050|
-Memórias do subsolo|Fiódor Dostoiévski|Zapiski iz podpolia|1864|152|Clássico|psicológico,filosofia||15087856|
+Razão e sensibilidade|Jane Austen|Sense and Sensibility|1811|400|Clássico|romance,família||9788544001851|
+Memórias do subsolo|Fiódor Dostoiévski|Zapiski iz podpolia|1864|160|Clássico|psicológico,filosofia||9786560950771|
 Outlander: a viajante do tempo|Diana Gabaldon|Outlander|1991|880|Fantasia|espaço,guerra,história,romance||14641676|
-Comece pelo porquê|Simon Sinek|Start with Why|2009|256|Autoajuda|trabalho,sociedade||15130649|
+Comece pelo porquê|Simon Sinek|Start with Why|2009|256|Autoajuda|trabalho,sociedade||9788543112121|
 As vinhas da ira|John Steinbeck|The Grapes of Wrath|1939|656|Clássico|família,pobreza,política|||
 Flores para Algernon|Daniel Keyes|Flowers for Algernon|2018|288|Ficção científica|juventude,psicologia||10376636|
-Maestria|Robert Greene|Mastery|2012|336|Autoajuda|psicologia||15236813|
-A letra escarlate|Nathaniel Hawthorne|The Scarlet Letter|1850|256|Clássico|religião,sociedade,casamento|||
-Coração das trevas|Joseph Conrad|Heart of Darkness|1899|128|Clássico|aventura,racismo,história||12369589|
+Maestria|Robert Greene|Mastery|2012|368|Autoajuda|psicologia||9788575429815|
+A letra escarlate|Nathaniel Hawthorne|The Scarlet Letter|1850|240|Clássico|religião,sociedade,casamento||9786556404325|
+Coração das trevas|Joseph Conrad|Heart of Darkness|1899|128|Clássico|aventura,racismo,história||9786557826089|
 Os crimes ABC|Agatha Christie|The ABC Murders|1936|288|Suspense|investigação,crime,clássico||14573514|
 Wrong Bride|Catharina Maura||2022|456|Romance|romance||13263701|
 Química|Theodore L. Brown|Chemistry|2016|1188|Contemporâneo|||8789553|
-Lua nova|Stephenie Meyer|New Moon|2006|510|Romance|vampiros,fantasia,juventude|Crepúsculo#2|15171427|
-A estrada|Cormac McCarthy|The Road|2006|272|Contemporâneo|sobrevivência,família,drama||198120|
-Corte de asas e ruína|Sarah J. Maas|A Court of Wings and Ruin|2017|686|Fantasia|romance,feericos,guerra|Corte de espinhos e rosas#3|8506724|47b0a4
-Por lugares incríveis|Jennifer Niven|All the Bright Places|2014|416|Infantojuvenil|família,amizade,juventude,morte||14559667|
+Lua nova|Stephenie Meyer|New Moon|2006|464|Romance|vampiros,fantasia,juventude|Crepúsculo#2|9788551016169|
+A estrada|Cormac McCarthy|The Road|2006|240|Contemporâneo|sobrevivência,família,drama||9788560281268|
+Corte de asas e ruína|Sarah J. Maas|A Court of Wings and Ruin|2017|686|Fantasia|romance,feericos,guerra|Corte de espinhos e rosas#3|9786559811915|
+Por lugares incríveis|Jennifer Niven|All the Bright Places|2014|402|Infantojuvenil|família,amizade,juventude,morte||12460368|
 O Livro de Cinco AnéIs|Miyamoto Musashi|Book of Five Rings|1982|80|Biografia|religião,trabalho,esporte||15216732|
 The Art of Being Alone|Renuka Gavrani||2023|152|Outro|escola||15272672|
 Does It Hurt?|H. D. Carlton||2022|430|Suspense|psicologia,romance||12860070|
 Because of Winn-Dixie|Kate DiCamillo||2000|182|Infantojuvenil|amizade||9811318|
-O silmarillion|J. R. R. Tolkien|The Silmarillion|1977|496|Fantasia|mitologia,clássico||14627042|626153
+O silmarillion|J. R. R. Tolkien|The Silmarillion|1977|496|Fantasia|mitologia,clássico||12919112|
 Breakthrough Advertising|Eugene M. Schwartz||1966|236|Outro|||14602655|
 Five Nights at Freddy's: Olhos Prateados|Kira Breed-Wrisley|Silver Eyes|2017|368|Terror|crime,juventude,aventura,psicologia||15163204|
-Entrevista com o vampiro|Anne Rice|Interview with the Vampire|1976|368|Terror|vampiros,romance,adulto|Crônicas vampirescas#1||
-Laranja mecânica|Anthony Burgess|A Clockwork Orange|1962|224|Clássico|distopia,crime||14430663|fb890f
-Sorria|Raina Telgemeier|Smile|2010|214|Quadrinhos|juventude||15247020|
-Grandes esperanças|Charles Dickens|Great Expectations|1861|560|Clássico|infância,sociedade,romance||13322313|
+Entrevista com o vampiro|Anne Rice|Interview with the Vampire|1976|320|Terror|vampiros,romance,adulto|Crônicas vampirescas#1|9788532531834|
+Laranja mecânica|Anthony Burgess|A Clockwork Orange|1962|224|Clássico|distopia,crime||9220276|
+Sorria|Raina Telgemeier|Smile|2010|224|Quadrinhos|juventude||9788551016336|
+Grandes esperanças|Charles Dickens|Great Expectations|1861|560|Clássico|infância,sociedade,romance||12370634|
 Os 13 porquês|Jay Asher|Th1rteen r3asons why|2007|304|Suspense|investigação,juventude,morte||15162168|
-Diário de um banana 10: bons tempos|Jeff Kinney|Old School|2015|224|Quadrinhos|família,amizade,humor,psicologia||8314206|
+Diário de um banana 10: bons tempos|Jeff Kinney|Old School|2015|221|Quadrinhos|família,amizade,humor,psicologia||12373823|
 Ovos verdes e presunto|Dr. Seuss|Green Eggs and Ham|1960|64|Infantojuvenil|hábitos||8761436|
 O mundo de Sofia|Jostein Gaarder|Sofies verden|1991|555|Infantojuvenil|filosofia,mistério||15123684|
-Cidade dos ossos|Cassandra Clare|City of Bones|2007|476|Fantasia|sobrenatural,juventude,magia|Instrumentos mortais#1|12370328|
-O processo|Franz Kafka|Der Process|1925|271|Clássico|sociedade,psicológico,política||14191316|
+Cidade dos ossos|Cassandra Clare|City of Bones|2007|476|Fantasia|sobrenatural,juventude,magia|Instrumentos mortais#1|9788501092144|
+O processo|Franz Kafka|Der Process|1925|252|Clássico|sociedade,psicológico,política||9788572324144|
 The Fine Print|Lauren Asher||2021|448|Romance|||14319054|
 Number the Stars|Lois Lowry||1901|137|Infantojuvenil|guerra,amizade||15283868|
 Corrupt|Penelope Douglas||2015|460|Contemporâneo|||15168784|
 A arte de pensar claramente|Rolf Dobelli||2014|316|Não ficção|psicologia||12133186|
-A casa de Hades|Rick Riordan|The House of Hades|2013|597|Fantasia|mitologia,aventura,amizade|Os heróis do Olimpo#4|8057334|
+A casa de Hades|Rick Riordan|The House of Hades|2013|597|Fantasia|mitologia,aventura,amizade|Os heróis do Olimpo#4|9788580574203|
 Concepts of physics|Harish Chandra Verma||1993|462|Outro|ciência||15119600|
 A ciência de ficar rico|Wallace D. Wattles|Science of Getting Rich|1910|84|Autoajuda|dinheiro,trabalho||1811969|
-O caminho dos reis|Brandon Sanderson|The Way of Kings|2010|1240|Fantasia|magia,guerra,superação|Os relatos da guerra das tempestades#1|14946519|
+O caminho dos reis|Brandon Sanderson|The Way of Kings|2010|1240|Fantasia|magia,guerra,superação|Os relatos da guerra das tempestades#1|9786589132684|
 Princípios de marketing|Philip Kotler|Principles of Marketing|1980|708|Não ficção|dinheiro,trabalho||10111574|
-Fúria vermelha|Pierce Brown|Red Rising|2014|468|Ficção científica|distopia,juventude,aventura||15212325|
+Fúria vermelha|Pierce Brown|Red Rising|2014|468|Ficção científica|distopia,juventude,aventura||9788525058225|
 Mil beijos de garoto|Tillie Cole|Thousand Boy Kisses|2016|352|Infantojuvenil|juventude,morte||15142902|
-A bússola de ouro|Philip Pullman|Northern Lights|1995|405|Fantasia|aventura,magia,mistério|Fronteiras do universo#1|8747028|
-A seleção|Kiera Cass|The Selection|2012|368|Romance|distopia,realeza,juventude|A seleção#1|7101900|0f757d
+A bússola de ouro|Philip Pullman|Northern Lights|1995|368|Fantasia|aventura,magia,mistério|Fronteiras do universo#1|9788573028423|
+A seleção|Kiera Cass|The Selection|2012|368|Romance|distopia,realeza,juventude|A seleção#1|9788565765725|
 Into the Wild|Erin Hunter||2003|288|Fantasia|aventura||47851|
 Dom Quixote|Miguel de Cervantes|Don Quijote de la Mancha|1605|1328|Clássico|humor,aventura||4918434|7c553f
-Chama de ferro|Rebecca Yarros|Iron Flame|2023|752|Fantasia|romance,dragões,guerra|O Empyriano#2|14405746|d56a38
+Chama de ferro|Rebecca Yarros|Iron Flame|2023|784|Fantasia|romance,dragões,guerra|O Empyriano#2|9788542227802|
 O jogo do amor/ódio|Sally Thorne|Hating Game|2016|374|Romance|humor,psicologia,romance||15206889|
-Circe|Madeline Miller||2018|368|Fantasia|mitologia,feminismo,magia||8739376|7f531e
+Circe|Madeline Miller||2018|368|Fantasia|mitologia,feminismo,magia||12370281|
 As cinco linguagens do amor|Gary Chapman|The 5 Love Languages|1992|208|Autoajuda|casamento,psicologia||14621688|
-Maus|Art Spiegelman||1991|296|Quadrinhos|guerra,família||10210168|87140f
+Maus|Art Spiegelman||1991|296|Quadrinhos|guerra,família||9788535906288|
 As aventuras de Pi|Yann Martel|Life of Pi|2001|352|Contemporâneo|aventura,religião,sobrevivência||12840573|
 Os miseráveis|Victor Hugo|Les Misérables|1862|1912|Clássico|pobreza,história||15154973|
-Rei do orgulho|Ana Huang|King of Pride|2023|448|Romance|romance||15132867|
+Rei do orgulho|Ana Huang|King of Pride|2023|448|Romance|romance||9786555656169|
 Não começou com você|Mark Wolynn|It Didn't Start with You|2016|256|Autoajuda|família,psicologia||13799125|
 Heated Rivalry|Rachel Reid||2019|375|Romance|lgbt,romance,esporte||15152816|
 Drama|Raina Telgemeier||2012|233|Quadrinhos|família,amizade,lgbt||12360866|
-O que o sol faz com as flores|Rupi Kaur|The Sun and Her Flowers|2017|265|Poesia|superação,feminismo,saúde mental||14650350|
+O que o sol faz com as flores|Rupi Kaur|The Sun and Her Flowers|2017|256|Poesia|superação,feminismo,saúde mental||9788542212334|
 Psicocibernética|Maxwell Maltz|Psycho-cybernetics|1960|282|Autoajuda|psicologia||13899087|
-Meridiano de sangue|Cormac McCarthy|Blood Meridian|1985|355|Histórico|aventura||14247175|
+Meridiano de sangue|Cormac McCarthy|Blood Meridian|1985|352|Histórico|aventura||9788560281930|
 Onde vivem os monstros|Maurice Sendak|Where the Wild Things Are|1963|48|Fantasia|realeza||13515111|
-Oliver Twist|Charles Dickens|Oliver Twist|1838|544|Clássico|pobreza,crime,infância||13300802|
+Oliver Twist|Charles Dickens|Oliver Twist|1838|536|Clássico|pobreza,crime,infância||9788539308309|
 O assassinato de Roger Ackroyd|Agatha Christie|The Murder of Roger Ackroyd|1926|312|Suspense|investigação,reviravolta,clássico||13151356|7c2418
-O sangue do Olimpo|Rick Riordan|The Blood of Olympus|2014|525|Fantasia|mitologia,guerra,amizade|Os heróis do Olimpo#5|7303498|
+O sangue do Olimpo|Rick Riordan|The Blood of Olympus|2014|525|Fantasia|mitologia,guerra,amizade|Os heróis do Olimpo#5|9788580575965|
 A resposta|Kathryn Stockett|Help|2009|451|Histórico|||15261687|
 Casa de folhas|Mark Z. Danielewski|House of Leaves|2000|738|Terror|mistério,livros,psicológico||15155876|
 O poderoso chefão|Mario Puzo|The Godfather|1969|448|Suspense|investigação,crime,família||293842|
-As bruxas|Roald Dahl|The Witches|1983|200|Infantojuvenil|magia,vingança,infância||12374442|
+As bruxas|Roald Dahl|The Witches|1983|208|Infantojuvenil|magia,vingança,infância||9786584824126|
 Rebecca|Daphne du Maurier|Rebecca|1938|448|Suspense|psicológico,mistério,casamento||8238729|
 O Grúfalo|Julia Donaldson|The Gruffalo|1999|30|Infantojuvenil|||15270413|
-Eclipse|Stephenie Meyer||2007|560|Romance|vampiros,fantasia,juventude|Crepúsculo#3|12643410|690915
-Armas, germes e aço|Jared Diamond|Guns, Germs, and Steel|1997|528|Não ficção|história,ciência||7884018|
-O último sopro de vida|Paul Kalanithi|When Breath Becomes Air|2016|256|Biografia|filosofia,morte||8145892|
+Eclipse|Stephenie Meyer||2007|560|Romance|vampiros,fantasia,juventude|Crepúsculo#3|9788580570335|
+Armas, germes e aço|Jared Diamond|Guns, Germs, and Steel|1997|528|Não ficção|história,ciência||10452170|
+O último sopro de vida|Paul Kalanithi|When Breath Becomes Air|2016|232|Biografia|filosofia,morte||8145837|
 Preciosa|Sapphire|Push|1996|192|Contemporâneo|família,juventude||421419|
-O feiticeiro de Terramar|Ursula K. Le Guin|A Wizard of Earthsea|1968|192|Ficção científica|magia,juventude||370100|
-Tempestade de ônix|Rebecca Yarros|Onyx Storm|2025|640|Fantasia|romance,dragões,guerra|O Empyriano#3|14826089|5b5855
+O feiticeiro de Terramar|Ursula K. Le Guin|A Wizard of Earthsea|1968|205|Ficção científica|magia,juventude||9786586015423|
+Tempestade de ônix|Rebecca Yarros|Onyx Storm|2025|656|Fantasia|romance,dragões,guerra|O Empyriano#3|9788542229172|
 Maré de azar|Jeff Kinney|Hard Luck|2013|224|Infantojuvenil|humor,infância,família|Diário de um banana#8||
-Um conto de Natal|Charles Dickens|A Christmas Carol|1843|112|Clássico|aconchego,família,infância|||
+Um conto de Natal|Charles Dickens|A Christmas Carol|1843|112|Clássico|aconchego,família,infância||9786559883752|
 Warmth|Rithvik Singh||2024|180|Outro|escola||14638564|
 Forbidden knowledge|Roger Shattuck||1996|369|Suspense|investigação,religião,história||115304|
 A voz do arqueiro|Mia Sheridan|Archer's Voice|2014|400|Romance|romance||9338238|
-Ainda amo você|Jenny Han|P.S. I Still Love You|2000|352|Romance|juventude,família,cartas|Para todos os garotos#2|7434792|
+Ainda amo você|Jenny Han|P.S. I Still Love You|2000|304|Romance|juventude,família,cartas|Para todos os garotos#2|9788580578690|
 The Coldest Winter Ever|Sister Souljah||1999|368|Contemporâneo|||474703|
-A peste|Albert Camus|La Peste|1947|320|Clássico|sobrevivência,filosofia,guerra||13151272|
+A peste|Albert Camus|La Peste|1947|288|Clássico|sobrevivência,filosofia,guerra||9788501111241|
 Destrua-me|Tahereh Mafi|Destroy Me|2012|111|Ficção científica|distopia,sobrenatural,juventude,romance||14369593|
 Where the Red Fern Grows|Wilson Rawls||1961|256|Infantojuvenil|amizade,aventura,morte,clássico||11535436|
 Mulheres que amam demais|Robin Norwood|Women Who Love Too Much|1985|304|Não ficção|família,psicologia||5158611|
-Neuromancer|William Gibson||1984|320|Ficção científica|tecnologia,crime,clássico||13838027|
-Fora de série: Outliers|Malcolm Gladwell|Outliers|2008|288|Autoajuda|psicologia,trabalho||15120820|
+Neuromancer|William Gibson||1984|320|Ficção científica|tecnologia,crime,clássico||9788576573005|
+Fora de série: Outliers|Malcolm Gladwell|Outliers|2008|288|Autoajuda|psicologia,trabalho||9788575424483|
 Sonho de uma noite de verão|William Shakespeare|A Midsummer Night's Dream|1595|160|Clássico|romance,magia,humor|||
 Insônia|Stephen King|Insomnia|1994|736|Terror|sobrenatural,drama,psicológico||7886954|
 When You're Ready, This Is How You Heal|Brianna Wiest||2022|275|Autoajuda|||15000579|
-C: a linguagem de programação|Brian W. Kernighan|The C Programming Language|1989|272|Não ficção|tecnologia||6684943|
+C: a linguagem de programação|Brian W. Kernighan|The C Programming Language|1989|274|Não ficção|tecnologia||15265995|
 O perfume|Patrick Süskind|Perfume|1987|280|Fantasia|crime,juventude,psicologia||15235410|
 O poder dos quietos|Susan Cain|Quiet|2012|336|Autoajuda|psicologia,sociedade||13158134|
 The Palace of Illusions|Chitra Banerjee Divakaruni||2008|384|Histórico|história||15276790|
 Tao Te Ching|Lao-Tsé|Daodejing|-400|160|Clássico|filosofia,religião||13526420|
-Um caso perdido|Colleen Hoover|Hopeless|2012|384|Romance|drama,juventude|Um caso perdido#1|10549926|2f2b29
-Androides sonham com ovelhas elétricas?|Philip K. Dick|Do Androids Dream of Electric Sheep?|1968|240|Ficção científica|tecnologia,filosofia,distopia||207515|
+Um caso perdido|Colleen Hoover|Hopeless|2012|384|Romance|drama,juventude|Um caso perdido#1|9786559811052|
+Androides sonham com ovelhas elétricas?|Philip K. Dick|Do Androids Dream of Electric Sheep?|1968|272|Ficção científica|tecnologia,filosofia,distopia||9788576571605|
 Sustain Me : A Handbook of Natural Remedies|Barbara O'Neill||2024|344|Não ficção|||15157414|
-O retorno do rei|J. R. R. Tolkien|The Return of the King|1955|528|Fantasia|aventura,guerra,clássico|O senhor dos anéis#3|15129595|
-O sobrinho do mago|C. S. Lewis|The Magician's Nephew|1955|186|Fantasia|aventura,magia,clássico|As crônicas de Nárnia#6|1072931|
+O retorno do rei|J. R. R. Tolkien|The Return of the King|1955|528|Fantasia|aventura,guerra,clássico|O senhor dos anéis#3|9788595084773|
+O sobrinho do mago|C. S. Lewis|The Magician's Nephew|1955|186|Fantasia|aventura,magia,clássico|As crônicas de Nárnia#6|9786560050167|
 Mau começo|Lemony Snicket|The Bad Beginning|1999|190|Infantojuvenil|aventura,mistério,família|Desventuras em série#1|12774757|
-Amanhecer|Stephenie Meyer|Breaking Dawn|2008|753|Romance|vampiros,fantasia,juventude|Crepúsculo#4|14350912|
-Mulheres que correm com os lobos|Clarissa Pinkola Estés|Women Who Run with the Wolves|1992|576|Não ficção|feminismo,psicologia,mitologia||13455914|cebca4
+Amanhecer|Stephenie Meyer|Breaking Dawn|2008|704|Romance|vampiros,fantasia,juventude|Crepúsculo#4|9788580570366|
+Mulheres que correm com os lobos|Clarissa Pinkola Estés|Women Who Run with the Wolves|1992|576|Não ficção|feminismo,psicologia,mitologia||10452631|
 30 Days to Better English|Norman Lewis||1965|206|Não ficção|||15223438|
-O visconde que me amava|Julia Quinn|The Viscount Who Loved Me|2000|304|Romance|histórico,sociedade,família|Os Bridgertons#2|12374722|cab1c5
-Rei da ganância|Ana Huang|King of Greed|2023|341|Romance|romance||14532892|
-Sem você não é verão|Jenny Han|It's Not Summer Without You|2010|288|Infantojuvenil|amizade,juventude,morte||13298582|
+O visconde que me amava|Julia Quinn|The Viscount Who Loved Me|2000|304|Romance|histórico,sociedade,família|Os Bridgertons#2|9786555650846|
+Rei da ganância|Ana Huang|King of Greed|2023|341|Romance|romance||9786555657098|
+Sem você não é verão|Jenny Han|It's Not Summer Without You|2010|304|Infantojuvenil|amizade,juventude,morte||9788501094933|
 Cálculo|James Stewart|Calculus|1986|1140|Não ficção|||13580707|
 Diary of a Wimpy Kid Party Pooper|Jeff Kinney||2025|224|Infantojuvenil|||15179458|
 The Maddest Obsession|Danielle Lori||2019|331|Suspense|psicologia,romance||11699161|
 Novembro de 63|Stephen King|11/22/63|2011|728|Ficção científica|viagem no tempo,história,romance||12391007|
-A escola do bem e do mal|Soman Chainani|The School for Good and Evil|2007|496|Fantasia|magia,amizade,psicologia||15130847|
+A escola do bem e do mal|Soman Chainani|The School for Good and Evil|2007|496|Fantasia|magia,amizade,psicologia||9788582351666|
 Não me abandone jamais|Kazuo Ishiguro|Never Let Me Go|2005|288|Contemporâneo|distopia,amizade,romance||1047334|
 A verdade nua e crua|Jeff Kinney|The Ugly Truth|2010|224|Infantojuvenil|humor,infância,família|Diário de um banana#5||
-Sobre a escrita|Stephen King|On Writing|2001|256|Ficção científica|||8165482|
+Sobre a escrita|Stephen King|On Writing|2001|256|Ficção científica|||9788581052779|
 Microbiologia|Gerard J. Tortora|Microbiology|1982|926|Não ficção|ciência||15034691|
-O chamado selvagem|Jack London|Call of the Wild|2021|128|Quadrinhos|aventura||13276647|
-Persuasão|Jane Austen|Persuasion|1817|264|Clássico|romance,sociedade||12054378|f08275
+O chamado selvagem|Jack London|Call of the Wild|2021|152|Quadrinhos|aventura||9786558887553|
+Persuasão|Jane Austen|Persuasion|1817|266|Clássico|romance,sociedade||9786558470021|
 $100M Offers|Alex Hormozi||2021|162|Não ficção|trabalho||15231241|
 God of Malice|Rina Kent||2022|565|Suspense|romance||14833645|
 TED: falar, convencer, emocionar|Carmine Gallo|Talk Like TED|2014|278|Não ficção|trabalho||9136562|
-Pense de novo|Adam Grant|Think Again|2021|336|Autoajuda|psicologia,trabalho||10470266|
+Pense de novo|Adam Grant|Think Again|2021|304|Autoajuda|psicologia,trabalho||9786555641868|
 O capital|Karl Marx|Capital|1912|896|Clássico|filosofia,religião,história||7428025|
 The Forty Rules of Love|Elif Şafak||2010|368|Contemporâneo|||15125981|
 Um cavalheiro em Moscou|Amor Towles|A Gentleman in Moscow|2016|472|Histórico|política,história||12064129|
-Segurando vela|Jeff Kinney|The Third Wheel|2012|224|Infantojuvenil|humor,infância,família|Diário de um banana#7||
+Segurando vela|Jeff Kinney|The Third Wheel|2012|224|Infantojuvenil|humor,infância,família|Diário de um banana#7|12392569|
 Não deixe o pombo dirigir o ônibus!|Mo Willems|Don't Let the Pigeon Drive the Bus!|2003|40|Infantojuvenil|humor||15006616|
-A razão do amor|Ali Hazelwood|Love on the Brain|2022|336|Romance|comédia,ciência||15556767|d56d77
-Cinquenta tons mais escuros|E. L. James|Fifty Shades Darker|2011|448|Romance|romance,drama,adulto|Cinquenta tons#2|14566702|
+A razão do amor|Ali Hazelwood|Love on the Brain|2022|336|Romance|comédia,ciência||9786555653991|
+Cinquenta tons mais escuros|E. L. James|Fifty Shades Darker|2011|512|Romance|romance,drama,adulto|Cinquenta tons#2|9788551001080|
 Cristianismo puro e simples|C. S. Lewis|Mere Christianity|2017|285|Não ficção|religião,história||10581887|
-Sombra e ossos|Leigh Bardugo|Shadow and Bone|2012|288|Fantasia|magia,guerra,romance|Sombra e ossos#1|13816048|454948
+Sombra e ossos|Leigh Bardugo|Shadow and Bone|2012|288|Fantasia|magia,guerra,romance|Sombra e ossos#1|9788582350638|
 O símbolo perdido|Dan Brown|The Lost Symbol|2009|489|Suspense|mistério,religião,intriga||14553491|
 A cor da magia|Terry Pratchett|The colour of magic|2004|356|Fantasia|magia,humor||13642933|
 Heaven Official's Blessing|Mo Xiang Tong Xiu||2021|467|Contemporâneo|||13131719|
 Principles of Anatomy and Physiology|Gerard J. Tortora||1975|1127|Não ficção|||15226487|
 A fúria dos reis|George R. R. Martin|A Clash of Kings|1998|656|Fantasia|intriga,guerra,dragões|As crônicas de gelo e fogo#2|8232439|
 A marca da vitória|Phil Knight|Shoe Dog|2014|386|Infantojuvenil|trabalho,história,esporte||12288384|
-Além do bem e do mal|Friedrich Nietzsche|Jenseits von Gut und Böse|1886|248|Não ficção|filosofia||14618155|
-O amor nos tempos do cólera|Gabriel García Márquez|El amor en los tiempos del cólera|1985|432|Clássico|romance,velhice||10096404|d3d5c6
-O rei perverso|Holly Black|The Wicked King|2019|308|Fantasia|feericos,intriga,romance|O povo do ar#2|8361788|5d9597
-O oráculo oculto|Rick Riordan|The Hidden Oracle|2016|320|Fantasia|magia,mitologia,aventura||15129610|
+Além do bem e do mal|Friedrich Nietzsche|Jenseits von Gut und Böse|1886|232|Não ficção|filosofia||9788572329484|
+O amor nos tempos do cólera|Gabriel García Márquez|El amor en los tiempos del cólera|1985|432|Clássico|romance,velhice||9788501028723|
+O rei perverso|Holly Black|The Wicked King|2019|322|Fantasia|feericos,intriga,romance|O povo do ar#2|9786559816378|
+O oráculo oculto|Rick Riordan|The Hidden Oracle|2016|320|Fantasia|magia,mitologia,aventura||9788580579284|
 Nossa culpa|Mercedes Ron|Our Fault|2014|448|Suspense|juventude||14832318|
 O rouxinol|Kristin Hannah|The Nightingale|2015|424|Histórico|guerra,família||14844148|0d5b65
 Reckless|Lauren Roberts||2024|400|Fantasia|juventude,romance||14644120|
 Binding 13|Chloe Walsh||2018|624|Contemporâneo|clássico||15230158|
 Morte no Nilo|Agatha Christie|Death on the Nile|1937|320|Suspense|investigação,crime,clássico||14066646|8b0b0c
-A República|Platão|Politeia|-375|520|Clássico|filosofia,política,sociedade||14587436|
+A República|Platão|Politeia|-375|480|Clássico|filosofia,política,sociedade||9788520928301|
 Esperanza Rising|Pam Muñoz Ryan||2000|262|Infantojuvenil|família||15089470|
-A sombra do vento|Carlos Ruiz Zafón|La sombra del viento|2001|576|Contemporâneo|livros,mistério,história|O cemitério dos livros esquecidos#1|10107644|
+A sombra do vento|Carlos Ruiz Zafón|La sombra del viento|2001|576|Contemporâneo|livros,mistério,história|O cemitério dos livros esquecidos#1|9788543809526|
 Daily Laws|Robert Greene||2021|480|Autoajuda|psicologia,filosofia||11532633|
 Código limpo|Robert C. Martin|Clean Code|2008|431|Não ficção|tecnologia||15126503|
-A gota d'água|Jeff Kinney|The Last Straw|2009|224|Infantojuvenil|humor,infância,família|Diário de um banana#3||
+A gota d'água|Jeff Kinney|The Last Straw|2009|224|Infantojuvenil|humor,infância,família|Diário de um banana#3|12377828|
 As viagens de Gulliver|Jonathan Swift|Gulliver's Travels|1726|368|Clássico|aventura,humor,política|||
-O misterioso caso de Styles|Agatha Christie|The Mysterious Affair at Styles|1920|256|Suspense|investigação,clássico|||
+O misterioso caso de Styles|Agatha Christie|The Mysterious Affair at Styles|1920|256|Suspense|investigação,clássico||14838683|
 Nascido do crime|Trevor Noah|Born a Crime|2016|304|Biografia|racismo,família,infância||8294078|
-Cercado de psicopatas|Thomas Erikson|Surrounded by Psychopaths|2020|272|Não ficção|psicologia||10282644|
-Se não fosse você|Colleen Hoover|Regretting You|2019|352|Romance|drama,família||8581190|dd554c
-O idiota|Fiódor Dostoiévski|Idiot|1869|712|Clássico|psicológico,romance,sociedade||15156203|
+Cercado de psicopatas|Thomas Erikson|Surrounded by Psychopaths|2020|288|Não ficção|psicologia||9786555600414|
+Se não fosse você|Colleen Hoover|Regretting You|2019|400|Romance|drama,família||9788501119575|
+O idiota|Fiódor Dostoiévski|Idiot|1869|706|Clássico|psicológico,romance,sociedade||9786559100736|
 Sua culpa|Mercedes Ron|Your Fault|2016|432|Outro|juventude||14857847|
 O design do dia a dia|Donald A. Norman|The Design of Everyday Things|1988|257|Não ficção|psicologia,trabalho||14588667|
-Peter Pan|J. M. Barrie|Peter Pan|1911|224|Clássico|infância,aventura,magia||8237052|
+Peter Pan|J. M. Barrie|Peter Pan|1911|224|Clássico|infância,aventura,magia||12370080|
 A alma indomável|Michael A. Singer|The Untethered Soul|2007|181|Autoajuda|psicologia,filosofia,religião||15108543|
 All He'll Ever Be|Willow Winters||2019|738|Romance|casamento,romance||10848720|
 O efeito cumulativo|Darren Hardy|Compound Effect|2010|172|Autoajuda|trabalho||15269810|
 22 cells in Nuremberg|Douglas McGlashan Kelley||1947|245|Biografia|guerra,psicologia,política,história||15127591|
 A parábola do semeador|Octavia E. Butler|Parable of the Sower|1993|416|Ficção científica|distopia,sobrevivência||10466266|ec6923
 O segundo sexo|Simone de Beauvoir|Le Deuxième Sexe|1949|960|Não ficção|feminismo,filosofia||15200479|
-Watchmen|Alan Moore||1987|458|Quadrinhos|política,crime||14311997|
-As crônicas de Nárnia|C. S. Lewis|The Chronicles of Narnia|1970|768|Ficção científica|magia,realeza,amizade,aventura||2312197|
+Watchmen|Alan Moore||1987|458|Quadrinhos|política,crime||10530761|
+As crônicas de Nárnia|C. S. Lewis|The Chronicles of Narnia|1970|768|Ficção científica|magia,realeza,amizade,aventura||9786555118070|
 Contato|Carl Sagan|Contact|1985|426|Ficção científica|espaço,ciência,filosofia||9046974|
 Tudo sobre o amor|bell hooks|All About Love|1999|272|Não ficção|relacionamentos,feminismo||42317|05060a
 O caminho do artista|Julia Cameron|The Artist's Way|1992|237|Autoajuda|família,psicologia,trabalho||850114|
-De sangue e cinzas|Jennifer L. Armentrout|From Blood and Ash|2020|574|Fantasia|romance,vampiros,magia|Sangue e cinzas#1|14105538|4f2728
+De sangue e cinzas|Jennifer L. Armentrout|From Blood and Ash|2020|588|Fantasia|romance,vampiros,magia|Sangue e cinzas#1|9786559810024|
 The Millionaire Fastlane|M. J. DeMarco||2011|336|Não ficção|dinheiro||12393433|
-A vida invisível de Addie LaRue|V. E. Schwab|The Invisible Life of Addie LaRue|2020|504|Fantasia|romance,imortalidade,histórico||15130090|
+A vida invisível de Addie LaRue|V. E. Schwab|The Invisible Life of Addie LaRue|2020|504|Fantasia|romance,imortalidade,histórico||9786555872552|
 A garota no trem|Paula Hawkins|The Girl on the Train|2015|378|Suspense|psicológico,mistério||15155867|
 Nada de novo no front|Erich Maria Remarque|Im Westen nichts Neues|1929|296|Clássico|guerra,juventude,drama||12706822|
 Do It Today|Darius Foroux||2018|167|Outro|escola||13165210|
 Brown Bear, Brown Bear, What Do You See?|Bill Martin Jr||1967|32|Infantojuvenil|||12515059|
-O segredo da empregada|Freida McFadden|The Housemaid's Secret|2023|320|Suspense|reviravolta,psicológico,segredos|A empregada#2|15222532|cb3235
+O segredo da empregada|Freida McFadden|The Housemaid's Secret|2023|320|Suspense|reviravolta,psicológico,segredos|A empregada#2|9786555655940|
 Deus, você está aí? Sou eu, Margaret|Judy Blume|Are You There God? It's Me, Margaret|1970|152|Infantojuvenil|amizade,juventude,religião||15245530|
-Um homem chamado Ove|Fredrik Backman|A Man Called Ove|2012|352|Contemporâneo|humor,amizade,velhice||15524161|ccb088
+Um homem chamado Ove|Fredrik Backman|A Man Called Ove|2012|352|Contemporâneo|humor,amizade,velhice||9788579624278|
 Guerra e paz|Liev Tolstói|Voina i mir|1869|1300|Clássico|guerra,família,história||7428145|
-Eleanor & Park|Rainbow Rowell|Eleanor & Park|2012|336|Romance|juventude,drama,família||12917595|
-A assombração da casa da colina|Shirley Jackson|The Haunting of Hill House|1959|240|Terror|sobrenatural,psicológico,clássico||4289014|3a4b3b
-O homem que confundiu sua mulher com um chapéu|Oliver Sacks|The Man Who Mistook His Wife for a Hat|1985|232|Não ficção|ciência,psicologia||6986188|
+Eleanor & Park|Rainbow Rowell|Eleanor & Park|2012|360|Romance|juventude,drama,família||9788555341007|
+A assombração da casa da colina|Shirley Jackson|The Haunting of Hill House|1959|240|Terror|sobrenatural,psicológico,clássico||12370590|
+O homem que confundiu sua mulher com um chapéu|Oliver Sacks|The Man Who Mistook His Wife for a Hat|1985|232|Não ficção|ciência,psicologia||12492550|
 The Phantom Tollbooth|Norton Juster||1961|256|Ficção científica|magia,sobrenatural||10525922|
-O silêncio dos inocentes|Thomas Harris|The Silence of the Lambs|1988|352|Suspense|crime,psicológico||8580475|010001
+O silêncio dos inocentes|Thomas Harris|The Silence of the Lambs|1988|360|Suspense|crime,psicológico||9788501113627|
 Million Kisses in Your Lifetime|Monica Murphy||2022|544|Contemporâneo|família,amizade,juventude||13028010|
-Messias de Duna|Frank Herbert|Dune Messiah|1969|272|Ficção científica|espaço,política,clássico|Duna#2|10376632|
+Messias de Duna|Frank Herbert|Dune Messiah|1969|272|Ficção científica|espaço,política,clássico|Duna#2|9788576573821|
 Diário de uma paixão|Nicholas Sparks|The Notebook|1996|208|Romance|romance,drama,família||7382153|
 Talvez você deva conversar com alguém|Lori Gottlieb|Maybe You Should Talk to Someone|2019|448|Autoajuda|família,psicologia||15099366|
 Mais esperto que o diabo|Napoleon Hill|Outwitting the devil|2014|208|Autoajuda|psicologia||14544381|
-O olho mais azul|Toni Morrison|The Bluest Eye|1970|224|Contemporâneo|racismo,infância,juventude||15152696|
-Cinder|Marissa Meyer||2011|448|Ficção científica|realeza,espaço,família,juventude||12412697|
+O olho mais azul|Toni Morrison|The Bluest Eye|1970|224|Contemporâneo|racismo,infância,juventude||13683206|
+Cinder|Marissa Meyer||2011|448|Ficção científica|realeza,espaço,família,juventude||9786555320619|
 Keeper of the Lost Cities|Shannon Messenger||2012|512|Fantasia|magia,feericos,amizade,aventura||15208283|
 Stellaluna|Janell Cannon||1990|48|Infantojuvenil|amizade,contos||113053|
 Go Ask Alice|Beatrice Sparks||1971|185|Infantojuvenil|||4735412|
@@ -539,18 +539,18 @@ O último desejo|Andrzej Sapkowski|Ostatnie życzenie|1993|318|Fantasia|monstros
 Cujo|Stephen King|Cujo|1981|376|Terror|sobrevivência,família,psicológico||15137540|
 The joy of sex|Alex Comfort||1972|258|Contemporâneo|casamento,família||14994821|
 E o vento levou|Margaret Mitchell|Gone With the Wind|1945|1172|Histórico|guerra,juventude,história||14844265|
-O lar da Srta. Peregrine para crianças peculiares|Ransom Riggs|Miss Peregrine's Home for Peculiar Children|2016|335|Quadrinhos|investigação,sobrenatural,família||12370552|
+O lar da Srta. Peregrine para crianças peculiares|Ransom Riggs|Miss Peregrine's Home for Peculiar Children|2016|352|Quadrinhos|investigação,sobrenatural,família||9788551000687|
 Goodnight Moon|Margaret Wise Brown||1947|32|Infantojuvenil|||13151884|
-O pintassilgo|Donna Tartt|The Goldfinch|2013|784|Contemporâneo|arte,drama,amizade||8771366|
+O pintassilgo|Donna Tartt|The Goldfinch|2013|728|Contemporâneo|arte,drama,amizade||9788535924688|
 As Long As the Lemon Trees Grow|Zoulfa Katouh||2022|464|Infantojuvenil|guerra,juventude,história,sobrevivência||13872888|
-Sol da meia-noite|Stephenie Meyer|Midnight Sun|2020|832|Terror|vampiros,sobrenatural,juventude,romance||15087909|
+Sol da meia-noite|Stephenie Meyer|Midnight Sun|2020|736|Terror|vampiros,sobrenatural,juventude,romance||9786555600292|
 1º a morrer|James Patterson|1st to Die|2001|471|Suspense|investigação,crime,amizade||14585514|
 A riqueza das nações|Adam Smith|An Inquiry into the Nature and Causes of the Wealth of Nations|1776|608|Não ficção|dinheiro,política||12816911|
-Demon Slayer: Kimetsu no Yaiba|Koyoharu Gotouge|Kimetsu no Yaiba|2016|184|Quadrinhos|aventura,sobrenatural,família|Demon Slayer#1||
+Demon Slayer: Kimetsu no Yaiba|Koyoharu Gotouge|Kimetsu no Yaiba|2016|184|Quadrinhos|aventura,sobrenatural,família|Demon Slayer#1|15173124|
 Roube como um artista|Austin Kleon|Steal Like an Artist|2012|160|Outro|||7284187|
-Clube da luta|Chuck Palahniuk|Fight Club|1996|208|Ficção científica|aventura||580485|
-33 estratégias de guerra|Robert Greene|The 33 Strategies of War|1998|496|Autoajuda|psicologia,trabalho||14844022|
-Os pilares da Terra|Ken Follett|The Pillars of the Earth|1989|944|Histórico|intriga,religião|Os pilares da Terra#1|9269909|460a07
+Clube da luta|Chuck Palahniuk|Fight Club|1996|280|Ficção científica|aventura||9788501923370|
+33 estratégias de guerra|Robert Greene|The 33 Strategies of War|1998|496|Autoajuda|psicologia,trabalho||9788532526557|
+Os pilares da Terra|Ken Follett|The Pillars of the Earth|1989|944|Histórico|intriga,religião|Os pilares da Terra#1|9788532527691|
 Priest|Sierra Simone||2015|388|Romance|romance||15245837|
 O erro|Elle Kennedy|The Mistake|2015|280|Romance|esporte,academia,comédia|Amores improváveis#2|15240026|
 Um estudo em vermelho|Arthur Conan Doyle|A Study in Scarlet|1887|192|Suspense|investigação,clássico|Sherlock Holmes#1|15131496|
@@ -564,7 +564,7 @@ O almanaque de Naval Ravikant|Eric Jorgenson|The Almanack of Naval Ravikant|2020
 Why Has Nobody Told Me This Before?|Julie Smith||2022|368|Autoajuda|psicologia,filosofia||13838237|
 Brutal Prince|Sophie Lark||2020|358|Fantasia|feericos,juventude,política,romance||15272408|
 O que todo corpo fala|Joe Navarro|What Every Body Is Saying|2008|256|Autoajuda|psicologia||10705978|
-Deuses americanos|Neil Gaiman|American Gods|2001|576|Fantasia|mitologia,estrada||8494659|34404e
+Deuses americanos|Neil Gaiman|American Gods|2001|576|Fantasia|mitologia,estrada||9788551000724|
 Mulheres apaixonadas|D. H. Lawrence|Women in Love|1940|512|Fantasia|família,amizade,psicologia,romance||2894221|
 Planolândia|Edwin A. Abbott|Flatland|2002|126|Ficção científica|humor,clássico||8707073|
 Five Nights at Freddy's|Scott Cawthon||2023|224|Terror|tecnologia||13290282|
@@ -575,16 +575,16 @@ Celular|Stephen King|Cell|2006|395|Ficção científica|crime,psicologia,tecnolo
 Engineering Mechanics|R. C. Hibbeler||1974|648|Não ficção|tecnologia||15226180|
 Maneiras de amar|Amir Levine|Attached|2010|294|Não ficção|psicologia||12660336|
 Word Power Made Easy|Norman Lewis||1949|528|Não ficção|||408132|
-Sob a redoma|Stephen King|Under the Dome|2009|960|Terror|sobrevivência,política,sociedade||15129199|
+Sob a redoma|Stephen King|Under the Dome|2009|960|Terror|sobrevivência,política,sociedade||9788581051130|
 Matéria escura|Blake Crouch|Dark Matter|2016|352|Ficção científica|tecnologia,mistério,psicológico||14825882|
 Garota, interrompida|Susanna Kaysen|Girl, interrupted|1993|168|Biografia|||12427881|
-As aventuras do Capitão Cueca|Dav Pilkey|Adventures of Captain Underpants|2002|117|Quadrinhos|espaço,humor,aventura||12211466|
+As aventuras do Capitão Cueca|Dav Pilkey|Adventures of Captain Underpants|2002|117|Quadrinhos|espaço,humor,aventura||15161844|
 O sol também é uma estrela|Nicola Yoon|Sun Is Also a Star|2016|384|Infantojuvenil|romance||15178805|
 As coisas que você só vê quando desacelera|Haemin Sunim|The Things You Can See Only When You Slow Down|2017|265|Autoajuda|psicologia,filosofia,religião||12217703|
-O exorcista|William Peter Blatty|The Exorcist|1971|336|Terror|sobrenatural,religião||12715730|1f2023
+O exorcista|William Peter Blatty|The Exorcist|1971|336|Terror|sobrenatural,religião||12373142|
 Cartas de um diabo a seu aprendiz|C. S. Lewis|The Screwtape letters|1942|160|Contemporâneo|humor,religião,clássico||4822334|
 Restaura-me|Tahereh Mafi|Restore Me|2018|464|Ficção científica|guerra,aventura,romance||8797404|
-A arte da imperfeição|Brené Brown|The gifts of imperfection|2010|137|Não ficção|||7414597|
+A arte da imperfeição|Brené Brown|The gifts of imperfection|2010|176|Não ficção|||9788543109220|
 Blink: a decisão num piscar de olhos|Malcolm Gladwell|Blink|2004|320|Contemporâneo|psicologia,trabalho,história||6291252|
 Bobby Fischer teaches chess|Bobby Fischer||1966|334|Outro|||15138230|
 Birthday Girl|Penelope Douglas||2018|446|Romance|romance||15283491|
@@ -593,22 +593,22 @@ O cão dos Baskerville|Arthur Conan Doyle|The Hound of the Baskervilles|1902|214
 Carmilla|Sheridan Le Fanu|Carmilla|1872|160|Terror|vampiros,clássico,romance||973851|
 O circo da noite|Erin Morgenstern|The Night Circus|2011|448|Fantasia|magia,romance,mistério||15101572|
 Crônicas marcianas|Ray Bradbury|The Martian Chronicles|1950|240|Ficção científica|espaço,clássico,aventura|||
-Nick e Charlie|Alice Oseman|Nick and Charlie|2023|176|Quadrinhos|juventude,lgbt||15087323|
+Nick e Charlie|Alice Oseman|Nick and Charlie|2023|168|Quadrinhos|juventude,lgbt||9788555342370|
 Sociedade dos poetas mortos|N. H. Kleinbaum|Dead poets society|1989|166|Outro|||15142523|
-O nome da rosa|Umberto Eco|Il nome della rosa|1980|562|Histórico|investigação,religião,livros||14573621|
-Sula|Toni Morrison||1973|174|Infantojuvenil|família,amizade||8384002|
-Insurgente|Veronica Roth|Insurgent|2012|480|Ficção científica|distopia,juventude,guerra|Divergente#2|7083755|
+O nome da rosa|Umberto Eco|Il nome della rosa|1980|592|Histórico|investigação,religião,livros||9788501115829|
+Sula|Toni Morrison||1973|176|Infantojuvenil|família,amizade||9786559213238|
+Insurgente|Veronica Roth|Insurgent|2012|512|Ficção científica|distopia,juventude,guerra|Divergente#2|9786555324426|
 O fantasma da ópera|Gaston Leroux|Le Fantôme de l'Opéra|1910|336|Terror|romance,sobrenatural,mistério||8568799|
 A selva|Upton Sinclair|Jungle|1791|335|Histórico|política,história,clássico||13521870|
-Americanah|Chimamanda Ngozi Adichie||2013|520|Contemporâneo|racismo,imigração,romance||8474037|b7997f
+Americanah|Chimamanda Ngozi Adichie||2013|520|Contemporâneo|racismo,imigração,romance||9788535937534|
 Art of Money Getting|P. T. Barnum||1880|64|Autoajuda|dinheiro,trabalho||1991008|
 As bruxas de Salém|Arthur Miller|The Crucible|1953|143|Histórico|magia,guerra,racismo,clássico||10520140|
 Por Que Nós Dormimos|Matthew Walker|Why We Sleep|2018|485|Não ficção|psicologia||12946356|
-Tripulação de esqueletos|Stephen King|Skeleton Crew|1985|573|Terror|contos||14651319|
+Tripulação de esqueletos|Stephen King|Skeleton Crew|1985|624|Terror|contos||9788560280926|
 O obstáculo é o caminho|Ryan Holiday|The Obstacle Is the Way|2014|304|Autoajuda|superação,filosofia||14428233|
 Black Ties and White Lies|Kat Singleton||2023|418|Romance|lgbt,romance||13444331|
 Um teto todo seu|Virginia Woolf|A Room of One's Own|1929|160|Não ficção|feminismo,clássico|||
-Cinquenta tons de liberdade|E. L. James|Fifty Shades Freed|2012|432|Romance|romance,drama,adulto|Cinquenta tons#3||
+Cinquenta tons de liberdade|E. L. James|Fifty Shades Freed|2012|432|Romance|romance,drama,adulto|Cinquenta tons#3|9788580572179|
 Trocas macabras|Stephen King|Needful Things|1991|656|Terror|sobrenatural||15137542|
 Ponto de impacto|Dan Brown|Deception Point|2006|573|Ficção científica|espaço,aventura,política||9189639|
 David Kibbe's metamorphosis|David Kibbe||1987|252|Outro|||8485478|
@@ -616,26 +616,26 @@ Tudo o que eu sei sobre o amor|Dolly Alderton|Everything I Know about Love|2018|
 Ulysses|James Joyce||1914|592|Histórico|amizade,psicologia,clássico||13136561|
 A revolta de Atlas|Ayn Rand|Atlas Shrugged|1920|1168|Ficção científica|aventura,filosofia,política,clássico||9313809|
 Por que as nações fracassam|Daron Acemoglu e James A. Robinson|Why Nations Fail|2012|544|Não ficção|política,história,sociedade||7253519|
-A elite|Kiera Cass|The Elite|2013|360|Romance|distopia,realeza,juventude|A seleção#2|7284838|c87060
+A elite|Kiera Cass|The Elite|2013|360|Romance|distopia,realeza,juventude|A seleção#2|9788565765732|
 Why Men Love Bitches|Sharon Misty||2018|48|Outro|escola||15275363|
 Five Feet Apart|Rachael Lippincott||2018|288|Infantojuvenil|juventude,morte,romance||8795082|
 Hidden Hindu|Akshat Gupta||2021|256|Outro|escola||15162057|
 Autobiography of Benjamin Franklin|Benjamin Franklin||1791|256|Biografia|infância,filosofia,política,história||12622163|
-King of Sloth|Ana Huang||2024|432|Romance|romance||14619001|
-Hibisco roxo|Chimamanda Ngozi Adichie|Purple Hibiscus|2003|328|Contemporâneo|família,religião||12063933|113b27
+Rei da preguiça|Ana Huang|King of Sloth|2024|448|Romance|romance||9786555657746|||s
+Hibisco roxo|Chimamanda Ngozi Adichie|Purple Hibiscus|2003|328|Contemporâneo|família,religião||9788543807225|
 Inside Out & Back Again|Thanhha Lai||2011|272|Poesia|guerra,história||11593870|
 8 Rules of Love|Jay Shetty||2023|376|Não ficção|família,psicologia||14794034|
 Autobiografia de Malcolm X|Malcolm X e Alex Haley|The Autobiography of Malcolm X|1965|461|Biografia|racismo,política,superação||7259420|
-O quarto de Giovanni|James Baldwin|Giovanni's Room|1956|176|Contemporâneo|lgbt,romance,psicológico||97395|
+O quarto de Giovanni|James Baldwin|Giovanni's Room|1956|176|Contemporâneo|lgbt,romance,psicológico||9788554511951|
 Tale of Peter Rabbit|Beatrix Potter||1920|32|Infantojuvenil|aventura,contos||15200948|
 Anatomy, descriptive and surgical|Henry Gray F.R.S||1858|1248|Não ficção|história||9480822|
-Coroa da meia-noite|Sarah J. Maas|Crown of Midnight|2013|406|Fantasia|magia,aventura,assassinos|Trono de vidro#2|15254000|
+Coroa da meia-noite|Sarah J. Maas|Crown of Midnight|2013|406|Fantasia|magia,aventura,assassinos|Trono de vidro#2|9788501401397|
 Then She Was Gone|Lisa Jewell||2017|368|Suspense|crime,família,psicologia||14669358|
 Guerra Mundial Z|Max Brooks|World War Z|2006|368|Terror|sobrevivência,política,distopia||15621129|
-Robinson Crusoé|Daniel Defoe|Robinson Crusoe|1719|368|Clássico|aventura,sobrevivência,viagem||368541|
-Aristóteles e Dante descobrem os segredos do universo|Benjamin Alire Sáenz|Aristotle and Dante Discover the Secrets of the Universe|2012|364|Romance|lgbt,juventude,família||14834431|
+Robinson Crusoé|Daniel Defoe|Robinson Crusoe|1719|368|Clássico|aventura,sobrevivência,viagem||8760449|
+Aristóteles e Dante descobrem os segredos do universo|Benjamin Alire Sáenz|Aristotle and Dante Discover the Secrets of the Universe|2012|392|Romance|lgbt,juventude,família||9788565765350|
 O lado difícil das situações difíceis|Ben Horowitz|The Hard Thing About Hard Things|2014|304|Autoajuda|trabalho,superação||8436126|
-O ceifador|Neal Shusterman|Scythe|2017|448|Ficção científica|crime,juventude,aventura,morte||15101509|
+O ceifador|Neal Shusterman|Scythe|2017|448|Ficção científica|crime,juventude,aventura,morte||9788555340352|
 Crucial Conversations|Kerry Patterson||2001|256|Autoajuda|psicologia,trabalho||58194|
 Paraiso perdido|John Milton|Paradise lost|1789|896|Poesia|religião,história||15156034|
 Management Information Systems|Kenneth C. Laudon||1945|656|Não ficção|trabalho,tecnologia||12417083|
@@ -643,18 +643,18 @@ Os homens que não amavam as mulheres|Stieg Larsson|The Girl with the Dragon Tat
 Into the Pit|Scott Cawthon||2019|224|Outro|juventude||10722604|
 Art of Persuasion|Bob Burg||2011|223|Autoajuda|psicologia,trabalho||15254692|
 Bared to You|Sylvia Day||2012|352|Romance|romance||7239078|
-Cidades de papel|John Green|Paper Towns|2008|368|Infantojuvenil|juventude,mistério,estrada||15166972|
+Cidades de papel|John Green|Paper Towns|2008|368|Infantojuvenil|juventude,mistério,estrada||9788580577198|
 Empresas feitas para vencer|Jim Collins|Good to Great|2001|320|Autoajuda|trabalho,história||7431270|
-O livro do cemitério|Neil Gaiman|The Graveyard Book|2008|304|Terror|infância,sobrenatural,família||7099583|
-2001: uma odisseia no espaço|Arthur C. Clarke|2001: A Space Odyssey|1968|336|Ficção científica|espaço,clássico,ciência|Odisseia espacial#1|14312318|
-Os Versos Satânicos|Salman Rushdie|The Satanic Verses|1998|560|Autoajuda|família,hábitos,sobrevivência||8170849|
+O livro do cemitério|Neil Gaiman|The Graveyard Book|2008|336|Terror|infância,sobrenatural,família||9786555320633|
+2001: uma odisseia no espaço|Arthur C. Clarke|2001: A Space Odyssey|1968|336|Ficção científica|espaço,clássico,ciência|Odisseia espacial#1|9786586064063|
+Os Versos Satânicos|Salman Rushdie|The Satanic Verses|1998|528|Autoajuda|família,hábitos,sobrevivência||9788571647374|
 The Millionaire Next Door|Thomas J. Stanley||1996|258|Autoajuda|dinheiro,trabalho||12048918|
 Love and Other Words|Christina Lauren||2018|420|Contemporâneo|||14629406|
-Príncipe Caspian|C. S. Lewis|Prince Caspian|1951|216|Fantasia|aventura,magia,clássico|As crônicas de Nárnia#2|45897|
-Rainha das sombras|Sarah J. Maas|Queen of Shadows|2015|644|Fantasia|magia,aventura,romance|Trono de vidro#4|12919236|
-Uma Vida Interrompida. Memorias de Um Anjo Assassinado|Alice Sebold|Lovely Bones|2003|368|Terror|crime,sobrenatural,família,juventude||2378884|
+Príncipe Caspian|C. S. Lewis|Prince Caspian|1951|216|Fantasia|aventura,magia,clássico|As crônicas de Nárnia#2|9786555114942|
+Rainha das sombras|Sarah J. Maas|Queen of Shadows|2015|644|Fantasia|magia,aventura,romance|Trono de vidro#4|9788501106841|
+Uma Vida Interrompida. Memorias de Um Anjo Assassinado|Alice Sebold|Lovely Bones|2003|351|Terror|crime,sobrenatural,família,juventude||15271554|
 Attitude is Everything|Jeff Keller||1999|130|Autoajuda|psicologia||15245677|
-Os pestes|Roald Dahl|The Twits|1980|100|Infantojuvenil|humor,vingança,infância||14838233|
+Os pestes|Roald Dahl|The Twits|1980|112|Infantojuvenil|humor,vingança,infância||9788585490683|
 Por Quem Os Sinos Dobram|Ernest Hemingway|For Whom the Bell Tolls|1964|495|Histórico|guerra,história||15114363|
 I Have to Tell You Something|Zara Bas||2022|130|Poesia|||14653914|
 A tragédia de Júlio César|William Shakespeare|Julius Caesar|1684|160|Biografia|guerra,história,clássico||13448274|
@@ -663,32 +663,32 @@ O vento nos salgueiros|Kenneth Grahame|The Wind in the Willows|1908|260|Infantoj
 Solitaire|Alice Oseman||2014|400|Infantojuvenil|família,amizade,juventude||9014294|
 Technical Analysis of the Financial Markets|John J. Murphy||1999|576|Não ficção|dinheiro||15098729|
 Flow|Mihaly Csikszentmihalyi||1990|303|Autoajuda|psicologia||6681426|
-Talvez um dia|Colleen Hoover|Maybe Someday|2014|370|Romance|romance,amizade,drama|Talvez um dia#1|15222643|
+Talvez um dia|Colleen Hoover|Maybe Someday|2014|368|Romance|romance,amizade,drama|Talvez um dia#1|9786559816132|
 The Ritual|Shantel Tessier||2021|606|Romance|||15269809|
 Redeeming Love|Francine Rivers||1991|479|Histórico|religião,romance||8261002|
-A queda|Albert Camus|The Fall|1917|147|Clássico|psicologia,filosofia||14651373|
+A queda|Albert Camus|The Fall|1917|112|Clássico|psicologia,filosofia||9788501111265|
 A volta ao mundo em 80 dias|Júlio Verne|Le Tour du monde en quatre-vingts jours|1872|240|Clássico|aventura,viagem||12370134|
-Herdeira do fogo|Sarah J. Maas|Heir of Fire|2014|518|Fantasia|magia,aventura,superação|Trono de vidro#3|9318480|367f57
+Herdeira do fogo|Sarah J. Maas|Heir of Fire|2014|518|Fantasia|magia,aventura,superação|Trono de vidro#3|9788501401403|
 A tempestade|William Shakespeare|The Tempest|1670|128|Fantasia|magia,família,política,história||8215903|
 The Satanic Bible|Anton Szandor LaVey||1969|272|Não ficção|religião||8717006|
-Tartarugas até lá embaixo|John Green|Turtles All the Way Down|2017|272|Infantojuvenil|juventude,saúde mental||14345601|fb7708
-A insustentável leveza do ser|Milan Kundera|Nesnesitelná lehkost bytí|1984|320|Contemporâneo|amor,política,filosofia||12369915|
+Tartarugas até lá embaixo|John Green|Turtles All the Way Down|2017|272|Infantojuvenil|juventude,saúde mental||9788551002001|
+A insustentável leveza do ser|Milan Kundera|Nesnesitelná lehkost bytí|1984|312|Contemporâneo|amor,política,filosofia||9788535912517|
 A noite|Elie Wiesel|La nuit|1958|135|Biografia|guerra,religião,história||9154540|
 A tormenta de espadas|George R. R. Martin|A Storm of Swords|2000|884|Fantasia|intriga,guerra,dragões|As crônicas de gelo e fogo#3|8232440|
 Aristotle|Aristóteles||1479|416|Poesia|filosofia,ciência,política||1757379|
-Hyperion|Dan Simmons|Hyperion|1989|480|Ficção científica|espaço,mistério,aventura||380332|
+Hyperion|Dan Simmons|Hyperion|1989|480|Ficção científica|espaço,mistério,aventura||9788576576075|
 I Too Had a Love Story|Ravinder Singh||2009|256|Romance|juventude,morte,romance||15251492|
 O alquimista de Ben Jonson|Ben Jonson|Alchemist|1612|250|Clássico|clássico||2838192|
 Sombras da noite|Stephen King|Night Shift|1978|400|Terror|contos,sobrenatural,psicológico||14651337|
 Você|Caroline Kepnes|You|2014|352|Suspense|psicológico,romance,adulto||12372571|
 Welcome to Dead House|Robert Lawrence Stine||1992|148|Terror|investigação,crime,sobrenatural||15106311|
-Dragão vermelho|Thomas Harris|Red Dragon|1981|376|Suspense|crime,psicológico,adulto||15129209|
-O mito de Sísifo|Albert Camus|Le Mythe de Sisyphe|1942|160|Não ficção|filosofia||14573728|
+Dragão vermelho|Thomas Harris|Red Dragon|1981|376|Suspense|crime,psicológico,adulto||9788501113665|
+O mito de Sísifo|Albert Camus|Le Mythe de Sisyphe|1942|160|Não ficção|filosofia||9788501111647|
 Playground|Aron Beauregard||2022|344|Outro|escola||15102817|
-A pirâmide vermelha|Rick Riordan|The Red Pyramid|2010|533|Fantasia|mitologia,magia,aventura|As crônicas dos Kane#1|11272966|
+A pirâmide vermelha|Rick Riordan|The Red Pyramid|2010|533|Fantasia|mitologia,magia,aventura|As crônicas dos Kane#1|9788580570175|
 Moonwalking with Einstein|Joshua Foer||2000|307|Biografia|psicologia||6707427|
 Crooked Kingdom: vingança e redenção|Leigh Bardugo|Crooked Kingdom|2016|528|Fantasia|aventura,crime,amizade|Six of Crows#2|12667428|735739
-Diário estoico|Ryan Holiday|The daily stoic|2016|404|Outro|||15248159|
+Diário estoico|Ryan Holiday|The daily stoic|2016|496|Outro|||9786555605556|
 Watership Down|Richard Adams||1972|474|Fantasia|aventura,sobrevivência,clássico||10139238|
 Eu sou Malala|Malala Yousafzai|I Am Malala|2013|360|Biografia|feminismo,superação||12369840|
 Lords of Easy Money|Christopher Leonard||2022|384|Não ficção|trabalho||14646064|
@@ -696,20 +696,20 @@ Heartless|Marissa Meyer||2000|480|Fantasia|magia,espaço,família,juventude||151
 Master Your Emotions|Thibaut Meurisse||2018|254|Outro|escola||10215278|
 Maxton Hall: Salve-me|Mona Kasten|Save Me|2024|352|Outro|escola||15122979|
 Fundamentos de física|David Halliday|Fundamentals of physics|1970|984|Outro|ciência||4642048|
-Inferno|Dan Brown|Inferno|2013|560|Suspense|história,arte,intriga||9322673|
+Inferno|Dan Brown|Inferno|2013|560|Suspense|história,arte,intriga||9786555658132|
 O castelo de vidro|Jeannette Walls|The Glass Castle|2005|347|Biografia|família,drama,superação||11517692|
-Reparação|Ian McEwan|Atonement|2001|368|Contemporâneo|guerra,família,reviravolta||8381043|
+Reparação|Ian McEwan|Atonement|2001|368|Contemporâneo|guerra,família,reviravolta||9788580860580|
 Mr. Mercedes|Stephen King||2013|448|Terror|crime,aventura||14653120|
 Guts|Raina Telgemeier||2019|227|Quadrinhos|psicologia||15107526|
 Morte Dun Viaxante|Arthur Miller|Death of a Salesman|1998|131|Contemporâneo|família,morte,clássico||12375942|
 End of Days|Sylvia Browne||2008|400|Contemporâneo|religião||15095272|
 How to Stop Worrying and Start Living|Dale Carnegie||1936|352|Autoajuda|psicologia,trabalho||10829216|
-Amor, teoricamente|Ali Hazelwood|Love, Theoretically|2023|352|Romance|comédia,ciência||13264824|f7a939
+Amor, teoricamente|Ali Hazelwood|Love, Theoretically|2023|352|Romance|comédia,ciência||9786555655254|
 Para Sir Phillip, com amor|Julia Quinn|To Sir Phillip, With Love|2003|276|Romance|romance,sociedade,família|Os Bridgertons#5|12394024|
-A mão esquerda da escuridão|Ursula K. Le Guin|The Left Hand of Darkness|1969|304|Ficção científica|sociedade,política,filosofia||15228232|
-Demian|Hermann Hesse||1989|158|Contemporâneo|amizade,juventude||15116234|
-Astrofísica Para Apressados|Neil deGrasse Tyson|Astrophysics for People in a Hurry|2019|209|Contemporâneo|espaço,ciência||13440335|
-Corte de chamas prateadas|Sarah J. Maas|A Court of Silver Flames|2021|784|Fantasia|romance,feericos,superação|Corte de espinhos e rosas#5|10643508|4c2a1e
+A mão esquerda da escuridão|Ursula K. Le Guin|The Left Hand of Darkness|1969|328|Ficção científica|sociedade,política,filosofia||9788576578529|
+Demian|Hermann Hesse||1989|196|Contemporâneo|amizade,juventude||9788501020291|
+Astrofísica Para Apressados|Neil deGrasse Tyson|Astrophysics for People in a Hurry|2019|209|Contemporâneo|espaço,ciência||13817606|
+Corte de chamas prateadas|Sarah J. Maas|A Court of Silver Flames|2021|776|Fantasia|romance,feericos,superação|Corte de espinhos e rosas#5|9786559812455|
 Hacking|Jon Erickson||2003|296|Não ficção|tecnologia||1984286|
 A zona morta|Stephen King|The Dead Zone|1979|480|Terror|sobrenatural,psicológico,política||15117961|
 Along Came a Spider|James Patterson||1993|454|Suspense|investigação,psicologia||13321062|
@@ -719,9 +719,9 @@ Quantitative Aptitude for Competitive Examinations|R. S. Aggarwal||2017|850|Outr
 Tales from a Not-So-Glam TV Star|Rachel Renée Russell||2014|352|Quadrinhos|amizade||7879562|
 A Macat Analysis of Daniel Kahneman's Thinking, Fast and Slow|Jacqueline Allan||2018|87|Não ficção|psicologia||13214974|
 Michelle Obama|Michelle Obama||2008|149|Biografia|política,história,feminismo||14369755|
-As memórias de Sherlock Holmes|Arthur Conan Doyle|The Memoirs of Sherlock Holmes|1894|288|Suspense|investigação,contos,clássico||13469859|
+As memórias de Sherlock Holmes|Arthur Conan Doyle|The Memoirs of Sherlock Holmes|1894|288|Suspense|investigação,contos,clássico||13536482|
 Garra: o poder da paixão e da perseverança|Angela Duckworth|Grit|2016|288|Autoajuda|superação,psicologia||7438753|
-Daisy Jones & The Six|Taylor Jenkins Reid||2019|360|Romance|música,fama||8742674|ded4ca
+Daisy Jones & The Six|Taylor Jenkins Reid||2019|360|Romance|música,fama||9788584393152|
 Girl Who Drank the Moon|Kelly Regan Barnhill||2016|416|Fantasia|magia,família,amizade,aventura||11173711|
 The birth dearth|Ben J. Wattenberg||1987|210|Outro|||13234184|
 Corrupted Chaos|Shain Rose||2022|372|Suspense|aventura,romance||12992963|
@@ -730,43 +730,43 @@ O menino, a Toupeira a Raposa e o Cavalo|Charlie Mackesy|Boy, the Mole, the Fox 
 Lost World|Arthur Conan Doyle||1900|240|Ficção científica|investigação,aventura||8538443|
 Market wizards|Jack D. Schwager||1993|457|Não ficção|dinheiro,trabalho||869052|
 The Complete Harry Potter Collection|J. K. Rowling||1999|103|Ficção científica|magia,aventura||13761422|
-Assassin's Blade|Sarah J. Maas||2014|452|Fantasia|juventude||13311915|
+A lâmina da assassina|Sarah J. Maas|Assassin's Blade|2014|432|Fantasia|juventude||9786559812035|||s
 Meus dias na livraria Morisaki|Satoshi Yagisawa|Days at the Morisaki Bookshop|2010|139|Contemporâneo|aconchego,livros,família||14637046|
-O gene egoísta|Richard Dawkins|The Selfish Gene|1976|512|Não ficção|ciência,psicologia|||
+O gene egoísta|Richard Dawkins|The Selfish Gene|1976|544|Não ficção|ciência,psicologia||9788535911299|
 Tom Gates|Liz Pichon||2011|368|Infantojuvenil|família||12616235|
 Molecular Biology of the Cell|Bruce Alberts||1983|1392|Outro|ciência||1547644|
-A espada do verão|Rick Riordan|Magnus Chase and the Gods of Asgard|2015|448|Fantasia|magia,mitologia,aventura||15129619|
-A Vida Imortal de Henrietta Lacks|Rebecca Skloot|The Immortal Life of Henrietta Lacks|2009|381|Biografia|história||10593122|
+A espada do verão|Rick Riordan|Magnus Chase and the Gods of Asgard|2015|448|Fantasia|magia,mitologia,aventura||9788580577952|
+A Vida Imortal de Henrietta Lacks|Rebecca Skloot|The Immortal Life of Henrietta Lacks|2009|381|Biografia|história||15092307|
 The darkest minds|Alexandra Bracken||2012|496|Ficção científica|magia,aventura,psicologia||7262992|
 Suicide Med|Freida McFadden||2014|522|Terror|psicologia||15236068|
-Viagem ao centro da Terra|Júlio Verne|Voyage au centre de la Terre|1864|304|Ficção científica|aventura,ciência,clássico||12390946|
-A árvore generosa|Shel Silverstein|The giving tree|1987|64|Poesia|família,humor,clássico||47585|
+Viagem ao centro da Terra|Júlio Verne|Voyage au centre de la Terre|1864|304|Ficção científica|aventura,ciência,clássico||12370150|
+A árvore generosa|Shel Silverstein|The giving tree|1987|59|Poesia|família,humor,clássico||12370768|
 One of Us Is Next|Karen M. McManus||2020|384|Suspense|investigação,amizade,juventude||9255512|
-Origem|Dan Brown|Origin|2017|560|Suspense|ciência,religião,intriga|||
+Origem|Dan Brown|Origin|2017|560|Suspense|ciência,religião,intriga||9786555658149|
 A época da inocência|Edith Wharton|The Age of Innocence|1920|352|Clássico|clássico,sociedade,casamento||11196262|
 Zen and the Art of Motorcycle Maintenance|Robert M. Pirsig||1974|430|Biografia|família,psicologia,filosofia||37746|
 Leitura de verão|Emily Henry|Beach Read|2020|352|Romance|comédia,livros||9426296|ffc101
 U n Me ... It's Complicated|Aditya Nighhot||2015|280|Outro|escola||15126897|
 She Comes First|Ian Kerner||2004|240|Contemporâneo|casamento,família||28252|
 Arrume a sua cama|William H. McRaven|Make Your Bed|2019|128|Autoajuda|guerra,psicologia||15135196|
-A Profecia das Sombras|Rick Riordan|The Dark Prophecy|2017|336|Fantasia|mitologia,juventude,aventura||12373790|
+A Profecia das Sombras|Rick Riordan|The Dark Prophecy|2017|336|Fantasia|mitologia,juventude,aventura||9788551001714|
 Fear no evil|Anatoly Shcharansky||1988|439|Biografia|política||940014|
 God of Wrath|Rina Kent||2022|592|Suspense|romance,clássico||15220039|
-Christine|Stephen King|Christine|1983|464|Terror|sobrenatural,juventude,vingança||14655985|
+Christine|Stephen King|Christine|1983|464|Terror|sobrenatural,juventude,vingança||9788581050126|
 Discipline is Destiny|Ryan Holiday||2022|304|Outro|||12996579|
 Gödel, Escher, Bach|Douglas R. Hofstadter||1979|777|Não ficção|tecnologia||8654715|
 Mythology|Edith Hamilton||1940|352|Infantojuvenil|mitologia,guerra,clássico||287040|
-Alice através do espelho|Lewis Carroll|Through the Looking-Glass|1871|162|Fantasia|magia,humor,clássico||13801806|
+Alice através do espelho|Lewis Carroll|Through the Looking-Glass|1871|138|Fantasia|magia,humor,clássico||9788572329156|
 Dragonet Prophecy|Tui T. Sutherland||2012|304|Fantasia|dragões,amizade,aventura||7144591|
-Mobestiary|Alex Wiltshire||2017|103|Infantojuvenil|aventura,tecnologia,sobrevivência||9804083|
+Mobestiary|Alex Wiltshire||2017|104|Infantojuvenil|aventura,tecnologia,sobrevivência||11144606|
 The Art of Being Alone|Shuntarō Tanikawa||2011|328|Poesia|||15095268|
 What If?|Randall Munroe||1980|304|Não ficção|espaço,ciência||10312280|
 O jogo|Elle Kennedy|The Score|2016|344|Romance|esporte,academia,comédia,adulto|Amores improváveis#3|13213894|
-Meu Ano de Descanso e Relaxamento|Ottessa Moshfegh|My Year of Rest and Relaxation|2019|356|Contemporâneo|psicologia||12715007|
+Meu Ano de Descanso e Relaxamento|Ottessa Moshfegh|My Year of Rest and Relaxation|2019|289|Contemporâneo|psicologia||12369647|
 O jardim das borboletas|Dot Hutchison|The Butterfly Garden|2017|304|Terror|crime||12390964|
-A casa dos espíritos|Isabel Allende|La casa de los espíritus|1982|448|Clássico|família,magia,política||15107573|
+A casa dos espíritos|Isabel Allende|La casa de los espíritus|1982|448|Clássico|família,magia,política||9788528622560|
 Lockwood & Co.: Book One|Jonathan Stroud||2013|445|Terror|investigação,sobrenatural||13979743|
-Crônica de uma morte anunciada|Gabriel García Márquez|Crónica de una muerte anunciada|1981|136|Contemporâneo|sociedade,crime,história||10551624|
+Crônica de uma morte anunciada|Gabriel García Márquez|Crónica de una muerte anunciada|1981|128|Contemporâneo|sociedade,crime,história||8489859|
 My side of the mountain|Jean Craighead George||1959|177|Infantojuvenil|aventura,sobrevivência||110059|
 Nevasca|Neal Stephenson|Snow Crash|1992|440|Ficção científica|tecnologia,crime,aventura||8200326|
 Elvis and me|Priscilla Beaulieu Presley||1985|320|Biografia|||9423790|
@@ -780,15 +780,15 @@ O Grande Ivan|Katherine Applegate|One and Only Ivan|2014|285|Infantojuvenil|amiz
 The Locked Door|Freida McFadden||2021|312|Terror|crime,psicologia||13156268|
 Vinte mil léguas submarinas|Júlio Verne|Vingt mille lieues sous les mers|1870|384|Clássico|aventura,ciência,viagem||12372749|
 Persépolis|Marjane Satrapi|Persepolis|2000|352|Quadrinhos|política,juventude||11558987|
-Cosmos|Carl Sagan||1980|488|Não ficção|ciência,espaço||10492586|
+Cosmos|Carl Sagan||1980|488|Não ficção|ciência,espaço||9788535929881|
 Abraham Lincoln|Carl Sandburg||1926|762|Biografia|guerra,história||115618|
 Hooked|Emily McIntire||2021|352|Romance|romance||14420484|
 Half Girlfriend|Chetan Bhagat||2014|260|Romance|romance||15238213|
-Mrs. Dalloway|Virginia Woolf|Mrs Dalloway|1925|232|Clássico|sociedade,psicológico,morte||6397580|
+Mrs. Dalloway|Virginia Woolf|Mrs Dalloway|1925|240|Clássico|sociedade,psicológico,morte||9786559285204|
 Simon vs. a agenda Homo Sapiens|Becky Albertalli|Simon vs. the Homo Sapiens Agenda|2015|272|Romance|lgbt,juventude,comédia||14628048|
-A dança dos dragões|George R. R. Martin|A Dance with Dragons|2011|1040|Fantasia|intriga,guerra,dragões|As crônicas de gelo e fogo#5|11298743|
+A dança dos dragões|George R. R. Martin|A Dance with Dragons|2011|1040|Fantasia|intriga,guerra,dragões|As crônicas de gelo e fogo#5|9788554516765|
 Fierce King|Sadie Kincaid||2021|282|Contemporâneo|casamento||13007557|
-O festim dos corvos|George R. R. Martin|A Feast for Crows|2005|608|Fantasia|intriga,guerra,dragões|As crônicas de gelo e fogo#4|15139470|
+O festim dos corvos|George R. R. Martin|A Feast for Crows|2005|864|Fantasia|intriga,guerra,dragões|As crônicas de gelo e fogo#4|9788554516130|
 Warriors : Omen of the Stars #4|Erin Hunter||2011|368|Fantasia|aventura||10468310|
 People's History of the United States|Howard Zinn||1980|744|Contemporâneo|história||13251284|
 Ikigai|Chiemi Souen||2021|40|Infantojuvenil|||13110612|
@@ -796,8 +796,8 @@ Artificial Intelligence|Stuart J. Russell||1994|1132|Não ficção|tecnologia||9
 Essencialismo|Greg McKeown|Essentialism|2014|272|Autoajuda|produtividade,escolhas||10401970|a4a3a3
 The Diary of a CEO|Steven Bartlett||2023|358|Não ficção|psicologia||14553482|
 If You Could See the Sun|Ann Liang||2022|352|Fantasia|magia,juventude||13472381|
-Animais Fantasticos e Onde Habitam|J. K. Rowling|Fantastic Beasts and Where to Find Them|2019|42|Fantasia|magia,aventura||9326659|
-O homem do castelo alto|Philip K. Dick|The Man in the High Castle|1962|304|Ficção científica|história,distopia,política||8199586|
+Animais Fantasticos e Onde Habitam|J. K. Rowling|Fantastic Beasts and Where to Find Them|2019|304|Fantasia|magia,aventura||12370358|
+O homem do castelo alto|Philip K. Dick|The Man in the High Castle|1962|304|Ficção científica|história,distopia,política||9788576570769|
 Uglies|Scott Westerfeld||2005|425|Quadrinhos|distopia,amizade,juventude||8502478|
 Ursinho Pooh|A. A. Milne|Winnie-the-Pooh|1926|160|Infantojuvenil|amizade,infância,humor||8610816|
 God of Fury|Rina Kent||2023|624|Romance|romance,clássico||15235900|
@@ -806,7 +806,7 @@ The Strength in Our Scars|Bianca Sparacino||2018|155|Poesia|||14602647|
 Cândido|Voltaire|Candide|1759|128|Clássico|filosofia,humor,aventura||12736044|
 So Good They Can't Ignore You|Cal Newport||2012|304|Outro|||14816693|
 Prophet|Kahlil Gibran||1923|124|Poesia|família,religião,clássico||10424973|
-O oceano no fim do caminho|Neil Gaiman|The Ocean at the End of the Lane|2013|208|Fantasia|infância,magia||7258156|162139
+O oceano no fim do caminho|Neil Gaiman|The Ocean at the End of the Lane|2013|208|Fantasia|infância,magia||9788580573688|
 Educational psychology|Anita Woolfolk Hoy||1987|672|Não ficção|psicologia||13870923|
 The world of psychology|Samuel E. Wood||1992|726|Não ficção|psicologia,ciência,racismo||14616949|
 Bud, Not Buddy|Christopher Paul Curtis||1994|246|Infantojuvenil|história||367106|
@@ -814,32 +814,32 @@ Xógum|James Clavell|Shōgun|1975|559|Histórico|política,guerra,aventura|||
 How to Win at Chess|Levy Rozman||2023|272|Outro|||14135096|
 Everything Is F*cked|Mark Manson||2019|288|Autoajuda|psicologia||13315500|
 Lobos de Calla|Stephen King|Wolves of the Calla|2003|714|Fantasia|aventura,sobrenatural,guerra|A Torre Negra#5|14652470|
-Meio sol amarelo|Chimamanda Ngozi Adichie|Half of a Yellow Sun|2006|448|Contemporâneo|guerra,família,história||8472660|
+Meio sol amarelo|Chimamanda Ngozi Adichie|Half of a Yellow Sun|2006|448|Contemporâneo|guerra,família,história||13440345|
 The Kiss Quotient|Helen Hoang||2018|336|Romance|romance||14635959|
 O mistério do trem azul|Agatha Christie|The Mystery of the Blue Train|1928|272|Suspense|investigação,crime,clássico||14575533|
 Letters to Milena|Franz Kafka||1952|238|Biografia|||15136019|
 Social welfare and social work|Thelma Lee-Mendoza||1981|619|Não ficção|||12805525|
 A guerra da papoula|R. F. Kuang|The Poppy War|2018|512|Fantasia|guerra,academia,magia|A guerra da papoula#1|15163080|
-Eldest|Christopher Paolini||2006|656|Fantasia|magia,dragões,juventude,aventura||10582416|
-Na natureza selvagem|Jon Krakauer|Into the Wild|1996|226|Biografia|viagem,sobrevivência||7387223|
+Eldest|Christopher Paolini||2006|644|Fantasia|magia,dragões,juventude,aventura||9788532520753|
+Na natureza selvagem|Jon Krakauer|Into the Wild|1996|216|Biografia|viagem,sobrevivência||13333686|
 The fountainhead|Ayn Rand||1943|727|Romance|psicologia,filosofia,história,romance||428739|
-Espada de vidro|Victoria Aveyard|Glass Sword|2016|496|Fantasia|realeza,amizade,juventude,romance||12377820|
+Espada de vidro|Victoria Aveyard|Glass Sword|2016|496|Fantasia|realeza,amizade,juventude,romance||9788565765947|
 How To Stop Overthinking Forever|Rithvik Singh||2025|184|Outro|escola||15122359|
 The Witching Hour|Anne Rice||1990|1038|Terror|magia,sobrenatural,família||8443194|
 Come As You Are|Emily Nagoski||2015|416|Autoajuda|||12649641|
 Beauty Is a Wound|Eka Kurniawan||2015|384|Contemporâneo|família||15097261|
 Foundation Science Physics for Class 9|H.C. Verma||2014|142|Outro|escola||9346507|
 Keeping 13|Chloe Walsh||2020|832|Contemporâneo|juventude,clássico,esporte||15178359|
-Tarde demais|Colleen Hoover|Too Late|2018|393|Contemporâneo|||10724633|
+Tarde demais|Colleen Hoover|Too Late|2018|384|Contemporâneo|||9786559813858|
 O remédio maravilhoso do Jorge|Roald Dahl|George's Marvelous Medicine|1991|144|Fantasia|magia,família,humor||14119505|
 Awakening|Kate Chopin||1899|244|Autoajuda|casamento,psicologia,história,romance||13839819|
 English Grammar in Use|Raymond Murphy||2012|392|Não ficção|tecnologia||8454904|
-Otelo|William Shakespeare|Othello|1603|256|Clássico|casamento,intriga,vingança||12335148|
+Otelo|William Shakespeare|Othello|1603|256|Clássico|casamento,intriga,vingança||12373121|
 The House on Mango Street|Sandra Cisneros||1983|128|Infantojuvenil|juventude,contos||487828|
 Spare|Duke of Sussex Prince Harry||2023|410|Biografia|realeza||14630117|
-A escolha dos três|Stephen King|The Drawing of the Three|1987|0|Fantasia|aventura,sobrenatural,mistério|A Torre Negra#2||
+A escolha dos três|Stephen King|The Drawing of the Three|1987|416|Fantasia|aventura,sobrenatural,mistério|A Torre Negra#2|9788581050225|
 Adeus às armas|Ernest Hemingway|A Farewell to Arms|1929|304|Clássico|guerra,romance,drama||14844167|
-Caninos Brancos|Jack London|White Fang|2014|266|Suspense|aventura,sobrevivência,clássico||14534828|
+Caninos Brancos|Jack London|White Fang|2014|217|Suspense|aventura,sobrevivência,clássico||9788572328470|
 Entre quatro paredes|B.A. Paris|Behind Closed Doors|2019|266|Suspense|casamento,família,psicologia||12459727|
 Human Resource Management|Gary Dessler||1994|720|Não ficção|trabalho||9334439|
 Little Stranger|Leigh Rivers||2023|272|Contemporâneo|||15213201|
@@ -867,18 +867,18 @@ Who Will Cry When You Die?|Robin S. Sharma||1999|225|Autoajuda|psicologia,religi
 One fish, two fish, red fish, blue fish|Dr. Seuss||1960|62|Fantasia|história||13196460|
 Walden|Henry David Thoreau||1854|344|Biografia|filosofia,política,história,clássico||13471631|
 A Discovery of Witches|Deborah Harkness||2011|579|Terror|magia,vampiros,sobrenatural,romance||6998669|
-De férias com você|Emily Henry|People We Meet on Vacation|2021|352|Romance|comédia,amizade,viagem||10476782|ff8c59
+De férias com você|Emily Henry|People We Meet on Vacation|2021|352|Romance|comédia,amizade,viagem||9786559241187|
 Fox in Socks|Dr. Seuss||1965|62|Poesia|humor||254554|
 Lonesome Dove|Larry McMurtry||1985|945|Histórico|aventura,romance||8376342|
 O sol também se levanta|Ernest Hemingway|Sun Also Rises|1982|265|Histórico|guerra,história,clássico||7934680|
 The New Girl|Robert Lawrence Stine||1989|168|Terror|sobrenatural,amizade,juventude||408243|
 The Secret Language of Relationships|Gary Goldschneider||1997|819|Não ficção|casamento,psicologia||14850089|
 Assim falou Zaratustra|Friedrich Nietzsche|Also sprach Zarathustra|1883|408|Não ficção|filosofia||8170137|
-O vampiro Lestat|Anne Rice|The Vampire Lestat|1985|480|Terror|vampiros,romance,sobrenatural|Crônicas vampirescas#2|8579529|
+O vampiro Lestat|Anne Rice|The Vampire Lestat|1985|468|Terror|vampiros,romance,sobrenatural|Crônicas vampirescas#2|9788532509765|
 Physics|Aristóteles||1472|301|Não ficção|filosofia,ciência||8600807|
 Black Beauty|Anna Sewell||1877|206|Infantojuvenil|história,clássico||1846517|
 Sempre vivemos no castelo|Shirley Jackson|We Have Always Lived in the Castle|1962|256|Terror|família,psicológico,mistério||11545332|
-Cama de Gato|Kurt Vonnegut|Cat's Cradle|2017|280|Ficção científica|humor,clássico||10376635|
+Cama de Gato|Kurt Vonnegut|Cat's Cradle|2017|280|Ficção científica|humor,clássico||9788576573876|
 Brain Damage|Freida McFadden||2016|392|Suspense|crime,psicologia||15263337|
 Jogo perigoso|Stephen King|Gerald's Game|1992|358|Terror|psicológico,sobrevivência,solidão|||
 Mundo Perdido|Michael Crichton|The Lost World|1996|480|Ficção científica|||15131545|
@@ -897,64 +897,64 @@ Wicca|Scott Cunningham||1988|218|Fantasia|magia,religião||667091|
 After We Collided|Anna Todd||2014|671|Romance|romance||9259644|
 One up on Wall Street|Peter Lynch||1989|320|Não ficção|dinheiro,trabalho||15091628|
 Physics for Scientists and Engineers|Paul A. Tipler||1990|1116|Não ficção|ciência,tecnologia||1855028|
-Stardust|Neil Gaiman||1997|213|Quadrinhos|magia,aventura,romance||9638617|
-O Menino Prodígio do Crime|Eoin Colfer|Artemis Fowl|2001|288|Fantasia|magia,espaço,família,aventura||10196132|
+Stardust|Neil Gaiman||1997|280|Quadrinhos|magia,aventura,romance||9786555320640|
+O Menino Prodígio do Crime|Eoin Colfer|Artemis Fowl|2001|288|Fantasia|magia,espaço,família,aventura||9788501113061|
 Organizational Behavior|Stephen P. Robbins||1979|720|Não ficção|psicologia,trabalho||10620605|
-Convergente|Veronica Roth|Allegiant|2013|480|Ficção científica|distopia,juventude,guerra|Divergente#3|7276393|
-Fundação e Império|Isaac Asimov|Foundation and Empire|1952|256|Ficção científica|espaço,política,clássico|Fundação#2||
-A pérola|John Steinbeck|The Pearl|1945|96|Infantojuvenil|família||96842|
+Convergente|Veronica Roth|Allegiant|2013|528|Ficção científica|distopia,juventude,guerra|Divergente#3|9786555323962|
+Fundação e Império|Isaac Asimov|Foundation and Empire|1952|248|Ficção científica|espaço,política,clássico|Fundação#2|9788576570677|
+A pérola|John Steinbeck|The Pearl|1945|124|Infantojuvenil|família||9788501004079|
 Darkly Dreaming Dexter|Jeffry P. Lindsay||2004|304|Suspense|investigação,crime,psicologia||167448|
 Mercury and Me|Jim Hutton||1994|211|Biografia|lgbt||15160208|
 Dog Man Unleashed|Dav Pilkey||2016|224|Quadrinhos|investigação,humor,aventura||15167275|
 Confissões|Augustine of Hippo|The confessions of St. Augustine|1595|295|Biografia|religião||15268487|
-O cavalo e seu menino|C. S. Lewis|The Horse and His Boy|1954|208|Fantasia|aventura,magia,clássico|As crônicas de Nárnia#5|9184792|
+O cavalo e seu menino|C. S. Lewis|The Horse and His Boy|1954|208|Fantasia|aventura,magia,clássico|As crônicas de Nárnia#5|9786555115314|
 Authoritative Calvin and Hobbes|Bill Watterson||1988|253|Quadrinhos|humor||15213243|
 Make It Stick|Henry L. Roediger||2014|336|Não ficção|||14840295|
 O temor do sábio|Patrick Rothfuss|The Wise Man's Fear|2011|960|Fantasia|magia,academia,aventura|A crônica do matador do rei#2|8155428|
 The Time Traveler's Wife|Audrey Niffenegger||2003|546|Ficção científica|||8383236|
 Models|Mark Manson||2016|306|Não ficção|psicologia,romance||12919153|
-Objetos cortantes|Gillian Flynn|Sharp Objects|2006|254|Suspense|psicológico,família,crime||12749839|1c282f
+Objetos cortantes|Gillian Flynn|Sharp Objects|2006|256|Suspense|psicológico,família,crime||9788580576580|
 The Joy Luck Club|Amy Tan||1989|332|Contemporâneo|família,amizade,psicologia,morte||14816101|
 The Simple Path to Wealth|J. L. Collins||2000|289|Não ficção|dinheiro,trabalho||15088716|
 A origem das espécies|Charles Darwin|On the Origin of Species|1859|608|Não ficção|ciência,história||8539894|
 Her Soul to Take|Harley Laroux||2021|496|Terror|magia,sobrenatural||15089277|
 Never Finished|David Goggins||2022|312|Autoajuda|psicologia||13180934|
-Sejamos todos feministas|Chimamanda Ngozi Adichie|We Should All Be Feminists|2014|64|Não ficção|feminismo||11324542|f5e6a5
+Sejamos todos feministas|Chimamanda Ngozi Adichie|We Should All Be Feminists|2014|64|Não ficção|feminismo||9788535925470|
 Stonekeeper|Kazu Kibuishi||2008|192|Quadrinhos|sobrenatural,família,aventura||14649651|
 Aniquilação|Jeff VanderMeer|Annihilation|2014|200|Ficção científica|distopia,sobrenatural,aventura||12919132|
-Madame Bovary|Gustave Flaubert|Madame Bovary|1857|432|Clássico|casamento,drama,sociedade||12993424|
-Dublinenses|James Joyce|Dubliners|1914|272|Clássico|contos,sociedade||8216412|
+Madame Bovary|Gustave Flaubert|Madame Bovary|1857|432|Clássico|casamento,drama,sociedade||12373065|
+Dublinenses|James Joyce|Dubliners|1914|272|Clássico|contos,sociedade||12373126|
 O signo dos quatro|Arthur Conan Doyle|The Sign of the Four|1890|184|Suspense|investigação,clássico||12370470|
 Você pode curar sua vida|Louise L. Hay|You Can Heal Your Life|1984|224|Autoajuda|saúde mental,psicologia||12372708|
 You're Too Good to Feel This Bad|Nate Dallas||2020|256|Autoajuda|psicologia,filosofia||11291723|
-A menina da montanha|Tara Westover|Educated|2018|384|Biografia|família,superação,juventude||8314077|
-As terras devastadas|Stephen King|The Waste Lands|1991|0|Fantasia|aventura,sobrenatural,guerra|A Torre Negra#3||
+A menina da montanha|Tara Westover|Educated|2018|384|Biografia|família,superação,juventude||12919037|
+As terras devastadas|Stephen King|The Waste Lands|1991|656|Fantasia|aventura,sobrenatural,guerra|A Torre Negra#3|9788581050881|
 Women Who Think Too Much|Susan Nolen-Hoeksema||2003|288|Autoajuda|psicologia||581246|
 Mindhunter|John E. Douglas||1995|384|Não ficção|crime,psicologia,política||12750828|
 Their Eyes Were Watching God|Zora Neale Hurston||1937|231|Histórico|casamento,psicologia,romance,clássico||23500|
 You/2|Price Pritchett||1987|35|Não ficção|trabalho||1684030|
 DotCom Secrets|Russell Brunson||2011|424|Não ficção|trabalho,tecnologia||13442898|
 The wimpy kid movie diary|Jeff Kinney||2010|208|Infantojuvenil|família||10829402|
-Ao farol|Virginia Woolf|To the Lighthouse|1968|240|Contemporâneo|casamento,família,psicologia,morte||11730428|
-Homo Deus|Yuval Noah Harari||2015|448|Não ficção|tecnologia,ciência||7914168|331714
+Ao farol|Virginia Woolf|To the Lighthouse|1968|232|Contemporâneo|casamento,família,psicologia,morte||15268558|
+Homo Deus|Yuval Noah Harari||2015|448|Não ficção|tecnologia,ciência||9788535928198|
 O mercador de Veneza|William Shakespeare|The Merchant of Venice|1597|224|Clássico|racismo,religião,intriga||14938529|
 One Flew Over the Cuckoo's Nest|Ken Kesey||1962|281|Contemporâneo|psicologia,clássico||12390600|
-A maldição do cigano|Stephen King|Thinner|1985|318|Ficção científica|sobrenatural||14650931|
+A maldição do cigano|Stephen King|Thinner|1985|169|Ficção científica|sobrenatural||12373117|
 Maurice|E. M. Forster||1971|256|Histórico|juventude,lgbt,clássico||248728|
 Passing|Nella Larsen||1929|206|Clássico|amizade,psicologia,racismo||230430|
 Silent Vows|Jill Ramsower||2022|348|Romance|romance||13579133|
-O cálice dos Deuses|Rick Riordan|The Chalice of the Gods|2023|272|Fantasia|aventura||15129602|
+O cálice dos Deuses|Rick Riordan|The Chalice of the Gods|2023|272|Fantasia|aventura||9786555606492|
 Refugee|Alan Gratz||2017|352|Infantojuvenil|juventude,aventura,sobrevivência||8100631|
 The Girl in Room 105|Chetan Bhagat||2018|312|Suspense|romance||9637345|
 A arte de fazer acontecer|David Allen|Getting Things Done|2001|256|Autoajuda|hábitos,trabalho||10482408|
 Consumer behavior|Leon G. Schiffman||1978|688|Autoajuda|||84080|
-Heart Bones|Colleen Hoover||2020|336|Contemporâneo|||14546652|
+Até o verão terminar|Colleen Hoover|Heart Bones|2020|336|Contemporâneo|||9786559810376|||s
 Until Love Sets Us Apart|Aditya Nighhot||2018|232|Outro|escola||10466612|
 Como água para chocolate|Laura Esquivel|Como agua para chocolate|1989|272|Contemporâneo|romance,família,magia||8372632|
-Doutor Sono|Stephen King|Doctor Sleep|2013|480|Terror|sobrenatural,família,drama|O iluminado#2|15156029|
+Doutor Sono|Stephen King|Doctor Sleep|2013|480|Terror|sobrenatural,família,drama|O iluminado#2|9788581052434|
 O método Silva de controle mental|José Silva|The Silva mind control method|1977|221|Autoajuda|psicologia||14572344|
 Percy Jackson's Greek Heroes|Rick Riordan||2015|528|Fantasia|mitologia,clássico||13012029|
-Rose Madder|Stephen King||1995|539|Terror|casamento,psicologia||12373676|
+Rose Madder|Stephen King||1995|480|Terror|casamento,psicologia||9788581050317|
 Abnormal psychology|Gerald C. Davison||1974|648|Não ficção|psicologia||15148524|
 Miss Nelson is missing!|Harry Allard||1977|32|Infantojuvenil|||255718|
 Boundaries|Henry Cloud||1992|400|Autoajuda|filosofia,religião||12465710|
@@ -966,7 +966,7 @@ O conde enfeitiçado|Julia Quinn|When He Was Wicked|2004|400|Romance|romance,soc
 Why I am an atheist|Bhagat Singh||2008|30|Não ficção|filosofia||15254322|
 How to talk to anyone, anytime, anywhere|Larry King||1995|220|Autoajuda|psicologia||321721|
 Jungle Book|Rudyard Kipling||1893|192|Infantojuvenil|aventura,contos||10635031|
-A escolha|Kiera Cass|The One|2014|352|Romance|distopia,realeza,juventude|A seleção#3|7284881|e3d2c0
+A escolha|Kiera Cass|The One|2014|352|Romance|distopia,realeza,juventude|A seleção#3|9788565765749|
 Emotional Intelligence 2.0|Travis Bradberry||2009|192|Autoajuda|psicologia,trabalho||15138785|
 Painted Scars|Neva Altaj||2022|238|Suspense|crime,casamento,romance||13260662|
 Defy Me|Tahereh Mafi||2019|368|Ficção científica|guerra||10499433|
@@ -975,7 +975,7 @@ Você está brincando, Sr. Feynman!|Richard P. Feynman|Surely You're Joking, Mr.
 American Roommate Experiment|Elena Armas||2022|400|Romance|romance||15129800|
 Manifest|Roxie Nafousi||2022|192|Outro|escola||13162460|
 Jung's map of the soul|Murray Stein||1998|244|Não ficção|psicologia||6739547|
-A última batalha|C. S. Lewis|The Last Battle|1956|192|Fantasia|aventura,magia,clássico|As crônicas de Nárnia#7|6529226|
+A última batalha|C. S. Lewis|The Last Battle|1956|192|Fantasia|aventura,magia,clássico|As crônicas de Nárnia#7|9786560050075|
 Ballad of Never After|Stephanie Garber||2022|416|Fantasia|magia,juventude||15089716|
 Dança macabra|Stephen King|Danse Macabre|1981|432|Terror|livros,história,psicológico||8443662|
 The myth of Sisyphus|Albert Camus||1955|212|Contemporâneo|mitologia,filosofia,história||12726570|
@@ -983,14 +983,14 @@ Your Next Five Moves|Patrick Bet-David||2020|320|Não ficção|||10961423|
 Forex|G. Smith||2016|76|Outro|escola||12036373|
 Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow|Aurélien Géron||2019|856|Não ficção|||9388208|
 Kybalion|Three Initiates||1912|108|Romance|psicologia,filosofia,religião,história||12494334|
-A coragem de ser imperfeito|Brené Brown|Daring Greatly|2012|215|Autoajuda|psicologia,relacionamentos||13527131|
+A coragem de ser imperfeito|Brené Brown|Daring Greatly|2012|208|Autoajuda|psicologia,relacionamentos||9788543104331|
 Fernão Capelo Gaivota|Richard Bach|Jonathan Livingston Seagull|1988|152|Infantojuvenil|psicologia||15107794|
-Terms and Conditions|Lauren Asher||2022|492|Romance|romance||13141007|
+Terms and Conditions|Lauren Asher||2022|494|Romance|romance||15224562|
 Build, Don't Talk|Raj Shamani||2023|224|Outro|escola||13329405|
 Forever|Judy Blume||1957|208|Infantojuvenil|família,juventude,história||2787967|
 Magic of the Lost Temple|Sudha Murti||2015|164|Infantojuvenil|clássico||15091722|
-Casa de terra e sangue|Sarah J. Maas|House of Earth and Blood|2020|896|Fantasia|romance,anjos,mistério|Cidade da lua crescente#1|9289603|8f191c
-Encontro com Rama|Arthur C. Clarke|Rendezvous with Rama|1973|288|Ficção científica|espaço,aventura,ciência||15131551|
+Casa de terra e sangue|Sarah J. Maas|House of Earth and Blood|2020|896|Fantasia|romance,anjos,mistério|Cidade da lua crescente#1|9786555871708|
+Encontro com Rama|Arthur C. Clarke|Rendezvous with Rama|1973|288|Ficção científica|espaço,aventura,ciência||9788576574798|
 Introduction to Psychology|Clifford Thomas Morgan||1956|724|Não ficção|psicologia,filosofia||15093097|
 Out of my mind|Sharon M. Draper||2010|295|Infantojuvenil|família||12749887|
 A New Earth|Eckhart Tolle||2005|313|Autoajuda|religião||7147973|
@@ -1003,9 +1003,9 @@ The 7 habits of highly effective teens|Sean Covey||1998|266|Autoajuda|juventude,
 Alex rider|Anthony Horowitz|Stormbreaker|2007|240|Quadrinhos|investigação,infância||12588749|
 Uma vida com propósito|Rick Warren|The Purpose Driven Life|2002|352|Autoajuda|religião,filosofia||2659003|
 A garota que amava Tom Gordon|Stephen King|The Girl Who Loved Tom Gordon|1999|272|Terror|sobrevivência,infância,psicológico||14653580|
-A rainha do nada|Holly Black|The Queen of Nothing|2019|308|Fantasia|feericos,intriga,romance|O povo do ar#3|9146990|d7e1ee
-Sem esperança|Colleen Hoover|Losing Hope|2013|341|Romance|drama,superação,família|Um caso perdido#2|9326787|
-O poço da ascensão|Brandon Sanderson|The Well of Ascension|2007|736|Fantasia|magia,guerra,intriga|Mistborn#2|14658341|8a766e
+A rainha do nada|Holly Black|The Queen of Nothing|2019|294|Fantasia|feericos,intriga,romance|O povo do ar#3|9786555871432|
+Sem esperança|Colleen Hoover|Losing Hope|2013|320|Romance|drama,superação,família|Um caso perdido#2|9786559811045|
+O poço da ascensão|Brandon Sanderson|The Well of Ascension|2007|736|Fantasia|magia,guerra,intriga|Mistborn#2|9786581339258|
 Piranesi|Susanna Clarke||2020|276|Fantasia|clássico||13228480|
 On Earth We're Briefly Gorgeous|Ocean Vuong||2019|256|Contemporâneo|família,juventude,lgbt||10368501|
 Algorithms to Live By|Brian Christian||2016|351|Não ficção|tecnologia||15148503|
@@ -1021,13 +1021,13 @@ Crazy Rich Asians|Kevin Kwan||2013|403|Contemporâneo|família||14617370|
 Fearless|Lauren Roberts||2025|504|Fantasia|juventude,aventura,sobrevivência||15273849|
 My Name Is Stilton, Geronimo Stilton|Elisabetta Dami||1999|102|Terror|vampiros,humor,aventura||10414844|
 The Second World War|Winston S. Churchill||1941|1030|Biografia|guerra,trabalho,política,história||15058945|
-Babel|R. F. Kuang||2022|624|Fantasia|academia,história,revolução||14650748|
+Babel|R. F. Kuang||2022|592|Fantasia|academia,história,revolução||9788551008997|
 Different Seasons|Stephen King||1982|560|Não ficção|crime,guerra||14654816|
 Dork Diaries 15|Rachel Renée Russell||2010|320|Contemporâneo|família,amizade,juventude,humor||10207307|
 Stellarlune|Shannon Messenger||2022|728|Fantasia|magia,amizade,aventura||12993270|
 The blue umbrella|Ruskin Bond||1974|64|Infantojuvenil|||10835898|
 The Devil in the White City|Erik Larson||2003|464|Suspense|crime,história||229577|
-Corte de gelo e estrelas|Sarah J. Maas|A Court of Frost and Starlight|2018|238|Fantasia|romance,feericos|Corte de espinhos e rosas#4|12919334|
+Corte de gelo e estrelas|Sarah J. Maas|A Court of Frost and Starlight|2018|238|Fantasia|romance,feericos|Corte de espinhos e rosas#4|9788501115607|
 Every Summer After|Carley Fortune||2022|320|Romance|romance||15105890|
 The 3 mistakes of my life|Chetan Bhagat||1990|280|Contemporâneo|trabalho||10552141|
 Amêndoas|Won-pyung Sohn|Almond|2017|288|Contemporâneo|juventude,amizade,saúde mental||11654300|bd3a8a
@@ -1039,25 +1039,25 @@ One thousand ways to make $1000|Frances Mary Cowan Minaker||1940|478|Não ficç�
 The Baby-Sitters Club: The Truth about Stacey|Raina Telgemeier||2006|144|Quadrinhos|amizade||14829390|
 Island of Dr. Moreau Illustrated|H. G. Wells||1896|160|Quadrinhos|sobrevivência,clássico||13845427|
 Tales from a Not-So-Dorky Drama Queen|Rachel Renée Russell||2009|331|Quadrinhos|amizade,humor||10609995|
-O Lobo da Estepe|Hermann Hesse|Steppenwolf|1995|256|Infantojuvenil|psicologia||7998596|
+O Lobo da Estepe|Hermann Hesse|Steppenwolf|1995|252|Infantojuvenil|psicologia||9788501113887|
 The Eyes of the Dragon|Stephen King||1959|400|Ficção científica|magia,dragões,realeza,sobrenatural||14655146|
 Little girl lost|Drew Barrymore||1990|303|Biografia|||12181733|
 Nicomachean Ethics|Aristóteles||1558|372|Não ficção|amizade,filosofia,política,história||15264465|
 The Hawthorne Legacy|Jennifer Lynn Barnes||2021|384|Suspense|investigação,juventude,romance||12526227|
-O martelo de Thor|Rick Riordan|The Hammer of Thor|2016|400|Fantasia|mitologia,juventude,aventura,lgbt||15129620|
+O martelo de Thor|Rick Riordan|The Hammer of Thor|2016|400|Fantasia|mitologia,juventude,aventura,lgbt||9788551000700|
 Pinóquio|Carlo Collodi|Le avventure di Pinocchio|1883|240|Infantojuvenil|aventura,magia,infância|||
-Segunda Fundação|Isaac Asimov|Second Foundation|1953|272|Ficção científica|espaço,política,clássico|Fundação#3|14654540|
+Segunda Fundação|Isaac Asimov|Second Foundation|1953|240|Ficção científica|espaço,política,clássico|Fundação#3|9788576570684|
 Something I Never Told You|Shravya Bhinder||2019|256|Contemporâneo|clássico||10078644|
 1984|Michael Dean||2003|72|Ficção científica|distopia,política||15145130|
-A cadeira de prata|C. S. Lewis|The Silver Chair|1953|217|Fantasia|aventura,magia,clássico|As crônicas de Nárnia#4|6950992|
-Brisingr|Christopher Paolini||2004|784|Fantasia|magia,dragões||14425859|
+A cadeira de prata|C. S. Lewis|The Silver Chair|1953|217|Fantasia|aventura,magia,clássico|As crônicas de Nárnia#4|9786555115215|
+Brisingr|Christopher Paolini||2004|708|Fantasia|magia,dragões||9786555320602|
 The Claiming of Sleeping Beauty|Anne Rice||1983|253|Romance|romance||8669829|
 A lógica do Cisne Negro|Nassim Nicholas Taleb|The Black Swan|2005|462|Contemporâneo|psicologia,filosofia,trabalho||12919104|
 Inmate|Freida McFadden||2022|336|Suspense|crime,psicologia||15226270|
 1984 and Animal Farm|George Orwell||1949|360|Ficção científica|distopia,política,clássico||10586018|
 Uma Longa Caminhada - Memórias de um menino soldado|Ishmael Beah|A Long Way Gone|2007|229|Infantojuvenil|guerra,história||11593149|
 The antecedents of self-esteem|Stanley Coopersmith||1967|283|Não ficção|psicologia||14839456|
-A abadia de Northanger|Jane Austen|Northanger Abbey|1817|264|Clássico|clássico,humor,sociedade||15161248|
+A abadia de Northanger|Jane Austen|Northanger Abbey|1817|255|Clássico|clássico,humor,sociedade||9788544000199|
 Airframe|Michael Crichton||1996|431|Contemporâneo|aventura||8401090|
 O aprendiz de Morte|Terry Pratchett|Mort|2002|356|Ficção científica|humor,morte||15065175|
 The Highly Sensitive Person|Elaine N. Aron||1996|272|Autoajuda|psicologia,trabalho||11633953|
@@ -1069,18 +1069,18 @@ Criando um segundo cérebro|Tiago Forte|Building a Second Brain|2023|240|Autoaju
 Children of Time|Adrian Tchaikovsky||2015|629|Ficção científica|distopia,hábitos,ciência,sobrevivência||15137572|
 Final Offer|Lauren Asher||2023|578|Romance|romance||13258475|
 Líderes se servem por último|Simon Sinek|Leaders Eat Last|2014|304|Autoajuda|trabalho,sociedade||8246311|
-Memórias de uma Gueixa|Arthur Golden|Memoirs of a Geisha|1997|512|Histórico|história||747457|
-O mundo assombrado pelos demônios|Carl Sagan|The Demon-Haunted World|1995|512|Não ficção|ciência||13318322|
+Memórias de uma Gueixa|Arthur Golden|Memoirs of a Geisha|1997|1998|Histórico|história||9960060|
+O mundo assombrado pelos demônios|Carl Sagan|The Demon-Haunted World|1995|512|Não ficção|ciência||9788535908343|
 Um Cântico Para Leibowitz|Walter M. Miller Jr|A Canticle for Leibowitz|1984|400|Ficção científica|guerra,religião,ciência,sobrevivência||10376613|
-A faca sutil|Philip Pullman|The Subtle Knife|1997|350|Fantasia|aventura,magia,mistério|Fronteiras do universo#2|12614549|
+A faca sutil|Philip Pullman|The Subtle Knife|1997|304|Fantasia|aventura,magia,mistério|Fronteiras do universo#2|9788573028430|
 A vegetariana|Han Kang|The Vegetarian|2007|176|Contemporâneo|família,psicológico||14945694|
-Mitologia nórdica|Neil Gaiman|Norse Mythology|2017|304|Fantasia|mitologia,contos,aventura||7898682|
-O labirinto de fogo|Rick Riordan|The Burning Maze|2018|368|Fantasia|mitologia,aventura||15129613|
+Mitologia nórdica|Neil Gaiman|Norse Mythology|2017|288|Fantasia|mitologia,contos,aventura||9788551001288|
+O labirinto de fogo|Rick Riordan|The Burning Maze|2018|368|Fantasia|mitologia,aventura||9788551003312|
 Bound by Honor|Cora Reilly||2014|317|Romance|romance||15106342|
 Longo caminho para a liberdade|Nelson Mandela|Long Walk to Freedom|1994|643|Biografia|política,superação,racismo||12702407|
 Meia-noite e quatro|Stephen King|Four Past Midnight|2000|768|Terror|romance,contos||293530|
 Um amor para recordar|Nicholas Sparks|A Walk to Remember|1999|144|Romance|romance,juventude,drama||13200905|
-Mulheres Perfeitas|Ira Levin|The Stepford Wives|1972|160|Ficção científica|amizade,feminismo,clássico||13340017|
+Mulheres Perfeitas|Ira Levin|The Stepford Wives|1972|159|Ficção científica|amizade,feminismo,clássico||13219274|
 Redwall|Brian Jacques||1986|352|Quadrinhos|aventura||1199649|
 A náusea|Jean-Paul Sartre|La Nausée|1938|224|Clássico|filosofia,psicológico||9393973|
 Chicka Chicka Boom Boom|Bill Martin Jr||1989|40|Poesia|||761508|
@@ -1093,27 +1093,27 @@ Art of Reading Minds|Henrik Fexeus||2019|256|Não ficção|psicologia||15162727|
 Big Magic|Elizabeth Gilbert||2014|299|Não ficção|magia||15028416|
 Folhas de relva|Walt Whitman|Leaves of Grass|1855|446|Poesia|filosofia,sociedade,amizade||12366160|
 Getting Started Becoming a Master Hacker|Occupytheweb||2019|358|Outro|escola||13320965|
-Love: a história de Lisey|Stephen King|Lisey's Story|2006|528|Terror|psicológico,livros,sobrenatural|||
-O trono de fogo|Rick Riordan|The Throne of Fire|2011|400|Fantasia|mitologia,magia,aventura|As crônicas dos Kane#2|15129781|
+Love: a história de Lisey|Stephen King|Lisey's Story|2006|544|Terror|psicológico,livros,sobrenatural||9788573028935|
+O trono de fogo|Rick Riordan|The Throne of Fire|2011|400|Fantasia|mitologia,magia,aventura|As crônicas dos Kane#2|9788580570922|
 Rich Dad's Guide to Investing|Robert T. Kiyosaki||2000|384|Contemporâneo|dinheiro,trabalho||288182|
 The Scorch Trials|James Dashner||2010|384|Ficção científica|distopia,juventude,trabalho,ciência||8572864|
-Charlie e o grande elevador de vidro|Roald Dahl|Charlie and the Great Glass Elevator|1972|170|Infantojuvenil|aventura,espaço,humor||7893583|
+Charlie e o grande elevador de vidro|Roald Dahl|Charlie and the Great Glass Elevator|1972|190|Infantojuvenil|aventura,espaço,humor||9788533613928|
 Elementos de Euclides dos seis primeiros livros, do undecimo, e duodecimo|da versão latina de Federico Commandino|The elements of Euclid|1792|420|Não ficção|clássico||1736063|
-Os filhos da meia-noite|Salman Rushdie|Midnight's Children|1981|576|Contemporâneo|história,família,política|||
+Os filhos da meia-noite|Salman Rushdie|Midnight's Children|1981|608|Contemporâneo|história,família,política||9788535909418|
 The Things We Leave Unfinished|Rebecca Yarros||2021|448|Histórico|||15103257|
 Hunger Games Trilogy|Suzanne Collins||2010|1155|Ficção científica|distopia,juventude,aventura,sobrevivência||14854851|
 Jaws|Peter Benchley||1973|311|Terror|investigação,aventura||14614945|
 Princípios|Ray Dalio|Principles|2017|608|Autoajuda|trabalho,filosofia||13121083|
 80 poemas de Emily Dickinson|Emily Dickinson|Poems|1978|264|Poesia|||2848797|
 Great Hunt|Robert Jordan||1990|688|Fantasia|magia,aventura||10239734|
-Os últimos casos de Sherlock Holmes|Arthur Conan Doyle|Casebook of Sherlock Holmes|1927|256|Suspense|investigação,história,contos,clássico||952420|
-Rangers Ordem Dos Arqueiros 1 - Ruínas De Gorlan|John Flanagan|Ruins of Gorlan|2009|249|Ficção científica|aventura||6994808|
+Os últimos casos de Sherlock Holmes|Arthur Conan Doyle|Casebook of Sherlock Holmes|1927|192|Suspense|investigação,história,contos,clássico||9788595085404|
+Rangers Ordem Dos Arqueiros 1 - Ruínas De Gorlan|John Flanagan|Ruins of Gorlan|2009|288|Ficção científica|aventura||10189218|
 The Worldly Philosophers|Robert L. Heilbroner||1953|320|Biografia|história||13297860|
 No, David!|David Shannon||1998|32|Infantojuvenil|família,humor,aventura,psicologia||15136178|
 Pragmatic Programmer|Andrew Hunt||1999|352|Não ficção|trabalho,tecnologia||15111148|
 Save me an orange|Hayley Grace||2024|114|Poesia|||15217280|
 Dogman|Dav Pilkey||2016|240|Quadrinhos|investigação,humor,aventura||12804492|
-Lugar nenhum|Neil Gaiman|Neverwhere|1996|388|Fantasia|aventura,sobrenatural,mistério||13872807|
+Lugar nenhum|Neil Gaiman|Neverwhere|1996|388|Fantasia|aventura,sobrenatural,mistério||12372741|
 Revolution 2020|Chetan Bhagat||2011|296|Contemporâneo|amizade||12633079|
 Gideon the Ninth|Tamsyn Muir||2019|448|Ficção científica|magia,sobrenatural,aventura,lgbt||12041133|
 In Sheep's Clothing|George K. Simon||1996|172|Autoajuda|família,psicologia||729226|
@@ -1121,7 +1121,7 @@ Never Never|Colleen Hoover||2016|400|Suspense|amizade,juventude,romance||1383099
 The wisdom of insecurity|Alan Watts||1951|152|Não ficção|psicologia,filosofia,religião||8355204|
 Guards! Guards!|Terry Pratchett||1989|384|Ficção científica|humor,clássico||13553505|
 Mago e vidro|Stephen King|Wizard and Glass|1997|696|Fantasia|aventura,sobrenatural,magia|A Torre Negra#4|13124799|
-Public speaking and influencing men in business|Dale Carnegie||1926|273|Autoajuda|psicologia,trabalho||6555249|
+Public speaking and influencing men in business|Dale Carnegie||1926|275|Autoajuda|psicologia,trabalho||10575358|
 The Art of Public Speaking|Stephen E. Lucas||1983|450|Contemporâneo|trabalho||15275912|
 Ultralearning|Scott Young||2019|304|Ficção científica|psicologia,hábitos,trabalho||14595853|
 A importância de ser prudente|Oscar Wilde|The Importance of Being Earnest|1895|128|Clássico|humor,sociedade||1260453|
@@ -1130,21 +1130,21 @@ Pequenos incêndios por toda parte|Celeste Ng|Little Fires Everywhere|2017|336|C
 Diary of an 8-Bit Warrior|Cube Kid||2014|256|Infantojuvenil|aventura,tecnologia||12843243|
 Suicide Notes|Michael Thomas Ford||2008|304|Infantojuvenil|juventude,lgbt||11959445|
 Big Nate Blasts Off|Lincoln Peirce||2016|218|Quadrinhos|amizade,juventude,humor||13490078|
-Politics|Aristóteles||1492|314|Poesia|política,história||2494848|
+Politics|Aristóteles||1492|316|Poesia|política,história||2869766|
 Ser Mortal|Atul Gawande|Being Mortal|2014|282|Não ficção|psicologia,morte||12621617|
 What Happened to You?|Bruce D. Perry||2021|304|Contemporâneo|||15099736|
 Little House in the Big Woods|Laura Ingalls Wilder||1932|238|Infantojuvenil|família,infância||25398|
-As mil partes do meu coração|Colleen Hoover|Without Merit||384|Romance|família,psicologia,romance||12919131|
+As mil partes do meu coração|Colleen Hoover|Without Merit||336|Romance|família,psicologia,romance||9788501115744|
 Pachinko|Min Jin Lee||2017|528|Histórico|família,imigração||8044605|eeebd7
 É assim que se perde a guerra do tempo|Amal El-Mohtar|This Is How You Lose the Time War|2021|192|Ficção científica|lgbt,clássico||15088366|
 Elements of Style, Fourth Edition|Jr William Strunk||1920|68|Não ficção|||13080855|
-King of Envy|Ana Huang||2025|528|Outro|||15129532|
+Rei da inveja|Ana Huang|King of Envy|2025|528|Outro|||9786555659580|||s
 The Little Book of Common Sense Investing|John C. Bogle||2007|240|Contemporâneo|dinheiro,trabalho||1239500|
 Find Me|André Aciman||2019|260|Contemporâneo|lgbt||9120218|
-Maybe Not|Colleen Hoover||2014|120|Romance|amizade,romance||12856716|
+Talvez não|Colleen Hoover|Maybe Not|2014|144|Romance|amizade,romance||9786559815319|||s
 The City of Ember|Jeanne DuPrau||1998|288|Quadrinhos|magia||232299|
 Not Without My Daughter|Betty Mahmoody||1987|423|Biografia|casamento,família,política||8404291|
-Orlando|Virginia Woolf||1988|223|Contemporâneo|história||15269221|
+Orlando|Virginia Woolf||1988|305|Contemporâneo|história||9788544002131|
 Patternmaking for fashion design|Helen Joseph Armstrong||1987|821|Não ficção|família||7042781|
 Unfuck Your Brain|Faith G. Harper||2017|191|Não ficção|psicologia,trabalho||10526429|
 Como treinar o seu dragão|Cressida Cowell|How to Train Your Dragon|2004|224|Fantasia|dragões,humor,aventura,contos||15166850|
@@ -1153,7 +1153,7 @@ A cabana do pai Tomás|Harriet Beecher Stowe|Uncle Tom's Cabin|1852|464|Clássic
 Antifragile|Nassim Nicholas Taleb||2012|519|Contemporâneo|família,psicologia,filosofia,trabalho||7902115|
 Chokehold|Leigh Rivers||2024|438|Suspense|esporte||14647329|
 Vinte poemas de amor e uma canção desesperada|Pablo Neruda|Veinte poemas de amor y una canción desesperada|1924|96|Poesia|romance,solidão,morte||747596|
-21 lições para o século 21|Yuval Noah Harari|21 Lessons for the 21st Century|2018|416|Não ficção|sociedade,filosofia,tecnologia||10108277|
+21 lições para o século 21|Yuval Noah Harari|21 Lessons for the 21st Century|2018|432|Não ficção|sociedade,filosofia,tecnologia||9788535930917|
 Absolutely True Diary of a Part-Time Indian|Sherman Alexie||2007|272|Quadrinhos|juventude,racismo,esporte||12907453|
 Ficções|Jorge Luis Borges|Ficciones|1985|197|Contemporâneo|||10832320|
 The Rainmaker|John Grisham||1995|561|Suspense|crime,família||9322877|
@@ -1172,26 +1172,26 @@ Segredos Da Mente Milionaria, Os|T. Harv Eker||2006|176|Outro|escola||13876089|
 Unmasking Autism|Devon Price||2022|320|Não ficção|família,psicologia||14728611|
 Beyond entrepreneurship|James C Collins||1992|246|Não ficção|trabalho||14810951|
 Fausto|Johann Wolfgang von Goethe|Faust|1808|416|Clássico|filosofia,magia,religião||6499459|
-Filhos de Duna|Frank Herbert|Children of Dune|2014|528|Ficção científica|||8785347|
+Filhos de Duna|Frank Herbert|Children of Dune|2014|528|Ficção científica|||9788576573142|
 Nightfall|Shannon Messenger||2017|800|Fantasia|magia,feericos,amizade,aventura||12435699|
 O rei de amarelo|Robert W. Chambers|The King in Yellow|1895|288|Terror|sobrenatural,contos,clássico||15130102|
 The Words I Wish I Said|Caitlin Kelly||2018|273|Outro|escola||15096904|
 Things Have Gotten Worse Since We Last Spoke|Eric Larocca||2021|120|Terror|lgbt||11303322|
 Algo sinistro vem por aí|Ray Bradbury|Something Wicked This Way Comes|1962|336|Terror|infância,sobrenatural,aventura||9346340|
-Five Survive|Holly Jackson||2022|400|Suspense|crime,juventude,racismo||15140502|
+Os cinco sobreviventes|Holly Jackson|Five Survive|2022|448|Suspense|crime,juventude,racismo||9786555606959|||s
 O homem e seus símbolos|Carl Gustav Jung|Man and his symbols|2016|320|Não ficção|psicologia||8690818|
 Stoner|John Williams||1965|278|Contemporâneo|família,psicologia||15175631|
 A firma|John Grisham|The Firm|1991|432|Suspense|crime,intriga,drama|||
 Estação Onze|Emily St. John Mandel|Station Eleven|2014|368|Ficção científica|sobrevivência,drama,família||12391004|
 Monster|Walter Dean Myers||1999|281|Quadrinhos|crime||7342493|
-Palavras de Radiância|Brandon Sanderson|Words of Radiance|2023|1328|Fantasia|magia||14956631|
+Palavras de Radiância|Brandon Sanderson|Words of Radiance|2023|1328|Fantasia|magia||9786589132714|
 Depois Do Funeral|Alejandro Signori|After the Funeral|2020|256|Suspense|investigação,crime,clássico||13486229|
 Lilith|George MacDonald||1895|274|Fantasia|mitologia,religião,romance||2890283|
 The song of God|Vyasa||1944|191|Contemporâneo|religião||9328669|
-Uma Casa Na Campina|Laura Ingalls Wilder|Little House on the Prairie|2003|352|Infantojuvenil|família,história||15257186|
+Uma Casa Na Campina|Laura Ingalls Wilder|Little House on the Prairie|2003|309|Infantojuvenil|família,história||13858393|
 Crying in H Mart|Michelle Zauner||2020|256|Biografia|família,morte||15162863|
 Essential grammar in use|Raymond Murphy||1994|320|Infantojuvenil|||1267895|
-Eyewitness|DK Publishing||2000|63|Infantojuvenil|magia,ciência,história||553026|
+Eyewitness|DK Publishing||2000|64|Infantojuvenil|magia,ciência,história||1487774|
 Solaris|Stanisław Lem|Solaris|1961|320|Ficção científica|espaço,psicológico,filosofia||15131930|
 Statistics for management|Richard I. Levin||1978|890|Não ficção|trabalho||9576904|
 Elantris|Brandon Sanderson|Elantris|2005|578|Fantasia|magia,aventura,religião||14658083|
@@ -1215,7 +1215,7 @@ Rock Paper Scissors|Alice Feeney||2021|304|Suspense|casamento,família,psicologi
 Artemis|Andy Weir|Artemis|2017|368|Ficção científica|aventura,crime,espaço||14625775|
 Dance Upon the Air|Nora Roberts||1902|400|Romance|magia,sobrenatural,romance||11344248|
 Into Thin Air|Jon Krakauer||1996|332|Biografia|aventura,história||6916941|
-A viagem do Peregrino da Alvorada|C. S. Lewis|The Voyage of the Dawn Treader|1952|224|Fantasia|aventura,magia,clássico|As crônicas de Nárnia#3|9184719|
+A viagem do Peregrino da Alvorada|C. S. Lewis|The Voyage of the Dawn Treader|1952|224|Fantasia|aventura,magia,clássico|As crônicas de Nárnia#3|9786555114997|
 Are You My Mother?|P. D. Eastman||1960|63|Infantojuvenil|família||8972701|
 Momo e o Senhor do Tempo|Michael Ende|Momo|1984|276|Fantasia|amizade||8828783|
 The Name It and Claim It Game|Helen Hadsell||1971|88|Autoajuda|psicologia||14593197|
@@ -1227,7 +1227,7 @@ Japanese Candlestick Charting Techniques|Steve Nison||1991|315|Não ficção|din
 Nação Dopamina|Anna Lembke|Dopamine Nation|2022|256|Contemporâneo|psicologia||15258646|
 The Green Witch|Arin Murphy-Hiscock||2017|256|Outro|magia||9356574|
 The Hiding Place|Corrie ten Boom||1971|256|Biografia|guerra,religião,história||833141|
-1Q84|Haruki Murakami|1Q84|2009|1000|Contemporâneo|mistério,romance,sociedade|||
+1Q84|Haruki Murakami|1Q84|2009|1000|Contemporâneo|mistério,romance,sociedade||13853241|
 3am Questions|Annika M. Zimmermann||2021|356|Autoajuda|filosofia||12067557|
 If You Give a Mouse a Cookie|Laura Joffe Numeroff||1985|32|Infantojuvenil|humor||15124238|
 Os virgens suicidas|Jeffrey Eugenides|Virgin Suicides|2003|245|Suspense|investigação,família,juventude,psicologia||11691002|
@@ -1238,7 +1238,7 @@ David Copperfield|Charles Dickens|David Copperfield|1850|896|Clássico|infância
 The Passage|Justin Cronin||2010|785|Ficção científica|vampiros,investigação,sobrenatural||12884491|
 A história sem fim|Michael Ende|Die unendliche Geschichte|1979|430|Fantasia|aventura,magia,livros||15101575|
 It Happened One Summer|Lucy Monroe||2021|368|Contemporâneo|||10514448|
-Onde os velhos não têm vez|Cormac McCarthy|No Country for Old Men|2005|304|Contemporâneo|crime,drama,sociedade||9296899|
+Onde os velhos não têm vez|Cormac McCarthy|No Country for Old Men|2005|304|Contemporâneo|crime,drama,sociedade||9788579620386|
 Psychology of Money|Michael Argyle||2013||Outro|dinheiro||15137999|
 The $100 Startup|Chris Guillebeau||2012|304|Não ficção|trabalho||7257005|
 The ugly duckling|Hans Christian Andersen||1851|32|Infantojuvenil|||2546987|
@@ -1249,7 +1249,7 @@ Microbiology|Michael J. Pelczar||1878|948|Outro|ciência||11393378|
 Eu sou a lenda|Richard Matheson|I Am Legend|1954|224|Ficção científica|sobrevivência,solidão,sobrenatural||8786223|
 Island of the Blue Dolphins|Scott O’Dell||1960|192|Infantojuvenil|família,aventura,sobrevivência||14848393|
 O aprendiz de assassino|Robin Hobb|Assassin's Apprentice|1995|376|Fantasia|intriga,magia,romance|A saga do assassino#1|10458048|
-A empregada está de olho|Freida McFadden|The Housemaid Is Watching|2024|357|Suspense|reviravolta,psicológico,segredos|A empregada#3|15125025|
+A empregada está de olho|Freida McFadden|The Housemaid Is Watching|2024|352|Suspense|reviravolta,psicológico,segredos|A empregada#3|9786555656756|
 Adult Children of Emotionally Immature Parents|Lindsay C. Gibson||2015|201|Autoajuda|família,psicologia||13770729|
 Estórias maravilhosas|Hans Christian Andersen|Andersen's Fairy Tales|1965|172|Infantojuvenil|contos||2890355|
 Principles of corporate finance|Richard A. Brealey||1981|976|Não ficção|dinheiro,trabalho||14428818|
@@ -1261,19 +1261,19 @@ Law of Success|Napoleon Hill||1969|268|Autoajuda|psicologia,filosofia,trabalho||
 Hearts in Atlantis|Stephen King||1998|672|Terror|guerra,juventude,contos||14651556|
 Joy of cooking|Irma S. Rombauer||1931|915|Não ficção|||7889637|
 Long Walk to Water|Linda Sue Park||2008|128|Infantojuvenil|guerra,infância,história,sobrevivência||15008339|
-O rei Lear|William Shakespeare|King Lear|1606|320|Clássico|família,drama,intriga||13469720|
+O rei Lear|William Shakespeare|King Lear|1606|320|Clássico|família,drama,intriga||12373127|
 Precisamos falar sobre o Kevin|Lionel Shriver|We Need to Talk About Kevin|2003|432|Suspense|psicológico,família,crime||845223|
-Prisioneiros da Geografia|Tim Marshall|Prisoners of Geography|2018|303|Não ficção|política||9453474|
+Prisioneiros da Geografia|Tim Marshall|Prisoners of Geography|2018|291|Não ficção|política||12370161|
 Wild Robot|Peter Brown||2016|288|Infantojuvenil|amizade,aventura,sobrevivência||7443270|
 Once You're Mine|Morgan Bridges||2023|320|Contemporâneo|clássico||15134606|
 One Thing|Gary Keller||2001|240|Autoajuda|trabalho||7273806|
 Touch of Darkness|Scarlett St. Clair||2019|379|Fantasia|mitologia,romance||10666897|
-Elon Musk|Walter Isaacson|Elon Musk|2023|679|Biografia|tecnologia,trabalho,espaço||14420016|
+Elon Musk|Walter Isaacson|Elon Musk|2023|656|Biografia|tecnologia,trabalho,espaço||9786555606454|
 Secret Agent|Joseph Conrad||1907|278|Terror|realeza,psicologia,religião,política||10555917|
-Tudo é eventual|Stephen King|Everything's Eventual|2007|464|Terror|tecnologia,contos||12919399|
+Tudo é eventual|Stephen King|Everything's Eventual|2007|464|Terror|tecnologia,contos||9788581050409|
 Eleanor Oliphant está muito bem|Gail Honeyman|Eleanor Oliphant Is Completely Fine|2017|352|Contemporâneo|solidão,saúde mental,amizade||8415055|f09230
 Homeland|R. A. Salvatore||1990|328|Quadrinhos|magia,dragões||10850462|
-Klara e o Sol|Kazuo Ishiguro|Klara and the Sun|2021|336|Contemporâneo|tecnologia,amizade,família||12372552|
+Klara e o Sol|Kazuo Ishiguro|Klara and the Sun|2021|336|Contemporâneo|tecnologia,amizade,família||9786559210237|
 Para a Minha Irma|Jodi Picoult|My Sister's Keeper|2005|432|Contemporâneo|família||14671384|
 Tuck everlasting|Natalie Babbitt||1975|144|Fantasia|||1170065|
 A mulher de branco|Wilkie Collins|The Woman in White|1860|608|Suspense|mistério,psicológico,clássico|||
@@ -1284,49 +1284,49 @@ Poirot investiga|Agatha Christie|Poirot Investigates|1924|256|Suspense|investiga
 Secret of the Nagas|Amish Tripathi||2011|432|Contemporâneo|mitologia||12697330|
 Tempos Difíceis|Sheila Koerich|Hard Times|1891|276|Clássico|família,ciência,política||14793387|
 A Mágica da Arrumação em Quadrinhos|Marie Kondo|The Life-Changing Magic of Tidying Up|2015|192|Quadrinhos|psicologia||11888725|
-A sombra da serpente|Rick Riordan|The Serpent's Shadow|2012|352|Fantasia|mitologia,magia,aventura|As crônicas dos Kane#3|15129782|
+A sombra da serpente|Rick Riordan|The Serpent's Shadow|2012|352|Fantasia|mitologia,magia,aventura|As crônicas dos Kane#3|9788580572018|
 Factfulness|Hans Rosling||2019|360|Não ficção|trabalho||12390553|
 O Adversário Secreto|Miguel Muñoz|Secret Adversary|2022|304|Suspense|investigação,crime,aventura,clássico||12854217|
-Os despossuídos|Ursula K. Le Guin|The Dispossessed|1974|368|Ficção científica|política,sociedade,filosofia||6979680|
+Os despossuídos|Ursula K. Le Guin|The Dispossessed|1974|384|Ficção científica|política,sociedade,filosofia||9788576574583|
 Pimp|Iceberg Slim||1967|317|Biografia|filosofia||13513793|
 The Crystal Shard|R. A. Salvatore||1988|352|Quadrinhos|magia,dragões,realeza,guerra||6457086|
 A pedra da lua|Wilkie Collins|The Moonstone|1868|560|Suspense|mistério,crime,clássico||8237041|
 On the nature of things|Titus Lucretius Carus||1486|275|Poesia|filosofia,ciência,história,clássico||12365479|
 Things We Hide from the Light|Lucy Score||2023|500|Suspense|romance||14369884|
-A torre de Nero|Rick Riordan|Tower of Nero|2020|336|Fantasia|aventura||15129616|
-Como Mentir Com Estatística|Darrell Huff|How to lie with statistics|1964|142|Não ficção|||9157644|
+A torre de Nero|Rick Riordan|Tower of Nero|2020|336|Fantasia|aventura||9786555601015|
+Como Mentir Com Estatística|Darrell Huff|How to lie with statistics|1964|142|Não ficção|||12919297|
 Ensaio sobre a cegueira|José Saramago||1995|312|Clássico|distopia,sociedade,sobrevivência||14618040|
 Oswaal CBSE Sample Question Paper Class 10 Mathematics Standard Book|Oswaal Editorial Board||2019|176|Outro|escola||15262044|
 Um corpo na biblioteca|Agatha Christie|The Body in the Library|1942|256|Suspense|investigação,crime,clássico||15621706|
-O castelo encantado|Edith Nesbit|Enchanted Castle|1990|270|Fantasia|magia,família,amizade,história||13469325|
-Slammed|Colleen Hoover||2012|317|Poesia|crime,família,juventude,humor||13258448|
+O castelo encantado|Edith Nesbit|Enchanted Castle|1990|248|Fantasia|magia,família,amizade,história||9788582170243|
+Métrica|Colleen Hoover|Slammed|2012|304|Poesia|crime,família,juventude,humor||9786559812776|||s
 The lottery|Shirley Jackson||1971|302|Terror|família,contos||14812397|
 The pilgrim's progress|John Bunyan||1678|358|Biografia|religião,clássico||13475081|
 Box-Car Children|Gertrude Chandler Warner||1924|154|Suspense|investigação,família,infância||10536955|
 Uma confraria de tolos|John Kennedy Toole|A Confederacy of Dunces|1980|394|Contemporâneo|família,humor||8363519|
 Moon Rising|Tui T. Sutherland||2014|437|Quadrinhos|magia,dragões,amizade,aventura||15122223|
-Contos de Grimm|Irmãos Grimm|Kinder- und Hausmärchen|1812|193|Fantasia|contos,magia,folclore|||
+Contos de Grimm|Irmãos Grimm|Kinder- und Hausmärchen|1812|193|Fantasia|contos,magia,folclore||15166852|
 Monday's Not Coming|Tiffany D. Jackson||2018|435|Suspense|investigação,família,amizade,juventude||12366742|
-Complô contra a América|Philip Roth|The Plot Against America|2005|428|Histórico|família,política||10993128|
-O sol e a estrela|Rick Riordan|The Sun and the Star|2023|384|Fantasia|mitologia,juventude,aventura,lgbt||15129786|
+Complô contra a América|Philip Roth|The Plot Against America|2005|440|Histórico|família,política||9788535925432|
+O sol e a estrela|Rick Riordan|The Sun and the Star|2023|384|Fantasia|mitologia,juventude,aventura,lgbt||9786555606690|
 Lightlark|Alex Aster||2022|409|Fantasia|magia,juventude,romance||15217791|
-As cinco pessoas que você encontra no céu|Mitch Albom|The Five People You Meet in Heaven|2004|189|Contemporâneo|guerra,psicologia,religião,morte||10257914|
+As cinco pessoas que você encontra no céu|Mitch Albom|The Five People You Meet in Heaven|2004|192|Contemporâneo|guerra,psicologia,religião,morte||9788543106113|
 Dopamine Detox|Thibaut Meurisse||2021|74|Outro|escola||15089568|
 Fear and Loathing in Las Vegas|Hunter S. Thompson||1971|204|Biografia|história||14637487|
 Secret Life of the Mind|Mariano Sigman||2014|277|Não ficção|||15152520|
 The hidden staircase|Leslie McFarlane||1930|192|Suspense|investigação,juventude,aventura,clássico||15144337|
 The Phantom Prince|Elizabeth Kendall||1981|224|Suspense|crime,amizade||13885808|
 A Longa Viagem a Um Pequeno Planeta Hostil|Becky Chambers|Long Way to a Small, Angry Planet|2017|352|Ficção científica|espaço,aventura,lgbt||9363549|
-Mostre Seu Trabalho|Austin Kleon|Show Your Work!|2017|224|Autoajuda|trabalho||7284188|
+Mostre Seu Trabalho|Austin Kleon|Show Your Work!|2017|224|Autoajuda|trabalho||9947393|
 Labyrinths|Jorge Luis Borges||1962|256|Não ficção|guerra||10831062|
 O clube do crime das quintas-feiras|Richard Osman|The Thursday Murder Club|2020|400|Suspense|investigação,humor,amizade|O clube do crime das quintas-feiras#1|10201431|d43c39
 The hunt for Red October|Tom Clancy||1984|480|Suspense|||270527|
-Os contos de Beedle, o Bardo|J. K. Rowling|The Tales of Beedle the Bard|2008|128|Fantasia|contos,magia,infância||13776199|
+Os contos de Beedle, o Bardo|J. K. Rowling|The Tales of Beedle the Bard|2008|128|Fantasia|contos,magia,infância||9788532530158|
 Physics|Douglas C. Giancoli||1980|1040|Não ficção|juventude,ciência||1110658|
 Tales from a Not-So-Happily Ever After|Rachel Renée Russell||2009|295|Infantojuvenil|amizade,humor||7393356|
 Batman: Ano Um|Frank Miller|Batman: Year One|1987|144|Quadrinhos|crime,drama,aventura||2996338|
 Jujutsu Kaisen, Vol. 1|Gege Akutami||2019|192|Quadrinhos|||9270022|
-Between the World and Me|Ta-Nehisi Coates||2015|152|Biografia|família,infância,história,racismo||11445546|
+Between the World and Me|Ta-Nehisi Coates||2015|155|Biografia|família,infância,história,racismo||8125167|
 How to solve it|George Pólya||1945|253|Não ficção|||8660154|
 Toxic Parents|Susan Forward||1988|324|Infantojuvenil|família,psicologia||369982|
 Hush, hush|Becca Fitzpatrick||2010|391|Infantojuvenil|sobrenatural,amizade,juventude||9497576|
@@ -1354,19 +1354,19 @@ One True Loves|Taylor Jenkins Reid||2016|352|Romance|romance||12427203|
 Runaway Ralph|Beverly Cleary||1970|175|Infantojuvenil|aventura,clássico||234880|
 Before We Were Strangers|Renée Carlino||2015|310|Romance|romance||14851813|
 O restaurante no fim do universo|Douglas Adams|The Restaurant at the End of the Universe|1980|176|Ficção científica|humor,espaço,aventura|O mochileiro das galáxias#2|15160964|
-Os testamentos|Margaret Atwood|The Testaments|2019|448|Contemporâneo|distopia,feminismo,política|O conto da aia#2|15229497|
+Os testamentos|Margaret Atwood|The Testaments|2019|448|Contemporâneo|distopia,feminismo,política|O conto da aia#2|9786555320985|
 Positive Personality Profiles|Robert A Rohm Ph.D||1994|200|Autoajuda|psicologia||727776|
 Practicing the Power of Now|Eckhart Tolle||1999|134|Autoajuda|psicologia,filosofia,religião||14845171|
 Ringworld|Larry Niven||1970|288|Quadrinhos|espaço||8761936|
 The Blade Itself|Joe Abercrombie||2001|536|Ficção científica|||8740184|
 Um tempo para matar|John Grisham|A Time to Kill|1989|496|Suspense|racismo,crime,drama,adulto||8445673|
 Braiding Sweetgrass|Robin Wall Kimmerer||2013|400|Biografia|filosofia||15239422|
-A volta do parafuso|Henry James|The Turn of the Screw|1898|160|Clássico|sobrenatural,psicológico,mistério||181493|
+A volta do parafuso|Henry James|The Turn of the Screw|1898|160|Clássico|sobrenatural,psicológico,mistério||12372636|
 How to Make Friends with the Dark|Kathleen Glasgow||2019|432|Infantojuvenil|família,infância,morte||12380099|
 Incidentes na vida de uma menina escrava|Harriet A. Jacobs|Incidents in the Life of a Slave Girl|2000|288|Biografia|história,racismo||12369656|
 Ready, Alice?|Amanda Haley||2005|32|Infantojuvenil|família||10507160|
-The Demigod Files|Rick Riordan||2009|176|Fantasia|mitologia,juventude||13011686|
-Os três mosqueteiros|Alexandre Dumas|Les Trois Mousquetaires|1844|720|Clássico|aventura,amizade,história|||
+Os arquivos do semideus|Rick Riordan|The Demigod Files|2009|168|Fantasia|mitologia,juventude||9788598078892||Percy Jackson e os olimpianos|s
+Os três mosqueteiros|Alexandre Dumas|Les Trois Mousquetaires|1844|672|Clássico|aventura,amizade,história||9788520943021|
 Physics for scientists and engineers|Raymond A. Serway||1982|1248|Contemporâneo|espaço,ciência||10231643|
 Prince and the Pauper|Mark Twain||1881|304|Infantojuvenil|realeza,juventude,aventura,história||13544445|
 Storm Front|Jim Butcher||2000|320|Quadrinhos|magia,investigação,crime,sobrenatural||1237205|
@@ -1376,29 +1376,29 @@ The will to change|Bell Hooks||2004|188|Não ficção|psicologia,feminismo||9455
 Os quatro grandes|Agatha Christie|Big Four|2003|224|Quadrinhos|investigação,crime,clássico||12855112|
 Crossover|Kwame Alexander||2014|240|Infantojuvenil|família,morte,esporte||12903124|
 From Zero to Millionaire|Nicolas Berube||2022|228|Outro|escola||15110991|
-Império de tempestades|Sarah J. Maas|Empire of Storms|2016|658|Fantasia|magia,guerra,romance|Trono de vidro#5|12544428|
+Império de tempestades|Sarah J. Maas|Empire of Storms|2016|704|Fantasia|magia,guerra,romance|Trono de vidro#5|9786559813582|
 Letters to a Young Poet|Rainer Maria Rilke||1656|128|Biografia|||15158500|
 No Roses For Sharon|Peggy Oppong||2003|143|Outro|escola||15101153|
 Só garotos|Patti Smith|Just Kids|2010|320|Biografia|juventude,amizade,drama||6671097|
 Diário de Bridget Jones|Helen Fielding|Bridget Jones's Diary|1999|310|Contemporâneo|amizade,humor||10522904|
 Money - Master the Game|Tony Robbins||2014|688|Autoajuda|dinheiro,trabalho||8051347|
 Secrets of Closing the Sale|Zig Ziglar||1984|410|Não ficção|dinheiro,trabalho||14303874|
-A Dog's Purpose|W. Bruce Cameron||2010|332|Contemporâneo|juventude,humor||12726471|
+A Dog's Purpose|W. Bruce Cameron||2010|335|Contemporâneo|juventude,humor||12726478|
 Flashback|Shannon Messenger||2012|880|Fantasia|família,amizade,juventude,aventura||14316346|
 Roll of thunder, hear my cry|Mildred D. Taylor||1976|276|Infantojuvenil|família,racismo||575447|
 Wizard's First Rule|Terry Goodkind||1994|798|Fantasia|magia,aventura||8785389|
 Pippi Meialonga|Astrid Lindgren|Pippi Långstrump|1945|156|Infantojuvenil|infância,aventura,humor||8138481|
 Tools of Titans|Timothy Ferriss||2016|704|Autoajuda|psicologia,dinheiro,trabalho||7902475|
-A Tumba Do Tirano|Rick Riordan|Tyrant's Tomb|2019|400|Fantasia|mitologia,juventude,aventura||15129615|
+A Tumba Do Tirano|Rick Riordan|Tyrant's Tomb|2019|400|Fantasia|mitologia,juventude,aventura||9788551005347|
 Amigos, Amores e Aquela Coisa Terrível|Matthew Perry|Friends, Lovers and the Big Terrible Thing|2023|294|Biografia|||15258726|
-O herói das eras|Brandon Sanderson|The Hero of Ages|2008|759|Fantasia|magia,guerra,intriga|Mistborn#3|14658094|
-O navio dos mortos|Rick Riordan|The Ship of the Dead|2017|368|Fantasia|magia,mitologia,aventura||15129621|
+O herói das eras|Brandon Sanderson|The Hero of Ages|2008|800|Fantasia|magia,guerra,intriga|Mistborn#3|9786581339203|
+O navio dos mortos|Rick Riordan|The Ship of the Dead|2017|368|Fantasia|magia,mitologia,aventura||9788551002476|
 The 50th law|Robert Greene||2009|291|Autoajuda|||12786524|
 Petals on the Wind|V.C. Andrews||1980|439|Terror|família||10521803|
 The Art of Letting Go|Thought Catalog||2016|94|Outro|escola||10288975|
 Anne of Avonlea|Lucy Maud Montgomery||1909|336|Infantojuvenil|realeza,amizade,infância,história||12411577|
 Secrets of Divine Love|A. Helwa||2020|385|Outro|escola||10390569|
-A Quinta Onda|Richard Yancey|The 5th Wave|2013|496|Ficção científica|distopia,espaço,guerra,família||11419748|
+A Quinta Onda|Richard Yancey|The 5th Wave|2013|496|Ficção científica|distopia,espaço,guerra,família||12266438|
 Chicken Little|RH Disney||2005|64|Infantojuvenil|espaço,humor,aventura||462969|
 Conceptual physics|Paul G. Hewitt||1971|739|Infantojuvenil|juventude,filosofia,ciência||3861178|
 Think and Grow Rich Action Pack|Napoleon Hill||1972|345|Autoajuda|psicologia,trabalho||6792792|
@@ -1406,7 +1406,7 @@ Heal. Grow. Love|Pierre Alex Jeanty||2021|164|Poesia|||10644598|
 How to Raise Your Own Salary|Napoleon Hill||1953|310|Autoajuda|dinheiro||14182380|
 Mathematics for Class 9|R.D. Sharma||2021|940|Outro|escola||15269581|
 No More Mr. Nice Guy!|Robert A. Glover||2001|192|Autoajuda|casamento,família,psicologia||12375966|
-Os demônios|Fiódor Dostoiévski|Besy|1872|704|Clássico|política,psicológico,crime||8161797|
+Os demônios|Fiódor Dostoiévski|Besy|1872|704|Clássico|política,psicológico,crime||9788573263053|
 Radio Silence|Alice Oseman||2016|400|Infantojuvenil|amizade,juventude,filosofia,lgbt||12697188|
 That was then, this is now|S. E. Hinton||1971|159|Infantojuvenil|família,amizade,juventude||14833621|
 A lista de convidados|Lucy Foley|Guest List|2021|304|Suspense|crime,casamento,psicologia,clássico||15130075|
@@ -1419,12 +1419,12 @@ Missing 411|David Paulides||2011|379|Outro|||12671806|
 O fim da infância|Arthur C. Clarke|Childhood's End|1953|256|Ficção científica|espaço,sociedade,filosofia||210200|
 Awkward|Svetlana Chmakova||2015|210|Quadrinhos|||7390141|
 Final Gambit|Jennifer Lynn Barnes||2022|400|Infantojuvenil|||12984598|
-Sacramentadora|Brandon Sanderson|Oathbringer|2024|1536|Fantasia|magia,realeza,aventura,racismo||15090201|
+Sacramentadora|Brandon Sanderson|Oathbringer|2024|1536|Fantasia|magia,realeza,aventura,racismo||9786589132967|
 You Can Win|Shiv Khera||1998|290|Autoajuda|psicologia,trabalho||15099841|
 How the Grinch Stole Christmas|Dr. Seuss||1957|64|Fantasia|||423530|
 O espião que saiu do frio|John le Carré|The Spy Who Came in from the Cold|1963|256|Suspense|intriga,política,guerra|||
 The power of your subconcious mind|Joseph Murphy||1963|224|Autoajuda|psicologia||15222391|
-Torre do alvorecer|Sarah J. Maas|Tower of Dawn|2017|672|Fantasia|magia,superação|Trono de vidro#6|8506737|0b2362
+Torre do alvorecer|Sarah J. Maas|Tower of Dawn|2017|688|Fantasia|magia,superação|Trono de vidro#6|9786559814824|
 Advanced engineering mathematics|Erwin Kreyszig||1957|1248|Infantojuvenil|ciência,clássico||305274|
 How to Be an Adult in Relationships|David Richo||2002|312|Contemporâneo|casamento,família,psicologia,religião||13987475|
 Learn How to Talk to Anyone|Dale Gladwell||2022|119|Outro|escola||15273586|
@@ -1444,16 +1444,16 @@ Dezassete sonetos de Shakespeare|William Shakespeare|Sonnets|1609|239|Poesia|his
 Go tell it on the mountain|James Baldwin||1952|226|Infantojuvenil|família,religião,lgbt,racismo||9317721|
 Narrative of the Life of Frederick Douglass|Frederick Douglass||1845|120|Biografia|guerra,história,racismo||11448559|
 O sono eterno|Raymond Chandler|The Big Sleep|1939|320|Suspense|crime,investigação||7268475|
-Suave é a noite|F. Scott Fitzgerald|Tender Is the Night|1934|336|Clássico|casamento,drama,clássico||6984433|
+Suave é a noite|F. Scott Fitzgerald|Tender Is the Night|1934|336|Clássico|casamento,drama,clássico||9786557827888|
 Boy|Roald Dahl||1984|176|Infantojuvenil|infância||10606075|
 Frog and Toad Are Friends|Arnold Lobel||1920|64|Infantojuvenil|||11305244|
 Os vestígios do dia|Kazuo Ishiguro|The Remains of the Day|1989|248|Contemporâneo|família,solidão,sociedade||95742|
-Point of Retreat|Colleen Hoover||2012|320|Romance|romance||7614159|
+Pausa|Colleen Hoover|Point of Retreat|2012|304|Romance|romance||9786559812769|||s
 Bunnicula|Deborah Howe||1979|98|Terror|vampiros,investigação,humor||8536556|
-O corcunda de Notre-Dame|Victor Hugo|Notre-Dame de Paris|1831|560|Clássico|romance,religião,história||8131445|
+O corcunda de Notre-Dame|Victor Hugo|Notre-Dame de Paris|1831|560|Clássico|romance,religião,história||9786556405377|
 V de Vingança|Alan Moore|V for Vendetta|1982|308|Quadrinhos|política,distopia,vingança||13110427|
 A casa no mar cerúleo|TJ Klune|The House in the Cerulean Sea|2020|360|Fantasia|aconchego,lgbt,família||9312772|7bacb2
-Layla|Colleen Hoover|Layla|2020|384|Romance|romance,distopia,drama||10533096|
+Layla|Colleen Hoover|Layla|2020|368|Romance|romance,distopia,drama||9786555872033|
 Leviatã|Thomas Hobbes|Leviathan|1651|680|Não ficção|filosofia,política||6525465|
 Exile|Shannon Messenger||2012|568|Fantasia|feericos,psicologia||15104670|
 Livro do desassossego|Fernando Pessoa||1982|544|Clássico|solidão,filosofia||8176717|
@@ -1474,10 +1474,10 @@ Wolf Hall|Hilary Mantel|Wolf Hall|2009|653|Histórico|realeza,intriga,política|
 Cruel King|Rina Kent||2019|358|Romance|romance||15202911|
 Julia's dance|Peggy Oppong||2002|220|Contemporâneo|família||15097900|
 The Psychology of Selling|Brian Tracy||1986|220|Autoajuda|psicologia,dinheiro,trabalho||1465624|
-Tomorrow, and Tomorrow, and Tomorrow|Gabrielle Zevin||2022|399|Contemporâneo|amizade,juventude||14393020|
+Tomorrow, and Tomorrow, and Tomorrow|Gabrielle Zevin||2022|401|Contemporâneo|amizade,juventude||12816990|
 Cloud Atlas|David Mitchell||2004|514|Ficção científica|||10740752|
 Manufacturing Consent|Edward S. Herman||1988|412|Não ficção|política||229229|
-O Milagre da Manhã|Austin Elrod Hal|The Miracle Morning|2016|180|Autoajuda|psicologia,trabalho||14825423|
+O Milagre da Manhã|Austin Elrod Hal|The Miracle Morning|2016|180|Autoajuda|psicologia,trabalho||10189245|
 Fairy Tale|Stephen King||2022|1472|Contemporâneo|||13267821|
 Frindle|Andrew Clements||1996|105|Infantojuvenil|família,humor,clássico||5665299|
 Golden Son|Pierce Brown||2015|464|Ficção científica|distopia,espaço,aventura||8761250|
@@ -1485,8 +1485,8 @@ Maths RS Aggarwal Class 9 CBSE NCERT|R.S. Aggarwal||1991|718|Outro|escola||15089
 The story of art|E. H. Gombrich||1950|506|Não ficção|juventude,história||9619328|
 A raisin in the sun|Lorraine Hansberry||1958|160|Infantojuvenil|família,história,racismo||228102|
 Calculus with analytic geometry|Howard Anton||1980|1136|Não ficção|||3884317|
-Striker|Ana Huang||2024|656|Não ficção|mitologia||15088759|
-Última Parada|Casey McQuiston|One Last Stop|2021|395|Ficção científica|lgbt,romance||14643413|
+Partindo para o ataque|Ana Huang|Striker|2024|656|Não ficção|mitologia||9786555658743|||s
+Última Parada|Casey McQuiston|One Last Stop|2021|400|Ficção científica|lgbt,romance||9788555341564|
 Among the Hidden|Margaret Peterson Haddix||1998|160|Ficção científica|magia,investigação,família,aventura||761456|
 A Piada Infinita|David Foster Wallace|Infinite Jest|1996|1200|Contemporâneo|família,amizade,juventude,humor||14422282|
 Cozinha Confidencial|Anthony Bourdain|Kitchen Confidential|2000|408|Biografia|história||12370980|
@@ -1497,7 +1497,7 @@ Discrete Mathematics and Its Applications|Kenneth H. Rosen||1988|787|Não ficç�
 Gardens of the Moon|Steven Erikson||1999|666|Ficção científica|dragões||6758340|
 Stargirl|Jerry Spinelli||2000|192|Infantojuvenil|juventude||13285006|
 2 States|Chetan Bhagat||2009|269|Fantasia|casamento||15223365|
-Grey|E. L. James||2015|576|Romance|psicologia,trabalho,romance||15111322|
+Grey|E. L. James||2015|528|Romance|psicologia,trabalho,romance||9788580577730|
 In Defense of Food|Michael Pollan||2008|244|Autoajuda|hábitos||9323757|
 Lenda de Sleepy Hollow|Jan Wigmar|Legend of Sleepy Hollow|2015|64|Quadrinhos|sobrenatural,história,contos||1568105|
 Aesop's Fables|Aesop||1848|132|Infantojuvenil|história,clássico||5016594|
@@ -1510,10 +1510,10 @@ Birthdays stars and numbers|Saffi Crawford||1998|831|Contemporâneo|psicologia||
 Deep Trouble|Robert Lawrence Stine||1994|117|Terror|sobrenatural,família,aventura||11616578|
 Dork Diaries Books 1-10|Rachel Renée Russell||2018||Outro|escola||13187978|
 Inheritance|Christopher Paolini||2010|880|Fantasia|magia,dragões,juventude||13092533|
-Lugar feliz|Emily Henry|Happy Place|2023|384|Romance|comédia,amizade||13233403|ff309d
+Lugar feliz|Emily Henry|Happy Place|2023|384|Romance|comédia,amizade||9786559241897|
 Maurice Sendak's Little Bear|Else Holmelund Minarik||2002|32|Infantojuvenil|casamento,família,clássico||444758|
 Molecular biology of the gene|James D. Watson||1965|841|Não ficção|ciência||12181209|
-A rainha dos condenados|Anne Rice|The Queen of the Damned|1988|496|Terror|vampiros,romance,sobrenatural|Crônicas vampirescas#3|15091288|
+A rainha dos condenados|Anne Rice|The Queen of the Damned|1988|496|Terror|vampiros,romance,sobrenatural|Crônicas vampirescas#3|9786555321371|
 A tree grows in Brooklyn|Betty Smith||1943|443|Contemporâneo|família,juventude,clássico||14559624|
 Charisma Myth|Olivia Fox Cabane||2012|272|Não ficção|trabalho||13882953|
 Drive|Daniel H. Pink||2009|242|Autoajuda|psicologia,trabalho||6711566|
@@ -1521,18 +1521,18 @@ On Cooking|Sarah R. Labensky||1994|1224|Não ficção|dinheiro,trabalho||1242500
 Shapes in the Sky|Josepha Sherman||2003|24|Infantojuvenil|||15218103|
 The Definitive Book of Body Language|Allan Pease||2004|400|Autoajuda|psicologia||7995386|
 Your brain on porn|Gary Wilson||2014|183|Outro|||12446752|
-A luneta âmbar|Philip Pullman|The Amber Spyglass|2000|536|Fantasia|aventura,magia,guerra|Fronteiras do universo#3|12613246|
+A luneta âmbar|Philip Pullman|The Amber Spyglass|2000|528|Fantasia|aventura,magia,guerra|Fronteiras do universo#3|9788573028416|
 Film Art|David Bordwell||1979|505|Outro|||5316088|
 Html & css|Jon Duckett|HTML and CSS|2016|490|Não ficção|||12398906|
 Lord of the Fleas|Dav Pilkey||2014|256|Quadrinhos|investigação,humor||8315370|
-Stuart Little|E. B. White||1945|131|Infantojuvenil|amizade,clássico||10522887|
+Stuart Little|E. B. White||1945|156|Infantojuvenil|amizade,clássico||9788546902682|
 The discovery of India|Jawaharlal Nehru||1946|582|Não ficção|história||9580335|
 The E-myth revisited|Michael E. Gerber||1995|268|Suspense|trabalho||9945143|
 The tale of Genji|Murasaki Shikibu||1900|1090|Histórico|realeza,política,história,romance||15105680|
-Gente ansiosa|Fredrik Backman|Anxious People|2019|368|Contemporâneo|humor,amizade,saúde mental||12957659|e4221f
+Gente ansiosa|Fredrik Backman|Anxious People|2019|368|Contemporâneo|humor,amizade,saúde mental||9786555321111|
 My Dark Romeo|Parker S. Huntington||2023|366|Romance|romance||13477133|
 Storm of the Century|Stephen King||1999|376|Terror|psicologia||8569855|
-Tem um Passaro na sua Cabeca! - Serie O Elfante e a Porquinha|Mo Willems|There is a bird on your head!|2015|62|Infantojuvenil|amizade,humor||15105975|
+Tem um Passaro na sua Cabeca! - Serie O Elfante e a Porquinha|Mo Willems|There is a bird on your head!|2015|57|Infantojuvenil|amizade,humor||12372718|
 Awaken the giant within|Tony Robbins||1991|538|Autoajuda|psicologia||4002352|
 Between Death and Life|Dolores Cannon||1993|256|Não ficção|sobrenatural,psicologia,religião,ciência||1355021|
 Crave|Tracy Wolff||2020|592|Outro|||10283554|
@@ -1541,7 +1541,7 @@ Implementing public policy|George C. Edwards III||1980|181|Não ficção|||15149
 Railway Children|Edith Nesbit||1900|208|Infantojuvenil|família,história,clássico||15165869|
 A vida, o universo e tudo mais|Douglas Adams|Life, the Universe and Everything|1982|224|Ficção científica|humor,espaço,aventura||15155872|
 O tatuador de Auschwitz|Heather Morris|The Tattooist of Auschwitz|2018|227|Histórico|guerra,sobrevivência,amor||10197842|
-Sem Amor|Alice Oseman|Loveless|2022|413|Contemporâneo|juventude,lgbt||15253653|
+Sem Amor|Alice Oseman|Loveless|2022|480|Contemporâneo|juventude,lgbt||9786555321500|
 The Ultimate Hitchhiker's Guide|Douglas Adams||1996|815|Quadrinhos|espaço,humor,aventura,contos||8545846|
 A amiga genial|Elena Ferrante|L'amica geniale|2011|336|Contemporâneo|amizade,infância,família|Série napolitana#1|14844155|43403f
 Das Glasperlenspiel|Hermann Hesse||1943|558|Ficção científica|psicologia,filosofia,religião,clássico||178024|
@@ -1590,7 +1590,7 @@ Going Solo|Roald Dahl||1986|209|Biografia|guerra,clássico||10229830|
 Linux Basics for Hackers|OccupyTheWeb||2018|248|Não ficção|tecnologia||8508154|
 Michael Vey|Richard Paul Evans||2011|335|Ficção científica|amizade,juventude||8250538|
 Room on the Broom|Julia Donaldson||2001|32|Fantasia|magia,dragões||13255731|
-Desespero|Stephen King|Desperation|2013|547|Terror|investigação,psicologia||14651994|
+Desespero|Stephen King|Desperation|2013|624|Terror|investigação,psicologia||12372742|
 Horror em Amityville|Jay Anson|The Amityville Horror|1977|288|Terror|sobrenatural,família,mistério||9274840|
 My Dark Vanessa|Kate Elizabeth Russell||2020|372|Contemporâneo|crime,juventude,psicologia||9294616|
 The Red House Mystery|A. A. Milne||1922|192|Suspense|investigação,crime||2890740|
@@ -1613,16 +1613,16 @@ Kingdom of the Wicked|Kerri Maniscalco||2020|448|Fantasia|magia,juventude||10526
 O Homem de Terno Marrom|Yovelina del Jesus|Man in the Brown Suit|2021|208|Suspense|investigação,crime,aventura,clássico||14784473|
 Satan's Affair|H. D. Carlton||2021|198|Terror|romance||15255439|
 Alerta Vermelho|Martha Wells|All Systems Red|2024|216|Ficção científica|espaço,crime,tecnologia||15013331|
-As ondas|Virginia Woolf|Waves|1988|256|Autoajuda|amizade,psicologia,filosofia,clássico||11016580|
+As ondas|Virginia Woolf|Waves|1988|256|Autoajuda|amizade,psicologia,filosofia,clássico||9786559280049|
 New Kid|Jerry Craft||2019|256|Quadrinhos|humor,racismo||14561349|
 Python for Data Analysis|Wes McKinney||2012|466|Não ficção|trabalho,tecnologia||14572104|
 The Invention of Hugo Cabret|Brian Selznick||1920|533|Infantojuvenil|família,infância,história||10540726|
 Priory of the Orange Tree|Samantha Shannon||2018|848|Fantasia|magia,dragões,realeza,clássico||15284822|
 Llama Llama Red Pajama|Anna Dewdney||2005|40|Infantojuvenil|família||6532260|
-O fim da eternidade|Isaac Asimov|The End of Eternity|1955|256|Ficção científica|viagem no tempo,clássico,ciência||15131552|
+O fim da eternidade|Isaac Asimov|The End of Eternity|1955|256|Ficção científica|viagem no tempo,clássico,ciência||9788576574224|
 Perfect Marriage|Jeneva Rose||2020|366|Suspense|investigação,crime,casamento,família||15101751|
 Song of Solomon|Toni Morrison||1634|337|Clássico|família||8310109|
-A morte de Ivan Ilitch|Liev Tolstói|Smert Ivana Ilicha|1886|128|Clássico|morte,filosofia||15771720|
+A morte de Ivan Ilitch|Liev Tolstói|Smert Ivana Ilicha|1886|128|Clássico|morte,filosofia||9786585849685|
 Os Últimos Jovens da Terra|Max Brallier|Last Kids on Earth|2019|240|Ficção científica|distopia,amizade,infância,humor||15260595|
 The presentation of self in everyday life|Erving Goffman||1952|259|Não ficção|psicologia||12758683|
 To All the Boys I've Loved Before Boxset|Jenny Han||2017|1040|Infantojuvenil|família||13536883|
@@ -1639,7 +1639,7 @@ Five Little Pigs|Agatha Christie||1942|256|Suspense|investigação,crime,famíli
 Foundations of behavioral research|Fred N. Kerlinger||1964|741|Não ficção|psicologia||7226819|
 Gravity's Rainbow|Thomas Pynchon||1973|776|Ficção científica|guerra||100548|
 Invisible Women|Caroline Criado Perez||2019|412|Não ficção|racismo||13156222|
-Matched|Ally Condie||2010|366|Ficção científica|distopia,casamento,juventude||8789118|
+Matched|Ally Condie||2010|369|Ficção científica|distopia,casamento,juventude||15159662|
 The feminine mystique|Betty Friedan||1963|420|Não ficção|psicologia,feminismo||9852071|
 1000 Chairs|Charlotte Fiell||1997|768|Não ficção|história||1030117|
 Hacking for Dummies|Kevin Beaver||2004|386|Contemporâneo|tecnologia||8656512|
@@ -1652,7 +1652,7 @@ I'm Thinking of Ending Things|Iain Reid||2016|240|Terror|psicologia,romance||132
 Nudge|Richard Thaler e Cass Sunstein|Nudge|2008|312|Não ficção|psicologia,política,hábitos|||
 The disciplined trader|Mark Douglas||1990|239|Outro|||15125502|
 Gótico mexicano|Silvia Moreno-Garcia|Mexican Gothic|2020|368|Terror|sobrenatural,família,romance||10239163|
-A nuvem|Neal Shusterman|Thunderhead|2018|504|Ficção científica|crime,juventude,política,morte||11048447|
+A nuvem|Neal Shusterman|Thunderhead|2018|496|Ficção científica|crime,juventude,política,morte||9788555340543|
 Bully|Penelope Douglas||2013|331|Infantojuvenil|romance,esporte||15206308|
 Cyclops|Clive Cussler||1986|475|Ficção científica|crime,guerra,aventura||4148961|
 Dare to Lead|Brené Brown||2018|298|Autoajuda|psicologia,trabalho||12410410|
@@ -1660,14 +1660,14 @@ One Arranged Murder|Chetan Bhagat||2020|312|Outro|escola||10504047|
 Physics Galaxy 2020-21|Ashish Arora||2019|680|Outro|escola||13210471|
 The art of computer programming|Donald Knuth||1922|762|Não ficção|tecnologia||15285760|
 I Am Not Your Perfect Mexican Daughter|Erika L. Sánchez||2017|343|Infantojuvenil|família,juventude,morte||13313903|
-Kensuke's Kingdom|Michael Morpurgo||1999|164|Infantojuvenil|aventura,sobrevivência||277496|
+Kensuke's Kingdom|Michael Morpurgo||1999|165|Infantojuvenil|aventura,sobrevivência||7263435|
 Letting Go|David R. Hawkins||2012|368|Autoajuda|psicologia||12421410|
 Organic Chemistry|T. W. Graham Solomons||1976|1191|Não ficção|||11690622|
-Pálido ponto azul|Carl Sagan|Pale Blue Dot|1994|496|Outro|espaço,ciência||8212345|
+Pálido ponto azul|Carl Sagan|Pale Blue Dot|1994|496|Outro|espaço,ciência||9788571645363|
 Pretties|Scott Westerfeld||2005|368|Ficção científica|distopia,amizade,juventude||14649547|
 The Lies of Locke Lamora|Scott Lynch||2001|512|Ficção científica|infância,aventura||374227|
-Nona Casa|Leigh Bardugo|Ninth House|2019|480|Fantasia|magia,sobrenatural||12714914|
-Oryx e Crake|Margaret Atwood|Oryx and Crake|2003|432|Contemporâneo|distopia,ciência,sobrevivência|MaddAddam#1||
+Nona Casa|Leigh Bardugo|Ninth House|2019|480|Fantasia|magia,sobrenatural||12370522|
+Oryx e Crake|Margaret Atwood|Oryx and Crake|2003|432|Contemporâneo|distopia,ciência,sobrevivência|MaddAddam#1|9788581227405|
 Amelia Bedelia|Peggy Parish||1963|64|Infantojuvenil|amizade,humor,aventura||36120|
 Heaven|V.C. Andrews||1985|440|Terror|família||10723848|
 Lodestar|Shannon Messenger||2016|688|Fantasia|magia,feericos,amizade,aventura||7990189|
@@ -1693,15 +1693,15 @@ PHP and MySQL|Jon Duckett||2019|672|Não ficção|tecnologia||10095878|
 The Tommyknockers|Stephen King||1985|748|Terror|espaço,sobrenatural,juventude||14651228|
 Conversations with Nostradamus|Dolores Cannon||1989|320|Não ficção|psicologia,religião,ciência||7023370|
 If We Ever Meet Again|Ana Huang||2020|304|Contemporâneo|esporte||14632378|
-O Pendulo de Foucault|Umberto Eco|Foucault's Pendulum|1989|623|Contemporâneo|psicologia,religião,história||8598317|
+O Pendulo de Foucault|Umberto Eco|Foucault's Pendulum|1989|672|Contemporâneo|psicologia,religião,história||9788501034663|
 Scattered|Gabor Maté||1999|348|Biografia|psicologia||6803189|
 The Gift of Fear|Gavin de Becker||1997|372|Autoajuda|crime,psicologia||9842118|
 You'll Come Back to Yourself|Michaela Angemeer||2019|139|Outro|escola||11096752|
 Confidential|John Nolan||1999|359|Não ficção|trabalho||9429257|
-Duma Key|Stephen King|Duma Key|2008|668|Terror|sobrenatural,drama,mistério||15137547|
+Duma Key|Stephen King|Duma Key|2008|668|Terror|sobrenatural,drama,mistério||9788581050386|
 Father's Story|Lionel Dahmer||1994|268|Não ficção|crime,família,psicologia||13538415|
 Forgiving What You Can't Forget|Lysa TerKeurst||2020|288|Outro|escola||12562316|
-Imperador Deus de Duna|Frank Herbert|God Emperor of Dune|2017|512|Ficção científica|||10210554|
+Imperador Deus de Duna|Frank Herbert|God Emperor of Dune|2017|512|Ficção científica|||9788576572626|
 Master of the Game|Sidney Sheldon||1982|496|Suspense|investigação,crime,família,aventura||13831533|
 The Witcher|Andrzej Sapkowski||2014||Outro|escola||10693418|
 Valley of the dolls|Jacqueline Susann||1966|442|Suspense|investigação,amizade||568844|
@@ -1719,7 +1719,7 @@ Feeling good|David D. Burns||1980|416|Autoajuda|psicologia||4359005|
 Fundamentals of ecology|Eugene Pleasants Odum||1953|574|Não ficção|||10034293|
 Learn to Earn|Peter Lynch||1995|272|Autoajuda|dinheiro,trabalho||301705|
 Naked lunch|William S. Burroughs||1959|255|Autoajuda|guerra,humor,psicologia,lgbt||568678|
-O amante de Lady Chatterley|D. H. Lawrence|Lady Chatterley's Lover|1928|352|Clássico|romance,sociedade,adulto|||
+O amante de Lady Chatterley|D. H. Lawrence|Lady Chatterley's Lover|1928|352|Clássico|romance,sociedade,adulto||12373061|
 The Innovator's Dilemma|Clayton M. Christensen||1997|288|Autoajuda|trabalho,tecnologia||9035664|
 Troop|Nick Cutter||2014|368|Terror|amizade,sobrevivência||12439333|
 Wind, sand and stars|Antoine de Saint-Exupéry||1936|240|Biografia|guerra||115615|
@@ -1736,7 +1736,7 @@ The four agreements companion book|Don Miguel Ruiz||2000|224|Autoajuda|psicologi
 The great conversation|Norman Melchert||1991|496|Não ficção|filosofia,história||1128671|
 The Shadow Rising|Robert Jordan||1992|944|Ficção científica|||6649824|
 Cat Kid Comic Club|Dav Pilkey||2020|160|Quadrinhos|amizade,humor,aventura||15265337|
-Reino de cinzas|Sarah J. Maas|Kingdom of Ash|2018|980|Fantasia|magia,guerra|Trono de vidro#7|8465438|f3cf32
+Reino de cinzas|Sarah J. Maas|Kingdom of Ash|2018|938|Fantasia|magia,guerra|Trono de vidro#7|9788501116307|
 Room with a View|E. M. Forster||1905|256|Histórico|humor,romance,clássico||10865714|
 The Law of Attraction|Abraham||2006|224|Autoajuda|psicologia,religião||750671|
 When Rabbit howls|Truddi Chase||1987|400|Biografia|psicologia||272109|
@@ -1744,8 +1744,8 @@ Wish I Could Tell You|Durjoy Datta||2019|288|Outro|escola||10499429|
 Automate the Boring Stuff with Python|Al Sweigart||2015|592|Não ficção|tecnologia||10355256|
 Contagious|Jonah Berger||2013|244|Não ficção|trabalho||12130640|
 Dungeon Crawler Carl|Matt Dinniman||2020|465|Ficção científica|||15142854|
-Eichmann em Jerusalém|Hannah Arendt|Eichmann in Jerusalem|1963|336|Não ficção|história,filosofia,política||97789|
-Natal de Poirot, O|Agatha Christie|Hercule Poirot's Christmas|1987|206|Suspense|investigação,crime,religião,clássico||11000070|
+Eichmann em Jerusalém|Hannah Arendt|Eichmann in Jerusalem|1963|336|Não ficção|história,filosofia,política||13221969|
+Natal de Poirot, O|Agatha Christie|Hercule Poirot's Christmas|1987|206|Suspense|investigação,crime,religião,clássico||15285516|
 The Gene|Siddhartha Mukherjee||2016|592|Contemporâneo|história||8115367|
 A floresta sombria|Liu Cixin|The Dark Forest|2008|472|Ficção científica|espaço,ciência,política|O problema dos três corpos#2|10376603|
 Homage to Catalonia|George Orwell||1938|250|Biografia|guerra,política,história||12847324|
@@ -1757,7 +1757,7 @@ Recursão|Blake Crouch|Recursion|2019|368|Ficção científica|tecnologia,misté
 The Audacity of Hope|Barack Obama||2006|384|Biografia|filosofia,política||7893963|
 Thea Stilton : Big Trouble in the Big Apple|Elisabetta Dami||2007|176|Suspense|família,amizade,aventura||7699779|
 All In One Science Class 9th|Arihant Experts||2017|547|Outro|escola||15116889|
-Antônio e Cleópatra|William Shakespeare|Antony and Cleopatra|1734|208|Clássico|realeza,guerra,juventude,história||2890328|
+Antônio e Cleópatra|William Shakespeare|Antony and Cleopatra|1734|208|Clássico|realeza,guerra,juventude,história||9786556404738|
 Art of Dealing with People|Les Giblin||2001|48|Não ficção|dinheiro,trabalho||715533|
 Biology|Cecie Starr||1981|880|Não ficção|ciência||12653955|
 Morte e vida de grandes cidades|Jane Jacobs|The Death and Life of Great American Cities|1961|510|Não ficção|sociedade,história||6691583|
@@ -1770,7 +1770,7 @@ Einstein: sua vida, seu universo|Walter Isaacson|Einstein: His Life and Universe
 How cars work|Tom Newton||1999|96|Outro|||732072|
 Lost Heir|Tui T. Sutherland||2012|336|Fantasia|magia,dragões,amizade,aventura||13196282|
 The magicians|Lev Grossman||2009|496|Fantasia|magia,sobrenatural,amizade,juventude||12587552|
-Ubik|Philip K. Dick|Ubik|1969|256|Ficção científica|psicológico,tecnologia,mistério||5018327|
+Ubik|Philip K. Dick|Ubik|1969|248|Ficção científica|psicológico,tecnologia,mistério||9788576574514|
 Everybody Writes|Ann Handley||2014|320|Não ficção|trabalho||8449611|
 Henry Moore|Henry Moore||1981|208|Não ficção|família||1604092|
 Kim Jiyoung, Born 1982|Cho Nam-ju||2019|176|Contemporâneo|psicologia,feminismo||9338903|
@@ -1779,14 +1779,14 @@ Tampa|Alissa Nutting||2013|272|Suspense|psicologia,romance||14581872|
 How to Prepare for Quantitative Aptitude for the CAT|Arun Sharma||2016|827|Outro|escola||11156657|
 Pequenos deuses|Terry Pratchett|Small Gods|2015|308|Quadrinhos|humor,clássico||15064622|
 Roses Are Red|James Patterson||1752|435|Suspense|investigação,crime,aventura,psicologia||13318189|
-Running Man|Stephen King||1982|317|Ficção científica|distopia,aventura,história,sobrevivência||14652675|
+O concorrente|Stephen King|Running Man|1982|312|Ficção científica|distopia,aventura,história,sobrevivência||9788573028027|||s
 The Raven Boys|Maggie Stiefvater||2012|416|Fantasia|magia,sobrenatural,romance||13255200|
-Como Escrever Bem|William Zinsser|On writing well|1976|300|Contemporâneo|||3945936|
+Como Escrever Bem|William Zinsser|On writing well|1976|288|Contemporâneo|||12373074|
 Digital Literacy|Paul Gilster||1997|276|Não ficção|tecnologia||301485|
 Guerra sem fim|Joe Haldeman|The Forever War|1978|354|Quadrinhos|espaço||15138695|
 Hidden Kingdom|Tui Sutherland||2012|336|Fantasia|dragões,realeza,família,amizade||15122214|
 Mildred and Sam|Sharleen Collicott||2002|48|Infantojuvenil|família||20216|
-Minas do Rei Salomão, As|H. Rider Haggard|King Solomon's Mines|1982|259|Infantojuvenil|aventura||10979389|
+Minas do Rei Salomão, As|H. Rider Haggard|King Solomon's Mines|1982|371|Infantojuvenil|aventura||13542321|
 The Death Cure|James Dashner||2011|384|Ficção científica|aventura,sobrevivência||8761152|
 Convite Para um Homicídio|Agatha Christie|A murder is announced|1981|288|Suspense|investigação,crime,clássico||836721|
 Family Upstairs|Lisa Jewell||2019|480|Suspense|família,infância||14802926|
@@ -1818,8 +1818,8 @@ Madrigal's magic key to Spanish|Margarita Madrigal||1951|496|Não ficção|||150
 Motivation and personality|Abraham H. Maslow||1954|400|Autoajuda|psicologia||10715512|
 O Ser e O Nada|Jean-Paul Sartre|Being and nothingness|2015|832|Não ficção|psicologia,filosofia||14057523|
 Point Blank|Anthony Horowitz||2001|274|Suspense|infância||110400|
-As Cavernas de Aço|Isaac Asimov|The Caves of Steel|1956|304|Ficção científica|espaço,investigação,crime||15138088|
-Loucos por livros|Emily Henry|Book Lovers|2022|384|Romance|comédia,livros,família||11567819|21c1db
+As Cavernas de Aço|Isaac Asimov|The Caves of Steel|1956|302|Ficção científica|espaço,investigação,crime||9788576571506|
+Loucos por livros|Emily Henry|Book Lovers|2022|384|Romance|comédia,livros,família||9786559241538|
 Love You Forever|Robert N. Munsch||1986|32|Infantojuvenil|família||71142|
 Nineteen Minutes|Jodi Picoult||2006|604|Contemporâneo|crime,juventude,psicologia||12596818|
 Physical chemistry|Peter W. Atkins||1978|1139|Não ficção|ciência||15162454|
@@ -1879,7 +1879,7 @@ Believe Me|Tahereh Mafi||2021|224|Outro|escola||12428862|
 Burned|Ellen Hopkins||2006|544|Infantojuvenil|família,filosofia||760699|
 Head First Java|Kathy Sierra||2003|688|Não ficção|tecnologia||13190291|
 The Diamond Age|Neal Stephenson||1995|512|Ficção científica|humor,ciência,tecnologia||8785321|
-A queda da casa de Usher|Edgar Allan Poe|The Fall of the House of Usher|1839|64|Terror|sobrenatural,clássico,psicológico|||
+A queda da casa de Usher|Edgar Allan Poe|The Fall of the House of Usher|1839|64|Terror|sobrenatural,clássico,psicológico||9786550971038|
 Gifted hands|Ben Carson||1990|232|Biografia|religião||14843185|
 O amante|Marguerite Duras|L'Amant|1984|128|Contemporâneo|romance,família,memória|||
 Pawn of Prophecy|David Eddings||1982|272|Ficção científica|magia||4700572|
@@ -1892,14 +1892,14 @@ Calculus|Howard Anton||1980|1168|Não ficção|||13249073|
 It Ends With Us / Ugly Love / November 9|Colleen Hoover||2021||Outro|escola||12372384|
 Object Orient Program C++|E. Balagurusamy||1997|624|Não ficção|tecnologia||9674047|
 Principles of Microeconomics|N. Gregory Mankiw||1830|528|Não ficção|trabalho,história||8779099|
-Superinteligência|Nick Bostrom|Superintelligence|2018|352|Não ficção|filosofia,tecnologia||8113388|
+Superinteligência|Nick Bostrom|Superintelligence|2018|352|Não ficção|filosofia,tecnologia||12372789|
 Amazing Son-In-law|Micheal Stanley||2022|284|Outro|escola||15275344|
 Kristy's Great Idea|Ann M. Martin||1986|156|Quadrinhos|família,amizade,aventura||11547564|
 Life 3.0|Max Tegmark||2017|384|Não ficção|filosofia,trabalho,tecnologia||8566543|
 Love from a to Z|S. K. Ali||2019|368|Infantojuvenil|||13296690|
-Malibu renasce|Taylor Jenkins Reid|Malibu Rising|2021|360|Contemporâneo|família,fama||10447065|15b6c7
+Malibu renasce|Taylor Jenkins Reid|Malibu Rising|2021|360|Contemporâneo|família,fama||9788584392162|
 Modos de Ver|John Berger|Ways of seeing|1972|192|Contemporâneo|psicologia,filosofia,história||15234764|
-Sem Logo|Naomi Klein|No space, no choice, no jobs, no logo|2002|490|Não ficção|trabalho,política||12179707|
+Sem Logo|Naomi Klein|No space, no choice, no jobs, no logo|2002|528|Não ficção|trabalho,política||8718717|
 Smart Money Concept|Steve E. Smith||2022||Outro|escola||15271473|
 Stolen Focus|Johann Hari||2022|352|Não ficção|psicologia,trabalho||13133740|
 Unbroken|Laura Hillenbrand||2010|528|Biografia|guerra,política,esporte||8314195|
@@ -1922,7 +1922,7 @@ A canc a o dos drago es|Anne McCaffrey|Dragonsong|1995|211|Ficção científica|
 Black Hat Python: Python Programming for Hackers and Pentesters|Justin Seitz||2014|192|Não ficção|tecnologia||8513526|
 Death in the Clouds|Agatha Christie||1935|228|Suspense|investigação,crime,clássico||270314|
 Kiss the Girls|James Patterson||1995|473|Suspense|investigação,crime,psicologia||10608083|
-Nexus|Yuval Noah Harari||2024|528|Contemporâneo|filosofia,tecnologia,política,história||15125217|
+Nexus|Yuval Noah Harari||2024|504|Contemporâneo|filosofia,tecnologia,política,história||9788535937817|
 Python Crash Course, 2nd Edition|Eric Matthes||2019|544|Não ficção|tecnologia||8800209|
 Tales from a Not-So-Happy Heartbreaker|Rachel Renée Russell||2013|343|Quadrinhos|amizade,humor||10189410|
 Talking to Strangers|Malcolm Gladwell||2019|400|Contemporâneo|psicologia||12399337|
@@ -1932,14 +1932,14 @@ Anarchist Cookbook|William F. Powell||1971|160|Não ficção|política||740051|
 Banquete|Platão|Symposion|-385|160|Clássico|filosofia,amizade||13519721|
 Breakfast at Tiffany's|Truman Capote||1998|117|Histórico|família,amizade,juventude,lgbt||10735557|
 Evil Under the Sun|Agatha Christie||1941|224|Suspense|investigação,crime,clássico||14650109|
-Goosebumps - Sangue de Monstro|Robert Lawrence Stine|Monster Blood|2008|128|Terror|esporte||5002124|
+Goosebumps - Sangue de Monstro|Robert Lawrence Stine|Monster Blood|2008|144|Terror|esporte||14413170|
 O homem que foi quinta-feira|G. K. Chesterton|The Man Who Was Thursday|1908|256|Suspense|intriga,mistério,filosofia||8242857|
 The Inner Game of Tennis|W. Timothy Gallwey||1834|142|Clássico|psicologia,esporte||15174617|
 Tripwire|Lee Child||1999|432|Suspense|investigação,crime,guerra||14424687|
 12 Week Year|Brian Moran||2013|208|Autoajuda|trabalho||15233117|
 Dolores Claiborne|Stephen King|Dolores Claiborne|1992|304|Terror|drama,psicológico,família||9255997|
 Impulse|Ellen Hopkins||2007|688|Infantojuvenil|família,juventude||2787692|
-O Sol Desvelado|Isaac Asimov|The Naked Sun|2014|288|Ficção científica|espaço,investigação,crime||15138089|
+O Sol Desvelado|Isaac Asimov|The Naked Sun|2014|288|Ficção científica|espaço,investigação,crime||9788576574590|
 O vale do medo|Arthur Conan Doyle|The Valley of Fear|1915|222|Suspense|investigação,crime,clássico||13348507|
 Sadako and the Thousand Paper Cranes|Eleanor Coerr||1977|80|Infantojuvenil|psicologia,história,morte||110316|
 So long a letter|Mariama Bâ||1980|90|Histórico|política||6925131|
@@ -1958,7 +1958,7 @@ Restart|Gordon Korman||2017|256|Infantojuvenil|amizade,juventude,humor||8573234|
 The Knife of Never Letting Go|Patrick Ness||2008|496|Ficção científica|distopia,espaço,sobrenatural,juventude||9221924|
 Kill Joy|Holly Jackson||2021|160|Outro|escola||13248377|
 The Twisted Ones|Kira Breed-Wrisley||2017|295|Terror|sobrevivência||14332625|
-Um tom mais escuro de magia|V. E. Schwab|A Darker Shade of Magic|2015|420|Fantasia|magia,aventura|Tons de magia#1|14553486|
+Um tom mais escuro de magia|V. E. Schwab|A Darker Shade of Magic|2015|420|Fantasia|magia,aventura|Tons de magia#1|9786559813667|
 All Creatures Great and Small|James Herriot||1972|448|Biografia|||180226|
 Eterna vigilância|Edward Snowden|Permanent Record|2019|288|Biografia|política,tecnologia,sociedade||8751316|
 Peanuts Treasury|Charles M. Schulz||1968|200|Quadrinhos|humor||12523041|
@@ -1971,16 +1971,16 @@ A montanha mágica|Thomas Mann|Der Zauberberg|1924|720|Clássico|saúde,filosofi
 Applied imagination|Alex Faickney Osborn||1953|417|Não ficção|filosofia||10730171|
 Arsène Lupin, o ladrão de casaca|Maurice LeBlanc|Arsène Lupin, Gentleman-Burglar|2016|194|Suspense|investigação,aventura||12621522|
 By the Great Horn Spoon!|Sid Fleischman||1963|193|Infantojuvenil|infância,humor,história||2129375|
-Casa de céu e sopro|Sarah J. Maas|House of Sky and Breath|2022|868|Fantasia|romance,anjos,guerra|Cidade da lua crescente#2|10327411|0d6d87
+Casa de céu e sopro|Sarah J. Maas|House of Sky and Breath|2022|924|Fantasia|romance,anjos,guerra|Cidade da lua crescente#2|9786559810918|
 Discours de la méthode|René Descartes||1644|96|Não ficção|filosofia,ciência||1825574|
-Os próprios deuses|Isaac Asimov|The Gods Themselves|2010|368|Ficção científica|espaço,tecnologia||15138118|
+Os próprios deuses|Isaac Asimov|The Gods Themselves|2010|368|Ficção científica|espaço,tecnologia||9786586064438|
 Principles and Practice of Management|L. M. Prasad||2019|536|Outro|escola||11942031|
 Self-efficacy|Albert Bandura||1977|604|Autoajuda|psicologia||1354692|
 Wishing Spell|Chris Colfer||1990|448|Fantasia|magia,família||7344139|
 A Guerra que Salvou a Minha Vida|Kimberly Brubaker Bradley|War That Saved My Life|2017|240|Infantojuvenil|guerra,família,infância,história||12371019|
 As flores do mal|Charles Baudelaire|Les Fleurs du mal|1857|361|Poesia|morte,solidão,filosofia|||
 Breakfast of Champions|Kurt Vonnegut||1973|302|Ficção científica|humor,clássico||12188689|
-Cidade de vidro|Cassandra Clare|City of Glass|2009|541|Fantasia|sobrenatural,juventude,magia|Instrumentos mortais#3|10398476|
+Cidade de vidro|Cassandra Clare|City of Glass|2009|476|Fantasia|sobrenatural,juventude,magia|Instrumentos mortais#3|9788501087164|
 Desire for Revenge|Penny Jordan||1986|186|Suspense|romance||15101162|
 Entrepreneurship|Robert D. Hisrich||1989|648|Autoajuda|dinheiro,trabalho||9477726|
 Imagine Me|Tahereh Mafi||2020|480|Infantojuvenil|||9363194|
@@ -1997,8 +1997,8 @@ Indistractable|Nir Eyal||2019|336|Autoajuda|psicologia,tecnologia||13124984|
 Red Mars|Kim Stanley Robinson||1992|592|Ficção científica|espaço||371920|
 The foot book|Dr. Seuss||1968|32|Fantasia|clássico||13905722|
 The Overnight|Robert Lawrence Stine||1989|148|Terror|investigação,sobrenatural,juventude,clássico||6549016|
-This Girl|Colleen Hoover||2013|288|Romance|romance||14328438|
-A princesa salva a si mesma neste livro|Amanda Lovelace|The Princess Saves Herself in This One|2017|178|Poesia|feminismo,superação,saúde mental||10479516|
+Essa garota|Colleen Hoover|This Girl|2013|334|Romance|romance||9786559812790|||s
+A princesa salva a si mesma neste livro|Amanda Lovelace|The Princess Saves Herself in This One|2017|178|Poesia|feminismo,superação,saúde mental||14647327|
 Bundle|Jeffrey D. Camm||2014||Não ficção|||13848382|
 Dance of Thieves|Mary Pearson||2018|528|Infantojuvenil|juventude||14785642|
 King of Scars|Leigh Bardugo||2019|464|Fantasia|magia,realeza,sobrenatural,juventude||12919347|
@@ -2016,7 +2016,7 @@ How Not to Die|Michael Greger||2015|562|Não ficção|||7398330|
 Let us C|Yashavant P. Kanetkar||2007|748|Não ficção|tecnologia||15114881|
 The artist's guide to human anatomy|Gottfried Bammes||1973|139|Não ficção|||314211|
 The last vampire|Christopher Pike||1994|592|Terror|vampiros,espaço,investigação,sobrenatural||403980|
-Um Retrato do Artista Quando Jovem|James Joyce|Portrait of the Artist As a Young Man|2016|336|Histórico|juventude,psicologia,clássico||13631093|
+Um Retrato do Artista Quando Jovem|James Joyce|Portrait of the Artist As a Young Man|2016|252|Histórico|juventude,psicologia,clássico||12372758|
 Your Money or Your Life|Vicki Robin||1992|368|Não ficção|dinheiro,trabalho||15088191|
 Bird by Bird|Anne Lamott||1994|239|Contemporâneo|||7282093|
 Fingersmith|Sarah Waters||2002|548|Histórico|lgbt||7130103|
@@ -2043,7 +2043,7 @@ We are in a book!|Mo Willems||1988|57|Infantojuvenil|humor||6584424|
 When Things Fall Apart|Pema Chödrön||1996|185|Autoajuda|psicologia,filosofia,religião,trabalho||859605|
 Finders Keepers|Stephen King||2014|434|Suspense|crime||14652073|
 How to talk so kids will listen & listen so kids will talk|Adele Faber||1980|242|Contemporâneo|família||234770|
-Intensidade|Dean Koontz|Intensity|1995|436|Terror|crime,psicologia||12879862|
+Intensidade|Dean Koontz|Intensity|1995|384|Terror|crime,psicologia||12984726|
 Mathematics for Class 11|R.D. Sharma||2018|800|Outro|escola||15277481|
 Sideways Stories from Wayside School|Louis Sachar||1978|128|Infantojuvenil|humor,contos||6746131|
 Cry, the beloved country|Alan Paton||1940|278|Infantojuvenil|política,história,racismo,clássico||4963700|
@@ -2078,7 +2078,7 @@ Five point someone|Chetan Bhagat||2004|275|Contemporâneo|humor||7122736|
 Gênero Queer|Maia Kobabe|Gender Queer|2023|240|Quadrinhos|lgbt||15127352|
 Last Unicorn|Peter S. Beagle||1900|218|Quadrinhos|clássico||15118622|
 O cliente|John Grisham|The Client|1993|448|Suspense|crime,juventude,família|||
-O talentoso Ripley|Patricia Highsmith|The Talented Mr. Ripley|1955|296|Suspense|psicológico,crime||15123027|
+O talentoso Ripley|Patricia Highsmith|The Talented Mr. Ripley|1955|296|Suspense|psicológico,crime||9788535920512|
 Peril at End House|Agatha Christie||1932|224|Suspense|investigação,crime,clássico||270502|
 Principles of management|George Robert Terry||1953|648|Não ficção|trabalho||4450295|
 Stop Overthinking|Nick Trenton||2021|190|Autoajuda|psicologia||12446559|
@@ -2097,8 +2097,8 @@ A World Without Princes|Soman Chainani||2001|448|Fantasia|magia,amizade,feminism
 Code|Charles Petzold||1999|400|Não ficção|tecnologia||461152|
 Day the Crayons Quit|Drew Daywalt||2013|40|Infantojuvenil|||8986893|
 How It Feels to Float|Helena Fox||2019|384|Infantojuvenil|família,morte||14063737|
-O Teorema Katherine|John Green|Abundance of Katherines|2006|272|Infantojuvenil|amizade,juventude,humor,romance||15244461|
-Poder sem Limites|Tony Robbins|Unlimited Power|1986|425|Autoajuda|psicologia||427180|
+O Teorema Katherine|John Green|Abundance of Katherines|2006|304|Infantojuvenil|amizade,juventude,humor,romance||9788580573152|
+Poder sem Limites|Tony Robbins|Unlimited Power|1986|421|Autoajuda|psicologia||10477869|
 The complete stories|Franz Kafka||1946|256|Contemporâneo|contos,clássico||107794|
 A verdade sobre o caso Harry Quebert|Joël Dicker|La vérité sur l'affaire Harry Quebert|2012|576|Suspense|investigação,crime,livros||12919283|
 Carry on|Rainbow Rowell||2015|522|Terror|magia,vampiros,sobrenatural,juventude||15160759|
@@ -2113,7 +2113,7 @@ Nightmares and Dreamscapes|Stephen King||1993|692|Ficção científica|crime||14
 Power of Darkness Illustrated|Edith Nesbit||2006|256|Terror|sobrenatural||882715|
 Stepsister|Robert Lawrence Stine||1990|176|Terror|investigação,sobrenatural,família,juventude||13920745|
 The doors of perception|Aldous Huxley||1954|192|Autoajuda|psicologia,filosofia,contos,clássico||31586|
-Timeline|Michael Crichton||1999|494|Ficção científica|aventura,tecnologia,história||15162923|
+Timeline|Michael Crichton||1999|496|Ficção científica|aventura,tecnologia,história||8401127|
 Train to Pakistan|Khushwant Singh||1956|198|Histórico|política,história,contos||12009235|
 Vow of Deception|Rina Kent||2021|298|Romance|romance||15115932|
 Winter Turning|Tui T. Sutherland||2015|336|Fantasia|magia,dragões,família,amizade||15121979|
@@ -2123,7 +2123,7 @@ Cell and Molecular Biology|Gerald Karp||1996|832|Não ficção|ciência||8627146
 Dear Martin|Nic Stone||2017|240|Infantojuvenil|investigação,juventude,racismo||8819466|
 Master Your Emotions|Oliver Bennet||2021|86|Outro|escola||12087808|
 Nearly All the Men in Lagos Are Mad|Damilare Kuku||2021|254|Contemporâneo|clássico||15164626|
-Orientalismo|Edward W. Said|Orientalism|1978|396|Não ficção|história||11723999|
+Orientalismo|Edward W. Said|Orientalism|1978|416|Não ficção|história||8703416|
 The Tombs of Atuan|Ursula K. Le Guin||1971|192|Ficção científica|magia,juventude,aventura||759663|
 When I was Puerto Rican|Esmeralda Santiago||1993|274|Biografia|infância||421012|
 Happiest Man on Earth|Eddie Jaku||2020|208|Biografia|guerra,psicologia,história||11556830|
@@ -2147,9 +2147,9 @@ Endless Night|Agatha Christie||1905|236|Suspense|investigação,crime,contos,cl�
 Heartstopper Yearbook|Alice Oseman||2022|160|Outro|escola||12881468|
 Maximum Ride|James Patterson||2001|464|Quadrinhos|magia,crime,juventude,aventura||13316328|
 Remember Me|Christopher Pike||1989|240|Ficção científica|magia,investigação,crime,sobrenatural||2788102|
-Scarlet|Marissa Meyer||2012|572|Ficção científica|espaço,aventura||14639239|
+Scarlet|Marissa Meyer||2012|512|Ficção científica|espaço,aventura||9786555324709|
 2nd Chance|James Patterson||2002|400|Suspense|investigação,crime,amizade,aventura||13153083|
-Cidade dos anjos caídos|Cassandra Clare|City of Fallen Angels|2011|434|Fantasia|sobrenatural,juventude,magia|Instrumentos mortais#4|12385397|
+Cidade dos anjos caídos|Cassandra Clare|City of Fallen Angels|2011|476|Fantasia|sobrenatural,juventude,magia|Instrumentos mortais#4|9788501092717|
 Odd Thomas|Dean Koontz||2003|388|Terror|crime,sobrenatural,psicologia||10117692|
 Papillon|Henri Charrière||1969|560|Histórico|||41151|
 The Anxious Generation|Jonathan Haidt||2024|395|Contemporâneo|||15104803|
@@ -2159,18 +2159,18 @@ A Arte de Falar em Público|Dale Carnegie|Art of Public Speaking|2026|645|Autoaj
 Cannery Row|John Steinbeck||1945|180|Contemporâneo|clássico||14813383|
 Me Talk Pretty One Day|David Sedaris||2000|272|Infantojuvenil|juventude,humor,lgbt||14752516|
 O Corpo Fala|Pierre Weil||1973|290|Não ficção|||13353811|
-Renegados|Marissa Meyer|Renegades|2019|584|Ficção científica|juventude,aventura||12370275|
+Renegados|Marissa Meyer|Renegades|2019|512|Ficção científica|juventude,aventura||9786555321326|
 This Is Where It Ends|Marieke Nijkamp||2016|288|Infantojuvenil|juventude||8038948|
 A menina que brincava com fogo|Stieg Larsson|The Girl Who Played with Fire|2006|607|Suspense|investigação,crime,família,adulto|Millennium#2|13014143|
 Don't Make Me Think|Steve Krug||2000|200|Não ficção|tecnologia||7320872|
 Elementary linear algebra|Howard Anton||1973|568|Não ficção|||6967845|
 Glucose Revolution|Jessie Inchauspé||2022|304|Autoajuda|||12771419|
-Leonardo da Vinci|Walter Isaacson|Leonardo da Vinci|2017|599|Biografia|ciência,história,psicológico||8087691|
+Leonardo da Vinci|Walter Isaacson|Leonardo da Vinci|2017|640|Biografia|ciência,história,psicológico||9788551002575|
 The Prom Queen|Robert Lawrence Stine||1992|167|Terror|investigação,crime,sobrenatural,juventude||8789386|
 The Secret Seven|Enid Blyton||1949|117|Suspense|investigação,crime,aventura,contos||10805073|
 What's Your Dream?|Simon Squibb||2025|304|Outro|||14840729|
 Whitney, My Love|Judith McNaught||1985|544|Romance|romance||6642341|
-Buick 8|Stephen King|From a Buick 8|2002|487|Ficção científica|investigação,sobrenatural||14651649|
+Buick 8|Stephen King|From a Buick 8|2002|360|Ficção científica|investigação,sobrenatural||9788560280933|
 Double Take|Catherine Coulter||2007|420|Suspense|investigação,romance||8783091|
 Harold and the Purple Crayon|Crockett Johnson||1955|64|Fantasia|aventura||50758|
 La tregua|Mario Benedetti||1960|186|Romance|romance||15213251|
@@ -2194,12 +2194,12 @@ Del arte de la guerra|Nicolau Maquiavel|Art of War Annotated|1980|240|Contempor�
 Dom Casmurro|Machado de Assis||1899|232|Literatura brasileira|clássico,ciúme,casamento||15231557|
 Gangsta Granny|David Walliams||2001|320|Infantojuvenil|humor||12399592|
 Haunted|Chuck Palahniuk||2005|411|Terror|||15238579|
-Impostora: Yellowface|R. F. Kuang|Yellowface|2023|352|Suspense|livros,sátira||13195421|f6d200
+Impostora: Yellowface|R. F. Kuang|Yellowface|2023|352|Suspense|livros,sátira||9788551010075|
 Minecraft|Max Brooks||2017|300|Ficção científica|aventura,sobrevivência||8612265|
 Mistério no Caribe|Agatha Christie|A Caribbean Mystery|1964|256|Suspense|investigação,crime,clássico||14578132|
 The principles of exercise therapy|M. Dena Gardiner||1953|302|Não ficção|||9320514|
 After We Fell|Anna Todd||2014|837|Romance|juventude,romance||11963722|
-Fangirl|Rainbow Rowell||2013|438|Infantojuvenil|família,juventude,romance||10139102|
+Fangirl|Rainbow Rowell||2013|464|Infantojuvenil|família,juventude,romance||9788555341151|
 Middle School|James Patterson||2012|304|Infantojuvenil|família,humor,psicologia||13258092|
 Penpal|Dathan Auerbach||2012|252|Terror|infância||10865100|
 The day of the triffids|John Wyndham||1951|272|Ficção científica|espaço,aventura,clássico||8191102|
@@ -2215,9 +2215,9 @@ The player of games|Iain Banks||1988|320|Ficção científica|espaço,aventura,t
 Understanding the Human Being|Silvana Q. Montanaro||1991|166|Não ficção|psicologia,filosofia||7934585|
 Vicious|V. E. Schwab||2013|364|Terror|sobrenatural,amizade||7410932|
 When the Sleeper Wakes|H. G. Wells||1899|228|Ficção científica|distopia,tecnologia,clássico||2848551|
-A herdeira|Kiera Cass|The Heir|2015|346|Romance|romance,realeza,juventude|A seleção#4||
+A herdeira|Kiera Cass|The Heir|2015|392|Romance|romance,realeza,juventude|A seleção#4|9788565765657|
 All Because of a Cup of Coffee|Elisabetta Dami||2000|116|Infantojuvenil|humor,aventura,romance||6793369|
-Alucinações Musicais|Oliver Sacks|Musicophilia|2007|400|Autoajuda|psicologia,filosofia||1336998|
+Alucinações Musicais|Oliver Sacks|Musicophilia|2007|425|Autoajuda|psicologia,filosofia||12369766|
 Anansi Boys|Neil Gaiman||2005|368|Fantasia|mitologia,família,humor,aventura||14237165|
 Appointment with Death|Agatha Christie||1938|198|Suspense|investigação,crime,clássico||6970648|
 Bonjour tristesse|Françoise Sagan||1954|130|Contemporâneo|casamento,família||52680|
@@ -2233,7 +2233,7 @@ Problems Plus In IIT Mathematics|A Das Gupta||2011|25|Outro|escola||8642365|
 Room|Emma Donoghue||2010|321|Suspense|psicologia||13260615|
 Taming of the Shrew|William Shakespeare||1631|146|Infantojuvenil|casamento,juventude,psicologia,história||10812034|
 Decameron|Giovanni Boccaccio||1516|554|Histórico|história,contos||12922402|
-Fundação e Terra|Isaac Asimov|Foundation and Earth|2021|520|Ficção científica|história||15132670|
+Fundação e Terra|Isaac Asimov|Foundation and Earth|2021|520|Ficção científica|história||9786586064896|
 God of Ruin|Rina Kent||2023|528|Suspense|||15278711|
 Last Man|Mary Shelley||1826|384|Ficção científica|clássico||11592194|
 Managing Oneself|Peter F. Drucker||2017|128|Autoajuda|psicologia,trabalho||15265030|
@@ -2257,7 +2257,7 @@ A pattern language|Christopher Alexander||1977|1171|Não ficção|filosofia||152
 Alchemical studies|Carl Gustav Jung||1956|259|Não ficção|psicologia,filosofia,religião||14264583|
 Doglapan: The Hard Truth about Life and Start-Ups|Ashneer Grover||2022|208|Não ficção|||13154741|
 Manipulation Techniques|Kathrin Deshotels||2020|106|Outro|escola||14842796|
-Muito barulho por nada|William Shakespeare|Much Ado About Nothing|1734|174|Infantojuvenil|psicologia,história,romance,clássico||8290880|
+Muito barulho por nada|William Shakespeare|Much Ado About Nothing|1734|178|Infantojuvenil|psicologia,história,romance,clássico||9055030|
 Other people's money|Donald Ray Cressey||1953|191|Outro|||7922093|
 Principles of Economics|N. Gregory Mankiw||1998|848|Não ficção|dinheiro,trabalho||5063076|
 The way of Zen|Alan Watts||1957|236|Não ficção|filosofia,religião||419831|
@@ -2265,7 +2265,7 @@ What If It's Us|Becky Albertalli||2018|464|Infantojuvenil|juventude,lgbt||115508
 A casa negra|Stephen King|Black House|2001|616|Terror|investigação,crime,contos||15253180|
 A primer of Freudian psychology|Calvin S. Hall||1954|129|Não ficção|psicologia||296145|
 Good Night, Gorilla|Peggy Rathmann||1994|34|Infantojuvenil|||260179|
-Hannibal|Thomas Harris|Hannibal|1999|528|Suspense|crime,psicológico,adulto||8384202|
+Hannibal|Thomas Harris|Hannibal|1999|472|Suspense|crime,psicológico,adulto||9788501113641|
 Lallan Sweets|Srishti Chaudhary||2020|288|Contemporâneo|clássico||10838451|
 Love Medicine|Louise Erdrich||1984|367|Histórico|família||36076|
 Managerial Accounting|Jerry J. Weygandt||1999|720|Não ficção|dinheiro,trabalho,tecnologia||2425744|
@@ -2284,8 +2284,8 @@ The Total Money Makeover|Dave Ramsey||2003|240|Não ficção|dinheiro,trabalho||
 80/20 Principle|Richard Koch||1998|408|Outro|escola||13226874|
 A cow called Boy|C. Everard Palmer||1973|112|Infantojuvenil|contos||6373371|
 "A" is for alibi|Sue Grafton||1982|224|Suspense|investigação||369021|
-Cress|Marissa Meyer||2014|562|Ficção científica|realeza,espaço,juventude,aventura||15189739|
-Ilha do medo|Dennis Lehane|Shutter Island|2003|368|Suspense|psicológico,mistério,reviravolta||28990|
+Cress|Marissa Meyer||2014|496|Ficção científica|realeza,espaço,juventude,aventura||9786555320626|
+Ilha do medo|Dennis Lehane|Shutter Island|2003|368|Suspense|psicológico,mistério,reviravolta||12373045|
 Praise|Sara Cate||2022|336|Romance|romance||13239247|
 Preludes and Nocturnes|Neil Gaiman||1991|240|Quadrinhos|||798054|
 Signals & Systems|Alan V. Oppenheim||1983|957|Contemporâneo|||12983886|
@@ -2295,7 +2295,7 @@ The Omnivore's Dilemma|Michael Pollan||2006|450|Autoajuda|hábitos,ciência||859
 The Pigeon finds a hot dog!|Mo Willems||2004|40|Infantojuvenil|humor||4984194|
 The Vanishing Half|Brit Bennett||2020|376|Histórico|família,psicologia,filosofia,história||15136601|
 Understanding public policy|Thomas R. Dye||1969|356|Não ficção|política||11734886|
-Vulgo, Grace|Margaret Atwood|Alias Grace|1997|480|Suspense|investigação,crime,história||12507625|
+Vulgo, Grace|Margaret Atwood|Alias Grace|1997|512|Suspense|investigação,crime,história||9788532523532|
 At First Sight|Nicholas Sparks||2001|351|Suspense|romance||14832840|
 Dawn|V.C. Andrews||1990|320|Terror|família||14333058|
 Desonra|J. M. Coetzee|Disgrace|1999|220|Contemporâneo|família,política||11184286|
@@ -2307,14 +2307,14 @@ The Greatest Salesman in the World|Og Mandino||1968|111|Infantojuvenil|psicologi
 The making of the atomic bomb|Richard Rhodes||1986|886|Contemporâneo|ciência,história||7926098|
 Composition of outdoor painting|Edgar Alwin Payne||1941|101|Não ficção|||8573558|
 Greenlights|Matthew McConaughey||2020|320|Biografia|filosofia||12438733|
-Hereges de Duna|Frank Herbert|Heretics of Dune|2020|568|Ficção científica|espaço||15117938|
+Hereges de Duna|Frank Herbert|Heretics of Dune|2020|568|Ficção científica|espaço||9788576574026|
 How to Not Die Alone|Logan Ury||2021|320|Outro|||14765379|
 In a dark, dark room and other scary stories|Alvin Schwartz||1984|64|Terror|investigação,sobrenatural,contos||9489495|
-O assassino cego|Margaret Atwood|The blind assassin|2001|635|Ficção científica|família,psicologia,morte||12157284|
+O assassino cego|Margaret Atwood|The blind assassin|2001|496|Ficção científica|família,psicologia,morte||9788532513274|
 O Recruta|Robert Muchamore|The Recruit|2012|342|Terror|juventude,infância,aventura||15216618|
 Pedagogia do oprimido|Paulo Freire|Pedagogy of the oppressed|1967|253|Não ficção|filosofia||14573638|
 Prescott's Microbiology|Linda Sherwood||2013|2272|Não ficção|ciência||15144117|
-Ritmo da Guerra|Brandon Sanderson|Rhythm of War|2025|1408|Fantasia|aventura||15155986|
+Ritmo da Guerra|Brandon Sanderson|Rhythm of War|2025|1408|Fantasia|aventura||9786581339210|
 The Trumpet of the Swan|E. B. White||1761|224|Fantasia|clássico||13760594|
 A trama das árvores|Richard Powers|Overstory|2018|512|Contemporâneo|política||15122019|
 Batman: A Piada Mortal|Alan Moore|Batman: The Killing Joke|1988|64|Quadrinhos|crime,drama,reviravolta||2737891|
@@ -2325,11 +2325,11 @@ Identical|Ellen Hopkins||2008|672|Infantojuvenil|família||15254580|
 If There Be Thorns|V.C. Andrews||1981|350|Terror|família||10515813|
 My Heart and Other Black Holes|Jasmine Warga||2015|256|Infantojuvenil|juventude||13348953|
 Spanish Groom|Lynne Graham||1999|185|Romance|família,trabalho,romance||13719747|
-The Last Ever After|Soman Chainani||2015|672|Fantasia|amizade,psicologia||15130837|
+The Last Ever After|Soman Chainani||2015|677|Fantasia|amizade,psicologia||15130838|
 The Last Letter|Rebecca Yarros||2019|432|Romance|romance||15103251|
 The Millionaire Mind|Thomas J. Stanley||2000|622|Autoajuda|psicologia,dinheiro,trabalho||6754761|
 They Do It With Mirrors|Agatha Christie||1952|208|Suspense|investigação,crime,clássico||10249524|
-Tithe|Holly Black||2002|331|Fantasia|magia,feericos,sobrenatural,juventude||1315217|
+Tithe|Holly Black||2002|252|Fantasia|magia,feericos,sobrenatural,juventude||9786559810925|
 Truly Devious|Maureen Johnson||2018|432|Suspense|investigação||12786407|
 Confidence Code|Katty Kay||2014|232|Autoajuda|psicologia,trabalho||14850345|
 DK Readers: First Day at Gymnastics|DK Publishing||2002|32|Infantojuvenil|esporte||1488099|
@@ -2363,7 +2363,7 @@ Minha Irma a Serial Killer|Oyinkan Braithwaite|My Sister, the Serial Killer|2019
 My father, Sun-Sun Johnson|C. Everard Palmer||1974|111|Infantojuvenil|família,contos||2338281|
 My Sweet Audrina|V.C. Andrews||1982|403|Terror|sobrenatural,família||9354712|
 Postmortem|Patricia Cornwell|Postmortem|1990|343|Suspense|investigação,crime,medicina||14209966|
-World of Ice and Fire|George R. R. Martin||2014|326|Fantasia|dragões,guerra,aventura,história||15236990|
+O mundo de gelo e fogo|George R. R. Martin|World of Ice and Fire|2014|336|Fantasia|dragões,guerra,aventura,história||9788556512765|||s
 A study of history|Arnold J. Toynbee||1900|576|Não ficção|filosofia,história||14023271|
 Breath|James Nestor||2020|304|Contemporâneo|||11696666|
 Complete World of Greek Mythology|Richard Buxton||2004|240|Não ficção|mitologia,religião,história||316250|
@@ -2374,7 +2374,7 @@ O capital no século XXI|Thomas Piketty|Le Capital au XXIe siècle|2013|700|Não
 The second chance|Nyengi Koin||1986|123|Contemporâneo|||8600178|
 Voice in the Wind|Francine Rivers||1993|515|Histórico|religião,história,clássico||639765|
 Wings of Fire|Tui T. Sutherland||2016|144|Fantasia|magia,dragões,aventura||15121775|
-A sala dos répteis|Lemony Snicket|The Reptile Room|1999|190|Infantojuvenil|mistério,aventura,família|Desventuras em série#2|13299422|
+A sala dos répteis|Lemony Snicket|The Reptile Room|1999|184|Infantojuvenil|mistério,aventura,família|Desventuras em série#2|9788535901436|
 Borderlands/La Frontera|Gloria Anzaldúa||1987|251|Poesia|lgbt,racismo||15090390|
 Computer concepts|June Jamrich Parsons||1996|336|Não ficção|tecnologia||13798990|
 Dizzy angel|Gracy Nma Osifo||1985|279|Contemporâneo|||12726374|
@@ -2403,10 +2403,10 @@ Tower Treasure|Leslie McFarlane||1927|180|Suspense|investigação,família,avent
 Bleak House|Charles Dickens||1850|844|Autoajuda|clássico||14702755|
 Conversations with God|Neale Donald Walsch||1995|223|Contemporâneo|religião||15226247|
 Cycle of the Werewolf|Stephen King||1983|128|Terror|investigação||14651848|
-Demigods and Magicians|Rick Riordan||2000|232|Fantasia|magia,mitologia,contos||14858904|
+Demigods and Magicians|Rick Riordan||2000|233|Fantasia|magia,mitologia,contos||14858906|
 Flyy girl|Omar Tyree||1993|423|Contemporâneo|juventude||471974|
 Love and Gelato|Jenna Evans Welch||2016|389|Infantojuvenil|família,juventude,filosofia,romance||14825726|
-O jogador|Fiódor Dostoiévski|Gambler|1960|232|Contemporâneo|família,aventura,psicologia||14840673|
+O jogador|Fiódor Dostoiévski|Gambler|1960|187|Contemporâneo|família,aventura,psicologia||9788544000045|
 Quest Mode|Cube Kid||2017|256|Infantojuvenil|aventura||15144587|
 Se a rua Beale falasse|James Baldwin|If Beale Street could talk|1986|224|Romance|romance||15215388|
 Twenty Thousand Fleas under the Sea|Dav Pilkey||2023|240|Quadrinhos|||13126378|
@@ -2416,9 +2416,9 @@ Anna e o beijo francês|Stephanie Perkins|Anna and the French Kiss|2010|372|Roma
 Dark Psychology : This Book Includes|Jonathan Mind||2019|342|Outro|escola||15269808|
 Four Mice Deep in the Jungle|Elisabetta Dami||2003|114|Infantojuvenil|humor,aventura||11415595|
 I love my new toy!|Mo Willems||2008|57|Infantojuvenil|amizade,humor,aventura||9489152|
-Minecraft : Redstone Handbook|Nick Farwell||2013|94|Infantojuvenil|aventura,tecnologia||7377208|
+Minecraft : Redstone Handbook|Nick Farwell||2013|95|Infantojuvenil|aventura,tecnologia||10315051|
 The Face on the Milk Carton|Caroline B. Cooney||1990|184|Infantojuvenil|juventude,filosofia||11013758|
-Eles nos Chamavam de Inimigo|George Takei|They Called Us Enemy|2020|224|Quadrinhos|guerra,juventude,infância,história||12816122|
+Eles nos Chamavam de Inimigo|George Takei|They Called Us Enemy|2020|208|Quadrinhos|guerra,juventude,infância,história||10656194|
 Freckle Juice|Judy Blume||1971|47|Fantasia|magia,amizade,humor,aventura||1636415|
 Grandmaster of Demonic Cultivation|Mo Xiang Tong Xiu||2022|416|Contemporâneo|lgbt||13305989|
 Hidden Pictures|Jason Rekulak||2022|384|Terror|sobrenatural||12775985|
@@ -2450,7 +2450,7 @@ O último reino|Bernard Cornwell|The Last Kingdom|2004|368|Histórico|guerra,his
 The Capture|Kathryn Lasky||1987|240|Ficção científica|aventura,sobrevivência||15246797|
 The imitation of Christ|Thomas à Kempis||1568|224|Clássico|religião||9021158|
 To Selena, with love|Chris Perez||2002|320|Biografia|||12936603|
-Winter|Marissa Meyer||2015|1052|Ficção científica|realeza,espaço,família,aventura||12666672|
+Winter|Marissa Meyer||2015|688|Ficção científica|realeza,espaço,família,aventura||9786555321470|
 You Will Feel Whole Again|Parm Kaur||2022|152|Poesia|||13254397|
 Breaking Point|Emma Darcy||1992|288|Romance|romance||11598113|
 Child of all nations|Pramoedya Ananta Toer||1973|352|Contemporâneo|história||99403|
@@ -2482,7 +2482,7 @@ Le petit Nicolas|Jean-Jacques Sempé||1960|136|Infantojuvenil|juventude,humor,av
 Letters from a Stoic|Sêneca||1969|254|Não ficção|filosofia||103759|
 O feminismo é para todo mundo|bell hooks|Feminism Is for Everybody|2000|128|Não ficção|feminismo,sociedade||695380|
 Scott Pilgrim's Precious Little Life|Bryan Lee O'Malley||2004|170|Quadrinhos|juventude||14603781|
-Talvez agora|Colleen Hoover|Maybe Now|2018|412|Romance|romance,amizade,drama|Talvez um dia#2|10676343|
+Talvez agora|Colleen Hoover|Maybe Now|2018|352|Romance|romance,amizade,drama|Talvez um dia#2|9786559816149|
 The basketball diaries|Jim Carroll||1978|210|Biografia|infância||12184294|
 The Dialogues of Plato|Platão||1952|814|Poesia|amizade,filosofia,política,história||14574079|
 The Hitch Hiker's Guide to the Galaxy|Douglas Adams||1979|589|Quadrinhos|espaço,humor,clássico||11464624|
@@ -2550,7 +2550,7 @@ Inc. & grow rich!|C. W. Allen||2002|237|Outro|||732578|
 Legend|Marie Lu||2011|320|Ficção científica|realeza,guerra,família,romance||7001880|
 Messenger|Lois Lowry||2004|169|Ficção científica|||6821895|
 Mr Wrong Number|Lynn Painter||2022|352|Contemporâneo|||12649262|
-O Design Da Sua Vida|Bill Burnett|Designing Your Life|2017|238|Não ficção|||13136603|
+O Design Da Sua Vida|Bill Burnett|Designing Your Life|2017|272|Não ficção|||10442741|
 Sete princípios para o casamento dar certo|John Gottman|The Seven Principles for Making Marriage Work|1999|336|Autoajuda|casamento,psicologia||390037|
 The underground railroad: os caminhos para a liberdade|Colson Whitehead|Underground Railroad|2000|336|Histórico|história||10083572|
 Twist Me|Anna Zaires||2014|330|Romance|romance||15117745|
@@ -2562,14 +2562,14 @@ Sacred Games|Vikram Chandra||2006|928|Suspense|investigação,crime||46044|
 A bíblia envenenada|Barbara Kingsolver|The Poisonwood Bible|1998|656|Contemporâneo|religião,família,história||853663|
 Creating Black Americans|Nell Irvin Painter||2005|496|Não ficção|história||125081|
 Little Bear|Else Holmelund Minarik||1957|64|Infantojuvenil|família,amizade||13064119|
-O lago das sanguessugas|Lemony Snicket|The Wide Window|1999|190|Infantojuvenil|mistério,aventura,família|Desventuras em série#3|13574710|
+O lago das sanguessugas|Lemony Snicket|The Wide Window|1999|192|Infantojuvenil|mistério,aventura,família|Desventuras em série#3|9788535901719|
 Pete the cat|James Dean||2013||Infantojuvenil|amizade||15205556|
 The Fires of Heaven|Robert Jordan||1993|848|Ficção científica|religião||9361023|
 The Miracle Morning Journal|Austin Elrod Hal||2013|164|Autoajuda|psicologia||12504468|
 The wasp factory|Iain Banks||1984|256|Suspense|crime,família,psicologia||190760|
 Thinking Fast and Slow by Daniel Kahneman|Gloria J. Russell||2022||Outro|escola||15275755|
 Work stress and social support|James S. House||1981|156|Não ficção|psicologia||15153460|
-Agora e para sempre, Lara Jean|Jenny Han|Always and Forever, Lara Jean|2017|331|Romance|juventude,família,amizade|Para todos os garotos#3|8863058|
+Agora e para sempre, Lara Jean|Jenny Han|Always and Forever, Lara Jean|2017|304|Romance|juventude,família,amizade|Para todos os garotos#3|9788551001981|
 Doll's House|Henrik Ibsen||1889|124|Romance|casamento,família,psicologia,romance||12423648|
 Gray's anatomy for students|Richard Drake||2004|1150|Não ficção|||284849|
 Happiness Hypothesis|Jonathan Haidt||2005|297|Autoajuda|psicologia,filosofia||14847413|
@@ -2589,14 +2589,14 @@ I'm a frog!|Mo Willems||2012|54|Infantojuvenil|amizade,humor||8107643|
 Modern man in search of a soul|Carl Gustav Jung||1933|282|Não ficção|psicologia,religião||15082597|
 Monster|Sanyika Shakur||1993|383|Infantojuvenil|crime||10384269|
 Nervous Conditions|Tsitsi Dangarembga||1988|204|Histórico|família,psicologia||838506|
-O despertar de tudo|David Graeber|The Dawn of Everything|2022|704|Contemporâneo|filosofia,história||11359192|
+O despertar de tudo|David Graeber|The Dawn of Everything|2022|704|Contemporâneo|filosofia,história||15166169|
 Ruby the Red Fairy|Daisy Meadows||2003|80|Fantasia|magia,feericos,amizade||10556932|
 The Mist|Stephen King||1925|230|Terror|||14654757|
 The Sixth Extinction|Elizabeth Kolbert||2014|336|Contemporâneo|ciência||7893965|
 The Tao of physics|Fritjof Capra||1975|346|Não ficção|filosofia,religião,ciência||6981251|
 To Kill a Kingdom|Alexandra Christo||2018|320|Fantasia|||12818837|
-As Sereias de Titã|Kurt Vonnegut|The sirens of Titan|2018|312|Ficção científica|espaço,clássico||15228264|
-Brida|Paulo Coelho||1990|207|Romance|romance,magia,drama||10735693|
+As Sereias de Titã|Kurt Vonnegut|The sirens of Titan|2018|312|Ficção científica|espaço,clássico||9788576576914|
+Brida|Paulo Coelho||1990|240|Romance|romance,magia,drama||12372778|
 Core Python Programming|R. Nageswara Rao||2016|792|Outro|escola||13192647|
 Diana|Andrew Morton|||288|Biografia|realeza||905318|
 Hideaway|Penelope Douglas||2017|512|Suspense|romance||15259256|
@@ -2627,13 +2627,13 @@ Fever 1793|Laurie Halse Anderson||2000|252|Infantojuvenil|família,história,mor
 Happiness Trap|Russ Harris||2007|288|Autoajuda|psicologia||14702898|
 How I made one million dollars last year trading commodities|Larry R. Williams||1979|130|Outro|||9331608|
 In the blink of an eye|Walter Murch||1992|146|Outro|||6724861|
-O Amuleto de Samarkand|Jonathan Stroud|The Amulet of Samarkand|2007|448|Fantasia|magia,aventura||15101515|
+O Amuleto de Samarkand|Jonathan Stroud|The Amulet of Samarkand|2007|448|Fantasia|magia,aventura||9788503008976|
 Polity Laxmikant|Digvijay Kumar Bhaskar||2020|113|Outro|escola||15119253|
-Revival|Stephen King||2014|405|Terror|religião,morte||8067021|
+Revival|Stephen King||2014|376|Terror|religião,morte||9788581053103|
 Shock Doctrine|Naomi Klein||2007|576|Não ficção|política,história||13183254|
 The Cuckoo’s Egg|Clifford Stoll||1989|399|Suspense|investigação,crime,tecnologia||759600|
 The goal|Eliyahu M. Goldratt||1984|352|Suspense|trabalho||375853|
-The Naturals|Jennifer Lynn Barnes||2014|375|Suspense|investigação,crime,juventude||13108847|
+The Naturals|Jennifer Lynn Barnes||2014|376|Suspense|investigação,crime,juventude||13108858|
 The seat of the soul|Gary Zukav||1989|256|Suspense|psicologia,religião||10833517|
 The Summer of Broken Rules|K. L. Walther||2021|384|Infantojuvenil|família,juventude||12410810|
 The Two Dead Girls|Stephen King||1996|92|Terror|crime,família,morte||14651179|
@@ -2652,7 +2652,7 @@ The American spelling book|Noah Webster||1788|168|Não ficção|||779530|
 The whole-brain child|Daniel J. Siegel||2011|176|Não ficção|família||12198207|
 A caminho do altar|Julia Quinn|On the Way to the Wedding|2006|371|Romance|romance,família,casamento|Os Bridgertons#8||
 Cirque du Freak|Darren Shan||2000|266|Quadrinhos|vampiros,sobrenatural,amizade||189361|
-Confissões de um Assassino Econômico|John Perkins|Confessions of an Economic Hit Man|2005|303|Biografia|história||14625542|
+Confissões de um Assassino Econômico|John Perkins|Confessions of an Economic Hit Man|2005|300|Biografia|história||5280431|
 Contesting: The Name It and Claim It Game|Helen Hadsell||1988|256|Autoajuda|psicologia||14527366|
 Forrest Gump|Winston Groom||1986|248|Contemporâneo|guerra,humor,esporte||6501552|
 Moralia|Plutarch||1500|528|Biografia|filosofia,política||1787879|
@@ -2663,7 +2663,7 @@ Tall And Short|Diane Nieker||2005|24|Infantojuvenil|psicologia||1742621|
 W.B. Yeats|William Butler Yeats||1895|544|Poesia|||425138|
 All American Boys|Jason Reynolds||2015|320|Infantojuvenil|investigação,crime,juventude,racismo||12426887|
 Before I Let Go|Kennedy Ryan||2022|400|Romance|casamento,família,psicologia,romance||13128824|
-Depois de você|Jojo Moyes|After You|2014|320|Romance|romance,drama,superação|Como eu era antes de você#2|15167103|
+Depois de você|Jojo Moyes|After You|2014|320|Romance|romance,drama,superação|Como eu era antes de você#2|9788580578645|
 Em busca da perfeição|Colleen Hoover|Finding Perfect|2019|128|Romance|drama,juventude,superação|Um caso perdido#4|10632809|
 Exquisite Corpse|Poppy Z. Brite||1996|240|Terror|crime,psicologia,lgbt||425754|
 Mother Night|Kurt Vonnegut||1961|226|Ficção científica|crime,guerra,humor,clássico||15020826|
@@ -2692,7 +2692,7 @@ Small Sacrifices|Ann Rule||1987|494|Não ficção|crime,psicologia||6695825|
 Wicca Handbook|Eileen Holland||2000|310|Não ficção|magia,religião||13795856|
 Will Grayson, Will Grayson|John Green||2009|326|Infantojuvenil|juventude,lgbt||12358824|
 Comida Dos Deuses|Juan Perez|Food of the Gods|2021|228|Ficção científica|clássico||2847342|
-Congo|Michael Crichton||1984|352|Ficção científica|investigação,aventura||10519740|
+Congo|Michael Crichton||1984|380|Ficção científica|investigação,aventura||9788532512352|
 Darkness of Dragons|Tui T. Sutherland||2015|627|Fantasia|dragões,aventura||13075148|
 Dear Mr. Henshaw|Beverly Cleary||1983|134|Infantojuvenil|casamento,família,amizade,clássico||15051846|
 Dinosaurs Before Dark|Mary Pope Osborne||1992|68|Fantasia|magia,família,aventura||6490241|
@@ -2707,7 +2707,7 @@ The poetical works of William Wordsworth|William Wordsworth||1807|400|Poesia|||2
 Uma chama entre as cinzas|Sabaa Tahir|An Ember in the Ashes|2015|464|Fantasia|guerra,juventude,romance|Uma chama entre as cinzas#1||
 All the Pretty Horses|Cormac McCarthy||1992|301|Contemporâneo|juventude||1466116|
 Behind Her Eyes|Sarah Pinborough||2017|320|Suspense|investigação,psicologia||13302325|
-Carta ao Pai|Franz Kafka|Letter to father|1997|88|Biografia|família||15180112|
+Carta ao Pai|Franz Kafka|Letter to father|1997|88|Biografia|família||9788571646841|
 Cell and Molecular Biology|Eduardo D. P. De Robertis||1980|734|Outro|ciência||9098094|
 Comfort Book|Matt Haig||2021|272|Outro|||12415407|
 Design Patterns|Erich Gamma||1995|395|Não ficção|tecnologia||15092021|
@@ -2763,12 +2763,12 @@ Art of Racing in the Rain|Garth Stein||2008|321|Contemporâneo|||14631091|
 As Veias Abertas da América Latina|Eduardo Galeano|Open veins of Latin America|1996|392|Contemporâneo|história||14946284|
 Blaze|Stephen King||2007|321|Suspense|investigação,aventura||15110237|
 Helter Skelter|Vincent Bugliosi||1974|689|Suspense|crime||250198|
-Ilha Misteriosa|Jules Verne|The mysterious island|1975|510|Ficção científica|aventura,sobrevivência||10306538|
-Jazz|Toni Morrison||1992|229|Histórico|crime,psicologia,romance||9317246|
+Ilha Misteriosa|Jules Verne|The mysterious island|1975|436|Ficção científica|aventura,sobrevivência||12370141|
+Jazz|Toni Morrison||1992|216|Histórico|crime,psicologia,romance||9788535915112|
 Karmic Astrology, Vol. I|Martin Schulman||1975|128|Não ficção|religião||670621|
 Owl Babies|Martin Waddell||1975|32|Infantojuvenil|família||515875|
 Player piano|Kurt Vonnegut||1952|295|Ficção científica|tecnologia,clássico||14823409|
-Ted Bundy|Ann Rule|The stranger beside me||560|Não ficção|crime,história||292770|
+Ted Bundy|Ann Rule|The stranger beside me||512|Não ficção|crime,história||12387705|
 The big short|Michael Lewis||2009|290|Contemporâneo|dinheiro,trabalho,história||14445352|
 Visual MBA|Jason Barron||2019|208|Não ficção|trabalho||12750137|
 War Horse|Michael Morpurgo||1982|176|Infantojuvenil|guerra||6714573|
@@ -2780,11 +2780,11 @@ Madlenka|Peter Sís||2000|48|Infantojuvenil|||224263|
 Psychology|Carole Wade||1987|720|Suspense|investigação,psicologia||7525024|
 Sir Banister Fletcher's A history of architecture|Banister Sir Fletcher||1963|1621|Não ficção|história||12183779|
 The India Way|S. Jaishankar||2020|240|Não ficção|história||10509332|
-Um reino de carne e fogo|Jennifer L. Armentrout|A Kingdom of Flesh and Fire|2020|686|Fantasia|romance,vampiros,magia|Sangue e cinzas#2|10360316|91764b
+Um reino de carne e fogo|Jennifer L. Armentrout|A Kingdom of Flesh and Fire|2020|672|Fantasia|romance,vampiros,magia|Sangue e cinzas#2|9786559810178|
 What we talk about when we talk about love|Raymond Carver||1981|159|Contemporâneo|psicologia,contos,clássico||6989117|
-A Mulher na Janela|A. J. Finn|Woman in the Window|2018|448|Suspense|crime,família,psicologia||12379672|
-Anne de Windy Poplars|Lucy Maud Montgomery|Anne of Windy Poplars|1983|257|Infantojuvenil|realeza,juventude||14638530|
-Blackmail|Penny Jordan||1982|218|Romance|romance||6976375|
+A Mulher na Janela|A. J. Finn|Woman in the Window|2018|464|Suspense|crime,família,psicologia||10701598|
+Anne de Windy Poplars|Lucy Maud Montgomery|Anne of Windy Poplars|1983|258|Infantojuvenil|realeza,juventude||13128061|
+Blackmail|Penny Jordan||1982|219|Romance|romance||7248507|
 Café & lendas|Travis Baldree|Legends & Lattes|2022|320|Fantasia|aconchego,amizade,café||13028635|6a492f
 Casamento Arranjado|Karen Heifer||2019|179|Outro|escola||13993175|
 Crossroads of Twilight|Robert Jordan||1995|704|Ficção científica|aventura||12432658|
@@ -2798,10 +2798,10 @@ The concubine|Elechi Amadi||1966|216|Romance|morte,romance||12816498|
 The drama of the gifted child|Alice Miller||1979|118|Autoajuda|psicologia||6823091|
 The Knife|Robert Lawrence Stine||1991|176|Terror|sobrenatural,juventude,clássico||407780|
 Water for Elephants|Sara Gruen||2006|355|Histórico|infância,história,romance||7118091|
-A Rainha do Castelo de Ar - Millennium 3|Stieg Larsson|The girl who kicked the hornet's nest|2015|566|Suspense|tecnologia,política||6389452|
+A Rainha do Castelo de Ar - Millennium 3|Stieg Larsson|The girl who kicked the hornet's nest|2015|649|Suspense|tecnologia,política||12373776|
 A Wind in the Door|Madeleine L'Engle||1973|211|Ficção científica|dragões,família||6919700|
 As I lay dying|William Faulkner||1915|256|Clássico|família,psicologia,história,morte||11556936|
-Dinotopia|James Gurney||1995|159|Ficção científica|aventura||27731|
+Dinotopia|James Gurney||1995|160|Ficção científica|aventura||27733|
 Hollow City|Ransom Riggs||2013|399|Ficção científica|sobrenatural,juventude,história||7651518|
 It Can't Happen Here|Sinclair Lewis||1935|400|Ficção científica|guerra,ciência,política||12719024|
 Murder in Mesopotamia|Agatha Christie||1936|264|Quadrinhos|investigação,crime,clássico||7631654|
@@ -2854,7 +2854,7 @@ Forest of Secrets|Erin Hunter||2003|368|Fantasia|família,amizade,aventura||8416
 Half Girlfriend Chetan Bhagat|Chetan Bhagat||2022|260|Outro|escola||15271868|
 Honest Illusions|Nora Roberts||1992|499|Fantasia|magia,família,romance||6908658|
 Inorganic chemistry|James E. Huheey||1975|964|Não ficção|||25780|
-Memórias de um Negro Americano|Booker T. Washington|Up from Slavery|1940|200|Biografia|história||1861524|
+Memórias de um Negro Americano|Booker T. Washington|Up from Slavery|1940|192|Biografia|história||10535062|
 Microeconomics|Robert S. Pindyck||1988|736|Não ficção|dinheiro,trabalho||6963395|
 Porn Trap|Wendy Maltz||2008|304|Autoajuda|||5026870|
 The Calvin and Hobbes tenth anniversary book|Bill Watterson||1989|208|Quadrinhos|família,humor||3823098|
@@ -2878,7 +2878,7 @@ Glass|Ellen Hopkins||2007|688|Infantojuvenil|família,juventude||761875|
 How to Organize Yourself|John Caunt||2013|181|Autoajuda|hábitos,trabalho||13366210|
 Natural history|Pliny the Elder||1469|496|Clássico|crime,guerra,história||13121667|
 Op-amps and linear integrated circuits|Ramakant A. Gayakwad||1988|640|Não ficção|tecnologia||91297|
-Os Robôs da Alvorada|Isaac Asimov|The Robots of Dawn|2015|544|Ficção científica|investigação||15138090|
+Os Robôs da Alvorada|Isaac Asimov|The Robots of Dawn|2015|544|Ficção científica|investigação||9788576574606|
 Praticamente Inofensiva|Douglas Adams|Mostly Harmless|1995|192|Ficção científica|espaço,humor,clássico||15160992|
 Stiff|Mary Roach||2003|304|Não ficção|morte||5081800|
 The Borrowers|Mary Norton||1952|180|Fantasia|aventura||113610|
@@ -2898,7 +2898,7 @@ Shadows of Self|Brandon Sanderson||2015|383|Terror|magia,religião||8436032|
 Shiver|Maggie Stiefvater||2008|392|Infantojuvenil|sobrenatural,juventude,aventura||6290636|
 The 12th Planet|Zecharia Sitchin||1976|436|Não ficção|espaço,religião||7274510|
 The Rape of Nanking|Iris Chang||1997|304|Contemporâneo|crime,guerra,história||100268|
-Vigiar e Punir|Michel Foucault|Discipline and punish|1991|333|Contemporâneo|filosofia||15099992|
+Vigiar e Punir|Michel Foucault|Discipline and punish|1991|333|Contemporâneo|filosofia||8732606|
 We Hunt the Flame|Hafsah Faizal||2019|480|Fantasia|magia,juventude||12671355|
 Calculus and analytic geometry|George Brinton Thomas||1951|1041|Não ficção|||4222621|
 How to read a person like a book|Gerard I. Nierenberg||1971|184|Não ficção|psicologia,dinheiro,trabalho||10365957|
@@ -2936,11 +2936,11 @@ The secret of childhood|Maria Montessori||1936|239|Contemporâneo|psicologia||13
 The way things work|David Macaulay||1988|400|Infantojuvenil|juventude,tecnologia||14386983|
 Trump|Tony Schwartz||1987|372|Biografia|dinheiro,trabalho||285254|
 A Critical History of Western Philosophy|Y. Masih||1999|565|Não ficção|filosofia||13964726|
-A flecha de Deus|Chinua Achebe|Arrow of God|1964|255|Histórico|política,religião,sociedade|Trilogia africana#3||
+A flecha de Deus|Chinua Achebe|Arrow of God|1964|255|Histórico|política,religião,sociedade|Trilogia africana#3|9788543804293|
 As Sete Mortes de Evelyn Hardcastle|Stuart Turton|The 7 1/2 deaths of Evelyn Hardcastle|2019|480|Suspense|investigação,crime,sobrenatural||15235374|
 Data Structures and Algorithms Made Easy|Narasimha Karumanchi||2011|484|Não ficção|tecnologia||11654979|
 Don't let the pigeon stay up late!|Mo Willems||2006|25|Infantojuvenil|humor||6489789|
-Fear and Trembling|Søren Kierkegaard||1843|156|Não ficção|filosofia,religião||359268|
+Fear and Trembling|Søren Kierkegaard||1843|160|Não ficção|filosofia,religião||111368|
 Fish in a Tree|Lynda Mullaly Hunt||2015|303|Infantojuvenil|||8864875|
 Going Postal|Terry Pratchett||2004|416|Fantasia|humor,clássico||14648044|
 How to Sell Anything to Anybody|Joe Girard||1977|192|Autoajuda|dinheiro,trabalho||474900|
@@ -2976,7 +2976,7 @@ Think|Simon Blackburn||1999|320|Não ficção|filosofia||119934|
 Trauma and Recovery|Judith Lewis Herman||1901|302|Não ficção|psicologia||654386|
 Working with Emotional Intelligence|Daniel Goleman||1998|383|Contemporâneo|psicologia,trabalho||11376861|
 A mulher na cabine 10|Ruth Ware|The Woman in Cabin 10|2016|320|Suspense|reviravolta,mistério,viagem||8289386|
-Com Sangue|Stephen King|If It Bleeds|2020|448|Terror|amizade,contos||14653984|
+Com Sangue|Stephen King|If It Bleeds|2020|400|Terror|amizade,contos||9788556510976|
 Mackie & McCartney practical medical microbiology|T. J. Mackie||1989|978|Não ficção|ciência||15139729|
 Once and Always|Judith McNaught||1987|400|Romance|casamento,história,romance||760089|
 Ranger's Apprentice|John Flanagan||2006|272|Ficção científica|magia,guerra,juventude,aventura||1199581|
@@ -2988,7 +2988,7 @@ The Sword of Shannara|Terry Brooks||1976|726|Ficção científica|magia,juventud
 Another country|James Baldwin||1962|436|Romance|racismo,romance,clássico||420618|
 Betrayed|P. C. Cast||2001|471|Ficção científica|magia,vampiros,sobrenatural,juventude||13804294|
 Code Talker|Joseph Bruchac||2005|230|Infantojuvenil|guerra||7138344|
-Conversas entre amigos|Sally Rooney|Conversations with Friends|2017|336|Contemporâneo|romance,juventude,amizade||8199499|
+Conversas entre amigos|Sally Rooney|Conversations with Friends|2017|336|Contemporâneo|romance,juventude,amizade||9788543810768|
 Dezesseis Luas|Margaret Stohl|Beautiful Creatures|2010|490|Infantojuvenil|sobrenatural,guerra,juventude,história||10030503|
 Esperando Godot|Samuel Beckett|Waiting for Godot|1952|185|Contemporâneo|||12369931|
 Exactly what to say|Phil M. Jones||2017|137|Não ficção|psicologia,trabalho||15276297|
@@ -2996,7 +2996,7 @@ First Date|Robert Lawrence Stine||1992|167|Terror|investigação,crime,sobrenatu
 Fundamentals of analytical chemistry|Douglas Arvid Skoog||1963|859|Não ficção|||14614715|
 Ikigai|Keira Miki||2021|114|Outro|escola||15160935|
 Pyramids|Terry Pratchett||1989|352|Ficção científica|humor||43536|
-Quidditch Through the Ages|J. K. Rowling||2001|56|Fantasia|magia,história,esporte||8273320|
+Quadribol através dos séculos|J. K. Rowling|Quidditch Through the Ages|2001|64|Fantasia|magia,história,esporte||9788532513229|||s
 Red Badge of Courage|Stephen Crane||1855|208|Quadrinhos|guerra,juventude,psicologia,história||10416048|
 Sociology|John J. Macionis||1987|701|Não ficção|||6657822|
 Target High 6th Premium Edition|Unknown Author|||300|Outro|escola||13769800|
@@ -3011,15 +3011,15 @@ In my own way|Alan Watts||1972|400|Biografia|filosofia,religião||9134695|
 Missing|Robert Lawrence Stine||1990|176|Terror|investigação,sobrenatural,juventude,clássico||407429|
 O prazer com risco de vida|Randy Shilts|And the band played on|1987|640|Não ficção|política,história,lgbt||94659|
 Perfect Chemistry|Simone Elkeles||2008|384|Infantojuvenil|família,juventude||6954018|
-Periféricos|William Gibson|The Peripheral|2020|520|Ficção científica|crime,família||15117957|
-Powerful|Lauren Roberts||2024|288|Fantasia|romance||14812536|
+Periféricos|William Gibson|The Peripheral|2020|520|Ficção científica|crime,família||9786586064193|
+Powerful|Lauren Roberts||2024|192|Fantasia|romance||9786555324907|
 Sister Outsider|Audre Lorde||1984|190|Poesia|filosofia,lgbt,feminismo,racismo||1940446|
 Stalking Jack the Ripper|Kerri Maniscalco||2016|360|Terror|investigação,crime,sobrenatural,juventude||12432889|
 Steelheart|Brandon Sanderson||2001|416|Ficção científica|distopia,guerra,família,juventude||14658517|
 The 48 Laws of Power Pivotal Points -The Pivotal Guide to Robert Greene's Celebrated Book|Pivotal Point Papers||2014|32|Outro|escola||15150234|
 The Color of Water|James McBride||1995|291|Biografia|casamento,família||824237|
 The creature from Jekyll Island|G. Edward Griffin||1994|608|Não ficção|dinheiro,trabalho,história||15226544|
-The Demigod Diaries|Rick Riordan||2012|242|Fantasia|mitologia,contos||13011638|
+Os diários do semideus|Rick Riordan|The Demigod Diaries|2012|296|Fantasia|mitologia,contos||9788580573176||Os heróis do Olimpo|s
 The problem of pain|C. S. Lewis||1940|160|Contemporâneo|filosofia,religião||1793221|
 Thea Stilton Mouseford Academy The Mysterious Love Letter|Elisabetta Dami||2010|128|Suspense|investigação||9159846|
 Da Terra à Lua|Júlio Verne|De la Terre à la Lune|1865|256|Ficção científica|espaço,aventura,clássico||8198811|
@@ -3027,16 +3027,16 @@ Deep End|Ali Hazelwood||2025|464|Romance|romance,esporte||14840882|
 I Have Lived a Thousand Years|Livia Bitton-Jackson||1997|224|Infantojuvenil|guerra,juventude,infância,história||14851936|
 Livy|Titus Livius||1481|328|Biografia|guerra,política,história||2505403|
 O planeta dos macacos|Pierre Boulle|La Planète des singes|1963|206|Ficção científica|aventura,sociedade,clássico||8198823|
-Pedra no Céu|Isaac Asimov|Pebble in the sky|2016|312|Ficção científica|distopia,espaço,guerra,aventura||10376627|
+Pedra no Céu|Isaac Asimov|Pebble in the sky|2016|312|Ficção científica|distopia,espaço,guerra,aventura||9788576573210|
 Pele negra, máscaras brancas|Frantz Fanon|Peau noire, masques blancs|1952|191|Não ficção|racismo,psicologia,filosofia||14412759|
 Revenge of the Witch|Joseph Delaney||2004|344|Terror|magia,sobrenatural,juventude||1473736|
 Scarlet Pimpernel|Emma Orczy||1900|273|Histórico|aventura,ciência,história,clássico||14841589|
-Serraria baixo-astral|Lemony Snicket|The Miserable Mill|2000|190|Infantojuvenil|mistério,aventura,família|Desventuras em série#4|13574710|
+Serraria baixo-astral|Lemony Snicket|The Miserable Mill|2000|176|Infantojuvenil|mistério,aventura,família|Desventuras em série#4|9788535902105|
 Shipwreck at the Bottom of the World|Jennifer L. Armstrong||1998|144|Infantojuvenil|história,sobrevivência||1320711|
 The Long Game|Rachel Reid||2022|479|Romance|lgbt,romance,esporte||13229174|
 The Warmth of Other Suns|Isabel Wilkerson||2010|640|Contemporâneo|história||10129377|
 Uma dama fora dos padrões|Julia Quinn|Because of Miss Bridgerton|2016|448|Romance|romance,sociedade,família|Os Rokesbys#1|12919229|
-Basic electrical engineering|A. E. Fitzgerald||1945|937|Outro|||11593659|
+Basic electrical engineering|A. E. Fitzgerald||1945|939|Outro|||15117670|
 Dryden's Outlines of Chemical Technology for the 21st Century|M.Gopala Rao||2006|802|Não ficção|tecnologia||10158803|
 Exodus|Leon Uris||1958|626|Histórico|guerra,história||321446|
 Extremely Loud and Incredibly Close|Jonathan Safran Foer||2005|326|Terror|família,psicologia||10193089|
@@ -3056,7 +3056,7 @@ Johnny got his gun|Dalton Trumbo||1939|255|Contemporâneo|guerra,psicologia||136
 Mitch Albom's Tuesdays with Morrie|Jeffrey Hatcher||2008|43|Contemporâneo|psicologia,morte||14856214|
 Nimona|N.D. Stevenson||2015|272|Quadrinhos|dragões||10541789|
 Operating system concepts|Abraham Silberschatz||1988|919|Não ficção|tecnologia||7298708|
-Robôs e Império|Isaac Asimov|Robots and Empire|2022|544|Ficção científica|investigação||15138091|
+Robôs e Império|Isaac Asimov|Robots and Empire|2022|544|Ficção científica|investigação||9788576573197|
 The Jakarta Method|Vincent Bevins||2020|340|Contemporâneo|crime,guerra,política,história||14809674|
 The Moonstone Castle Mystery|Leslie McFarlane||1963|178|Suspense|investigação,crime||15149747|
 A vida em tons de cinza|Ruta Sepetys|Between Shades of Gray|2011|344|Histórico|guerra,sobrevivência,família|||
@@ -3100,7 +3100,7 @@ Seven Year Slip|Ashley Poston||2023|336|Romance|sobrenatural,família,romance||1
 Sometimes I Lie|Alice Feeney||2017|459|Suspense|psicologia||15116223|
 The Burning Bridge|John Flanagan||2005|278|Ficção científica|guerra,aventura||110517|
 The Pianist|Władysław Szpilman||1946|224|Biografia|guerra,história||499532|
-The Stolen Heir|Holly Black||2023|376|Fantasia|juventude||13122196|
+O herdeiro roubado|Holly Black|The Stolen Heir|2023|344|Fantasia|juventude||9786559812288|||s
 Without Fail|Lee Child||2002|416|Suspense|investigação,crime,aventura||14425229|
 477 Frases de Poder|Alejandro Cardona||2023||Autoajuda|trabalho||15092769|
 Bad Feminist|Roxane Gay||2014|320|Contemporâneo|lgbt,feminismo||15161767|
@@ -3112,7 +3112,7 @@ Lua de mel|James Patterson|Honeymoon|2005|400|Suspense|investigação,crime,dinh
 Malgudi days|Rasipuram Krishnaswamy Narayan||1982|254|Contemporâneo|contos,clássico||97536|
 Network Effect|Martha Wells||2020|352|Ficção científica|espaço,crime,aventura,tecnologia||10162286|
 O Apartamento em Paris|Lucy Foley|Paris Apartment|2023|412|Suspense|investigação,crime||14323356|
-O filho do grúfalo|Julia Donaldson|Gruffalo's Child|2005|32|Infantojuvenil|||13257875|
+O filho do grúfalo|Julia Donaldson|Gruffalo's Child|2005|64|Infantojuvenil|||11027609|
 Pete the Cat and His Four Groovy Buttons|Eric Litwin||2012|38|Infantojuvenil|||14398237|
 The girlfriend|Robert Lawrence Stine||1991|165|Terror|sobrenatural,juventude||15104717|
 Um estranho numa terra estranha|Robert A. Heinlein|Stranger in a Strange Land|1961|480|Ficção científica|sociedade,religião,filosofia||14844198|
@@ -3137,7 +3137,7 @@ Um Por Um|Freida McFadden|One by One|2022|163|Terror|crime,psicologia||15125007|
 A grief observed|C. S. Lewis||1961|71|Contemporâneo|religião,morte||4189899|
 Advanced concepts in operating systems|Mukesh Singhal||1994|522|Não ficção|tecnologia||14560292|
 Ariel|Sylvia Plath|Ariel|1965|96|Poesia|saúde mental,morte,família||33279|
-Desenvolvimento Como Liberdade|Amartya Sen|Development as freedom|2000|366|Não ficção|dinheiro,trabalho,história||120233|
+Desenvolvimento Como Liberdade|Amartya Sen|Development as freedom|2000|366|Não ficção|dinheiro,trabalho,história||11790592|
 How to Write a Movie in 21 Days|Viki King||1988|208|Contemporâneo|psicologia||49358|
 Just for the Summer|Abby Jimenez||2024||Contemporâneo|||14602781|
 Linear and nonlinear circuits|Leon O. Chua||1987|839|Outro|||8688454|
@@ -3154,11 +3154,11 @@ Gateway|Frederik Pohl||1977|313|Ficção científica|espaço||15286915|
 Inspired|Marty Cagan||2008|368|Outro|tecnologia||15106732|
 Little Red Riding Hood|Charles Perrault||1945|32|Infantojuvenil|||1486720|
 Me and Earl and the Dying Girl|Jesse Andrews||2012|304|Infantojuvenil|família,amizade,juventude,humor||12357214|
-Na Hora da Virada|Angie Thomas|On the Come Up|2019|464|Infantojuvenil|família,juventude||9260047|
+Na Hora da Virada|Angie Thomas|On the Come Up|2019|378|Infantojuvenil|família,juventude||12076115|
 O crisântemo, o folfinho e a estrela|Jacqueline Wilson|Illustrated Mum|2001|222|Infantojuvenil|família||10181654|
 On becoming a person|Carl R. Rogers||1961|420|Não ficção|psicologia,filosofia||15163440|
 One Night with His Wife|Lynne Graham||1999|288|Romance|romance||1154958|
-Os sofrimentos do jovem Werther|Johann Wolfgang von Goethe|Die Leiden des jungen Werthers|1774|240|Clássico|romance,solidão,morte||12372769|
+Os sofrimentos do jovem Werther|Johann Wolfgang von Goethe|Die Leiden des jungen Werthers|1774|240|Clássico|romance,solidão,morte||10653570|
 Swan Song|Robert R. McCammon||1978|956|Ficção científica|sobrenatural,sobrevivência||6919762|
 The Pumpkin Spice Café|Laurie Gilmore||2023|373|Suspense|||15115260|
 The soul of a new machine|Tracy Kidder||1981|293|Não ficção|tecnologia,história||234917|
@@ -3169,7 +3169,7 @@ Case for Christ|Lee Strobel||1656|397|Clássico|religião,história||169858|
 Fascinating womanhood|Helen B. Andelin||1963|309|Não ficção|casamento,psicologia,religião||8789555|
 How to Build a Car|Adrian Newey||2017|390|Biografia|tecnologia,esporte||13320850|
 I Will Teach You to Be Rich, Second Edition|Ramit Sethi||2019|352|Não ficção|dinheiro,trabalho||10089296|
-Origens da Fundação|Isaac Asimov|Forward the Foundation|2021|448|Ficção científica|história||15132675|
+Origens da Fundação|Isaac Asimov|Forward the Foundation|2021|448|Ficção científica|história||9786586064889|
 Planets in Transit|Robert Hand||1976|530|Outro|||708988|
 R. A. W. Hitman|S. Hussain Zaidi||2023|304|Outro|escola||14624661|
 Tearsmith|Erin Doom||2024|576|Contemporâneo|||14614806|
@@ -3180,12 +3180,12 @@ The marriage of Anansewa|Efua Theodora Sutherland||1975|82|Contemporâneo|||1518
 Before We Were Yours|Lisa Wingate||2016|352|Infantojuvenil|família||12401945|
 Cryptonomicon|Neal Stephenson||1999|918|Ficção científica|guerra,aventura,tecnologia||12003481|
 Getting started in technical analysis|Jack D. Schwager||1999|339|Não ficção|dinheiro,trabalho,tecnologia||303060|
-Goosebumps - Fique Longe do Porão|Robert Lawrence Stine|Stay Out of the Basement|2007|122|Terror|família||6565565|
+Goosebumps - Fique Longe do Porão|Robert Lawrence Stine|Stay Out of the Basement|2007|128|Terror|família||14413199|
 Hoot|Carl Hiaasen||2002|304|Infantojuvenil|amizade,humor||282827|
 House of Mirth|Edith Wharton||1905|330|Histórico|psicologia,romance,clássico||13526537|
 Inca Gold|Clive Cussler||1994|577|Suspense|aventura||476553|
 Little brother|Cory Doctorow||2011|365|Terror|crime,juventude,tecnologia||13478045|
-No Seu Pescoço|Chimamanda Ngozi Adichie|The Thing Around Your Neck||240|Romance|juventude,romance,contos||6298198|
+No Seu Pescoço|Chimamanda Ngozi Adichie|The Thing Around Your Neck||256|Romance|juventude,romance,contos||9788535929454|
 O ato criativo|Rick Rubin|Creative Act|2023|288|Outro|||15035499|
 O sócio|John Grisham|The Partner|1999|416|Suspense|morte||12785999|
 One Dark Window|Rachel Gillig||2022|392|Fantasia|||15166100|
@@ -3220,7 +3220,7 @@ Beneath the cover|Peggy Oppong||2008|174|Outro|escola||14645485|
 Cider with Rosie|Laurie Lee||1959|240|Biografia|infância||72037|
 Grandma's Bag of Stories|Sudha Murthy||2015|192|Outro|escola||13189254|
 In the Dream House|Carmen Maria Machado||2019|272|Biografia|psicologia,lgbt||12285458|
-O Misterio De Sittaford|Agatha Christie|The Sittaford Mystery|1996|224|Suspense|investigação,crime,clássico||6919313|
+O Misterio De Sittaford|Agatha Christie|The Sittaford Mystery|1996|224|Suspense|investigação,crime,clássico||9786560050112|
 Scarred|Emily McIntire||2022|463|Romance|romance||15089681|
 So you want to talk about race|Ijeoma Oluo||2018|255|Contemporâneo|política,racismo||10115094|
 The Grand Sophy|Georgette Heyer||1950|336|Suspense|investigação,família,romance||12785768|
@@ -3232,7 +3232,7 @@ Phoenix and the Carpet|Edith Nesbit||1903|256|Fantasia|magia,família,história|
 Power|Naomi Alderman||1998|352|Ficção científica|distopia,juventude,psicologia||14508414|
 Principles of management|Harold Koontz||1955|748|Não ficção|trabalho||14818185|
 Response|Penny Jordan||1984|221|Suspense|romance||15024578|
-Skyward|Brandon Sanderson||2018|400|Ficção científica|distopia,espaço,guerra,juventude||12370231|
+Skyward|Brandon Sanderson||2018|400|Ficção científica|distopia,espaço,guerra,juventude||9788542215113|
 The golden bough|James George Frazer||1890|696|Fantasia|magia,realeza,mitologia,religião||13780383|
 The Indian in the cupboard|Lynne Reid Banks||1980|181|Fantasia|magia,espaço,amizade||238291|
 The Red Fox Clan|John Flanagan||2001|368|Fantasia|realeza,investigação,juventude,aventura||8575366|
@@ -3279,7 +3279,7 @@ Calculus made easy|Silvanus Phillips Thompson||1914|258|Não ficção|||14923009
 Fences|August Wilson||1986|101|Romance|família,história,racismo,romance||12366767|
 Gray hat hacking|Shon Harris||2004|550|Não ficção|crime,tecnologia||8655284|
 How the King of Elfhame Learned to Hate Stories|Holly Black||2020|200|Fantasia|feericos,realeza,juventude,aventura||10527709|
-How to Master the Art of Selling|Tom Hopkins||1980|385|Não ficção|trabalho||4992385|
+How to Master the Art of Selling|Tom Hopkins||1980|387|Não ficção|trabalho||6903833|
 I Survived the Nazi Invasion, 1944|Lauren Tarshis||2014|160|Terror|guerra,família,aventura,sobrevivência||12983851|
 Inner Engineering|Sadhguru Vasudev||2018||Outro|escola||9211848|
 International Economics|Paul R. Krugman||1987|712|Não ficção|dinheiro,trabalho||2383907|
@@ -3290,12 +3290,12 @@ Salt, Fat, Acid, Heat|Samin Nosrat||2017|480|Não ficção|||8315567|
 Seduction|Charlotte Lamb||1980|192|Romance|casamento,romance||8578227|
 Strategic Management and Business Policy|Thomas L. Wheelen||1983|984|Não ficção|trabalho||10810336|
 The Gift of Loving|Patricia Wilson||1991|189|Romance|romance||5010444|
-The Incredible Journey|Sheila Burnford||1960|145|Infantojuvenil|juventude,aventura,sobrevivência||14539374|
+The Incredible Journey|Sheila Burnford||1960|148|Infantojuvenil|juventude,aventura,sobrevivência||239391|
 The Reluctant Husband|Lynne Graham||1998|285|Romance|casamento,romance,contos||10559481|
 The Vampire Armand|Anne Rice||1998|448|Terror|vampiros,sobrenatural||10701767|
-Xeque-mate|Ali Hazelwood|Check & Mate|2023|352|Romance|comédia,esporte,juventude||13818883|febfd2
+Xeque-mate|Ali Hazelwood|Check & Mate|2023|352|Romance|comédia,esporte,juventude||9786555655742|
 A prayer for Owen Meany|John Irving||1989|552|Contemporâneo|guerra,família,amizade,psicologia||8491262|
-Animais Fantásticos|J. K. Rowling|Fantastic Beasts||287|Fantasia|magia,aventura||8282856|
+Animais Fantásticos|J. K. Rowling|Fantastic Beasts||287|Fantasia|magia,aventura||12369734|
 Come Closer|Sara Gran||1975|168|Terror|psicologia||892859|
 Contos Inacabados De Númenor E Da Terra-média|J.R.R. Tolkien|Unfinished Tales|1980|624|Fantasia|contos||15137857|
 Corduroy|Don Freeman||1968|32|Fantasia|||15144212|
@@ -3309,7 +3309,7 @@ O americano tranquilo|Graham Greene|The Quiet American|1955|240|Suspense|intriga
 Ordinary and Partial Differential Equations|M.D. Raisinghania||2005|576|Outro|||15154666|
 Parallel myths|J. F. Bierlein||1994|353|Outro|mitologia||15135688|
 Philosophy here and now|Lewis Vaughn||2013|464|Não ficção|filosofia||9317383|
-Prelúdio à Fundação|Isaac Asimov|Prelude to Foundation|2021|512|Ficção científica|história||15132673|
+Prelúdio à Fundação|Isaac Asimov|Prelude to Foundation|2021|456|Ficção científica|história||9788576571612|
 Ramona the Pest|Beverly Cleary||1968|192|Infantojuvenil|família||13012306|
 Rich Dad's Increase Your Financial IQ|Robert T. Kiyosaki||2008|224|Contemporâneo|dinheiro,trabalho||2422267|
 Sight|Erin Hunter||2007|363|Ficção científica|magia,família,aventura||9395518|
@@ -3328,7 +3328,7 @@ Dark Angel|V.C. Andrews||1972|443|Terror|família||10723713|
 Fallout|Ellen Hopkins||2010|672|Infantojuvenil|família||13313124|
 Fragrance of a Dead Rose|Zaishah||2022|134|Outro|escola||15272624|
 God Is Not Great|Christopher Hitchens||2007|307|Contemporâneo|mitologia,religião,política||7892068|
-Herdeiras de Duna|Frank Herbert|Chapterhouse, Dune|2021|544|Ficção científica|aventura||15117940|
+Herdeiras de Duna|Frank Herbert|Chapterhouse, Dune|2021|528|Ficção científica|aventura||9786586064254|
 Last Night at the Telegraph Club|Malinda Lo||2021|709|Infantojuvenil|guerra,família,juventude,psicologia||13313989|
 O chamado do cuco|Robert Galbraith|The Cuckoo's Calling|2013|432|Suspense|investigação,mistério,fama||15248659|
 O enigma de Sally Jupp|P. D. James|Cover Her Face|1962|254|Suspense|investigação,crime||285202|
@@ -3364,7 +3364,7 @@ Flint|Louis L'Amour||1960|181|Contemporâneo|juventude||6806099|
 King of Battle and Blood|Scarlett St. Clair||2021|400|Terror|vampiros,sobrenatural||15143769|
 O crocodilo enorme|Roald Dahl|The Enormous Crocodile|1978|40|Infantojuvenil|humor,infância,contos||9158796|
 Plutarch's Lives|Plutarch||1564|414|Biografia|filosofia,história,clássico||13708271|
-Reconhecimento de Padrões|William Gibson|Pattern Recognition|2004|356|Ficção científica|investigação,trabalho||10978196|
+Reconhecimento de Padrões|William Gibson|Pattern Recognition|2004|416|Ficção científica|investigação,trabalho||9788576577799|
 Sybil|Flora Rheta Schreiber||1973|480|Biografia|psicologia,história,clássico||285301|
 The Bride|Julie Garwood||1989|358|Histórico|casamento,história,romance||408037|
 The Woman in Me|Britney Spears||2023|277|Biografia|história||15224788|
@@ -3412,15 +3412,15 @@ The Walking Dead, Vol. 1|Robert Kirkman||2004|144|Quadrinhos|distopia||6450747|
 Thea Stilton and the Dancing Shadows|Elisabetta Dami||2011|176|Infantojuvenil|||13889821|
 What to Expect When You're Expecting|Heidi Murkoff||1995|624|Não ficção|família||507615|
 48 Rules of Power|Renu KARKI||2021|69|Outro|escola||14847839|
-A coroa|Kiera Cass|The Crown|2016|250|Romance|romance,realeza,juventude|A seleção#5||
-A Queda de Hyperion|Dan Simmons|The fall of Hyperion|1993|688|Ficção científica|aventura||15133840|
+A coroa|Kiera Cass|The Crown|2016|250|Romance|romance,realeza,juventude|A seleção#5|9788543805825|
+A Queda de Hyperion|Dan Simmons|The fall of Hyperion|1993|688|Ficção científica|aventura||9788576576792|
 A separate peace|John Knowles||1959|204|Histórico|guerra,amizade,juventude,morte||14760649|
 Antígona|Sófocles|Antigone|-441|128|Clássico|mitologia,política,família||14869523|
 Beyond the Wand|Tom Felton||2022|288|Biografia|||13321040|
 Black Wind|Clive Cussler||2004|792|Suspense|aventura||872022|
 Glory in Death|Nora Roberts||1995|313|Suspense|investigação,crime,romance||11365950|
 Homeport|Nora Roberts||1998|484|Suspense|romance||11343086|
-Inferno no colégio interno|Lemony Snicket|The Austere Academy|2000|190|Infantojuvenil|mistério,aventura,família|Desventuras em série#5|14087181|
+Inferno no colégio interno|Lemony Snicket|The Austere Academy|2000|200|Infantojuvenil|mistério,aventura,família|Desventuras em série#5|9788535902747|
 Man's Search for Ultimate Meaning|Viktor Emil Frankl||1997|191|Autoajuda|psicologia,religião||809683|
 Micro-hábitos|BJ Fogg|Tiny Habits|2019|256|Autoajuda|hábitos,psicologia||9261174|
 Ordinary Men|Christopher R. Browning||1992|304|Não ficção|guerra||42942|
@@ -3437,8 +3437,8 @@ Go, Dog. Go!|P. D. Eastman||1961|64|Infantojuvenil|||14362794|
 Hamnet|Maggie O'Farrell||2020|384|Histórico|família,luto||10306590|e0c9b1
 High output management|Andrew S. Grove||1983|235|Contemporâneo|trabalho||6511761|
 Keeping My Bride|Angela Snyder||2021||Outro|escola||14319055|
-O cair da noite|Isaac Asimov|Nightfall|2023|339|Ficção científica|||9300822|
-O Garoto do Colorado|Stephen King|The Colorado Kid|2006|144|Suspense|crime||15150199|
+O cair da noite|Isaac Asimov|Nightfall|2023|144|Ficção científica|||9788576575993|
+O Garoto do Colorado|Stephen King|The Colorado Kid|2006|144|Suspense|crime||9788556512666|
 Programming in ANSI C|E. Balagurusamy||1994|549|Não ficção|tecnologia||14819418|
 Sara Crewe, Little Saint Elizabeth, and other stories|Frances Hodgson Burnett||1897|236|Fantasia|magia,família,amizade,juventude||8142559|
 Star guide to predictive astrology|K. B. Parsai||2001|837|Outro|||15098998|
@@ -3447,12 +3447,12 @@ The Lost Continent|Tui T. Sutherland||2018|336|Fantasia|magia,dragões,amizade,a
 The short stories of Ernest Hemingway|Ernest Hemingway||1930|650|Contemporâneo|guerra,aventura,história,contos||15126413|
 Tiny Beautiful Things|Cheryl Strayed||2012|368|Autoajuda|família||8969524|
 A casa infernal|Richard Matheson|Hell House|1971|304|Terror|sobrenatural,mistério,psicológico||459811|
-A conquista|Elle Kennedy|The Goal|2018|296|Romance|esporte,academia,comédia,adulto|Amores improváveis#4|15240033|
+A conquista|Elle Kennedy|The Goal|2018|384|Romance|esporte,academia,comédia,adulto|Amores improváveis#4|15217419|
 A Odisseia de Penélope|Margaret Atwood|The Penelopiad|2005|159|Fantasia|mitologia,feminismo,clássico||14339090|
 Captain Underpants and the Wrath of the Wicked Wedgie Woman|Dav Pilkey||2001|176|Quadrinhos|humor||14631896|
 Designing Data-Intensive Applications|Martin Kleppmann||2017|624|Não ficção|trabalho,tecnologia||8434671|
 First Term at Malory Towers|Enid Blyton||1967|160|Infantojuvenil|amizade||14576080|
-Gregor the Overlander|Suzanne Collins||2003|311|Fantasia|família,aventura||279286|
+Gregor, o guerreiro da superfície|Suzanne Collins|Gregor the Overlander|2003|304|Fantasia|família,aventura||9788501081865|||s
 How to Take Smart Notes|Sönke Ahrens||2017|188|Não ficção|||15155148|
 How to Talk So People Will Listen|Steve Brown||1999|169|Não ficção|religião||9157620|
 Linchpin|Seth Godin||1960|244|Autoajuda|psicologia,trabalho||7267558|
@@ -3467,7 +3467,7 @@ Travels with Charley|John Steinbeck||1962|277|Biografia|||1530043|
 Concrete Rose|Angie Thomas||2021|368|Histórico|crime,família,juventude,racismo||12446798|
 Mary Poppins|P. L. Travers|Mary Poppins|1934|232|Infantojuvenil|magia,família,infância||12370169|
 Memories, dreams, reflections|Carl Gustav Jung||1961|430|Biografia|psicologia,história||13323757|
-Misbehaving. A Construcao Da Economia Comportamental|Richard H. Thaler|Misbehaving|2019|432|Não ficção|psicologia,trabalho||11495399|
+Misbehaving. A Construcao Da Economia Comportamental|Richard H. Thaler|Misbehaving|2019|432|Não ficção|psicologia,trabalho||12370562|
 Skeleton Key|Anthony Horowitz||1999|327|Terror|infância||10598951|
 Snow Treasure|Marie McSwigan||1942|156|Infantojuvenil|guerra,aventura,história||383762|
 Starlight|Erin Hunter||2006|321|Fantasia|||9395268|
@@ -3492,10 +3492,10 @@ Strategic management|Fred R. David||1969|464|Não ficção|dinheiro,trabalho||11
 Sweet addiction|Maya Banks||2012|330|Romance|||13386838|
 The Siren|Kiera Cass||2009|327|Fantasia|magia,mitologia,juventude||13326736|
 Unscripted|M. J. DeMarco||2017|416|Autoajuda|dinheiro,trabalho||10418284|
-Warbreaker|Brandon Sanderson||2009|676|Fantasia|magia,realeza,mitologia,família||15206417|
+Warbreaker|Brandon Sanderson||2009|692|Fantasia|magia,realeza,mitologia,família||9786581339067|
 American Dirt|Jeanine Cummins||2019|400|Contemporâneo|crime,família||14564353|
-Cai o Pano|Agatha Christie|Curtain|1976|224|Suspense|investigação,crime,clássico||1550|
-Cutting for Stone|Abraham Verghese||2011|670|Contemporâneo|família||13412369|
+Cai o Pano|Agatha Christie|Curtain|1976|218|Suspense|investigação,crime,clássico||14571627|
+Cutting for Stone|Abraham Verghese||2011|670|Contemporâneo|família||8184862|
 Drawing the head and hands|Andrew Loomis||1956|154|Não ficção|||8640699|
 Eagle Strike|Anthony Horowitz||2003|322|Suspense|infância,aventura||110401|
 Fundamentals of biochemistry|Donald Voet||1999|1184|Não ficção|ciência||9384042|
@@ -3520,7 +3520,7 @@ Abridgment of Murray's English grammar|Lindley Murray||1800|108|Infantojuvenil||
 Allergic|Megan Wagner Lloyd||2021|240|Quadrinhos|família,amizade||10856659|
 Architecture, form, space & order|Frank Ching||1979|400|Não ficção|espaço||284673|
 Beat the dealer|Edward O. Thorp||1966|220|Outro|||9381866|
-Benjamin Franklin|Walter Isaacson||2003|608|Biografia|política,história||14749328|
+Benjamin Franklin|Walter Isaacson||2003|608|Biografia|política,história||9788535926422|
 Cartas na mesa|Agatha Christie|Cards on the Table|1936|256|Suspense|investigação,crime,clássico|||
 Culture Map|Erin Meyer||2014|277|Não ficção|psicologia,trabalho||15119076|
 Dark Prince|Christine Feehan||1999|447|Ficção científica|vampiros,sobrenatural,romance||641355|
@@ -3543,11 +3543,11 @@ Today Tonight Tomorrow|Rachel Lynn Solomon||2019|384|Infantojuvenil|||14643745|
 Truth or Dare|Robert Lawrence Stine||1995|160|Terror|sobrenatural,juventude,clássico||409237|
 A poetry handbook|Mary Oliver||1994|130|Poesia|história||116458|
 Abnormal psychology|Irwin G. Sarason||1969|665|Não ficção|psicologia||84223|
-Amerika|Franz Kafka||1927|299|Clássico|humor,história,clássico||12821940|
+Amerika|Franz Kafka||1927|312|Clássico|humor,história,clássico||9786559102242|
 An echo in the darkness|Francine Rivers||1994|461|Histórico|religião,história||638592|
 Angels Fall|Nora Roberts||2006|464|Suspense|crime,romance||11344359|
-As delícias da fofoca Gossip Girl|Cecily von Ziegesar|Gossip Girl|2009|199|Infantojuvenil|juventude,romance||10627306|
-As musas|Alex Michaelides|The Maidens|2021|352|Suspense|academia,psicológico,mitologia||11252354|c6b090
+As delícias da fofoca Gossip Girl|Cecily von Ziegesar|Gossip Girl|2009|208|Infantojuvenil|juventude,romance||15171171|
+As musas|Alex Michaelides|The Maidens|2021|350|Suspense|academia,psicológico,mitologia||9786555872453|
 Auggie and Me|R. J. Palacio||2014|400|Infantojuvenil|guerra,amizade,contos||11499690|
 Criminology|Larry J. Siegel||1983|480|Não ficção|crime||1258780|
 David Goes to School|David Shannon||1999|30|Infantojuvenil|família,contos||6486412|
@@ -3583,20 +3583,20 @@ Introduction to logic|Irving Marmer Copi||1953|647|Contemporâneo|filosofia||151
 Longitude|Dava Sobel||1995|192|Biografia|realeza,história||570862|
 Mistborn Trilogy|Brandon Sanderson||2001|1712|Ficção científica|magia,juventude,aventura,ciência||11329782|
 More Scary Stories to Tell in the Dark|Alvin Schwartz||1605|99|Terror|magia,vampiros,sobrenatural,contos||12634237|
-O Aleph|Jorge Luis Borges|El Aleph|1982|160|Contemporâneo|contos||12369777|
+O Aleph|Jorge Luis Borges|El Aleph|1982|160|Contemporâneo|contos||9788535912029|
 On the Banks of Plum Creek|Laura Ingalls Wilder||1937|339|Poesia|família,história||10525987|
 Os filhos de Húrin|J. R. R. Tolkien|The Children of Húrin|2007|288|Fantasia|mitologia,guerra,morte||15137855|
-Poeira de estrelas|Isaac Asimov|The Stars, Like Dust|2022|304|Ficção científica|espaço,aventura||15138121|
-Preparado Para Brincar La Fora|Mo Willems|Are You Ready to Play Outside?||62|Infantojuvenil|amizade,humor||12370800|
+Poeira de estrelas|Isaac Asimov|The Stars, Like Dust|2022|304|Ficção científica|espaço,aventura||9788576575115|
+Preparado Para Brincar La Fora|Mo Willems|Are You Ready to Play Outside?||64|Infantojuvenil|amizade,humor||9788574068756|
 Scorpia|Anthony Horowitz||2004|336|Terror|investigação,infância,aventura||482253|
 Sea Fairies|L. Frank Baum||1911|140|Ficção científica|magia,clássico||2899705|
-Tacao de Ferro, O|Jack London|Iron Heel|2003|282|Ficção científica|ciência,política,clássico||13726724|
+Tacao de Ferro, O|Jack London|Iron Heel|2003|287|Ficção científica|ciência,política,clássico||12029708|
 Team of Rivals|Doris Kearns Goodwin||2003|916|Biografia|guerra,trabalho,política||12002235|
-Tempo do Desprezo|Andrzej Sapkowski|Time of Contempt|1995|352|Ficção científica|magia,crime,aventura||12586519|
+Tempo do Desprezo|Andrzej Sapkowski|Time of Contempt|1995|337|Ficção científica|magia,crime,aventura||10394708|
 The Lessons of History|Will Durant||1968|128|Suspense|filosofia,história||15270402|
 The Lone Drow|R. A. Salvatore||2003|370|Ficção científica|magia,juventude||8231876|
 The road to serfdom|Friedrich A. von Hayek||1944|274|Não ficção|política||141229|
-A girafa, o pelicano e eu|Roald Dahl|The Giraffe and the Pelly and Me|1985|100|Infantojuvenil|infância,humor,família||10611416|
+A girafa, o pelicano e eu|Roald Dahl|The Giraffe and the Pelly and Me|1985|100|Infantojuvenil|infância,humor,família||9786584824720|
 Agencia Lockwood|Jonathan Stroud||2015|416|Terror|magia,investigação,sobrenatural,aventura||15162918|
 Because of Mr. Terupt|Rob Buyea||2010|269|Infantojuvenil|família||12391120|
 Dália negra|James Ellroy|The Black Dahlia|1987|368|Suspense|crime,investigação,adulto|||
@@ -3639,7 +3639,7 @@ The Signal and the Noise|Nate Silver||2012|544|Contemporâneo|política,históri
 The Thrill Club|Robert Lawrence Stine||1994|160|Terror|investigação,sobrenatural,juventude,aventura||408723|
 What You Are Looking for Is in the Library|Michiko Aoyama||2020|252|Contemporâneo|amizade,juventude||15131199|
 Back to the Batcave|Adam West||1994|249|Biografia|história||5190642|
-Count Zero|William Gibson||1986|312|Ficção científica|espaço,investigação||15228502|
+Count Zero|William Gibson||1986|312|Ficção científica|espaço,investigação||9788576573012|
 Hyperbole And A Half|Allie Brosh||2014|384|Quadrinhos|humor,psicologia||7265412|
 Lovers Touch|Penny Jordan||1989|188|Romance|romance||12394501|
 Maroo of the winter caves|Ann Turnbull||1984|136|Infantojuvenil|história,sobrevivência||1324991|
@@ -3653,7 +3653,7 @@ The heart is a lonely hunter|Carson McCullers||1940|359|Romance|amizade,juventud
 Thinking physics is Gedanken physics|Lewis C. Epstein||1979|561|Infantojuvenil|ciência||9877789|
 Top Five Regrets of the Dying|Bronnie Ware||2011|320|Autoajuda|psicologia||10654656|
 Twisted Emotions|Cora Reilly||2019|341|Outro|escola||10233079|
-Uma aventura no Ártico|Eoin Colfer|The Arctic Incident|2002|320|Ficção científica|magia,feericos,família||8639687|
+Uma aventura no Ártico|Eoin Colfer|The Arctic Incident|2002|320|Ficção científica|magia,feericos,família||9788501064240|
 What If I Moved On ?|Lea Coquille-Chambel||2022|104|Outro|escola||15271472|
 61 Hours|Lee Child||2010|514|Suspense|investigação,aventura||14425223|
 Empire of the summer moon|S. C. Gwynne||2010|371|Biografia|realeza,história,racismo||14421331|
@@ -3694,7 +3694,7 @@ The Secret of Secrets|Dan Brown||2025|688|Suspense|crime||15158342|
 The time keeper|Mitch Albom||2011|224|Fantasia|magia,religião||10814011|
 Whisper of Death|Christopher Pike||1991|176|Ficção científica|magia,sobrenatural,juventude||13893228|
 84 Charing Cross Road|Helene Hanff||1970|97|Biografia|||785930|
-A Memory Called Empire|Arkady Martine||2019|462|Ficção científica|espaço,crime,aventura,lgbt||10869899|
+A Memory Called Empire|Arkady Martine||2019|464|Ficção científica|espaço,crime,aventura,lgbt||8802134|
 Big Nate Goes for Broke|Lincoln Peirce||2011|216|Quadrinhos|amizade,humor||12954100|
 Blue ocean strategy|W. Chan Kim||2005|240|Não ficção|trabalho||15103376|
 Brave New World and Brave New World Revisited|Aldous Huxley||1942|384|Ficção científica|distopia,família,psicologia,política||35568|
@@ -3704,7 +3704,7 @@ I Know What You Did Last Summer|Lois Duncan||1973|208|Terror|investigação,sobr
 Lucifer's Hammer|Larry Niven||1977|629|Ficção científica|||209165|
 Meet Addy|Connie Rose Porter||1993|69|Infantojuvenil|guerra,história,racismo||795226|
 Mistakes Were Made|Meryl Wilsner||2022|397|Outro|escola||14707148|
-Not Quite Dead Yet|Holly Jackson||2025|430|Outro|escola||15138943|
+Ainda não morri|Holly Jackson|Not Quite Dead Yet|2025|448|Outro|escola||9788551012215|||s
 O escorregador de gelo|Lemony Snicket|The Slippery Slope|2002|190|Infantojuvenil|mistério,aventura,família|Desventuras em série#10|13574710|
 Price of a Bride|Michelle Reid||1998|187|Romance|romance||214633|
 Replay|Ken Grimwood||1986|313|Ficção científica|aventura,romance||284604|
@@ -3713,7 +3713,7 @@ Sword of Kaigen|M. L. Wang||2019|654|Ficção científica|magia||14633785|
 The little white horse|Elizabeth Goudge||1920|286|Fantasia|magia,família,infância,aventura||5547802|
 The teachings of Don Juan|Carlos Castaneda||1968|210|Não ficção|mitologia,religião||326447|
 Thea Stilton and the Great Tulip Heist|Elisabetta Dami||2013|180|Infantojuvenil|família,amizade,aventura||7903389|
-Vou Dar um Susto no Meu Amigo|Mo Willems|I will surprise my friend!||64|Infantojuvenil|amizade,aventura||5161947|
+Vou Dar um Susto no Meu Amigo|Mo Willems|I will surprise my friend!||64|Infantojuvenil|amizade,aventura||9788574068763|
 When She Unravels|Gabrielle Sands||2022||Romance|romance||13227864|
 All's Well That Ends Well|William Shakespeare||1734|152|Clássico|juventude,história,clássico||15182903|
 All Tomorrows|C.M. Kösemen||2006|144|Ficção científica|ciência||15137394|
@@ -3760,7 +3760,7 @@ Ham on Rye|Charles Bukowski||1982|288|Histórico|família,humor,clássico||47044
 Local Woman Missing|Mary Kubica||2021|352|Suspense|crime,psicologia||11371607|
 Milkweed|Jerry Spinelli||2003|240|Infantojuvenil|guerra,infância,história||14860243|
 Most Dangerous Game|Richard Connell||1990|48|Infantojuvenil|sobrevivência,contos||13725098|
-O dia do chacal|Frederick Forsyth|The Day of the Jackal|1971|400|Suspense|intriga,política,crime||77394|
+O dia do chacal|Frederick Forsyth|The Day of the Jackal|1971|400|Suspense|intriga,política,crime||15234479|
 Paula|Isabel Allende||1994|403|Biografia|família,clássico||14584837|
 The Mafia Manager|V||1996|106|Não ficção|dinheiro,trabalho||173674|
 The pyramid principle|Barbara Minto||1978|189|Não ficção|trabalho,tecnologia||154063|
@@ -3772,7 +3772,7 @@ Best Friend|Robert Lawrence Stine||1992|147|Terror|investigação,sobrenatural,a
 Blizzard!|Jim Murphy||2000|144|Infantojuvenil|história,contos||7447464|
 Cloud Searchers|Kazu Kibuishi||2008|208|Quadrinhos|magia,família,aventura||8468389|
 Discipline Equals Freedom|Jocko Willink||2017|256|Autoajuda|psicologia,trabalho||10464684|
-Double Act|Jacqueline Wilson||1995|187|Infantojuvenil|família,morte||6790600|
+Double Act|Jacqueline Wilson||1995|188|Infantojuvenil|família,morte||7035770|
 Dragons Love Tacos|Adam Rubin||2012|40|Fantasia|dragões,humor,hábitos||8314184|
 Escape from Mr. Lemoncello's Library|Chris Grabenstein||2013|290|Suspense|investigação,aventura,esporte||7268631|
 For One More Day|Mitch Albom||2006|208|Contemporâneo|família,psicologia,morte||12560478|
@@ -3782,7 +3782,7 @@ Men at Arms|Terry Pratchett||1993|400|Ficção científica|humor||14646129|
 No. 1 Ladies' Detective Agency|Alexander McCall Smith||1997|235|Suspense|investigação,humor||226980|
 Paradox of Choice|Barry Schwartz||2004|273|Contemporâneo|psicologia||14548657|
 Pensées|Blaise Pascal||1670|352|Clássico|religião,história||2891673|
-Reappearance of Rachel Price|Holly Jackson||2024|448|Suspense|crime,amizade,juventude,aventura||15277665|
+O reaparecimento de Rachel Price|Holly Jackson|Reappearance of Rachel Price|2024|544|Suspense|crime,amizade,juventude,aventura||9788551010426|||s
 The Blind Watchmaker|Richard Dawkins||1986|358|Não ficção|ciência||249261|
 The Happiness Project|Gretchen Craft Rubin||2009|301|Autoajuda|psicologia||6297223|
 The Invasion|Katherine Applegate||1996|184|Ficção científica|espaço,aventura,clássico||15242135|
@@ -3802,10 +3802,10 @@ Geronimo's Valentine|Elisabetta Dami||2008|134|Suspense|investigação,amizade,h
 Goodbye, Things|Fumio Sasaki||2013|259|Autoajuda|psicologia||15178401|
 Handmaid's Tale|Renee Nault||2019|240|Quadrinhos|distopia,religião,ciência,romance||12619436|
 Interesting Narrative of the Life of Olaudah Equiano|Olaudah Equiano||1789|256|Biografia|história,racismo||9988041|
-Lady Susan e outras histórias|Jane Austen|Lady Susan|2020|144|Romance|família,romance,clássico||2039752|
+Lady Susan e outras histórias|Jane Austen|Lady Susan|2020|456|Romance|família,romance,clássico||12375321|
 No Exit|Taylor Adams||2017|352|Suspense|||10289553|
 O livro dos mortos do antigo Egito|E. A. Wallis Budge|The book of the dead|2019|612|Contemporâneo|mitologia,filosofia,religião,história||1282365|
-O Poder do Pensamento Matematico|Jordan Ellenberg|How Not to Be Wrong|2015|468|Contemporâneo|||8967603|
+O Poder do Pensamento Matematico|Jordan Ellenberg|How Not to Be Wrong|2015|468|Contemporâneo|||12370101|
 Psychic Self-Defense|Violet M. Firth||1930|224|Não ficção|magia,sobrenatural,psicologia,religião||835685|
 See You at the Top|Zig Ziglar||1974|384|Autoajuda|psicologia,religião,trabalho||804040|
 Shattered Trust|Jacqueline Baird||1991|187|Romance|casamento,romance||6690957|
@@ -3814,7 +3814,7 @@ The Only Good Indians|Stephen Graham Jones||2019|305|Terror|sobrenatural,amizade
 The promise|Danielle Steel||1978|288|Romance|romance||280247|
 Tipping the Velvet|Sarah Waters||1998|480|Histórico|história,lgbt,clássico||14792772|
 Tom Sawyer, detective|Mark Twain||1974|108|Suspense|investigação,humor,aventura||2807728|
-Uma dose mortal|Agatha Christie|One, Two, Buckle My Shoe||224|Suspense|investigação,crime,clássico||13274591|
+Uma dose mortal|Agatha Christie|One, Two, Buckle My Shoe||211|Suspense|investigação,crime,clássico||12919278|
 What the Buddha taught|Walpola Rahula||1959|168|Não ficção|religião||4615156|
 An inspector calls|J. B. Priestley||1945|112|Infantojuvenil|clássico||12692893|
 Beauty's Punishment|Anne Rice||1984|233|Fantasia|||9324208|
@@ -3829,7 +3829,7 @@ From head to toe|Eric Carle||1977|32|Infantojuvenil|||45564|
 Hour Game|David Baldacci||2004|611|Suspense|crime||6979128|
 Immune|Philipp Dettmer||2021|368|Contemporâneo|ciência||10954401|
 Introduction to Chemical Equipment Design ; Mechanical Aspects|B.C. Bhattacharya||2003|298|Outro|escola||9695103|
-Joyland|Stephen King||2011|283|Terror|investigação,crime,sobrenatural,psicologia||9154939|
+Joyland|Stephen King||2011|240|Terror|investigação,crime,sobrenatural,psicologia||9788581052984|
 Molecules of emotion|Candace B. Pert||1997|368|Ficção científica|psicologia,ciência||427213|
 Murder Most Unladylike|Robin Stevens||2014|352|Suspense|investigação,crime,amizade||12784579|
 O hospital hostil|Lemony Snicket|The Hostile Hospital|2001|190|Infantojuvenil|mistério,aventura,família|Desventuras em série#8|13574710|
@@ -3838,7 +3838,7 @@ Quantum speed-reading|Yumiko Tobitani||2006||Não ficção|psicologia||820792|
 Quests for Glory|Soman Chainani||2013|573|Fantasia|magia,amizade,juventude,psicologia||15130868|
 Revenge of the Living Dummy|Robert Lawrence Stine||2008|144|Terror|||2420704|
 Savage surrender|Charlotte Lamb||1980|187|Romance|romance||15232839|
-Soul Music|Terry Pratchett||1994|384|Ficção científica|humor,morte,clássico||44167|
+Soul Music|Terry Pratchett||1994|389|Ficção científica|humor,morte,clássico||14646154|
 Stormy Surrender|Patricia Wilson||1990|288|Romance|romance||13710706|
 This Is Going to Hurt|Adam Kay||2017|276|Biografia|||12392911|
 Unleashing the wild physique|Vince Gironda||1984|192|Outro|||6580822|
@@ -3846,9 +3846,9 @@ Unlocked|Shannon Messenger||2020|640|Fantasia|amizade,aventura||10518201|
 White Nights and Other Stories|Fiódor Dostoiévski||1848|325|Fantasia|romance,contos||9419820|
 Wings of Starlight|Allison Saft||2025|400|Infantojuvenil|||14858540|
 You Are a Badass at Making Money|Jen Sincero||2014|269|Autoajuda|psicologia,dinheiro,trabalho||13240492|
-A Grande Gripe. A Historia Da Gripe Espanhola A Pandemia Mais Mortal De Todos Os Tempos|John M. Barry|The Great Influenza|2019|546|Contemporâneo|história||111267|
+A Grande Gripe. A Historia Da Gripe Espanhola A Pandemia Mais Mortal De Todos Os Tempos|John M. Barry|The Great Influenza|2019|620|Contemporâneo|história||12377451|
 Arabian Love Poems|Nizār Qabbānī||1993|255|Poesia|||692846|
-As ligações perigosas|Choderlos de Laclos|Les Liaisons dangereuses|1782|544|Clássico|romance,intriga,adulto|||
+As ligações perigosas|Choderlos de Laclos|Les Liaisons dangereuses|1782|544|Clássico|romance,intriga,adulto||12372640|
 Black love signs|Thelma Balfour||1998|314|Não ficção|||427292|
 Complete NEET Guide Biology|Mtg Editorial Board||2016|700|Outro|escola||10962374|
 Die with Zero|Bill Perkins||2020|240|Não ficção|psicologia,dinheiro||10433791|
@@ -3888,11 +3888,11 @@ The Lincoln Lawyer|Michael Connelly||1895|464|Suspense|investigação,crime,roma
 The Rise of Kyoshi|Michael Dante DiMartino||2019|448|Infantojuvenil|juventude,aventura||9104301|
 Ticklish sensation|Gideon Phiri||1973|196|Outro|escola||7237492|
 Cativa|Penny Jordan|Falcon's Prey|2009|285|Romance|romance||15165412|
-Elefantes Não Esquecem, Os|Agatha Christie|Elephants Can Remember|2002|256|Suspense|espaço,investigação,crime,clássico||12705605|
+Elefantes Não Esquecem, Os|Agatha Christie|Elephants Can Remember|2002|237|Suspense|espaço,investigação,crime,clássico||13951561|
 Em busca de Cinderela|Colleen Hoover|Finding Cinderella|2013|928|Romance|drama,juventude,família|Um caso perdido#3|10874022|
 Essential Cell Biology|Bruce Alberts||1997|860|Não ficção|ciência||8646381|
 Family of Liars|E. Lockhart||2022|320|Suspense|família,juventude,psicologia,morte||15096947|
-Flor do Deserto|Waris Dirie|Desert Flower|1998|238|Biografia|política||10188115|
+Flor do Deserto|Waris Dirie|Desert Flower|1998|256|Biografia|política||8524938|
 Forever Odd|Dean Koontz||2005|352|Terror|psicologia||374195|
 Ghost story|Peter Straub||1979|518|Ficção científica|investigação,sobrenatural,morte||13060250|
 Journey to Jo'burg|Beverley Naidoo||1985|80|Infantojuvenil|família,racismo||10628350|
@@ -3927,7 +3927,7 @@ Moonrise|Erin Hunter||2005|320|Fantasia|magia||9392141|
 No Alternative|Margaret Way||1983|188|Romance|romance||15166281|
 Nothing's Fair in Fifth Grade|Barthe DeClements||1981|137|Infantojuvenil|amizade,infância||7881054|
 On top of spaghetti|Tom Glazer||1982|32|Infantojuvenil|humor,clássico||9924325|
-Salomé|Oscar Wilde||1921|54|Histórico|religião,história,clássico||2962135|
+Salomé|Oscar Wilde||1921|88|Histórico|religião,história,clássico||9788572326278|
 Seeing Like a State|James C. Scott||1998|464|Não ficção|trabalho,política||13320976|
 Stone Soup|Marcia Brown||1947|48|Infantojuvenil|guerra,história,contos||439117|
 Summer of the Weeping Rain|Yvonne Whittal||1981|188|Romance|romance||9851741|
@@ -3938,7 +3938,7 @@ The Pipe Fitters Blue Book|W. V. Graves||1973|191|Não ficção|tecnologia||1523
 To Sleep in a Sea of Stars|Christopher Paolini||2019|880|Ficção científica|espaço,aventura||12641483|
 Written in the Stars|Alexandria Bellefleur||2020|384|Romance|família,lgbt,romance||10514399|
 A history of God|Karen Armstrong||1993|460|Não ficção|religião,história||321708|
-A paz dura pouco|Chinua Achebe|No Longer at Ease|1960|169|Histórico|política,família,sociedade|Trilogia africana#2|6627849|
+A paz dura pouco|Chinua Achebe|No Longer at Ease|1960|169|Histórico|política,família,sociedade|Trilogia africana#2|9788580865844|
 Advanced level physics|Michael Nelkon||1958|1118|Não ficção|ciência||13409219|
 As aventuras de Pinóquio|Carlo Collodi|Pinocchio|1983|160|Infantojuvenil|clássico||10526695|
 Che Guevara|Jon Lee Anderson||1997|819|Quadrinhos|ciência,política,história||15113494|
@@ -3982,7 +3982,7 @@ O outsider|Stephen King|The Outsider|2018|528|Terror|investigação,crime,sobren
 Promete-me|Harlan Coben|Promise Me|2007|339|Suspense|investigação,crime,esporte||10798898|
 Reclaim Your Heart|Yasmin Mogahed||2012|168|Autoajuda|religião||13025974|
 Secrets of the Millionaire Mind CD|T. Harv Eker||2005||Autoajuda|psicologia,dinheiro,trabalho||35598|
-Sera Que Eu Divido O Meu Sorvete?|Mo Willems|Should I Share My Ice Cream?|2016|57|Infantojuvenil|amizade,humor||7271419|
+Sera Que Eu Divido O Meu Sorvete?|Mo Willems|Should I Share My Ice Cream?|2016|64|Infantojuvenil|amizade,humor||9788574067049|
 Sojourn|R. A. Salvatore||1991|352|Quadrinhos|dragões,aventura||547279|
 Sword of Destiny|Andrzej Sapkowski||1992|400|Fantasia|magia,aventura,contos||12586619|
 The Fire Game|Robert Lawrence Stine||1991|145|Terror|crime,sobrenatural,juventude,aventura||13867512|
@@ -4012,7 +4012,7 @@ The Minto pyramid principle|Barbara Minto||1996|254|Não ficção|trabalho||6990
 The mitten|Jan Brett||1989|32|Infantojuvenil|||259791|
 The rescue|Nicholas Sparks||2000|420|Romance|família,romance||6557891|
 Thea Stilton and the Venice masquerade|Elisabetta Dami||2015|176|Suspense|investigação,família,aventura||11263144|
-Trono Destruído|Victoria Aveyard|Broken Throne|2019|480|Fantasia|realeza,juventude,romance,contos||11263179|
+Trono Destruído|Victoria Aveyard|Broken Throne|2019|504|Fantasia|realeza,juventude,romance,contos||9788555340871|
 Untouched Wife|Rachel Lindsay||1981||Romance|romance||9898948|
 Use of Weapons|Iain Banks||1990|434|Ficção científica|espaço,aventura||908806|
 Battle Royale|Kōshun Takami||1999|624|Quadrinhos|juventude,aventura,psicologia,sobrevivência||8770176|
@@ -4085,27 +4085,27 @@ Dangerous Girls|Robert Lawrence Stine||2003|320|Terror|vampiros,sobrenatural,fam
 Dangerous Obsession|Patricia Wilson||1989|189|Romance|romance||9647248|
 Earth, air, fire & water|Scott Cunningham||1991|223|Não ficção|magia,filosofia||667107|
 Evbu My Love|Helen Ovbiagele||1981|160|Contemporâneo|||9253420|
-Hoje eu vou voar|Mo Willems|Today I Will Fly!|2019|64|Infantojuvenil|amizade||1817716|
+Hoje eu vou voar|Mo Willems|Today I Will Fly!|2019|64|Infantojuvenil|amizade||9788574069890|
 In the Woods|Tana French||2001|429|Suspense|investigação,crime,psicologia||6924672|
 Introduction to communicative disorders|M. N. Hegde||1991|517|Não ficção|psicologia||5113108|
 Junie B. Jones Loves Handsome Warren|Barbara Park||1996|71|Infantojuvenil|amizade,humor,clássico||11545444|
 Kira-Kira|Cynthia Kadohata||2004|244|Infantojuvenil|família,amizade,história,morte||14561339|
 Last Man Who Knew Everything|Andrew Robinson||2005|294|Biografia|história||14639377|
-Odisseia|Homero|Odysseia|-725|480|Clássico|mitologia,aventura,viagem||15273690|
+Odisseia|Homero|Odysseia|-725|480|Clássico|mitologia,aventura,viagem||10570452|
 Principles of microbiology|Ronald M. Atlas||1995|1298|Outro|ciência||612682|
 Pursuit of God|A. W. Tozer||1897|128|Clássico|religião,clássico||880182|
 The Bonfire of the Vanities|Tom Wolfe||1920|704|Clássico|||8278701|
 The clash of civilizations and the remaking of world order|Samuel P. Huntington||1996|368|Não ficção|religião,política||10287363|
 The convenient marriage|Georgette Heyer||1934|320|Histórico|casamento,história,romance||76164|
 The wolf and the dove|Kathleen E. Woodiwiss||1974|508|Romance|aventura,história,romance||13244968|
-Think Like a Freak|Steven D. Levitt||2014|282|Não ficção|magia,psicologia,filosofia||15272705|
+Think Like a Freak|Steven D. Levitt||2014|286|Não ficção|magia,psicologia,filosofia||10813374|
 This Present Darkness|Frank E. Peretti||1986|508|Suspense|religião||10583622|
 Versos perversos|Roald Dahl|Revolting Rhymes|1996|48|Poesia|humor||13925599|
 We Wish to Inform You That Tomorrow We Will Be Killed with Our Families|Philip Gourevitch||1998|200|Não ficção|guerra,política,história||1860586|
 A single shard|Linda Sue Park||2001|152|Infantojuvenil|infância,história||8771162|
 Bitter Revenge|Lilian Peake||1982|188|Contemporâneo|||9805197|
 Confessions of a Video Vixen|Karrine Steffans||2005|205|Biografia|||37858|
-Haroun e o mar de histórias|Salman Rushdie|Haroun and the Sea of Stories|1998|179|Fantasia|família,humor,aventura,contos||11789435|
+Haroun e o mar de histórias|Salman Rushdie|Haroun and the Sea of Stories|1998|184|Fantasia|família,humor,aventura,contos||9788535916980|
 Hell's Angels|Hunter S. Thompson||1966|288|Biografia|crime||13175930|
 Holly|Stephen King||2023|448|Terror|crime,psicologia||15150202|
 Home Before Dark|Todd Ritter||2020|400|Terror|crime,sobrenatural,psicologia||10184769|
@@ -4135,7 +4135,7 @@ Better Angels of Our Nature|Steven Pinker||2011|802|Contemporâneo|psicologia,fi
 Claudia and Mean Janine|Ann M. Martin||1987|146|Infantojuvenil|família,amizade||7129735|
 Delirium|Lauren Oliver|Delirium|2011|400|Ficção científica|distopia,romance,juventude|Delirium#1|6682232|
 Hat Full of Sky|Terry Pratchett||2004|352|Fantasia|magia,feericos,humor||13829212|
-House of Flame and Shadow|Sarah J. Maas||2024|848|Fantasia|feericos,sobrenatural||15253566|
+Casa de chama e sombra|Sarah J. Maas|House of Flame and Shadow|2024|938|Fantasia|feericos,sobrenatural||9786559813889|||s
 House of sand and fog|Andre Dubus III||1999|365|Contemporâneo|família||12536541|
 How to Do Nothing|Jenny Odell||2019|256|Contemporâneo|filosofia,ciência,tecnologia,política||15240965|
 I hate you--don't leave me|Jerold J. Kreisman||1989|271|Não ficção|psicologia||7912809|
@@ -4193,19 +4193,19 @@ A history of western music|Donald Jay Grout||1960|965|Não ficção|história||1
 A Most Passionate Revenge|Jacqueline Baird||2000|288|Suspense|romance||15104667|
 Alta fidelidade|Nick Hornby|High Fidelity|1997|323|Romance|juventude,humor,psicologia,romance||6982417|
 Anthropology|Carol R. Ember||1973|563|Não ficção|filosofia||15138792|
-Attack of the deranged mutant killer monster snow goons|Bill Watterson||1992|127|Quadrinhos|humor||636156|
+Attack of the deranged mutant killer monster snow goons|Bill Watterson||1992|128|Quadrinhos|humor||15212011|
 Beyond Compare|Penny Jordan||1989|187|Romance|romance||10504888|
 Black Cat|Edgar Allan Poe||1914|34|Terror|crime,clássico||11709016|
-Capitão Cueca e a invasão das incrivelmente malvadas garotas da cantina do outro planeta|Dav Pilkey||2001|141|Quadrinhos|amizade,humor,aventura||6468074|
+Capitão Cueca e a invasão das incrivelmente malvadas garotas da cantina do outro planeta|Dav Pilkey||2001|134|Quadrinhos|amizade,humor,aventura||12369481|
 Curse So Dark and Lonely|Brigid Kemmerer||2019|496|Fantasia|juventude||14711777|
 Doctor Faustus|Christopher Marlowe||1662|154|Fantasia|magia||1619801|
 Every Day|David Levithan||2012|324|Fantasia|juventude,psicologia,filosofia,lgbt||7235874|
 Fall into Darkness|Christopher Pike||1990|224|Terror|investigação,sobrenatural,amizade,juventude||403523|
-Ferno|Adam Blade||2007|78|Fantasia|dragões,aventura||6500620|
+Ferno|Adam Blade||2007|80|Fantasia|dragões,aventura||1230358|
 Forbidden Surrender|Carole Mortimer||1982|192|Romance|família,morte,romance||9285550|
 Heroes & monsters of Greek myth|Bernard Evslin||1967|224|Infantojuvenil|mitologia,juventude,religião,clássico||368719|
 I ching|Richard Wilhelm|The I ching|1996|527|Não ficção|filosofia,religião||9787569|
-I, Claudius|Robert Graves||1934|432|Histórico|história||14656260|
+I, Claudius|Robert Graves||1934|433|Histórico|história||9735276|
 Know My Name|Chanel Miller||2019|384|Biografia|crime||10618429|
 Make Time|Jake Knapp||2018|287|Autoajuda|psicologia,hábitos,trabalho||14179816|
 Maus II|Art Spiegelman||1991|136|Quadrinhos|||15159841|
@@ -4228,7 +4228,7 @@ A fantástica vida breve de Oscar Wao|Junot Díaz|The Brief Wondrous Life of Osc
 Blueberries for Sal|Robert McCloskey||1948|55|Infantojuvenil|família,humor,clássico||2324521|
 Children of the Mind|Orson Scott Card||1996|352|Ficção científica|espaço,tecnologia||524091|
 Clifford the Big Red Dog|Norman Bridwell||1963|32|Infantojuvenil|sobrenatural,clássico||14428341|
-Colher Que Desaparece|Sam Kean|Disappearing Spoon|2011|391|Infantojuvenil|história||14410532|
+Colher Que Desaparece|Sam Kean|Disappearing Spoon|2011|391|Infantojuvenil|história||12370031|
 Come Home to Yourself|Rae||2022||Poesia|||15099348|
 Detox Your Ego|Steven Sylvester||2016|256|Autoajuda|psicologia||15224173|
 Dragon Republic|R. F. Kuang||2019|672|Fantasia|magia,guerra,aventura||14572387|
@@ -4259,7 +4259,7 @@ Time-saver standards for building types|Joseph De Chiara||1973|1413|Não ficçã
 Werewolf of Fever Swamp|Robert Lawrence Stine||1993|144|Terror|sobrenatural||15121933|
 Why we can't wait|Martin Luther King Jr||1963|166|Não ficção|política,história,racismo||295659|
 Win Lose Kill Die|Cynthia Murphy||2023|400|Outro|escola||12847282|
-A Confraria|John Grisham|The Brethren|2000|384|Suspense|investigação||240260|
+A Confraria|John Grisham|The Brethren|2000|445|Suspense|investigação||9322914|
 Babel-17|Samuel R. Delany||1989|193|Ficção científica|||12633605|
 Black Rednecks And White Liberals|Thomas Sowell||2005|384|Contemporâneo|psicologia,história,racismo||15264480|
 Black Ships Before Troy|Rosemary Sutcliff||1967|149|Infantojuvenil|mitologia,guerra,clássico||1316005|
@@ -4293,7 +4293,7 @@ Vá, coloque um vigia|Harper Lee|Go Set a Watchman|2015|352|Contemporâneo|racis
 Waking the Tiger|Peter A. Levine||1997|274|Autoajuda|psicologia,ciência,morte||777388|
 We Are Okay|Nina LaCour||2017|363|Infantojuvenil|família,amizade,juventude,infância||15248145|
 A primeira vez|Jessica Steele|A First Time for Everything|1994|253|Romance|romance||6781056|
-Belo mundo, onde você está|Sally Rooney|Beautiful World, Where Are You|2021|352|Romance|amizade,juventude,romance,clássico||15130095|
+Belo mundo, onde você está|Sally Rooney|Beautiful World, Where Are You|2021|352|Romance|amizade,juventude,romance,clássico||9786559213320|
 Brideshead Revisited|Evelyn Waugh||1945|351|Romance|família,amizade,romance||7088573|
 Currency Trading for Dummies|Brian Dolan||2011|384|Outro|||15128724|
 Daisy Miller|Henry James||1877|92|Terror|sobrenatural,aventura,história,contos||2974387|
@@ -4315,17 +4315,17 @@ The spirit of intimacy|Sobonfu Somé||1997|140|Autoajuda|família,psicologia,rel
 The Stepbrother|Robert Lawrence Stine||1998|184|Terror|crime,sobrenatural,família,juventude||166939|
 Theories of human communication|Stephen W. Littlejohn||1978|395|Não ficção|psicologia,filosofia||8727118|
 Thief of Time|Terry Pratchett||2001|384|Ficção científica|humor,clássico||43639|
-Villette|Charlotte Brontë||2016|856|Histórico|psicologia,romance,clássico||15166173|
+Villette|Charlotte Brontë||2016|755|Histórico|psicologia,romance,clássico||9788544002896|
 2010: odisseia dois|Arthur C. Clarke|2010: Odyssey Two|1982|362|Ficção científica|espaço,ciência,aventura|Odisseia espacial#2|15129470|
 A Escolha|Nicholas Sparks|The Choice|2007|614|Romance|romance||15166709|
 AI Engineering|Chip Huyen||2024|350|Outro|tecnologia||15091156|
 Billionaire Boy|David Walliams||2010|288|Infantojuvenil|amizade,humor,dinheiro||12781534|
 Cat Who Saved Books|Sosuke Natsukawa||2021|227|Contemporâneo|||15163460|
 E-Commerce|Kenneth C. Laudon||2002|904|Não ficção|tecnologia||12165418|
-Eu sou o mensageiro|Markus Zusak|I Am the Messenger|2007|357|Suspense|investigação,juventude||234116|
+Eu sou o mensageiro|Markus Zusak|I Am the Messenger|2007|320|Suspense|investigação,juventude||9788598078298|
 Firekeeper's Daughter|Angeline Boulley||2021|494|Suspense|investigação,família,juventude||12774156|
 First They Killed My Father|Loung Ung||2000|272|Biografia|infância,política,história||40790|
-Floresta é o Nome do Mundo|Ursula K. Le Guin|The word for world is forest|2020|160|Ficção científica|aventura||15117753|
+Floresta é o Nome do Mundo|Ursula K. Le Guin|The word for world is forest|2020|160|Ficção científica|aventura||9786586015096|
 Freedom from the known|Jiddu Krishnamurti||1959|128|Não ficção|psicologia,filosofia,religião||15224651|
 Imperialismo, estágio superior do capitalismo|Vladimir Il’ich Lenin|Imperialism, the highest stage of capitalism|1920|192|Não ficção|política||15097203|
 Iron Gold|Pierce Brown||2018|624|Ficção científica|distopia,guerra,aventura,ciência||8747506|
@@ -4337,7 +4337,7 @@ No caminho de Swann|Marcel Proust|Swann's Way|2003|487|Quadrinhos|religião,roma
 Old Yeller|Fred Gipson||1920|181|Infantojuvenil|juventude,história,clássico||2540240|
 Organic chemistry|Ralph J. Fessenden||1979|1129|Não ficção|||9263258|
 Ransom|Julie Garwood||1999|546|Histórico|história,romance||478432|
-Story. Substancia, Estrutura, Estilo E Os Princípios Da Escrita De Roteiro|Robert McKee|Story|2006|466|Contemporâneo|||25529|
+Story. Substancia, Estrutura, Estilo E Os Princípios Da Escrita De Roteiro|Robert McKee|Story|2006|480|Contemporâneo|||12376607|
 Superfreakonomics|Steven D. Levitt||2009|270|Contemporâneo|psicologia,dinheiro,trabalho||10433192|
 Teach Us, Amelia Bedelia|Peggy Parish||1977|56|Infantojuvenil|humor||6568338|
 Tempestuous Reunion|Lynne Graham||1991|189|Romance|romance||13862078|
@@ -4352,7 +4352,7 @@ The Red Pony|John Steinbeck||1933|100|Infantojuvenil|juventude,psicologia,morte|
 The Year of Magical Thinking|Joan Didion||2005|227|Biografia|casamento,família,psicologia,morte||6374910|
 Theological wordbook of the Old Testament|R. Laird Harris||1980|1124|Não ficção|religião||15118749|
 This Winter|Alice Oseman||2015|144|Infantojuvenil|amizade,juventude,lgbt,romance||14572435|
-What Do You Care What Other People Think?|Richard Phillips Feynman||1988|255|Biografia|espaço,ciência||1787294|
+What Do You Care What Other People Think?|Richard Phillips Feynman||1988|256|Biografia|espaço,ciência||250007|
 A taxonomy for learning, teaching, and assessing|Lorin W. Anderson||2000|352|Não ficção|trabalho||12414528|
 Crier's War|Nina Varela||2019|448|Fantasia|realeza,juventude,tecnologia,política||10300023|
 Diários do Vampiro - Caçadores|Lisa Jane Smith|Moonsong|2013|288|Terror|vampiros,sobrenatural,família,juventude||15167847|
@@ -4371,12 +4371,12 @@ Intangible Dream|Patricia Wilson||1992|189|Romance|romance||6929526|
 Introduction to nuclear physics|Harald A. Enge||1966|582|Outro|ciência||8362425|
 Joys of Motherhood|Buchi Emecheta||1979|230|Contemporâneo|família||10368358|
 Killer's Kiss|Robert Lawrence Stine||1997|149|Terror|investigação,sobrenatural,juventude||1323386|
-Lasher|Anne Rice||1996|578|Terror|magia,família||8585025|
+Lasher|Anne Rice||1996|576|Terror|magia,família||9788532506047|
 Last Act|Christopher Pike||1988|226|Terror|investigação,sobrenatural,juventude||10511648|
 Learning PHP, MySQL and JavaScript|Robin Nixon||2009|812|Não ficção|tecnologia||8507130|
 Life As We Knew It|Susan Beth Pfeffer||2006|360|Ficção científica|magia,distopia,família,juventude||2325466|
 Manipulation|Modern Psychology Publishing||2019|543|Outro|escola||13277496|
-Master Key System|Charles F. Haanel||1919|132|Autoajuda|psicologia,filosofia,trabalho||2010085|
+Master Key System|Charles F. Haanel||1919|128|Autoajuda|psicologia,filosofia,trabalho||5161538|
 Michelle Remembers|Michelle Smith||1980|310|Terror|psicologia,religião,história||6605340|
 Midnight|Dean Koontz||1989|477|Terror|investigação||12879922|
 Morte no bosque|Harlan Coben|Woods|2008|339|Suspense|investigação,crime,família,juventude||15204246|
@@ -4388,7 +4388,7 @@ Sorcerer in the North|John Flanagan||2008|352|Ficção científica|magia||152646
 Spider-man|Todd McFarlane||1995|96|Quadrinhos|||14832785|
 The Constitution of the United States of America|United States||1787|79|Não ficção|política,história||9995956|
 The Perfect Storm|Sebastian Junger||1997|272|Não ficção|história||46686|
-Vidas secas|Graciliano Ramos||1938|175|Literatura brasileira|sertão,pobreza,clássico||14618961|
+Vidas secas|Graciliano Ramos||1938|175|Literatura brasileira|sertão,pobreza,clássico||7895785|
 You Can Be a Stock Market Genius|Joel Greenblatt||1997|304|Não ficção|dinheiro,trabalho||14657509|
 A Night Divided|Jennifer A. Nielsen||2015|317|Infantojuvenil|família,aventura,história||7417913|
 A Última Música|Nicholas Sparks|The last song|2011|318|Romance|família,juventude,romance||15166195|
@@ -4404,7 +4404,7 @@ Far away and long ago|W. H. Hudson||1918|348|Biografia|infância,política,hist�
 Fine Art of Small Talk|Debra Fine||1960|202|Autoajuda|trabalho||13320910|
 If I Was Your Girl|Meredith Russo||2016|304|Infantojuvenil|juventude,lgbt||12302117|
 Introduction to Quantum Mechanics|David Jeffrey Griffiths||1994|480|Não ficção|ciência||86334|
-Lucy|Jamaica Kincaid||1990|163|Contemporâneo|juventude||6605009|
+Lucy|Jamaica Kincaid||1990|165|Contemporâneo|juventude||11361932|
 Mistakes Were Made|Carol Tavris||2007|304|Não ficção|casamento,psicologia,política||8261355|
 Oath of the Vayuputras|Amish Tripathi||2013|575|Contemporâneo|mitologia,religião||7258875|
 Oh, the Thinks You Can Think!|Dr. Seuss||1975|48|Fantasia|humor||255224|
@@ -4422,7 +4422,7 @@ Beauty|Robin McKinley||1978|247|Ficção científica|magia,família,juventude||9
 Bond Of Vengeance|Jessica Steele||1984|187|Romance|romance||8264426|
 Bossypants|Tina Fey||2011|277|Biografia|humor||6717606|
 Ensaios|Michel de Montaigne|Essais|1580|800|Não ficção|filosofia,clássico||12370616|
-Galápagos|Kurt Vonnegut||2025|304|Ficção científica|sobrenatural,humor,ciência||15228976|
+Galápagos|Kurt Vonnegut||2025|304|Ficção científica|sobrenatural,humor,ciência||9788576577065|
 If I ran the zoo|Dr. Seuss||1950|64|Fantasia|humor,clássico||11874|
 King Leopold's Ghost|Adam Hochschild||1998|366|Não ficção|política,história,racismo||15138403|
 Midnight Gang|David Walliams||2016|486|Infantojuvenil|humor||14906331|
@@ -4430,7 +4430,7 @@ Naked Economics|Charles J. Wheelan||2002|260|Não ficção|||250600|
 Nine Coaches Waiting|Mary Stewart||1958|352|Suspense|romance,esporte||777961|
 On a Pale Horse|Piers Anthony||1983|336|Fantasia|magia,morte||207335|
 Pandora's Star|Peter F. Hamilton||2004|1144|Ficção científica|espaço,aventura||7912438|
-Passionate Relationship|Penny Jordan||1987|187|Autoajuda|família,romance||7248510|
+Passionate Relationship|Penny Jordan||1987|190|Autoajuda|família,romance||13788598|
 Scarlett|Alexandra Ripley||1991|832|Histórico|história,romance||2422259|
 Skin in the Game|Nassim Nicholas Taleb||2017|279|Contemporâneo|psicologia,filosofia||15229065|
 Specials|Scott Westerfeld||2006|372|Ficção científica|distopia,juventude||6830005|
@@ -4453,7 +4453,7 @@ Competence at work|Lyle M. Spencer||1993|384|Não ficção|trabalho||7093200|
 Daddy-Long-Legs|Jean Webster||1912|260|Infantojuvenil|família,infância,romance||2822513|
 Dangerous Lies|Becca Fitzpatrick||2015|384|Suspense|investigação,juventude||8294092|
 Electronic communication systems|Roy Blake||2002|985|Outro|||1453722|
-Ética Protestante e o Espírito do Capitalismo, A|Max Weber|Protestant Ethic and the Spirit of Capitalism|1930|266|Não ficção|religião||1128972|
+Ética Protestante e o Espírito do Capitalismo, A|Max Weber|Protestant Ethic and the Spirit of Capitalism|1930|292|Não ficção|religião||13213979|
 Exhalation|Ted Chiang||2014|368|Ficção científica|tecnologia,contos||8793546|
 Fermat's enigma|Simon Singh||1997|315|Não ficção|história||10754819|
 Finite and infinite games|James P. Carse||1986|180|Contemporâneo|filosofia,religião||6499644|
@@ -4482,7 +4482,7 @@ Unlimited Memory|Kevin Horsley||2014|141|Autoajuda|trabalho||10102079|
 Wake the Sleeping Tiger|Margaret Way||1978|187|Romance|romance||10313139|
 Why I'm No Longer Talking to White People about Race|Reni Eddo-Lodge||2017|272|Contemporâneo|política,história,racismo||12008212|
 2666|Roberto Bolaño|2666|2004|856|Contemporâneo|crime,literatura,sociedade||15209903|
-4th of July|James Patterson||1947|432|Suspense|investigação,crime,amizade||13909213|
+4th of July|James Patterson||1947|435|Suspense|investigação,crime,amizade||13154617|
 Complete Prophecies of Nostradamus|Michel de Nostredame||2013|372|Não ficção|política||11995945|
 Computer organization|V. Carl Hamacher||1978|590|Não ficção|tecnologia||4231635|
 Creativity, Inc|Ed Catmull||2001|368|Biografia|trabalho||14605041|
@@ -4493,7 +4493,7 @@ Harrow the Ninth|Tamsyn Muir||2020|512|Ficção científica|magia,espaço,sobren
 Himachal Pradesh, history, culture, and economy|Mian Goverdhan Singh||1992|307|Outro|||9266386|
 House of the Seven Gables|Nathaniel Hawthorne||1851|354|Fantasia|sobrenatural,família,clássico||14090000|
 Idiot|Elif Batuman||1969|432|Contemporâneo|juventude,psicologia||12752522|
-Judy Moody|Megan McDonald||2004|157|Infantojuvenil|amizade,psicologia||13427143|
+Judy Moody|Megan McDonald||2004|160|Infantojuvenil|amizade,psicologia||13300836|
 Justine|Marquis de Sade||1791|295|Romance|família,infância||6608658|
 Man in the Iron Mask|Alexandre Dumas||1600|510|Infantojuvenil|família,aventura,história,romance||2891388|
 Mrs. McGinty's Dead|Agatha Christie||1951|233|Suspense|investigação,crime,clássico||11018987|
@@ -4529,11 +4529,11 @@ Let's Go for a Drive!|Mo Willems||2012|57|Infantojuvenil|amizade,humor||14812624
 Let's go play at the Adams'|Mendal W. Johnson||1974|290|Outro|||14990859|
 Lola Rose|Jacqueline Wilson||1998|288|Infantojuvenil|família||367275|
 Modern architecture since 1900|William J. R. Curtis||1983|736|Outro|||453621|
-Muhammad|Karen Armstrong||1991|288|Biografia|religião,política,história||889271|
+Muhammad|Karen Armstrong||1991|290|Biografia|religião,política,história||8697242|
 Muhammad|Martin Lings||1983|362|Biografia|religião||15264385|
 Night Sky with Exit Wounds|Ocean Vuong||2016|96|Poesia|lgbt||13308878|
 O falcão maltês|Dashiell Hammett|The Maltese Falcon|1930|293|Suspense|crime,investigação||15066219|
-Protegida, A|David Baldacci|Saving Faith|2003|480|Suspense|investigação,política||13149884|
+Protegida, A|David Baldacci|Saving Faith|2003|473|Suspense|investigação,política||8531993|
 Senior Secondary School Mathematics For Class - 12|R.S. Aggarwal||2013||Outro|escola||15107422|
 Snakehead|Anthony Horowitz||2007|410|Terror|investigação,infância,aventura||11715357|
 Son of Fate|John Kiriamiti||1994|296|Contemporâneo|||2304788|
@@ -4565,7 +4565,7 @@ Metaphors We Live By|George Lakoff||1980|256|Não ficção|filosofia||15266280|
 Modern approach to verbal and non-verbal reasoning|R. S. Aggarwal||2010|592|Outro|||8696069|
 O paciente inglês|Michael Ondaatje|The English patient|1992|301|Histórico|guerra||9476564|
 O Pacto|Jodi Picoult|The Pact|2009|440|Contemporâneo|juventude,psicologia,morte||7087681|
-Olho de gato|Margaret Atwood|Cat's eye|1988|432|Contemporâneo|amizade,psicologia||15160865|
+Olho de gato|Margaret Atwood|Cat's eye|1988|432|Contemporâneo|amizade,psicologia||9788532521729|
 One Day at Horrorland|Robert Lawrence Stine||1994|144|Terror|sobrenatural||2420493|
 Os Cem Mil Reinos|N. K. Jemisin|The Hundred Thousand Kingdoms|2010|378|Fantasia|mitologia||15101517|
 People of the lie|M. Scott Peck||1983|269|Não ficção|psicologia,religião||9288420|
@@ -4600,8 +4600,8 @@ O melhor de mim|Nicholas Sparks|The Best of Me|2011|320|Romance|romance,drama,su
 Private Peaceful|Michael Morpurgo||1962|202|Infantojuvenil|guerra,família,juventude,história||278769|
 Reunion|Fred Uhlman||1971|112|Infantojuvenil|amizade,clássico||7012096|
 Ruthless Creatures|J.T. Geissinger||2021|393|Outro|escola||15102102|
-School's Out - Forever|James Patterson||2006|414|Ficção científica|investigação,juventude,aventura||14835859|
-Segredos do Acampamento Meio-Sangue|Rick Riordan|Camp Half-Blood Confidential|2018|176|Fantasia|magia,mitologia,aventura||15273872|
+School's Out - Forever|James Patterson||2006|412|Ficção científica|investigação,juventude,aventura||13259236|
+Segredos do Acampamento Meio-Sangue|Rick Riordan|Camp Half-Blood Confidential|2018|176|Fantasia|magia,mitologia,aventura||9788551002988|
 Severance|Ling Ma||2018|304|Ficção científica|distopia||13212247|
 Strange Pictures|Uketsu||2025|240|Terror|crime||15262064|
 Temple of Fire|Margaret Way||1981|189|Romance|romance||7353381|
@@ -4611,11 +4611,11 @@ You Can Negotiate Anything|Herb Cohen||1980|256|Autoajuda|dinheiro,trabalho||585
 A contadora|Sourcebooks|The Coworker|2024|308|Suspense|crime,psicologia||15121479|
 A History of Central banking and the Enslavement of Mankind|Stephen Mitford Goodson||2014|224|Não ficção|história||12574301|
 A text book of practical physics|Indu Prakash||1963||Outro|ciência||14847861|
-Ainda sou eu|Jojo Moyes|Still Me|2015|400|Romance|romance,drama,superação|Como eu era antes de você#3|15166804|
+Ainda sou eu|Jojo Moyes|Still Me|2015|400|Romance|romance,drama,superação|Como eu era antes de você#3|9788551002810|
 All Good People Here|Ashley Flowers||2022|336|Suspense|investigação,crime,família||15264642|
 American Tragedy|Theodore Dreiser||1900|859|Suspense|investigação,crime,lgbt,romance||12029155|
 Aristotle and Dante Dive into the Waters of the World|Benjamin Alire Sáenz||2021|544|Infantojuvenil|||13308667|
-Arvore dos desejos|Katherine Applegate|Wishtree|2020|215|Infantojuvenil|amizade||13391563|
+Arvore dos desejos|Katherine Applegate|Wishtree|2020|224|Infantojuvenil|amizade||9786555600483|
 Bluestar's Prophecy|Erin Hunter||2009|516|Fantasia|magia,aventura||10193455|
 Cheater|Robert Lawrence Stine||1993|160|Terror|investigação,sobrenatural,juventude,clássico||408067|
 Deep Learning|Ian Goodfellow||2016|775|Não ficção|tecnologia||8086288|
@@ -4632,8 +4632,8 @@ Lost Love|Carole Mortimer||1984|186|Romance|religião,romance||13731656|
 Love Only Once|Johanna Lindsey||1985|344|Romance|família,romance||11673934|
 Mathematics for the million|Lancelot Thomas Hogben||1936|648|Não ficção|história||647099|
 Meu nome é Vermelho|Orhan Pamuk|Benim adım Kırmızı|1998|560|Contemporâneo|arte,história,religião||1054459|
-Noiva|Ali Hazelwood|Bride|2024|384|Romance|vampiros,fantasia||14591818|511818
-O fantasma de Canterville|Oscar Wilde|The Canterville Ghost|1887|96|Terror|sobrenatural,humor,família||15064067|
+Noiva|Ali Hazelwood|Bride|2024|384|Romance|vampiros,fantasia||9786555656039|
+O fantasma de Canterville|Oscar Wilde|The Canterville Ghost|1887|96|Terror|sobrenatural,humor,família||9786580210725|
 Open Circuits|Windell Oskay||2022||Outro|||12816996|
 Poems|Oscar Wilde||1881|220|Poesia|história,clássico||2002828|
 Prince of the Elves|Kazu Kibuishi||2012|208|Quadrinhos|magia,feericos,família||8959585|
@@ -4660,7 +4660,7 @@ Bowling Alone|Robert D. Putnam||2000|544|Não ficção|história||12915217|
 Counting by 7s|Holly Goldberg Sloan||2014|351|Infantojuvenil|família,juventude,infância||10404331|
 Crossed|Ally Condie||2009|367|Ficção científica|distopia,casamento,juventude,aventura||7022195|
 Database system concepts|Abraham Silberschatz||1997|1142|Não ficção|trabalho,tecnologia||11429453|
-Daughter of the Deep|Rick Riordan||2021|368|Infantojuvenil|infância,aventura,ciência||14858423|
+A filha das profundezas|Rick Riordan|Daughter of the Deep|2021|336|Infantojuvenil|infância,aventura,ciência||9786555601084|||s
 Digital fundamentals|Thomas L. Floyd||1977|865|Não ficção|tecnologia||7318196|
 Evermore|Alyson Noël||2009||Contemporâneo|sobrenatural||13128249|
 Fazenda Blackwood, A|Anne Rice|Blackwood Farm|2004|540|Terror|magia,vampiros,sobrenatural,família||11000828|
@@ -4695,10 +4695,10 @@ Before I Go to Sleep|S. J. Watson||2011|360|Contemporâneo|psicologia||10732856|
 Ben and Me|Robert Lawson||1923|113|Fantasia|guerra,amizade,humor,aventura||4735157|
 Child development|John W. Santrock||1989|687|Não ficção|família,psicologia||1342651|
 Click, Clack, Moo|Doreen Cronin||1900|32|Infantojuvenil|amizade,humor||4859271|
-Corrente de Ouro|Cassandra Clare|Chain of Gold|2019|624|Fantasia|juventude||14696224|
+Corrente de Ouro|Cassandra Clare|Chain of Gold|2019|598|Fantasia|juventude||9788501119582|
 Dealing with Dragons|Patricia C. Wrede||1990|212|Ficção científica|magia,dragões,realeza,juventude||13007972|
 Diffusion of innovations|Everett M. Rogers||1962|519|Não ficção|dinheiro,trabalho,tecnologia,história||19115|
-Dois a Dois|Nicholas Sparks|Two by two|2017|618|Romance|família,romance||14528079|
+Dois a Dois|Nicholas Sparks|Two by two|2017|512|Romance|família,romance||10534146|
 Fate Is the Hunter|Ernest K. Gann||1961|390|Biografia|guerra||407002|
 Fugitive Telemetry|Martha Wells||2021|176|Ficção científica|crime,tecnologia||13348807|
 Funny Story|Emily Henry||2024|400|Romance|romance||15116015|
@@ -4712,7 +4712,7 @@ Memory Man|David Baldacci||2015|571|Suspense|investigação,crime,família,morte
 Middle School Mayhem|Rachel Renée Russell||2017|240|Infantojuvenil|humor,aventura||12435821|
 Monkey Puzzle|Julia Donaldson||2000|32|Infantojuvenil|família||2640092|
 Mr. Brown can moo! Can you?|Dr. Seuss||1970|36|Infantojuvenil|clássico||255176|
-Murtagh|Christopher Paolini||2023|704|Fantasia|dragões,juventude,aventura||15121006|
+Murtagh|Christopher Paolini||2023|768|Fantasia|dragões,juventude,aventura||9786555323931|
 O massacre da família Hope|Todd Ritter|Only One Left|2024|400|Contemporâneo|||15136111|
 Perfect|Ellen Hopkins||2011|622|Infantojuvenil|família||6906296|
 Place So Foreign|Cory Doctorow||2003|243|Ficção científica|contos||811953|
@@ -4777,7 +4777,7 @@ Procrastination|Jane B. Burka||1983|227|Autoajuda|psicologia,trabalho||465528|
 Reading Lolita in Tehran|Azar Nafisi||2003|380|Biografia|clássico||15259163|
 Say Nothing|Patrick Radden Keefe||2018|464|Suspense|crime,religião,política,história||9242450|
 Suíte francesa|Irène Némirovsky|Suite française|2004|533|Histórico|guerra,família,sociedade||7353000|
-Taltos|Anne Rice||1994|528|Terror|magia,sobrenatural,família||15090476|
+Taltos|Anne Rice||1994|448|Terror|magia,sobrenatural,família||9788532506962|
 The bloody chamber and other stories|Angela Carter||1979|176|Fantasia|investigação,contos||77528|
 The Goebbels diaries, 1939-1941|Joseph Goebbels||1948|490|Biografia|guerra,política,história||13346050|
 Thea Stilton and the Secret City|Elisabetta Dami||2006|176|Suspense|investigação,amizade,aventura||10635404|
@@ -4802,9 +4802,9 @@ Hunger|Knut Hamsun||1890|172|Histórico|psicologia,história,clássico||15149982
 Infinite Game|Simon Sinek||2019|272|Não ficção|trabalho||15266279|
 Jung and Tarot|Sallie Nichols||1980|392|Outro|||10243199|
 Life and Adventures of Santa Claus|L. Frank Baum||1902|108|Ficção científica|aventura,clássico||13179354|
-Marina|Carlos Ruiz Zafón||2011|192|Terror|investigação,sobrenatural,juventude,história||13158692|
+Marina|Carlos Ruiz Zafón||2011|192|Terror|investigação,sobrenatural,juventude,história||9788581050164|
 Mary Anne saves the day|Raina Telgemeier||2007|160|Quadrinhos|amizade,psicologia||1230252|
-O c lube dos negócios estranhos|Gilbert Keith Chesterton|Club of Queer Trades|1988|133|Suspense|investigação,contos,clássico||2977052|
+O c lube dos negócios estranhos|Gilbert Keith Chesterton|Club of Queer Trades|1988|122|Suspense|investigação,contos,clássico||13286782|
 O dragão de sua majestade|Naomi Novik|His Majesty's Dragon|2008|285|Fantasia|dragões,realeza,guerra,história||10792511|
 Philippine public fiscal administration|Leonor Magtolis- Briones||1983|645|Não ficção|dinheiro||6943603|
 Possessão|A. S. Byatt|Possession|1890|555|Histórico|psicologia,história,romance,clássico||5540352|
@@ -4847,7 +4847,7 @@ The Historian|Elizabeth Kostova||2005|832|Terror|vampiros,sobrenatural,história
 The power of one|Bryce Courtenay||1989|518|Infantojuvenil|guerra,aventura,história,esporte||1315167|
 Third Girl|Agatha Christie||1966|264|Suspense|investigação,crime,clássico||271666|
 Uncle Arthur's bedtime stories|Arthur Stanley Maxwell||1928|94|Infantojuvenil|religião,contos||9176812|
-What Moves the Dead|T. Kingfisher||2022|175|Terror|||14414536|
+What Moves the Dead|T. Kingfisher||2022|176|Terror|||14414537|
 When Dimple Met Rishi|Sandhya Menon||2017|400|Infantojuvenil|casamento,família,juventude,humor||8184973|
 A month in the country|James Lloyd Carr||1980|111|Histórico|guerra,psicologia,romance||6701797|
 A regra é não ter regras|Reed Hastings|No Rules Rules|2020|352|Não ficção|trabalho,tecnologia||15130455|
@@ -4907,18 +4907,18 @@ I Survived the San Francisco Earthquake, 1906|Lauren Tarshis||2012|112|Infantoju
 Introduction to statistics|Ronald E. Walpole||1968|365|Outro|||6519086|
 Last Argument of Kings|Joe Abercrombie||2008|656|Fantasia|magia,realeza,guerra,amizade||14543417|
 Leopard In the Snow|Anne Mather||1974|187|Romance|morte,romance||8744935|
-Marketing 5. 0|Philip Kotler||2021|224|Outro|||14012087|
+Marketing 5. 0|Philip Kotler||2021|256|Outro|||9786555642407|
 Mental Game of Trading|Jared Tendler||2021|324|Não ficção|dinheiro,trabalho||13651925|
 Nanny for the Neighbors|Lily Gold||2021|478|Outro|escola||13125307|
 O Apelo da Lua|Patricia Briggs|Moon Called|2010|286|Quadrinhos|vampiros,sobrenatural,romance||7323171|
 O diário de Zlata|Zlata Filipović|Zlata's Diary|1994|200|Biografia|guerra,história||12372671|
 Once|Morris Gleitzman||2005|149|Infantojuvenil|guerra,infância,psicologia,história||8243644|
 One Last Kiss|Robert Lawrence Stine||1998|208|Terror|vampiros,sobrenatural,juventude||2359796|
-Para sempre Alice|Lisa Genova|Still Alice|2009|283|Contemporâneo|família,psicologia||10794507|
+Para sempre Alice|Lisa Genova|Still Alice|2009|286|Contemporâneo|família,psicologia||14849496|
 PCs for dummies|Dan Gookin||1992|408|Contemporâneo|tecnologia||1239890|
 Persepolis Rising|James S. A. Corey||2017|560|Ficção científica|espaço,aventura,ciência,política||11295189|
 Please Look after Mother|Kyong-suk Sin||2000|262|Contemporâneo|família||15100917|
-Profundamente Sua|Sylvia Day|Reflected in you|2012|368|Romance|romance||13815335|
+Profundamente Sua|Sylvia Day|Reflected in you|2012|483|Romance|romance||12373070|
 Riddle of the Sands|Erskine Childers||1903|299|Suspense|aventura,história,clássico||13162092|
 Riding freedom|Pam Muñoz Ryan||1998|138|Infantojuvenil|aventura,história||6392858|
 Roommate|Rosie Danan||2020|336|Romance|romance||14795509|
@@ -4927,7 +4927,7 @@ Rules of Prey|John Sandford||1989|368|Suspense|investigação,crime||273328|
 Save You|Mona Kasten||2018|382|Outro|escola||10839525|
 Secrets of the Morning|V.C. Andrews||1991|405|Terror|família||1578638|
 Sunset|Erin Hunter||2006|303|Ficção científica|magia,aventura||9320649|
-That hideous strength|C. S. Lewis||1945|384|Ficção científica|espaço||15263446|
+That hideous strength|C. S. Lewis||1945|382|Ficção científica|espaço||425847|
 The Dark Side of Desire|Michelle Reid||1991|288|Romance|romance||12718073|
 The Fabric of the Cosmos|Brian Greene||2004|576|Contemporâneo|ciência||226354|
 The Great Alone|Kristin Hannah||2018|545|Contemporâneo|guerra,família,juventude,sobrevivência||12013924|
@@ -4948,7 +4948,7 @@ Carry on, Mr. Bowditch|Jean Lee Latham||1955|251|Infantojuvenil|filosofia,histó
 Clinical Nursing Procedures|Annamma Jacob||2008|748|Outro|||13835948|
 Contos Da Alhambra|Yasmin Aedi Abraham|The Alhambra|1832|368|Infantojuvenil|história||2981572|
 Cosmos|Alexander von Humboldt||1845|408|Não ficção|filosofia,ciência,história,racismo||2483971|
-Estarao as Prisoes Obsoletas|Angela Y. Davis|Are Prisons Obsolete?|2003|128|Não ficção|política||10129501|
+Estarao as Prisoes Obsoletas|Angela Y. Davis|Are Prisons Obsolete?|2003|176|Não ficção|política||14809711|
 Five Nights at Freddy's Collection|Scott Cawthon||2018|1032|Terror|sobrevivência||8541595|
 Flush|Carl Hiaasen||2005|294|Infantojuvenil|família,juventude||10755893|
 Forging Destiny|Cube Kid||2019|280|Fantasia|aventura,tecnologia||10800011|
@@ -4962,7 +4962,7 @@ Mistress to Her Husband|Penny Jordan||2004|192|Romance|trabalho,romance||2407552
 Mossflower|Brian Jacques||1988|431|Ficção científica|magia,realeza,aventura||260105|
 Never cry wolf|Farley Mowat||1963|164|Autoajuda|hábitos||10437565|
 Nutrition|Lori A. Smolin||1994|547|Não ficção|ciência||4937160|
-O ano do dilúvio|Margaret Atwood|The Year of the Flood|2009|448|Contemporâneo|distopia,religião,sobrevivência|MaddAddam#2|12816870|
+O ano do dilúvio|Margaret Atwood|The Year of the Flood|2009|472|Contemporâneo|distopia,religião,sobrevivência|MaddAddam#2|9788532526328|
 O Casamento|Nicholas Sparks|The wedding|2012|223|Romance|casamento,romance||15166101|
 O clube Dumas|Arturo Pérez-Reverte|El club Dumas|1993|384|Suspense|livros,intriga,mistério|||
 On photography|Susan Sontag||1977|208|Não ficção|filosofia,tecnologia||238890|
@@ -4991,7 +4991,7 @@ Marine biology|Peter Castro||1991|462|Não ficção|ciência||12468119|
 Married to a Mistress|Lynne Graham||1998|576|Romance|casamento,romance||12177603|
 Masque of the Red Death|Edgar Allan Poe||1922|48|Terror|sobrenatural,clássico||12946884|
 Mitrokhin Archive II|Christopher M. Andrew||2005|676|Não ficção|história||452318|
-North and South|Elizabeth Cleghorn Gaskell||1855|480|Clássico|família,juventude,clássico||2752273|
+North and South|Elizabeth Cleghorn Gaskell||1855|484|Clássico|família,juventude,clássico||2893985|
 Nutrition|Frances Sizer Webb||1994|880|Não ficção|||15225301|
 Power and Choice|W. Phillips Shively||1987|421|Não ficção|política||11697573|
 Remote sensing and GIS|Basudeb Bhatta||2008|716|Outro|||13836293|
@@ -5009,7 +5009,7 @@ The one minute manager|Kenneth H. Blanchard||1981|111|Autoajuda|hábitos,trabalh
 The pigeon wants a puppy!|Mo Willems||2008|35|Infantojuvenil|psicologia||7109921|
 The Unwilling Bride|Violet Winspear||1969|189|Outro|escola||6572613|
 Thea Stilton and the Missing Myth|Elisabetta Dami||2005|158|Suspense|investigação,família,amizade,aventura||12652991|
-Torto arado|Itamar Vieira Junior||2019|280|Literatura brasileira|família,sertão,racismo||10539065|
+Torto arado|Itamar Vieira Junior||2019|264|Literatura brasileira|família,sertão,racismo||12369648|f7cbc0
 Welcome to the monkey house|Kurt Vonnegut||1950|308|Ficção científica|juventude,contos,clássico||14823416|
 What I Know for Sure|Oprah Winfrey||2014|391|Biografia|filosofia||15156583|
 Why Men Don't Listen and Women Can't Read Maps|Barbara Pease||1998|300|Não ficção|casamento,psicologia,romance||8734744|
@@ -5020,7 +5020,7 @@ Architecture|Donald E. Hepler||1965|600|Não ficção|||14616979|
 Awakened|P. C. Cast||2010|290|Terror|vampiros,sobrenatural,juventude||6676397|
 BD Chaurasia's Human Anatomy : Vol. 1|B. D. Chaurasia||2013|250|Outro|escola||15142446|
 Caixa de pássaros|Josh Malerman|Bird Box|2014|309|Terror|apocalipse,sobrevivência||14630813|
-Capitão cueca e a sina ridícula do povo do penico roxo|Dav Pilkey|Captain Underpants and the Preposterous Plight of the Purple Potty People|2006|176|Quadrinhos|humor||12625353|
+Capitão cueca e a sina ridícula do povo do penico roxo|Dav Pilkey|Captain Underpants and the Preposterous Plight of the Purple Potty People|2006|176|Quadrinhos|humor||15163735|
 Cristiano Ronaldo|Soccer||2021||Outro|escola||13768239|
 Dress pattern designing|Natalie Bray||1961|176|Não ficção|||15087608|
 Elementary Statistics|Allan G. Bluman||1992|799|Não ficção|trabalho||1087844|
@@ -5030,7 +5030,7 @@ Ghosts of The Silent Hills|Anita Krishan||2019|312|Contemporâneo|clássico||151
 Hickory Dickory Dock|Agatha Christie||1952|217|Suspense|investigação,clássico||271699|
 Human Biology|Sylvia S. Mader||1988|536|Não ficção|ciência||1087866|
 I Live in Your Basement|Robert Lawrence Stine||1997|111|Terror|||11650692|
-Loathe to Love You|Ali Hazelwood||2023||Romance|romance||13188132|
+Odeio te amar|Ali Hazelwood|Loathe to Love You|2023||Romance|romance||9786555654783|||s
 Microbial ecology|Ronald M. Atlas||1981|533|Não ficção|ciência||5388225|
 Minecraft : Construction Handbook|Matthew Needler||2014|94|Infantojuvenil|aventura,tecnologia||15108910|
 Night Manager|John le Carré||1993|483|Suspense|investigação,crime||10159680|
@@ -5052,7 +5052,7 @@ The Fork, the Witch, and the Worm|Christopher Paolini||2018|288|Fantasia|dragõe
 The Haunted School|Robert Lawrence Stine||1997|144|Terror|sobrenatural||13790486|
 The Slight Edge|Jeff Olson||2005|168|Autoajuda|||7285715|
 The woman who rides like a man|Tamora Pierce||1986|256|Ficção científica|magia,juventude,aventura||422066|
-Tress, a garota do Mar Esmeralda|Brandon Sanderson|Tress of the Emerald Sea|2023|448|Fantasia|aventura,romance,piratas||15171961|193c24
+Tress, a garota do Mar Esmeralda|Brandon Sanderson|Tress of the Emerald Sea|2023|440|Fantasia|aventura,romance,piratas||9786589132943|
 After I Do|Taylor Jenkins Reid||2014|352|Romance|casamento,família,psicologia,romance||13814080|
 Bear|Marian Engel||1976|141|Ficção científica|psicologia,contos||7245160|
 Best Friend 2|Robert Lawrence Stine||1997|160|Terror|sobrenatural,juventude||11545247|
@@ -5174,7 +5174,7 @@ Long Live the Pumpkin Queen|Shea Ernshaw||2022|352|Outro|escola||12855589|
 Marriage Betrayed|Emma Darcy||1998|185|Romance|romance||214673|
 Mechanics of materials|James M. Gere||1984|912|Não ficção|tecnologia||363863|
 Midnight Bayou|Nora Roberts||2001|385|Suspense|sobrenatural,romance||9399113|
-Nascimento da Tragédia, O|Friedrich Nietzsche|The birth of tragedy|2000|224|Contemporâneo|mitologia,filosofia,religião,história||119049|
+Nascimento da Tragédia, O|Friedrich Nietzsche|The birth of tragedy|2000|218|Contemporâneo|mitologia,filosofia,religião,história||8701984|
 Never Count Tomorrow|Daphne Clair||1980|192|Contemporâneo|||13696901|
 North to Amaroqvik|Cheryl M. Ufkin||2000|90|Contemporâneo|religião,sobrevivência||9755498|
 O Diabo dos Números|Hans Magnus Enzensberger|Number Devil|1998|262|Infantojuvenil|aventura||5006725|
@@ -5197,7 +5197,7 @@ Um demónio vestido de azul|Walter Mosley|Devil in a blue dress|2002|215|Suspens
 Wayside School Is Falling Down|Louis Sachar||1989|179|Suspense|investigação,humor,clássico||6574588|
 6 weeks to a Hollywood body|Steve Zim||2006|240|Não ficção|||306500|
 A Swiftly Tilting Planet|Madeleine L'Engle||1978|272|Ficção científica|magia,espaço,família,juventude||283411|
-Carrie Soto está de volta|Taylor Jenkins Reid|Carrie Soto Is Back|2022|352|Contemporâneo|esporte,superação,fama||12900643|f1b938
+Carrie Soto está de volta|Taylor Jenkins Reid|Carrie Soto Is Back|2022|352|Contemporâneo|esporte,superação,fama||9788584392230|
 Christians with courage|Ruth Johnson Jay||1968|146|Biografia|religião||15228559|
 Culture Code|Daniel Coyle||2018|280|Autoajuda|psicologia,trabalho||14545141|
 Does My Head Look Big in This?|Randa Abdel-Fattah||2005|368|Infantojuvenil|juventude,humor,aventura||279633|
@@ -5220,7 +5220,7 @@ March|John Lewis||2013|121|Quadrinhos|juventude,história||12812565|
 Moomin|Tove Jansson||2006|96|Quadrinhos|humor,clássico||943964|
 My Cousin Rachel|Daphne du Maurier||1900|348|Suspense|investigação,guerra,infância,história||851997|
 Not a Penny More, Not a Penny Less|Jeffrey Archer||1974|256|Suspense|crime||13440761|
-O jogo do anjo|Carlos Ruiz Zafón|El juego del ángel|2008|480|Contemporâneo|livros,mistério,romance|O cemitério dos livros esquecidos#2|9274818|
+O jogo do anjo|Carlos Ruiz Zafón|El juego del ángel|2008|520|Contemporâneo|livros,mistério,romance|O cemitério dos livros esquecidos#2|9788556510372|
 O rei do inverno|Bernard Cornwell|The Winter King|1995|546|Histórico|guerra,aventura,mitologia|As crônicas de Artur#1||
 Os quatro ventos|Kristin Hannah|The Four Winds|2021|384|Histórico|guerra,família,superação|||
 Pandemonium|Lauren Oliver|Pandemonium|2012|400|Ficção científica|distopia,romance,juventude|Delirium#2|6967326|
@@ -5246,7 +5246,7 @@ A Breath of Snow and Ashes|Diana Gabaldon||1992|1424|Fantasia|ciência,história
 A Vengeful Passion|Lynne Graham||1994|218|Romance|romance||11323725|
 America|George Brown Tindall||1984|1391|Contemporâneo|história||10269269|
 An Old-Fashioned Girl|Betty Neels||1992|224|Romance|romance||219033|
-As Correntes do Espaço|Isaac Asimov|Currents of Space|1955|304|Ficção científica|espaço||15138120|
+As Correntes do Espaço|Isaac Asimov|Currents of Space|1955|304|Ficção científica|espaço||9788576575108|
 Beating the Street|Peter Lynch||1993|318|Autoajuda|dinheiro,trabalho||6780409|
 Bond of Destiny|Patricia Wilson||1989|189|Romance|romance||6617418|
 Bride at Whangatapu|Robyn Donald||1977|188|Romance|romance||15124659|
@@ -5255,7 +5255,7 @@ Have a little faith|Mitch Albom||1960|272|Contemporâneo|religião||11411782|
 Heavy And Light|Diane Nieker||2005|24|Infantojuvenil|ciência||1742620|
 Hello Beautiful|Ann Napolitano||2023|592|Contemporâneo|família||13314377|
 Herbal Medicine|Dian Dincin Buchman||1979|310|Não ficção|humor||7895274|
-Lord Jim|Joseph Conrad||1899|356|Biografia|aventura,psicologia,clássico||2893159|
+Lord Jim|Joseph Conrad||1899|416|Biografia|aventura,psicologia,clássico||9786556406756|
 Louis the Fish|Arthur Yorinks||1980|32|Infantojuvenil|||224442|
 Meghadūtam|Kālidāsa||1813|183|Poesia|história||6006236|
 Modern elementary statistics|John E. Freund||1952|546|Não ficção|trabalho||1103511|
@@ -5279,7 +5279,7 @@ THE KAOBOYS OF R&AW Down Memory Lane|B. Raman||2007|294|Terror|||9066445|
 The King of Torts|John Grisham||1999|472|Suspense|||9322817|
 The Lost Sisters|Holly Black||2018|50|Fantasia|feericos,realeza,família||13847942|
 The Toll-Gate|Georgette Heyer||1954|320|Suspense|investigação,religião,romance||76225|
-Violeta|Isabel Allende||2022|336|Contemporâneo|família,história||12726048|
+Violeta|Isabel Allende||2022|371|Contemporâneo|família,história||9786558380771|
 Watch me throw the ball!|Mo Willems||2009|61|Infantojuvenil|||11476112|
 Way of the Wolf : Straight Line Selling|Jordan Belfort||2017|256|Autoajuda|psicologia,trabalho||14747285|
 A bend in the road|Nicholas Sparks||2001|352|Romance|guerra,família,psicologia,romance||288665|
@@ -5291,13 +5291,13 @@ Associacao Judaica de policia|Michael Chabon|The Yiddish Policemen's Union|2009|
 Blue Dahlia|Nora Roberts||2004|400|Fantasia|sobrenatural,romance||11358299|
 Burnout|Emily Nagoski||2019|304|Autoajuda|psicologia,trabalho||15250314|
 Cat Among the Pigeons|Agatha Christie||1959|297|Suspense|investigação,crime,clássico||7234992|
-Cidade das almas perdidas|Cassandra Clare|City of Lost Souls|2012|0|Fantasia|sobrenatural,juventude,magia|Instrumentos mortais#5|12370330|
+Cidade das almas perdidas|Cassandra Clare|City of Lost Souls|2012|448|Fantasia|sobrenatural,juventude,magia|Instrumentos mortais#5|9788501092908|
 Dark tyrant|Helen Bianchin||1984|186|Contemporâneo|||5021574|
 Darkness at noon|Arthur Koestler||1940|224|Histórico|ciência,política,história,clássico||368797|
 Designing Type|Karen Cheng||2005|231|Não ficção|||14374234|
 Double Fudge|Judy Blume||2001|180|Infantojuvenil|família,humor,dinheiro||15246830|
 Entangled Life|Merlin Sheldrake||2020|368|Biografia|ciência,história||10480713|
-Eu beijei Shara Wheeler|Casey McQuiston|I Kissed Shara Wheeler|2022|374|Romance|lgbt,juventude,comédia||11985685|
+Eu beijei Shara Wheeler|Casey McQuiston|I Kissed Shara Wheeler|2022|352|Romance|lgbt,juventude,comédia||9788555342059|
 Exclusive|Sandra Brown||1996|469|Suspense|investigação,família,romance||6614790|
 Expecting the Playboy's Heir|Penny Jordan||2005|192|Romance|romance||215095|
 Foundations of college chemistry|Morris Hein||1967|510|Não ficção|||1273673|
@@ -5333,7 +5333,7 @@ Albert Einstein e Seu Universo Inflável|Dr. Mike Goldsmith|Albert Einstein and 
 "And I was there"|Edwin T Layton||1985|596|Biografia|guerra,história||862955|
 Bought|Lauren Landish||2016|302|Romance|romance||15134246|
 Brokeback Mountain|Annie Proulx||1997|64|Contemporâneo|amizade,lgbt,contos||474779|
-Causa Mortis|Patricia Cornwell|Cause of Death|1996|368|Suspense|investigação,crime||273762|
+Causa Mortis|Patricia Cornwell|Cause of Death|1996|356|Suspense|investigação,crime||6653781|
 Clear and Present Danger|Tom Clancy||1989|688|Suspense|aventura||4627747|
 Criminalistics|Richard Saferstein||1977|654|Não ficção|||8633965|
 Drums of Autumn|Diana Gabaldon||1997|1070|Fantasia|família,história,romance||14815877|
@@ -5352,7 +5352,7 @@ In the garden of beasts|Erik Larson||2011|592|Biografia|política,história||126
 Less Than Zero|Bret Easton Ellis||1985|208|Contemporâneo|amizade,juventude||10526386|
 Longest Ride|Nicholas Sparks||2013|480|Romance|romance||10379329|
 Mr. Murder|Dean Koontz||1993|481|Terror|família,juventude,psicologia||12886518|
-O Maior Espetáculo da Terra|Richard Dawkins|The greatest show on Earth|2009|470|Contemporâneo|filosofia,religião,ciência||10070513|
+O Maior Espetáculo da Terra|Richard Dawkins|The greatest show on Earth|2009|472|Contemporâneo|filosofia,religião,ciência||9788535915723|
 Os Primeiros Quatros Anos|Evandro Novaes|The First Four Years|1953|160|Infantojuvenil|casamento,família||15257108|
 Programmable logic controllers|John W. Webb||1992|443|Não ficção|tecnologia||1115325|
 Public policymaking|James E Anderson||1975|322|Não ficção|política||9583046|
@@ -5370,7 +5370,7 @@ The Trophy Husband|Lynne Graham||1996|192|Fantasia|romance||12345995|
 Theodore Boone|John Grisham||2010|272|Suspense|investigação,crime,aventura||10684814|
 Tintim na América|Hergé|Tintin in America|1932|62|Quadrinhos|aventura,humor,política|Tintim#3||
 To Speak of Love|Claudia Jameson||1986|186|Romance|romance||15243500|
-Travessuras da menina má|Mario Vargas Llosa|The Bad Girl|2006|288|Infantojuvenil|família,psicologia,romance||1188446|
+Travessuras da menina má|Mario Vargas Llosa|The Bad Girl|2006|395|Infantojuvenil|família,psicologia,romance||12370714|
 Vogue Knitting on the Go|Trisha Malcolm||1999|96|Infantojuvenil|||3060983|
 Willmington's Guide to the Bible|H. L. Willmington||1981|1006|Não ficção|religião||639939|
 2061: odisseia três|Arthur C. Clarke|2061: Odyssey Three|1987|320|Ficção científica|espaço,ciência,aventura|Odisseia espacial#3|4747070|
@@ -5379,7 +5379,7 @@ A Lifetime and Beyond|Alison Fraser||1988|187|Contemporâneo|||9999454|
 A Ultima Colonia|John Scalzi|The Last Colony|2019|360|Ficção científica|espaço||8787348|
 An Astronaut's Guide to Life on Earth|Chris Hadfield||2013|309|Biografia|espaço,história||11391966|
 Answer to history|Mohammad Reza Shah Pahlavi||1980|204|Biografia|realeza,política,história||13227512|
-As fontes do paraíso|Arthur C. Clarke|The Fountains of Paradise|1979|352|Ficção científica|espaço,tecnologia,ciência||15228262|
+As fontes do paraíso|Arthur C. Clarke|The Fountains of Paradise|1979|352|Ficção científica|espaço,tecnologia,ciência||9788576575009|
 Asylum|Madeleine Roux||2013|336|Suspense|investigação,sobrenatural,juventude||13807209|
 Broken destiny|Sally Wentworth||1990|187|Romance|romance||13534811|
 Cousin Kate|Georgette Heyer||1968|320|Suspense|história,romance||76744|
@@ -5403,7 +5403,7 @@ Me on the map|Joan Sweeney||1996|32|Infantojuvenil|||323546|
 Mockingbird|Kathryn Erskine||2010|256|Infantojuvenil|família,juventude,morte||9261700|
 My Sister Jodie|Jacqueline Wilson||2008|325|Infantojuvenil|família||12164102|
 O mau exemplo de Cameron Post|Emily M. Danforth|Miseducation of Cameron Post|2017|448|Infantojuvenil|juventude,infância,lgbt||15122004|
-O metodo Bullet Journal. Registre o passado organize o presente planeje o futuro|Ryder Carroll|Bullet Journal Method|2018|310|Autoajuda|família,hábitos,trabalho||8745274|
+O metodo Bullet Journal. Registre o passado organize o presente planeje o futuro|Ryder Carroll|Bullet Journal Method|2018|320|Autoajuda|família,hábitos,trabalho||12373129|
 Originais|Adam Grant|Originals|2016|336|Autoajuda|trabalho,psicologia||8237054|
 Payment Due|Penny Jordan||1991|288|Romance|família,trabalho,romance||10554812|
 Princess Academy|Shannon Hale||2005|320|Fantasia|realeza||10182614|
@@ -5415,7 +5415,7 @@ The demon lover|Eleanor Burford||1982|324|Terror|guerra,trabalho,história,femin
 The end of history and the last man|Francis Fukuyama||1992|418|Contemporâneo|filosofia,ciência,política,história||9723909|
 The endless steppe|Esther Rudomin Hautzig||1968|243|Infantojuvenil|guerra,família,infância,história||5019056|
 The Final Touch|Betty Neels||1991|220|Romance|romance||10391849|
-The Iron Trial|Holly Black||2014|295|Fantasia|magia,amizade,aventura||8573893|
+O desafio de ferro|Holly Black|The Iron Trial|2014|352|Fantasia|magia,amizade,aventura||9786559810154|||s
 The Long Ships|Frans Gunnar Bengtsson||1943|503|Histórico|aventura||13154575|
 The Radium Girls|Kate Moore||2016|479|Não ficção|guerra,história||14510982|
 The winter's tale|William Shakespeare||1735|160|Clássico|realeza,família,história||11560172|
@@ -5428,8 +5428,8 @@ Understanding human nature|Alfred Adler||1927|296|Não ficção|psicologia||1458
 Untamed witch|Patricia Lake||1981|188|Romance|romance||10046350|
 War of Two Queens|Jennifer L. Armentrout||2022|628|Fantasia|romance||13901746|
 Wicked Lovely|Melissa Marr||2007|336|Ficção científica|magia,feericos,realeza,amizade||47198|
-A história de Shuggie Bain|Douglas Stuart|Shuggie Bain|2019|758|Histórico|família,juventude,lgbt||12407050|
-Absalão, Absalão!|William Faulkner|Absalom, Absalom!|2019|384|Histórico|família||14810361|
+A história de Shuggie Bain|Douglas Stuart|Shuggie Bain|2019|538|Histórico|família,juventude,lgbt||12919389|
+Absalão, Absalão!|William Faulkner|Absalom, Absalom!|2019|378|Histórico|família||12370438|
 Adeus ao amor|Jessica Steele|Farewell to love|1992|192|Romance|romance||13689799|
 Bitter Enchantment|Yvonne Whittal||1979|187|Contemporâneo|||7283682|
 Bond of Hatred|Lynne Graham||1995|288|Romance|romance||5368247|
@@ -5475,9 +5475,9 @@ The Raina Telgemeier Collection|Raina Telgemeier||2018||Quadrinhos|família||882
 The Works of Edgar Allan Poe|Edgar Allan Poe||1903|292|Terror|investigação,crime,contos,clássico||1260649|
 This Book Is Gay|Juno Dawson||2014|320|Infantojuvenil|juventude,lgbt||12812552|
 Ancient Egypt|George Hart||1990|72|Infantojuvenil|história||12447145|
-Beren e Lúthien|J.R.R. Tolkien|Beren and Lúthien||368|Fantasia|||15137858|
+Beren e Lúthien|J.R.R. Tolkien|Beren and Lúthien||368|Fantasia|||9788595083660|
 Chain Letter|Christopher Pike||1986|185|Terror|sobrenatural,juventude||8567467|
-Complexo de Portnoy, O|Philip Roth|Portnoy's complaint|2004|288|Contemporâneo|família,juventude,humor,psicologia||14775985|
+Complexo de Portnoy, O|Philip Roth|Portnoy's complaint|2004|288|Contemporâneo|família,juventude,humor,psicologia||11383102|
 Crescendo|Charlotte Lamb||1980|187|Romance|romance||9311898|
 Deep|Nick Cutter||2015|394|Ficção científica|espaço,aventura,sobrevivência||10034262|
 Design with nature|Ian L. McHarg||1969|197|Não ficção|política||3972062|
@@ -5513,7 +5513,7 @@ The Super Scam|Elisabetta Dami||2007|77|Suspense|investigação||14420220|
 The Talisman Ring|Georgette Heyer||1936|320|Suspense|investigação,romance||12487841|
 The Way of Shadows|Brent Weeks||2008|672|Quadrinhos|||10496712|
 Thea Stilton and the Cherry Blossom Adventure|Elisabetta Dami||2010||Suspense|investigação||6691804|
-Thing Explainer|Randall Munroe||2015|64|Não ficção|ciência,tecnologia||15173069|
+Thing Explainer|Randall Munroe||2015|65|Não ficção|ciência,tecnologia||7402068|
 Wife Against Her Will|Sara Craven||2006|288|Romance|romance||10559565|
 A paixão segundo G.H.|Clarice Lispector||1964|182|Literatura brasileira|filosofia,psicológico||7433814|
 Bad Dreams|Robert Lawrence Stine||1994|148|Terror|sobrenatural,juventude,aventura||6738475|
@@ -5521,12 +5521,12 @@ Baptism of Fire|Andrzej Sapkowski||1996|389|Fantasia|magia||9315133|
 Brooklyn|Colm Tóibín||2009|262|Histórico|psicologia,história,romance||10736001|
 Communication Skills|Sanjay Kumar||2011|240|Outro|escola||15205368|
 Covenant of Water|Abraham Verghese||2023|715|Histórico|família||13190092|
-Dar e Receber|Adam Grant|Give and Take|2014|305|Autoajuda|psicologia,trabalho||8167467|
+Dar e Receber|Adam Grant|Give and Take|2014|288|Autoajuda|psicologia,trabalho||9788543100739|
 Dawn|Erin Hunter||2005|332|Fantasia|||10305129|
 Flow my tears, the policeman said|Philip K. Dick||1974|231|Ficção científica|psicologia||420451|
 Full catastrophe living|Jon Kabat-Zinn||1990|467|Contemporâneo|psicologia,trabalho||10046881|
 How to Be a Stoic|Massimo Pigliucci||2017|288|Autoajuda|filosofia,história,clássico||14476548|
-Intermezzo|Sally Rooney||2024|454|Contemporâneo|família,morte,clássico||14822204|
+Intermezzo|Sally Rooney||2024|488|Contemporâneo|família,morte,clássico||9788535938562|
 It's Trevor Noah|Trevor Noah||2019|304|Infantojuvenil|humor||15169143|
 John Adams|David McCullough||2001|751|Biografia|guerra,família,filosofia,ciência||15116808|
 Let's Party #1|Robert Lawrence Stine||1998|224|Terror|sobrenatural,família,juventude||166942|
@@ -5550,7 +5550,7 @@ The Secret of the Old Mill|Leslie McFarlane||1927|192|Terror|investigação,fam�
 The Theory of Poker|David Sklansky||1978|301|Outro|||9756565|
 The Wolf of Wall Street|Jordan Belfort||2007|528|Biografia|crime,dinheiro,trabalho||374261|
 There's a wocket in my pocket!|Dr. Seuss||1974|24|Infantojuvenil|||423017|
-Tractatus Logico-Philosophicus|Ludwig Wittgenstein||1921|116|Não ficção|filosofia,história||2899502|
+Tractatus Logico-Philosophicus|Ludwig Wittgenstein||1921|166|Não ficção|filosofia,história||12680087|
 Unbecoming of Mara Dyer|Michelle Hodkin||2011|456|Suspense|crime,sobrenatural,família,juventude||7117192|
 When Two Paths Meet|Betty Neels||1988|221|Romance|romance||11743343|
 White Night|Jim Butcher||2007|455|Ficção científica|magia,vampiros,investigação,crime||1237182|
@@ -5559,7 +5559,7 @@ Wife in Exchange|Robyn Donald||1979|188|Romance|romance||15097850|
 Yertle the turtle|Dr. Seuss||1958|90|Fantasia|contos||6577284|
 A Spy in the House of Love|Anaïs Nin||1954|140|Romance|psicologia,romance,clássico||8340626|
 Anne Frank|Melissa Müller||1998|330|Biografia|guerra,política,história||11589255|
-Bartleby, o Escriturário|Herman Melville|Bartleby, the Scrivener|1985|60|Biografia|psicologia,política,história,clássico||1825291|
+Bartleby, o Escriturário|Herman Melville|Bartleby, the Scrivener|1985|96|Biografia|psicologia,política,história,clássico||9786555326062|
 Black sun signs|Thelma Balfour||1996|240|Outro|||6627056|
 By Love Bewitched|Violet Winspear||1984|190|Romance|romance||11040991|
 City of thieves|David Benioff||2008|272|Histórico|guerra,família,juventude,história||10132628|
@@ -5596,14 +5596,14 @@ Tragedy of Great Power Politics|John J. Mearsheimer||2001|555|Não ficção|pol�
 Turkey trouble|Wendi J. Silvano||2009||Infantojuvenil|||7072199|
 Virgin for the Billionaire's Taking|Penny Jordan||2008|187|Romance|casamento,trabalho,romance||11064341|
 YouTube Secrets|Sean Cannell||2018|194|Outro|escola||14858667|
-9 contos de nove mundos|Rick Riordan|9 from the Nine Worlds|2022|176|Infantojuvenil|mitologia,contos||15129622|
+9 contos de nove mundos|Rick Riordan|9 from the Nine Worlds|2022|176|Infantojuvenil|mitologia,contos||9786555605082|
 A Fashionable Mystery Thea Stilton Mouseford Academy 8|Elisabetta Dami||2010|128|Infantojuvenil|família,aventura||11140414|
 A Sand County almanac|Aldo Leopold||1964|256|Não ficção|história||121480|
 Against the Grain|Joris-Karl Huysmans||1884|174|Fantasia|lgbt,clássico||767664|
 All In|Jennifer Lynn Barnes||2015|400|Suspense|investigação,crime||14089681|
 All the President's men|Carl Bernstein||1974|361|Não ficção|história||12208835|
 Archenemies|Marissa Meyer||2014|474|Ficção científica|juventude,aventura||8837972|
-Asa-de-Prata|Kenneth Oppel|Silverwing|1997|224|Fantasia|||761948|
+Asa-de-Prata|Kenneth Oppel|Silverwing|1997|255|Fantasia|||10548185|
 Bath Tangle|Georgette Heyer||1955|327|Romance|romance||11593815|
 Bilinmeyen Bir Kadinin Mektubu|Stefan Zweig||1922|64|Clássico|||12239768|
 Blood of the Fold|Terry Goodkind||1996|640|Ficção científica|magia||603880|
@@ -5680,7 +5680,7 @@ Lord of the High Valley|Margaret Way||1980|186|Romance|romance||14032213|
 Meet the Robinsons|Apple Jordan||2007|32|Infantojuvenil|família,humor||45866|
 My autobiography|Charlie Chaplin||1964|512|Biografia|||6542316|
 Never a Stranger|Patricia Wilson||1995|288|Romance|romance||11914042|
-O gigante mais elegante da cidade|Julia Donaldson|Smartest Giant in Town|2003|32|Infantojuvenil|amizade,humor||12390458|
+O gigante mais elegante da cidade|Julia Donaldson|Smartest Giant in Town|2003|32|Infantojuvenil|amizade,humor||15284811|
 Physics of the Impossible|Michio Kaku||2008|352|Ficção científica|psicologia,ciência,tecnologia||6300574|
 Professional Chef|Culinary Institute of America||1962|1232|Não ficção|||521999|
 Rules of the Game|Penny Jordan||1984|190|Romance|romance||12362495|
@@ -5762,7 +5762,7 @@ As Neves Do Kilimanjaro|Ernest Hemingway|The Snows of Kilimanjaro and Other Stor
 As Sure As the Dawn|Francine Rivers||1995|508|Histórico|religião,história||639077|
 Banner in the Sky|James Ramsey Ullman||1954|288|Infantojuvenil|amizade,juventude,aventura,história||52050|
 Beneath a Scarlet Sky|Mark T. Sullivan||2017|524|Histórico|guerra,história||8315357|
-Born in Shame|Nora Roberts||1996|355|Suspense|família,romance||10436595|
+Born in Shame|Nora Roberts||1996|357|Suspense|família,romance||11563861|
 Coluna de fogo|Ken Follett|A Column of Fire|2017|928|Histórico|intriga,religião,guerra|Os pilares da Terra#3||
 Darker Side of Desire|Penny Jordan||1984|189|Romance|casamento,romance||6484388|
 Doomsday book|Connie Willis||1992|578|Ficção científica|história,morte||6908576|
@@ -5771,10 +5771,10 @@ I am not going to get up today!|Dr. Seuss||1987|40|Poesia|humor,clássico||14984
 Island of the Dawn|Penny Jordan||1982|273|Romance|romance||9246364|
 Killing for Company|Brian Masters||1985|352|Não ficção|crime,psicologia,história,lgbt||77392|
 King of Shadows|Susan Cooper||1999|186|Fantasia|||436539|
-Merrick|Anne Rice||2001|370|Terror|magia,vampiros,sobrenatural||11914464|
+Merrick|Anne Rice||2001|336|Terror|magia,vampiros,sobrenatural||9788532513144|
 Networks, lines, and fields|John Douglas Ryder||1949|593|Outro|||10292421|
 Nevermoor|Jessica Townsend||2017|464|Fantasia|magia,investigação,amizade,aventura||14850861|
-O pai Goriot|Honoré de Balzac|Le Père Goriot|1835|368|Clássico|família,sociedade,drama|||
+O pai Goriot|Honoré de Balzac|Le Père Goriot|1835|368|Clássico|família,sociedade,drama||12372753|
 Private|James Patterson||2008|390|Suspense|investigação,crime||13154473|
 Season of Shadows|Yvonne Whittal||1981||Outro|escola||7018566|
 She Who Became the Sun|Shelley Parker-Chan||2021|76|Contemporâneo|história,clássico||14853012|
@@ -5819,10 +5819,10 @@ More Than This|Patrick Ness||2013|480|Ficção científica|família,amizade,juve
 O perdão|John Grisham|The Confession|2006|435|Suspense|morte||9323388|
 Personal|Lee Child||2014|456|Suspense|investigação,crime||14425059|
 Programming Python|Mark Lutz||1996|1255|Contemporâneo|tecnologia||388483|
-Punição para a inocência|Agatha Christie|Ordeal by Innocence|2019|288|Suspense|investigação,crime,clássico||11153980|
+Punição para a inocência|Agatha Christie|Ordeal by Innocence|2019|253|Suspense|investigação,crime,clássico||12919244|
 Ramona and Her Father|Beverly Cleary||1977|187|Infantojuvenil|família||14958797|
 Réquiem por un campesino español|Ramón J. Sender||1960|109|Contemporâneo|guerra,história,clássico||10588580|
-Short Second Life of Bree Tanner|Stephenie Meyer||2009|224|Terror|vampiros,investigação,juventude||13183689|
+A breve segunda vida de Bree Tanner|Stephenie Meyer|Short Second Life of Bree Tanner|2009|192|Terror|vampiros,investigação,juventude||9788598078809|||s
 Six Crimson Cranes|Elizabeth Lim||2021|464|Fantasia|magia,realeza,família,juventude||14793103|
 Sociology|T. B. Bottomore||1962|354|Não ficção|||11498987|
 Spin|Robert Charles Wilson||2005|454|Ficção científica|||6679303|
@@ -5844,7 +5844,7 @@ Vector mechanics for engineers|Ferdinand Pierre Beer||1962|1326|Não ficção|ci
 Wasted|Marya Hornbacher||1998|304|Biografia|||40733|
 What is total quality control?|Kaoru Ishikawa||1984|215|Não ficção|dinheiro,trabalho||4984562|
 Where two waysmeet|Yvonne Whittal||1981|187|Contemporâneo|||7283677|
-A decodificadora|Walter Isaacson|The Code Breaker|2001|576|Autoajuda|ciência,tecnologia||15119038|
+A decodificadora|Walter Isaacson|The Code Breaker|2001|576|Autoajuda|ciência,tecnologia||9786555601824|
 A pocket history of the United States|Allan Nevins||1942|643|Contemporâneo|política,história||13798904|
 Anne of Ingleside|Lucy Maud Montgomery||1939|274|Infantojuvenil|realeza,casamento,família,juventude||14636157|
 Be Water, My Friend|Shannon Lee||2020|304|Não ficção|filosofia||13176779|
@@ -5859,7 +5859,7 @@ Desejo Arrebatador|Lynne Graham|The Italian Billionaire's Pregnant Bride|2008|18
 Doctors|Erich Segal||1988|678|Contemporâneo|||6491823|
 Dragon Rider|Cornelia Funke||2000|536|Fantasia|dragões,infância||6492041|
 Electric State|Simon Stålenhag||2018|133|Ficção científica|história||10511493|
-Endymion|Dan Simmons||1998|696|Ficção científica|||15135696|
+Endymion|Dan Simmons||1998|696|Ficção científica|||9788576577713|
 Everything Sad Is Untrue|Daniel Nayeri||2020|356|Infantojuvenil|família,juventude||10486888|
 Fourth Grade Rats|Jerry Spinelli||1991|96|Infantojuvenil|amizade||14860037|
 Frederica|Georgette Heyer||1965|380|Suspense|realeza,casamento,história,romance||75721|
@@ -5871,7 +5871,7 @@ Html|Wendy Willard||2000|560|Não ficção|tecnologia||1082593|
 Last House on Needless Street|Catriona Ward||2021|352|Terror|crime||14794446|
 Leviathan|Scott Westerfeld||2009|448|Ficção científica|realeza,guerra||6253918|
 Long Cold Winter|Penny Jordan||1982|192|Romance|romance||6795883|
-Morte súbita|J. K. Rowling|The Casual Vacancy|2012|576|Contemporâneo|humor,psicologia,morte,clássico||10716247|
+Morte súbita|J. K. Rowling|The Casual Vacancy|2012|512|Contemporâneo|humor,psicologia,morte,clássico||12449545|
 Negotiation Techniques|Stephan Schiffman||2009|147|Não ficção|trabalho||10246418|
 One week, one trouble|Anezi Okoro||1972|112|Outro|escola||15277595|
 Open: uma autobiografia|Andre Agassi|Open|2009|502|Biografia|superação,juventude,drama||6714053|
@@ -5926,7 +5926,7 @@ Life after Death|Sister Souljah||2021|352|Contemporâneo|||14539590|
 Mad Dogs|Robert Muchamore||2007|396|Suspense|investigação,juventude,aventura||12172758|
 Man after Man|Dougal Dixon||1981|128|Outro|ciência||10461208|
 Miúdas à Beira de um Ataque de Nervos|Jacqueline Wilson|Girls under pressure|1998|214|Infantojuvenil|amizade,juventude||11637989|
-Os três estigmas de Palmer Eldritch|Philip K. Dick|The three stigmata of Palmer Eldritch|2004|256|Ficção científica|espaço,ciência||14627337|
+Os três estigmas de Palmer Eldritch|Philip K. Dick|The three stigmata of Palmer Eldritch|2004|248|Ficção científica|espaço,ciência||9788576570929|
 Our Sister Killjoy|Ama Ata Aidoo||1977|134|Contemporâneo|clássico||381314|
 Prince and the Dressmaker|Jen Wang||2018|276|Quadrinhos|realeza,casamento,família,amizade||8765380|
 Sinful King|Claire Contreras||2020||Romance|romance||13191413|
@@ -5948,7 +5948,7 @@ Wemberly Worried|Kevin Henkes||2000|32|Infantojuvenil|||432694|
 Along for the Ride|Sarah Dessen||2009||Infantojuvenil|casamento,família,amizade,juventude||14767539|
 An Elephant and Piggy Biggie|Mo Willems||2017|318|Infantojuvenil|amizade,humor||8029092|
 Aventuras de Artur Gordon Pym|Edgar Allan Poe|Narrative of Arthur Gordon Pym of Nantucket|1946|245|Infantojuvenil|contos,clássico||12391523|
-Before|Anna Todd||2011|352|Romance|romance||14687393|
+Before|Anna Todd||2011|304|Romance|romance||9788584390205|
 Black Gangster|Donald Goines||1972|319|Suspense|investigação,crime,aventura||1617459|
 Cem gramas de centeio|Agatha Christie|A Pocket Full of Rye|1953|256|Suspense|investigação,crime,clássico||14591386|
 Chains|Laurie Halse Anderson||2008|316|Suspense|ciência,história,racismo||10738445|
@@ -5968,9 +5968,9 @@ Lock In|John Scalzi||2001|337|Ficção científica|sobrenatural,família||845869
 Malice|John Gwynne||2012|628|Fantasia|guerra||12810714|
 My Father's Dragon|Ruth S. Gannett||1948|86|Fantasia|dragões,investigação,família,aventura||7130325|
 Noite sobre as águas|Ken Follett|Night Over Water|1991|448|Suspense|investigação,clássico||293367|
-O quarto de Jacob|Virginia Woolf|Jacob's Room|1989|172|Infantojuvenil|guerra,psicologia,clássico||2894971|
+O quarto de Jacob|Virginia Woolf|Jacob's Room|1989|232|Infantojuvenil|guerra,psicologia,clássico||9788582852552|
 Past tense|Lee Child||2018|504|Suspense|investigação,família,aventura||10127167|
-Perelandra|C. S. Lewis||1943|222|Ficção científica|religião,clássico||425844|
+Perelandra|C. S. Lewis||1943|223|Ficção científica|religião,clássico||9788578609689|
 Physics|John D. Cutnell||1989|1002|Não ficção|ciência||303347|
 Pir-e-kamil|Umera Ahmed||2011|448|Outro|escola||14825448|
 R.u.r|Karel Čapek||2024|100|Ficção científica|tecnologia||763253|
@@ -5992,8 +5992,8 @@ The Thief Lord|Cornelia Funke||2000|349|Suspense|investigação,família,infânc
 The wind's twelve quarters|Ursula K. Le Guin||1975|303|Ficção científica|contos||9361696|
 Thea Stilton and the Ghost of the Shipwreck|Elisabetta Dami||2007|157|Suspense|investigação,família,aventura,ciência||9573377|
 Touching Spirit Bear|Ben Mikaelsen||2001|241|Infantojuvenil|||6667663|
-Tragam os corpos|Hilary Mantel|Bring Up the Bodies|2012|344|Histórico|realeza,intriga,política|Trilogia Thomas Cromwell#2|10236749|
-Valis|Philip K. Dick||1981|256|Ficção científica|religião||9251940|
+Tragam os corpos|Hilary Mantel|Bring Up the Bodies|2012|344|Histórico|realeza,intriga,política|Trilogia Thomas Cromwell#2|12373762|
+Valis|Philip K. Dick||1981|312|Ficção científica|religião||9788576571773|
 A Autobiografia de Martin Luther King|Martin Luther King Jr|Autobiography of Martin Luther King, Jr|1998|480|Biografia|história,racismo||12372603|
 A terra desolada|T. S. Eliot|The Waste Land|1922|80|Poesia|guerra,morte,mitologia||115288|
 A wonder book|Nathaniel Hawthorne||1800|236|Infantojuvenil|mitologia,religião,clássico||2888993|
@@ -6016,14 +6016,14 @@ I am watching you|Teresa Driscoll||2017|287|Contemporâneo|família||13028938|
 In Name Only|Roberta Leigh||1950|191|Contemporâneo|||6518226|
 Juniper Hill|Devney Perry||2022|400|Romance|família,romance||15228957|
 Lab Girl|Hope Jahren||2016|304|Biografia|ciência||13836567|
-Lemony Snicket|Lemony Snicket||2002|212|Infantojuvenil|humor||6904009|
+Lemony Snicket|Lemony Snicket||2002|248|Infantojuvenil|humor||9788535908015|
 Less|Andrew Sean Greer||2017|341|Contemporâneo|humor,lgbt||8596370|
 Lucky Jim|Kingsley Amis||1998|328|Contemporâneo|clássico||12370968|
 Mansfield Park|Jane Austen|Mansfield Park|1814|520|Clássico|romance,sociedade,família||15161245|
 Mr. Penumbra's 24-Hour Bookstore|Robin Sloan||2012|288|Fantasia|aventura||10336878|
 Mythologies|Roland Barthes||1953|162|Não ficção|mitologia,psicologia,filosofia||15226301|
 North of Capricorn|Margaret Way||1981|189|Romance|romance||6700786|
-Not in Love|Ali Hazelwood||2024|400|Romance|romance||14817060|
+Não é amor|Ali Hazelwood|Not in Love|2024|500|Romance|romance||9786555656480|||s
 O queijo e os vermes|Carlo Ginzburg|The cheese and the worms|1976|271|Contemporâneo|religião,ciência,história||8702967|
 Pearl in the Mist|V.C. Andrews||1994|374|Terror|família,aventura||12713464|
 Physics|Joseph W. Kane||1983|843|Não ficção|ciência||6689306|
@@ -6059,7 +6059,7 @@ Witness|Karen Hesse||2000|161|Poesia|racismo||6576324|
 Yes please|Amy Poehler||2014|329|Biografia|humor||10420587|
 You Owe Me|Penny Jordan||1985|288|Romance|romance||11339223|
 A handbook of behavioural sciences for medical & dental students|Mowadat H. Rana||2012|116|Outro|escola||9063084|
-A Máquina Diferencial|William Gibson|The Difference Engine|1991|456|Ficção científica|tecnologia||8198780|
+A Máquina Diferencial|William Gibson|The Difference Engine|1991|456|Ficção científica|tecnologia||9788576572145|
 After Babel|George Steiner||1975|507|Não ficção|filosofia||4491029|
 American Marriage|Tayari Jones||2018|320|Romance|casamento,família,romance||8755932|
 Bed and Breakfast Star|Jacqueline Wilson||1994|208|Infantojuvenil|família,humor,clássico||283405|
@@ -6116,7 +6116,7 @@ Every Wise Man|Jacqueline Gilbert||1977||Romance|romance||12377832|
 Exit to Eden|Anne Rice||1985|336|Fantasia|romance||11629442|
 Green Mars|Kim Stanley Robinson||1993|736|Ficção científica|aventura||15277562|
 Hollywood Wives|Jackie Collins||1983|560|Romance|romance||13827935|
-Hot Six|Janet Evanovich||2000|350|Suspense|investigação,crime||6515351|
+Hot Six|Janet Evanovich||2000|352|Suspense|investigação,crime||184925|
 Light in August|William Faulkner||1931|480|Contemporâneo|psicologia,clássico||6628188|
 Lightning|Dean Koontz||1986|363|Ficção científica|sobrenatural,política,história||12879759|
 Marketing for Entrepreneurs|Frederick G. Crane||2009|264|Não ficção|trabalho||9572599|
@@ -6148,7 +6148,7 @@ Beware the beast|Anne Mather||1976|188|Romance|romance||6916533|
 Captive Loving|Carole Mortimer||1983|192|Romance|morte,romance||9286033|
 Chatter|Ethan Kross||1900|272|Não ficção|psicologia||15266339|
 Civilization in the West|Mark A. Kishlansky||1991|608|Não ficção|história||2335354|
-Clara Rosa Começa Vida Nova|Paula Danziger|Amber Brown Goes Fourth|2000|101|Infantojuvenil|casamento,família,amizade||278302|
+Clara Rosa Começa Vida Nova|Paula Danziger|Amber Brown Goes Fourth|2000|112|Infantojuvenil|casamento,família,amizade||11150695|
 Competitive Strategy|Michael E. Porter||1980|396|Não ficção|trabalho||426898|
 Daughter of Hassan|Penny Jordan||1982|187|Suspense|romance||15171605|
 Flash Boys|Michael Lewis||2014|320|Contemporâneo|dinheiro,história||13055221|
@@ -6190,7 +6190,7 @@ Timmy Failure|Stephan Pastis||2013|320|Quadrinhos|investigação,amizade,humor||
 Uncertain Destiny|Carole Mortimer||1988|187|Romance|romance||6899799|
 When You Reach Me|Rebecca Stead||2009|208|Infantojuvenil|espaço,história||6418455|
 1619 Project|Nikole Hannah-Jones||2021|400|Infantojuvenil|política,história,racismo||10864102|
-A inquilina de Wildfell Hall|Anne Brontë|The Tenant of Wildfell Hall|1848|648|Clássico|casamento,drama,sociedade||15164007|
+A inquilina de Wildfell Hall|Anne Brontë|The Tenant of Wildfell Hall|1848|432|Clássico|casamento,drama,sociedade|||
 A maldição do tigre|Colleen Houck|Tiger's Curse|2011|456|Infantojuvenil|infância||12391294|
 Apoio Mútuo|Peter Kropotkin|Mutual Aid|1987|376|Não ficção|filosofia,ciência,política,história||15132616|
 Applied Behavior Analysis|John O. Cooper||1987|800|Não ficção|psicologia||87085|
@@ -6211,7 +6211,7 @@ El horror de Dunwich|H.P. Lovecraft||1963|433|Terror|mitologia,morte,contos||714
 El reino de este mundo|Alejo Carpentier||1957|150|Histórico|guerra,ciência,história,racismo||15122643|
 Every Thug Needs a Lady|Wahida Clark||2003|333|Romance|romance||740630|
 Fairest of all|Serena Valentino||2009|250|Fantasia|magia,realeza||7416366|
-Fala, Memória|Vladimir Nabokov|Speak, memory|2013|316|Biografia|contos||11203728|
+Fala, Memória|Vladimir Nabokov|Speak, memory|2013|287|Biografia|contos||12372717|
 From Here to Eternity|Caitlin Doughty||2017|248|Biografia|morte||13323759|
 Gift from the sea|Anne Morrow Lindbergh||1955|144|Autoajuda|filosofia,ciência,clássico||447251|
 Grenade|Alan Gratz||2018|270|Infantojuvenil|guerra,história,sobrevivência||8783291|
@@ -6248,7 +6248,7 @@ Untamed|Carole Mortimer||1984|190|Romance|romance||13201310|
 Waiting Is Not Easy!|Mo Willems||2014|55|Infantojuvenil|amizade,humor||14557560|
 Whatever Happened to Janie?|Caroline B. Cooney||1993|217|Infantojuvenil|família,juventude,filosofia||6575165|
 Why Are All the Black Kids Sitting Together in the Cafeteria?|Beverly Daniel Tatum||1970|294|Contemporâneo|psicologia,racismo||299196|
-Wild Cards|George R. R. Martin||1990|464|Quadrinhos|||15124207|
+Wild Cards|George R. R. Martin||1990|493|Quadrinhos|||15123743|
 William Blake|William Blake||1783|283|Poesia|história||418174|
 A Reason for Being|Penny Jordan||1989|187|Romance|romance||6879064|
 A Reason for Marriage|Penny Jordan||1986|187|Romance|casamento,família,romance||5008868|
@@ -6262,7 +6262,7 @@ Bodyguard|Katherine Center||2022|336|Romance|romance||12866648|
 Cat on a Hot Tin Roof|Tennessee Williams||1944|162|Autoajuda|família||14891059|
 Cloud 9|Caryl Churchill||1979|111|Contemporâneo|família||9626416|
 Commandant of Auschwitz|Rudolf Höss||1956|390|Biografia|guerra,história||164757|
-Contos de Terramar|Ursula K. Le Guin|Tales from Earthsea|2025|314|Fantasia|magia,contos||283996|
+Contos de Terramar|Ursula K. Le Guin|Tales from Earthsea|2025|335|Fantasia|magia,contos||9786560990531|
 Crush|Richard Siken||2004|80|Poesia|lgbt||162597|
 Devil Within|Catherine George||1984|192|Romance|família,romance||6923850|
 Fight for Love|Penny Jordan||1988|189|Autoajuda|romance||13049586|
@@ -6290,8 +6290,8 @@ Smarter Faster Better|Charles Duhigg||2016|380|Autoajuda|psicologia,dinheiro,tra
 Soldier X|Don L. Wulffson||2001|227|Infantojuvenil|guerra,história||110692|
 Star Trek 1|James Blish||1967|136|Ficção científica|||12781381|
 Stranger Things|Jody Houser||2019|24|Contemporâneo|||10609424|
-Supernova|Marissa Meyer||2019|560|Ficção científica|juventude,aventura||13180991|
-Tarzan|Edgar Rice Burroughs|Tarzan of the Apes|1914|270|Fantasia|aventura,clássico||14400072|
+Supernova|Marissa Meyer||2019|512|Ficção científica|juventude,aventura||9786555322613|
+Tarzan|Edgar Rice Burroughs|Tarzan of the Apes|1914|286|Fantasia|aventura,clássico||12370084|
 The Demonologist|Gerald Brittle||1980|238|Outro|sobrenatural||387500|
 The Dilemma of Muslim psychologists|Malik B. Badri||1979|131|Não ficção|psicologia,filosofia||15128116|
 The love conspiracy|Susan Napier||1990|187|Contemporâneo|||6948396|
@@ -6323,7 +6323,7 @@ Change Your Paradigm, Change Your Life|Bob Proctor||2021|220|Outro|escola||15274
 Chasing Red|Isabelle Ronin||2017|395|Romance|romance||14450234|
 Circular Staircase Illustrated|Mary Roberts Rinehart||1908|300|Suspense|investigação,crime,clássico||2484827|
 Comedy of Errors|William Shakespeare||1734|125|Infantojuvenil|família,juventude,história,sobrevivência||9147691|
-Como a Mente Funciona|Steven Pinker|How the Mind Works|1999|660|Contemporâneo|psicologia,filosofia,ciência||8659943|
+Como a Mente Funciona|Steven Pinker|How the Mind Works|1999|661|Contemporâneo|psicologia,filosofia,ciência||8659944|
 Dear Zoo|Rod Campbell||1982|24|Terror|história||15143|
 Dhalgren|Samuel R. Delany||1975|879|Ficção científica|||9721680|
 Dona Flor e seus dois maridos|Jorge Amado||1966|488|Literatura brasileira|humor,casamento,sobrenatural||15283966|
@@ -6370,7 +6370,7 @@ The Golden Dawn|Israel Regardie||1937|807|Não ficção|magia,religião,históri
 The guide for the perplexed|Moses Maimonides||1473|480|Não ficção|filosofia,religião,história||2292565|
 The Hidden Pool|Ruskin Bond||1966|63|Outro|escola||10507512|
 The History of Sexuality|Michel Foucault||1976|288|Não ficção|filosofia,política,história||254340|
-The Hobbit and The Lord of the Rings|J.R.R. Tolkien||1979|1600|Ficção científica|clássico||15203388|
+The Hobbit and The Lord of the Rings|J.R.R. Tolkien||1979|1601|Ficção científica|clássico||14043895|
 The lost city of Z|David Grann||2000|339|Contemporâneo|história,morte||6821103|
 The Marriage Possession|Helen Bianchin||2007|256|Romance|romance||1186334|
 The moon-spinners|Mary Stewart||1962|223|Suspense|investigação,crime,romance||14325785|
@@ -6424,7 +6424,7 @@ Love & gelato|Jenna Evans Welch||2016|389|Infantojuvenil|família,juventude,filo
 Manifest Your Destiny|Wayne W. Dyer||1997|192|Autoajuda|psicologia,religião||40447|
 Marketing research|Gilbert A. Churchill||1976|1070|Não ficção|dinheiro,trabalho||4938881|
 Millions of cats|Wanda Gág||1928|32|Infantojuvenil|clássico||110469|
-O Livro dos Seres Imaginarios|Jorge Luis Borges|The book of imaginary beings|1974|256|Outro|||111559|
+O Livro dos Seres Imaginarios|Jorge Luis Borges|The book of imaginary beings|1974|224|Outro|||9788535911220|
 Pacto sinistro|Patricia Highsmith|Strangers on a Train|1950|288|Suspense|psicológico,crime||250171|
 Redemption Road|Elma Shaw||2008|224|Contemporâneo|política,história||6824268|
 Scrum|Jeff Sutherland||2014|256|Não ficção|hábitos,trabalho,tecnologia||12851665|
@@ -6435,9 +6435,9 @@ The counterfeit secretary|Susan Napier||1985|187|Outro|escola||11419841|
 The devil in the shape of a woman|Carol F. Karlsen||1987|360|Não ficção|magia,história||6646332|
 The Door to December|Dean Koontz||1985|510|Terror|crime,sobrenatural,juventude,psicologia||6973141|
 The dopeman's wife|JaQuavis||2009|326|Suspense|romance||12893076|
-The Goblin Emperor|Sarah Monette||2014|446|Ficção científica|realeza,juventude,política,sobrevivência||14833629|
+The Goblin Emperor|Sarah Monette||2014|447|Ficção científica|realeza,juventude,política,sobrevivência||8565857|
 The Holy Spirit, my senior partner|Yong-gi Cho||1989|182|Outro|religião||682487|
-The leader in you|Dale Carnegie||1993|240|Autoajuda|trabalho||408990|
+The leader in you|Dale Carnegie||1993|245|Autoajuda|trabalho||6870802|
 The Power of Six|Pittacus Lore||2011|406|Ficção científica|espaço,amizade,juventude,aventura||15247778|
 The secret lives of Baba Segi's wives|Titilola Alexandrah Shoneyin||2010|280|Contemporâneo|família||8007877|
 The Starlight Crystal|Christopher Pike||1996|224|Ficção científica|magia,juventude||10512047|
@@ -6456,7 +6456,7 @@ A volta do filho pródigo|Henri J. M. Nouwen|The return of the prodigal son|1992
 A woman after God's own heart|Elizabeth George||1997|272|Contemporâneo|religião||6680957|
 Again, but Better|Christine Riccio||2019|416|Romance|amizade,juventude,romance||12367822|
 Behind a closed door|Jane Donnelly||1979|189|Contemporâneo|||14028820|
-Bilhões e Bilhões|Carl Sagan|Billions & Billions|1997|288|Não ficção|filosofia,ciência||8206822|
+Bilhões e Bilhões|Carl Sagan|Billions & Billions|1997|288|Não ficção|filosofia,ciência||9788535911947|
 Black AF History|Michael Harriot||2022|288|Contemporâneo|política,história,racismo||14579251|
 Black Silk|Sharon Page||2008|304|Romance|romance||2601377|
 Courage Is Calling|Ryan Holiday||2021|304|Não ficção|psicologia||12433345|
@@ -6475,7 +6475,7 @@ Judy Moody Gets Famous!|Megan McDonald||2001|126|Infantojuvenil|família||107719
 Minx|Julia Quinn||1996|400|Romance|história,romance||14696389|
 N or M?|Agatha Christie||1941|224|Suspense|investigação,crime,guerra,família||292633|
 Nightwood|Djuna Barnes||1936|208|Contemporâneo|psicologia,lgbt,clássico||598516|
-O prisioneiro do céu|Carlos Ruiz Zafón|El prisionero del cielo|2011|400|Contemporâneo|livros,mistério,história|O cemitério dos livros esquecidos#3|10107769|
+O prisioneiro do céu|Carlos Ruiz Zafón|El prisionero del cielo|2011|400|Contemporâneo|livros,mistério,história|O cemitério dos livros esquecidos#3|9788543810126|
 Operations research|Hamdy A. Taha||1971|848|Não ficção|tecnologia||82518|
 Payment in Love|Penny Jordan||1988|288|Romance|família,trabalho,romance||11693220|
 Rilla of Ingleside|Lucy Maud Montgomery||1920|258|Infantojuvenil|guerra,família,infância,clássico||12423109|
@@ -6503,9 +6503,9 @@ Tudo é possível na Livraria Hyunam-dong|Hwang Bo-reum|Welcome to the Hyunam-do
 When No One Is Watching|Alyssa Cole||2020|496|Suspense|investigação||10413489|
 White Bird|R. J. Palacio||2019|224|Quadrinhos|guerra,história||12722419|
 Woman Evolve|Sarah Jakes Roberts||2021|224|Não ficção|religião||14860491|
-A ameaça|Ken Follett|Whiteout|2004|474|Suspense|investigação,clássico||11283446|
+A ameaça|Ken Follett|Whiteout|2004|473|Suspense|investigação,clássico||15261657|
 A era das revoluções|Eric Hobsbawm|The age of revolution|1962|532|Não ficção|ciência,história||15155874|
-A garota que nao se calou|Abi Daré|The Girl with the Louding Voice|2021|368|Contemporâneo|juventude,feminismo||9261646|
+A garota que nao se calou|Abi Daré|The Girl with the Louding Voice|2021|384|Contemporâneo|juventude,feminismo||12369640|
 A Soul to Keep : Duskwalker Brides|Opal Reyne||2022|540|Outro|escola||14553453|
 Always running|Luis J. Rodriguez||1993|262|Biografia|||12728325|
 Bought For Her Baby|Melanie Milburne||2008|192|Romance|romance||2407601|
@@ -6520,7 +6520,7 @@ Forbidden Wine|Lynsey Stevens||1983|190|Contemporâneo|||8600889|
 Foundation Science Physics for Class - 1|H.C. Verma||2014||Outro|escola||10213305|
 Future shock|Alvin Toffler||1801|561|Não ficção|psicologia,história||14628407|
 Gentle Rogue|Johanna Lindsey||1990|426|Histórico|guerra,família,aventura,romance||11636915|
-Good Girl Complex|Elle Kennedy||2022|368|Infantojuvenil|||12983035|
+Good Girl Complex|Elle Kennedy||2022|370|Infantojuvenil|||15189521|
 Grimoire For The Green Witch|Ann Moura||2003|304|Fantasia|magia,religião||466609|
 Henley's twentieth century formulas, recipes and processes|Gardner Dexter Hiscox||1907|809|Outro|família,tecnologia||14343394|
 Homeless bird|Gloria Whelan||2000|216|Infantojuvenil|casamento||9803886|
@@ -6563,7 +6563,7 @@ Tomie|Junji Itō||2016|752|Quadrinhos|crime||9140515|
 Wager|David Grann||2023|432|Suspense|crime,história||15116005|
 Whisper Man|Steve Mosby||2019|386|Terror|crime,família,psicologia,morte||14769008|
 Wife by Contract, Mistress by Demand|Carole Mortimer||2007|256|Autoajuda|casamento,romance||1186347|
-Wordpower|Edward de Bono||1977|270|Não ficção|psicologia||11746137|
+Wordpower|Edward de Bono||1977|272|Não ficção|psicologia||95494|
 Written on the body|Jeanette Winterson||1992|190|Romance|lgbt,romance,clássico||420610|
 Young Elites|Marie Lu||2014|400|Ficção científica|magia,realeza,distopia,sobrenatural||12991031|
 Zen in the Art of Writing|Ray Bradbury||1990|176|Contemporâneo|clássico||923772|
@@ -6595,7 +6595,7 @@ Mistral's Kiss|Laurell K. Hamilton||2006|336|Ficção científica|feericos,inves
 Modern electric traction|H. Partab||1973||Outro|||8312751|
 Mufaro's Beautiful Daughters|John Steptoe||1985|32|Fantasia|magia,realeza,família||5195103|
 My Life Next Door|Huntley Fitzpatrick||2012|432|Infantojuvenil|família,política,romance||9675181|
-My Teacher Is an Alien|Bruce Coville||1989|123|Ficção científica|magia,espaço,humor||760682|
+My Teacher Is an Alien|Bruce Coville||1989|124|Ficção científica|magia,espaço,humor||1315830|
 Next Person You Meet in Heaven|Mitch Albom||1918|224|Clássico|família,religião,morte||12617931|
 O colecionador de ossos|Jeffery Deaver|The Bone Collector|1997|400|Suspense|investigação,crime||292075|
 O longo adeus|Raymond Chandler|The Long Goodbye|1953|400|Suspense|crime,investigação||12919198|
@@ -6618,7 +6618,7 @@ Tomorrow I Become a Woman|Aiwanose Odafen||2022|416|Contemporâneo|||15183000|
 Utilitarianism|John Stuart Mill||1863|112|Clássico|filosofia,trabalho,política||8898908|
 Wastewater Treatment Plants|Syed R. Qasim||1985|1107|Não ficção|tecnologia||1905534|
 Without fear|Kuldip Nayar||2007|244|Biografia|ciência,política,história||12149743|
-A Informação|James Gleick|The Information|2013|526|Contemporâneo|tecnologia,história||6699475|
+A Informação|James Gleick|The Information|2013|526|Contemporâneo|tecnologia,história||12370405|
 A Viagem dos Inocentes|Mark Twain|The innocents abroad|2010|686|Infantojuvenil|história,clássico||15227591|
 Accelerando|Charles Stross||1900|390|Ficção científica|tecnologia||284259|
 An introduction to electrocardiography|Leo Schamroth||1966|240|Outro|||4504668|
@@ -6631,7 +6631,7 @@ Five Dysfunctions of a Team|Patrick Lencioni||2002|229|Quadrinhos|psicologia,din
 Five Go to Smuggler's Top|Enid Blyton||1945|224|Suspense|investigação,crime,juventude,aventura||14593252|
 Gimme a Kiss|Christopher Pike||1988|152|Terror|investigação,sobrenatural,juventude||4747115|
 Graphic design|Richard Hollis||1994|232|Não ficção|história||316116|
-Gregor and the Prophecy of Bane|Suzanne Collins||2004|312|Ficção científica|família,amizade||14855714|
+Gregor e a segunda profecia|Suzanne Collins|Gregor and the Prophecy of Bane|2004|288|Ficção científica|família,amizade||9788501081872|||s
 Harrison's principles of internal medicine|Tinsley Randolph Harrison||1950|2607|Romance|filosofia||58210|
 Heat Of The Moment|Lindsay Armstrong||1989|187|Contemporâneo|||6628339|
 House of Suns|Alastair Reynolds||2008|512|Ficção científica|espaço,clássico||13115854|
@@ -6702,7 +6702,7 @@ Elmer|David McKee||1968|30|Infantojuvenil|contos||15144119|
 Engineering mechanics|J. L. Meriam||1978|544|Não ficção|tecnologia||302425|
 Everything Is Illuminated|Jonathan Safran Foer||2002|276|Contemporâneo|guerra,família,juventude,humor||7132793|
 Fables|Arnold Lobel||1980|40|Infantojuvenil|||23875|
-Fedón|Platão|Phaedo|1919|208|Clássico|filosofia,religião,clássico||4904746|
+Fedón|Platão|Phaedo|1919|296|Clássico|filosofia,religião,clássico||9788582852255|
 Frightful's mountain|Jean Craighead George||1999|258|Infantojuvenil|||6642063|
 Greek's Forced Bride|Michelle Reid||2008|186|Romance|casamento,romance||7036148|
 Ground Zero|Alan Gratz||2021|336|Terror|história,sobrevivência||10584296|
@@ -6717,10 +6717,10 @@ Love Unspoken|Carole Mortimer||1983|192|Romance|romance||9287079|
 Meet Kirsten|Janet Beeler Shaw||1986|61|Infantojuvenil|||715369|
 Modern Romance|Aziz Ansari||2015|277|Romance|humor,tecnologia,história,romance||12917420|
 Mouse in Space!|Elisabetta Dami||2011|107|Ficção científica|espaço,aventura||7660135|
-Naked Statistics: Stripping the Dread from the Data|Charles J. Wheelan||2013|302|Não ficção|||15260340|
+Naked Statistics: Stripping the Dread from the Data|Charles J. Wheelan||2013|304|Não ficção|||8778981|
 Neurotribes|Steve Silberman||2015|544|Contemporâneo|psicologia,história||10738693|
 O legado|Elle Kennedy|The Legacy|2020|296|Romance|esporte,academia,comédia,adulto|Amores improváveis#5|15240036|
-O lobo do mar|Jack London|The sea-wolf|1904|352|Clássico|aventura,sobrevivência||10781335|
+O lobo do mar|Jack London|The sea-wolf|1904|280|Clássico|aventura,sobrevivência||9786556405193|
 Ocean Sea|Alessandro Baricco||1993|241|Histórico|psicologia||8345069|
 Our Wives under the Sea|Julia Armfield||2022|240|Terror|casamento,lgbt,morte,clássico||15135318|
 Pines|Blake Crouch||2012|500|Suspense|investigação,psicologia||10169640|
@@ -6757,7 +6757,7 @@ We Used to Live Here|Marcus Kliewer||2024|312|Terror|sobrenatural,lgbt,clássico
 A Betty Neels Christmas|Betty Neels||2002|304|Romance|romance||221987|
 A conspiração da senhora Parrish|Alice Feeney|The last Mrs. Parrish|2018|400|Suspense|||14289169|
 A Durable Fire|Robyn Donald||1984|192|Contemporâneo|||12699427|
-Asterix, o Gaulês|René Goscinny e Albert Uderzo|Astérix le Gaulois|1961|48|Quadrinhos|aventura,humor,história|As aventuras de Asterix#1||
+Asterix, o Gaulês|René Goscinny e Albert Uderzo|Astérix le Gaulois|1961|48|Quadrinhos|aventura,humor,história|As aventuras de Asterix#1|13287117|
 Attachments|Rainbow Rowell||2011|323|Romance|amizade,romance||14810972|
 Bless Me, Ultima|Rudolfo A. Anaya||1972|262|Histórico|família,psicologia||4725380|
 Bollywood Burglary|Elisabetta Dami||2009|106|Suspense|investigação,humor,aventura||15187865|
@@ -6839,7 +6839,7 @@ Escape from HorrorLand|Robert Lawrence Stine||1997|132|Terror|sobrenatural,famí
 Essentials of immunology & serology|Jacqueline Stanley||2002|538|Outro|||1453484|
 Faggots|Larry Kramer||1978|384|Romance|lgbt,romance,contos||490536|
 Fairest|Marissa Meyer||2015|288|Ficção científica|realeza,espaço,ciência||15091072|
-Fear of Love|Carole Mortimer||1980|187|Romance|romance||13514736|
+Fear of Love|Carole Mortimer||1980|190|Romance|romance||6928325|
 Federalist Papers|Alexander Hamilton||1788|479|Clássico|política,história,clássico||13283719|
 Flame of Diablo|Sara Craven||1940|187|Romance|romance||6896477|
 Friday night lights|Buzz Bissinger||1990|364|Não ficção|juventude,história,esporte||42554|
@@ -6851,7 +6851,7 @@ Into the magic shop|James R. Doty||2016|276|Biografia|||9874031|
 Liberdade|Jonathan Franzen|Freedom|2010|576|Contemporâneo|família,casamento,política||15621825|
 Lilly's Purple Plastic Purse|Kevin Henkes||1996|38|Infantojuvenil|||11362019|
 Live and Let Die|Ian Fleming||1954|288|Suspense|investigação,aventura,clássico||15110487|
-MaddAddão|Margaret Atwood|MaddAddam|2013|400|Ficção científica|distopia,sobrevivência,religião|MaddAddam#3|12510771|
+MaddAddão|Margaret Atwood|MaddAddam|2013|448|Ficção científica|distopia,sobrevivência,religião|MaddAddam#3|9788532531377|
 Make Me|Lee Child||2015|504|Suspense|investigação,crime||14425049|
 Mattimeo|Brian Jacques||1989|448|Ficção científica|magia,aventura||919098|
 Memento mori|Muriel Spark||1958|224|Suspense|psicologia,morte,clássico||598314|
@@ -6886,14 +6886,14 @@ The Suitcase Kid|Jacqueline Wilson||1992|160|Infantojuvenil|casamento,família||
 Understanding the Purpose and Power of Woman|Myles Munroe||2001|205|Não ficção|religião||681673|
 Wilder Girls|Rory Power||2019|357|Ficção científica|juventude,aventura,sobrevivência||9383478|
 Witchstone|Anne Mather||1974|187|Romance|romance||15145826|
-A civil action|Jonathan Harr||1995|500|Não ficção|||11414540|
-A des-educação do negro|Carter Godwin Woodson|Mis-Education of the Negro|1993|215|Não ficção|psicologia,trabalho,política,história||9890907|
+A civil action|Jonathan Harr||1995|502|Não ficção|||14431514|
+A des-educação do negro|Carter Godwin Woodson|Mis-Education of the Negro|1993|144|Não ficção|psicologia,trabalho,política,história||12372766|
 A house for Mr. Biswas|V. S. Naipaul||1961|564|Contemporâneo|família,humor||6726027|
 All Else Confusion|Betty Neels||1957|224|Romance|romance||218734|
 Almost a Stranger|Margaret Way||1984|196|Romance|romance||15108398|
 Bed of Roses|Anne Weale||1981|329|Romance|romance||6255637|
 Burning Inheritance|Anne Mather||1987|288|Romance|romance||15107605|
-Calvin and Hobbes|Bill Watterson||1987|127|Quadrinhos|família,humor||7897302|
+Calvin and Hobbes|Bill Watterson||1987|128|Quadrinhos|família,humor||15212008|
 Can you forgive her?|Anthony Trollope||1800|420|Romance|política,romance,clássico||2751834|
 Chasing Destiny|Eric Jerome Dickey||2006|696|Suspense|romance||4857795|
 Children of Virtue and Vengeance|Tomi Adeyemi||2019|608|Fantasia|magia,família,amizade,juventude||14605499|
@@ -6920,7 +6920,7 @@ Mickey7|Edward Ashton||2022|320|Ficção científica|espaço||14119911|
 Morning glory|LaVyrle Spencer||1989|437|Suspense|família,romance||6972632|
 No Place Too Far|Robyn Donald||1990|187|Romance|romance||11368402|
 Now or Never|Anne Weale||1978|187|Romance|romance||6927757|
-Pastoral Americana|Philip Roth|American Pastoral|1998|423|Suspense|guerra,família,trabalho,história||10659118|
+Pastoral Americana|Philip Roth|American Pastoral|1998|512|Suspense|guerra,família,trabalho,história||9788535922790|
 Reluctant Dragon|Kenneth Grahame||1938|58|Ficção científica|magia,dragões,amizade,aventura||8458831|
 Satan took a bride|Violet Winspear||1976|186|Contemporâneo|||13530134|
 Sleeping Giants|Sylvain Neuvel||2016|304|Ficção científica|aventura,tecnologia||9957139|
@@ -6932,7 +6932,7 @@ Supernatural|Keith R. A. DeCandido||2007|336|Ficção científica|||48077|
 Surface Detail|Iain Banks||2010|627|Ficção científica|tecnologia||6672209|
 The crush|Sandra Brown||2002|474|Suspense|investigação,crime,psicologia,romance||15116165|
 The Curious Garden|Peter Brown||2009|32|Infantojuvenil|||14025355|
-The Darkest Part of the Forest|Holly Black||2015|352|Fantasia|magia,feericos,família,juventude||13155932|
+O canto mais escuro da floresta|Holly Black|The Darkest Part of the Forest|2015|294|Fantasia|magia,feericos,família,juventude||9786555872828|||s
 The Innocent's Surrender|Sara Craven||2009|186|Romance|romance||11334797|
 The Inward Storm|Penny Jordan||1984|188|Romance|romance||5073734|
 The Ivy Tree|Mary Stewart||1961|240|Suspense|crime,juventude,psicologia,romance||1875359|
@@ -6944,7 +6944,7 @@ Thirteen|T. Pines||1991|343|Terror|||384092|
 Thud!|Terry Pratchett||2005|398|Fantasia|humor,clássico||7892564|
 Touch Me in the Morning|Catherine George||1987|187|Romance|romance||15137623|
 Tough to Tame|Diana Palmer||2010|253|Romance|romance||12720605|
-Uma nova esperança em Pern-1|Anne McCaffrey|All the Weyrs of Pern|2002|478|Ficção científica|dragões,espaço||15141186|
+Uma nova esperança em Pern-1|Anne McCaffrey|All the Weyrs of Pern|2002|480|Ficção científica|dragões,espaço||13975075|
 Wild Born|Brandon Mull||2013|202|Fantasia|magia,aventura||9395674|
 Without a Trace|Nora Roberts||1990|560|Romance|romance||6975644|
 Worry Website|Jacqueline Wilson||1900|126|Infantojuvenil|||11747102|
@@ -6962,7 +6962,7 @@ Belly Up|Stuart Gibbs||2010|304|Suspense|investigação,crime||13637038|
 Best Friends for Never|Lisi Harrison||2004|197|Infantojuvenil|amizade,juventude||189698|
 Blood Music|Greg Bear||1985|256|Ficção científica|clássico||283580|
 Caesar's Gallic war|Gaius Julius Caesar||1471|356|Clássico|guerra,trabalho,história,clássico||2847707|
-Calamidade|Brandon Sanderson|Calamity|2018|384|Ficção científica|distopia,guerra,juventude,aventura||8736817|
+Calamidade|Brandon Sanderson|Calamity|2018|384|Ficção científica|distopia,guerra,juventude,aventura||9788576574033|
 Canada Revisited 7|Penney Clark||1999|278|Infantojuvenil|história||13009524|
 Days with Frog and Toad|Arnold Lobel||1979|64|Infantojuvenil|amizade,humor,contos,clássico||12997687|
 Don't Call It Love|Lindsay Armstrong||1984|191|Romance|romance||15110161|
@@ -6981,7 +6981,7 @@ Letters to a Law Student|Nicholas J. McBride||2006|296|Não ficção|||1289136|
 Little blue truck|Alice Schertle||2008|32|Infantojuvenil|amizade||2325432|
 Lost Warrior|Erin Hunter||2007|96|Quadrinhos|aventura||47596|
 Man of steel and velvet|Aubrey P. Andelin||1972|316|Não ficção|psicologia,religião||6629745|
-Meditações|Marco Aurélio|Ta eis heauton|170|210|Clássico|filosofia,morte||13264786|
+Meditações|Marco Aurélio|Ta eis heauton|170|210|Clássico|filosofia,morte||9786587885339|
 Modern political analysis|Robert Alan Dahl||1963|157|Não ficção|política||91072|
 Nemesis Games|James S. A. Corey||2015|544|Ficção científica|espaço,aventura||15248831|
 Os meninos do Brasil|Ira Levin|The Boys from Brazil|1976|320|Terror|história,política,mistério|||
@@ -7028,7 +7028,7 @@ Bitten|Kelley Armstrong||2001|432|Ficção científica|||6298841|
 Black holes and baby universes and other essays|Stephen Hawking||1993|182|Biografia|filosofia,ciência||9473462|
 Call It Courage|Armstrong Sperry||1940|128|Infantojuvenil|história,sobrevivência||12817702|
 Changes|Jim Butcher||2010|448|Fantasia|magia,investigação,sobrenatural,família||6309810|
-Chemist|Stephenie Meyer||2016|528|Suspense|romance||9338293|
+A química|Stephenie Meyer|Chemist|2016|496|Suspense|romance||9788551000908|||s
 Debt of dishonour|Mary Wibberley||1980|192|Romance|família,romance||6643304|
 Electromagnetics|B. B. Laud||1983|335|Outro|||5435196|
 Elementary differential equations|Earl David Rainville||1952|521|Outro|||10053317|
@@ -7122,7 +7122,7 @@ How to Catch a Star|Oliver Jeffers||2004|32|Infantojuvenil|amizade,aventura||241
 I Will Break You|Gigi Styx||2024|582|Terror|||14836395|
 Innocent Secretary...Accidentally Pregnant|Carol Marinelli||2009|192|Romance|romance||10075252|
 Junie B. Jones and Her Big Fat Mouth|Barbara Park||1993|71|Infantojuvenil|humor,trabalho,clássico||10772095|
-La Belle Sauvage|Philip Pullman||2017|464|Fantasia|magia,família,amizade,juventude||8743802|
+La Belle Sauvage|Philip Pullman||2017|434|Fantasia|magia,família,amizade,juventude||9788556510525|
 Let Us C, 3rd. Revised Updated Ed|Yashavant Kanetkar||2020|485|Não ficção|tecnologia||14617812|
 Like enemies|Sophie Weston||1986|188|Romance|romance||6696698|
 Making of a Manager|Julie Zhuo||2019|288|Não ficção|trabalho||11087942|
@@ -7150,7 +7150,7 @@ The Greek's Christmas Baby|Lucy Monroe||2005|192|Romance|casamento,família,roma
 The green sunset|Peggy Oppong||2005|240|Outro|escola||15230612|
 The Intruder|Freida McFadden||2025|279|Outro|escola||15151778|
 The origin of consciousness in the breakdown of the bicameral mind|Julian Jaynes||1976|491|Não ficção|ciência,história||5352104|
-The Son of Sobek|Rick Riordan||2013|107|Outro|mitologia||14767316|
+O filho de Sobek|Rick Riordan|The Son of Sobek|2013|107|Outro|mitologia||9788580573503|||s
 The Taking|Dean Koontz||2004|409|Terror|psicologia||10811841|
 The Utopia of Rules|David Graeber||2015|272|Não ficção|tecnologia||8136676|
 The whipping boy|Sid Fleischman||1986|90|Infantojuvenil|juventude,humor,aventura||27023|
@@ -7176,7 +7176,7 @@ Crystal Keepers|Brandon Mull||2001|512|Fantasia|magia,espaço,aventura||10900398
 Desperate measures|Sara Craven||1991|288|Romance|romance||13059562|
 Developing management skills|David A. Whetten||1984|697|Autoajuda|psicologia,trabalho||1109883|
 Egalia's Daughters|Gerd Brantenberg||1977|272|Romance|humor,romance||12848729|
-Etiquette|Emily Post||1922|678|Autoajuda|trabalho,história||2892422|
+Etiquette|Emily Post||1922|680|Autoajuda|trabalho,história||2978373|
 Haunting Hour|Robert Lawrence Stine||2001|160|Terror|sobrenatural,contos||50603|
 Hawaii|James A. Michener||1959|1036|Histórico|juventude,história||6511135|
 I Am Not Okay with This|Charles Forsman||2017|176|Quadrinhos|juventude,psicologia,lgbt||15103600|
@@ -7202,7 +7202,7 @@ Second Form at Malory Towers|Enid Blyton||1941|170|Suspense|investigação,amiza
 Secret of Whale Island|Elisabetta Dami||2008|47|Quadrinhos|||14419662|
 Self-Esteem|Matthew McKay||1986|316|Autoajuda|psicologia||809692|
 Sewing for dummies|Janice Saunders Maresh||1999|388|Outro|||14429236|
-Sobre os ossos dos mortos|Olga Tokarczuk|Prowadź swój pług przez kości umarłych|2009|288|Contemporâneo|mistério,filosofia,sociedade||9768059|
+Sobre os ossos dos mortos|Olga Tokarczuk|Prowadź swój pług przez kości umarłych|2009|288|Contemporâneo|mistério,filosofia,sociedade||12369657|
 Stalking the wild pendulum|Itzhak Bentov||1977|193|Contemporâneo|filosofia,ciência||691039|
 Summer Horror Fear Street Collectors Edition 6|Robert Lawrence Stine||1998|512|Terror|sobrenatural,juventude||1334063|
 Technical drawing for G.C.E. and C.S.E|John Nigel Green||1964|256|Não ficção|juventude||12594831|
@@ -7225,7 +7225,7 @@ Thea stilton and The secret of The old castle|Elisabetta Dami||2009|176|Suspense
 There was an old lady who swallowed a fly|Simms Taback||1997|31|Infantojuvenil|||9937345|
 This Time It's Real|Ann Liang||2023|352|Outro|escola||13306185|
 Thomas' calculus|Ross L. Finney||2000|1256|Outro|||1142416|
-Three for a Wedding|Betty Neels||1957|219|Romance|casamento,romance||8202207|
+Three for a Wedding|Betty Neels||1957|221|Romance|casamento,romance||8202206|
 Uninhabitable Earth|David Wallace-Wells||2019|310|Contemporâneo|ciência,política||8415586|
 What is art?|Liev Tolstói||1898|213|Não ficção|filosofia||3863844|
 Where Good Ideas Come From|Steven Johnson||2010|326|Autoajuda|trabalho,ciência,história||6602963|
@@ -7314,7 +7314,7 @@ American sniper|Chris Kyle||2010|390|Biografia|guerra,política||7029811|
 Anti-intellectualism in American life|Richard Hofstadter||1963|434|Outro|||7003864|
 Best evidence|David S. Lifton||1980|907|Outro|||291735|
 Big Nate Boredom Buster|Lincoln Peirce||2011|224|Infantojuvenil|humor||6804541|
-Blood Magick|Nora Roberts||2014|486|Fantasia|magia,sobrenatural,família,trabalho||11352484|
+Blood Magick|Nora Roberts||2014|487|Fantasia|magia,sobrenatural,família,trabalho||11352695|
 Bride's lace|Violet Winspear||1984|186|Contemporâneo|||6279249|
 Burmese Days|George Orwell||1934|320|Contemporâneo|clássico||12628677|
 Capitalismo, socialismo e democracia|Joseph Alois Schumpeter|Capitalism, Socialism and Democracy|1942|432|Não ficção|história||11015089|
@@ -7338,7 +7338,7 @@ Let's eat right to keep fit|Adelle Davis||1954|334|Não ficção|||13168850|
 Magician's Gambit|David Eddings||1985|320|Ficção científica|||207283|
 Mr. Perfect|Linda Howard||2000|401|Suspense|investigação,amizade,romance||1911041|
 Mummy or Ramses the Damned|Anne Rice||1989|436|Ficção científica|sobrenatural||9197150|
-O vendedor de sonhos|Augusto Cury||2008|250|Autoajuda|superação,psicologia||8703772|
+O vendedor de sonhos|Augusto Cury||2008|250|Autoajuda|superação,psicologia||12370493|
 On the Far Side of the Mountain|Jean Craighead George||1990|170|Infantojuvenil|família,aventura,sobrevivência||8024266|
 Passion Becomes You|Michelle Reid||1994|187|Romance|romance||10634199|
 Por Que Ser Feliz Quando Se Pode Ser Normal?|Jeanette Winterson|Why Be Happy When You Could Be Normal?|2014|230|Biografia|família,infância,lgbt||11332700|
@@ -7368,7 +7368,7 @@ The Ultimate Choice|Emma Darcy||1989|187|Romance|romance||5073878|
 The Visitor|Christopher Pike||1995|176|Ficção científica|espaço,sobrenatural,juventude||10511656|
 Trial of Innocence|Anne Mather||1988|187|Romance|romance||6930234|
 Twenty Wishes|Debbie Macomber||2008|392|Romance|amizade,psicologia,romance||8021064|
-Um antropólogo em marte|Oliver Sacks|An anthropologist on Mars|1995|360|Não ficção|psicologia||15092297|
+Um antropólogo em marte|Oliver Sacks|An anthropologist on Mars|1995|352|Não ficção|psicologia||9788571644724|
 Uncle Elephant|Arnold Lobel||1981|64|Infantojuvenil|família||51376|
 War and Peace|Liev Tolstói||1865|984|Clássico|||15111564|
 Ways of dying|Zakes Mda||1995|212|Romance|psicologia,morte,romance,clássico||181679|
@@ -7378,7 +7378,7 @@ World politics|Charles William Kegley Jr||1981|594|Não ficção|política||3647
 23|Roblox Roblox Corporation||2017||Outro|||12568576|
 A special arrangement|Madeleine Ker||1989|189|Romance|romance||7283799|
 Adult development and ageing|Dap Louw||2009|342|Não ficção|psicologia||13121696|
-Bride of Diaz|Patricia Wilson||1987|187|Romance|romance||15203756|
+Bride of Diaz|Patricia Wilson||1987|190|Romance|romance||11339247|
 Bride of His Choice|Emma Darcy||1999|192|Romance|família,romance||2407384|
 Brionne|Louis L'Amour||1796|160|Clássico|história||369060|
 Caliban and the Witch|Silvia Federici||2004|288|Não ficção|magia,história,feminismo||816309|
@@ -7485,12 +7485,12 @@ Leave love alone|Lindsay Armstrong||1991|187|Romance|romance||6906036|
 Legacy of Ashes|Tim Weiner||2007|702|Contemporâneo|política,história||12207981|
 Little Cloud|Eric Carle||1996|32|Infantojuvenil|clássico||446437|
 Look back in anger|John Osborne||1957|96|Infantojuvenil|realeza||104528|
-Marketing 4. 0|Philip Kotler||2016|208|Não ficção|trabalho||10176852|
+Marketing 4. 0|Philip Kotler||2016|208|Não ficção|trabalho||9788543105338|
 Marriage In Jeopardy|Miranda Lee||1995||Romance|romance||9496092|
 Off Season|Jack Ketchum||1981|210|Terror|sobrenatural,psicologia||941979|
 On the way home|Laura Ingalls Wilder||1962|118|Infantojuvenil|juventude,história||13649023|
-Os anos|Annie Ernaux|Les Années|2008|272|Contemporâneo|memória,história,família||968944|
-Os Eleitos|Tom Wolfe|The right stuff|1979|368|Biografia|espaço,tecnologia,história||10548183|
+Os anos|Annie Ernaux|Les Années|2008|272|Contemporâneo|memória,história,família||12373075|
+Os Eleitos|Tom Wolfe|The right stuff|1979|436|Biografia|espaço,tecnologia,história||9046990|
 Permission to Love|Penny Jordan||1985|189|Romance|família,romance||9714684|
 Poor Folk|Fiódor Dostoiévski||1846|156|Ficção científica|amizade,contos,clássico||2898527|
 Reasons Of The Heart|Susan Napier||1988|189|Contemporâneo|||9552942|
@@ -7501,7 +7501,7 @@ Rival Attractions|Penny Jordan||1990|288|Romance|romance||11407931|
 Ruthless Milllionaire, Indecent Proposal|Emma Darcy||2015|560|Romance|romance||10569959|
 Sounder|William H. Armstrong||1969|116|Infantojuvenil|família||10135111|
 Star Wars, Episode I - The Phantom Menace|Terry Brooks||1995|324|Ficção científica|espaço||7398539|
-Stars Above|Marissa Meyer||2001|400|Ficção científica|realeza,espaço,juventude||15091857|
+Stars Above|Marissa Meyer||2001|400|Ficção científica|realeza,espaço,juventude||9786555950403|
 Such a Fun Age|Kiley Reid||2019|320|Contemporâneo|juventude,racismo||14824654|
 Sunny the Yellow Fairy|Daisy Meadows||2003|80|Ficção científica|magia,feericos||279199|
 Super Silly Riddles|Charles Keller||2001|96|Infantojuvenil|humor,história||587194|
@@ -7521,13 +7521,13 @@ The Wolves of Willoughby Chase|Joan Aiken||1911|192|Fantasia|infância,aventura,
 Three by Heinlein|Robert A. Heinlein||1951|426|Ficção científica|||6820603|
 Too long a sacrifice|Yvonne Whittal||1988|187|Contemporâneo|||7283684|
 Tornado|Betsy Cromer Byars||1996|49|Infantojuvenil|aventura||4684514|
-Whatever happened to penny candy?|Richard J. Maybury||1989|190|Infantojuvenil|dinheiro,trabalho||719592|
+Whatever happened to penny candy?|Richard J. Maybury||1989|191|Infantojuvenil|dinheiro,trabalho||719593|
 Who Rules the World?|Noam Chomsky||2012|307|Não ficção|política||14554742|
 Witches, Midwives, and Nurses|Barbara Ehrenreich||1971|48|Não ficção|magia,história||6604403|
 Without love|Jessica Steele||1988|187|Romance|romance||6922866|
-A cidade e as estrelas|Arthur C. Clarke|The City and the Stars|1956|320|Ficção científica|espaço,ciência,aventura|||
+A cidade e as estrelas|Arthur C. Clarke|The City and the Stars|1956|320|Ficção científica|espaço,ciência,aventura||9788576574965|
 A zebra in lion country|Ralph Wanger||1997|251|Não ficção|dinheiro||426745|
-Alex Cross, run|James Patterson||2012|416|Suspense|investigação,crime,psicologia||14769917|
+Alex Cross, run|James Patterson||2012|417|Suspense|investigação,crime,psicologia||13156092|
 Applied mechanics for engineering technology|Keith M. Walker||1974|554|Não ficção|tecnologia||12585345|
 April Lady|Georgette Heyer||1956|268|Histórico|casamento,família,religião,história||13525301|
 Artemis Fowl and the Time Paradox|Eoin Colfer||2008|384|Ficção científica|magia,feericos,espaço,aventura||8932713|
@@ -7557,7 +7557,7 @@ Five minutes' peace|Jill Murphy||1986|32|Infantojuvenil|família,humor||446417|
 Fun with a pencil|Andrew Loomis||1939|119|Outro|||7089781|
 Gates of fire|Steven Pressfield||1998|442|Histórico|guerra,história||7006579|
 Ghost story|Jim Butcher||2011|481|Terror|magia,investigação,sobrenatural||11498549|
-Good Daughter|Karin Slaughter||2017|511|Suspense|crime,família,psicologia||15113262|
+Good Daughter|Karin Slaughter||2017|515|Suspense|crime,família,psicologia||10138955|
 Harvest Home|Thomas Tryon||1969|415|Terror|||6508517|
 Honey|Mary Burchell||1959||Contemporâneo|||9569019|
 Hyperspace|Michio Kaku||1994|359|Não ficção|espaço,ciência||240877|
@@ -7620,7 +7620,7 @@ Aztec|Gary Jennings||1980|761|Histórico|história||1910430|
 Boy at the Top of the Mountain|John Boyne||2015|288|Infantojuvenil|guerra,família,juventude,infância||12775448|
 Crash|J. G. Ballard||1973|223|Contemporâneo|crime,amizade,psicologia||181637|
 Darkest Hour|V.C. Andrews||1993|394|Terror|família||14551420|
-Do Inferno|Alan Moore|From Hell|1991|576|Quadrinhos|investigação,crime,história||13182425|
+Do Inferno|Alan Moore|From Hell|1991|576|Quadrinhos|investigação,crime,história||10546297|
 Down a dark hall|Lois Duncan||1974|181|Terror|investigação,sobrenatural||13218124|
 Eckert animal physiology|David J. Randall||1997|752|Não ficção|ciência||455813|
 Fevre Dream|George R. R. Martin||1982|352|Ficção científica|vampiros,sobrenatural||11299354|
@@ -7659,90 +7659,90 @@ Where'd You Go, Bernadette|Maria Semple||2012|330|Contemporâneo|família||12606
 Who's been sleeping in my bed?|Charlotte Lamb||1985|187|Romance|romance||6699781|
 Akira vol. 1|Katsuhiro Otomo|Akira|1982|362|Quadrinhos|distopia,política,sobrevivência|Akira#1|11890190|
 Capitães da areia|Jorge Amado||1937|278|Literatura brasileira|infância,pobreza,amizade||15236135|
-Distância de resgate|Samanta Schweblin|Distancia de rescate|2014|160|Contemporâneo|sobrenatural,psicológico,família||7395966|
+Distância de resgate|Samanta Schweblin|Distancia de rescate|2014|160|Contemporâneo|sobrenatural,psicológico,família||14858099|
 Mãe Coragem|Bertolt Brecht|Mutter Courage und ihre Kinder|1941|128|Clássico|guerra,família,política||261262|
 Marcados Pela Paixão|Lynne Graham|Greek Tycoon, Inexperienced Mistress|2010|183|Romance|romance||15149963|
 O moinho à beira do rio|George pseud Eliot|Mill on the Floss|1800|508|Infantojuvenil|família,psicologia,romance,clássico||14894589|
-Um artista do mundo flutuante|Kazuo Ishiguro|An Artist of the Floating World|1986|218|Histórico|política,família,guerra||4342830|
+Um artista do mundo flutuante|Kazuo Ishiguro|An Artist of the Floating World|1986|218|Histórico|política,família,guerra||9788554511425|
 Um espião perfeito|John le Carré|A Perfect Spy|1986|528|Suspense|intriga,família,política||7127165|
 A impostora|Margaret Atwood|The robber bride|1995|528|Romance|amizade,humor,romance,clássico||241533|
-A Queda de Gondolin|J.R.R. Tolkien|The Fall of Gondolin|2018|288|Fantasia|mitologia||14625655|
+A Queda de Gondolin|J.R.R. Tolkien|The Fall of Gondolin|2018|288|Fantasia|mitologia||9788595083653|
 O homen positrónico|Isaac Asimov|The positronic man|1994|172|Ficção científica|investigação,história||9302156|
-Os portais da casa dos mortos|Steven Erikson|Deadhouse Gates||684|Ficção científica|espaço||14894064|
+Os portais da casa dos mortos|Steven Erikson|Deadhouse Gates||630|Ficção científica|espaço||12919332|
 Vida é morte d'el rei Ricardo II|William Shakespeare|Richard II|1878|145|Infantojuvenil|realeza,juventude,história,clássico||11347600|
 Deixe a neve cair|Maureen Johnson - undifferentiated|Let It Snow|2013|335|Infantojuvenil|juventude,romance,contos||12810096|
-Espinho de Prata|Mireille Versteeg|Silverthorn|2016|386|Fantasia|magia||11161611|
+Espinho de Prata|Mireille Versteeg|Silverthorn|2016|413|Fantasia|magia||13117892|
 Neve|Orhan Pamuk|Kar|2002|416|Contemporâneo|política,religião,intriga||13470131|
-O portão do obelisco|N. K. Jemisin|The Obelisk Gate|2016|448|Fantasia|distopia,magia,sobrevivência|A terra partida#2|8138324|
+O portão do obelisco|N. K. Jemisin|The Obelisk Gate|2016|448|Fantasia|distopia,magia,sobrevivência|A terra partida#2|12919166|
 Prisioneira Da Paixão|Lynne Graham|Desert Sheikh's Captive Wife|2008|183|Romance|realeza,casamento,família,romance||15161506|
 A Caldeira do Diabo|Grace Metalious|Peyton Place|1900|414|Romance|família,romance||15214245|
 Batismo de fogo|Mario Vargas Llosa|The Time of the Hero|1976|373|Contemporâneo|crime||12524475|
 Confie em mim|Harlan Coben|Hold Tight|2009|317|Suspense|juventude||15204605|
-Dia D|Stephen E. Ambrose|D-Day, June 6, 1944|2002|655|Não ficção|guerra,história||10635663|
+Dia D|Stephen E. Ambrose|D-Day, June 6, 1944|2002|656|Não ficção|guerra,história||11396532|
 Eram os Deuses Astronautas?|Erich von Däniken|Chariots of the gods?|1980|208|Infantojuvenil|espaço,história||9372907|
 Estranha presença|Sarah Waters|The Little Stranger|2009|496|Terror|sobrenatural,drama,psicológico||6303287|
 Goldfinger|Ian Fleming||2002|288|Suspense|investigação,aventura||12373826|
 A Chave Secreta para o Universo|Stephen Hawking|George's Secret Key to the Universe|2008|274|Ficção científica|espaço,investigação,aventura,ciência||13122907|
 Da magia à sedução|Alice Hoffman|Practical Magic|1999|261|Fantasia|magia,sobrenatural,família||14810047|
 Sussurros quebrados|Neva Altaj|Broken Whispers|2025||Suspense|romance||15116143|
-Um gosto e seis vinténs|William Somerset Maugham|Moon and Sixpence|1986|240|Histórico|psicologia,clássico||12444588|
+Um gosto e seis vinténs|William Somerset Maugham|Moon and Sixpence|1986|246|Histórico|psicologia,clássico||14625891|
 A morte é um dia que vale a pena viver|Ana Claudia Quintana Arantes||2016|256|Autoajuda|saúde mental,filosofia||10846172|
 Como evitar um desastre climático|Bill Gates|How to Avoid a Climate Disaster|2019|360|Contemporâneo|trabalho,tecnologia||12370005|
 Corpo de delito|Patricia Cornwell|Body of Evidence|1991|319|Suspense|investigação,crime||6653782|
-Halt em Perigo|John Flanagan|Halt's Peril|2011|440|Fantasia|||7350783|
-Operacao Abafa|Ronan Farrow|Catch and Kill|2019|480|Contemporâneo|crime||14704403|
+Halt em Perigo|John Flanagan|Halt's Peril|2011|464|Fantasia|||15264608|
+Operacao Abafa|Ronan Farrow|Catch and Kill|2019|480|Contemporâneo|crime||15262162|
 Sobre a beleza|Zadie Smith|On Beauty|2005|464|Contemporâneo|família,academia,arte||400923|
 Votos Forçados|Lynne Graham|Vow of Obligation|2012|193|Romance|romance||15161070|
 Os Lusíadas|Luís de Camões||1572|395|Clássico|história,mitologia,aventura||11907162|
 Paz a cada passo|Thich Nhat Hanh|Peace Is Every Step|1991|160|Autoajuda|filosofia,religião||369473|
 Vida encantada|Diana Wynne Jones|Charmed Life|2001|253|Fantasia|magia,família||12785682|
-Árvore e folha|J.R.R. Tolkien|Tree and leaf|1964|112|Contemporâneo|história||10832353|
-Memória de Minhas Putas Tristes|Gabriel García Márquez|Memories of My Melancholy Whores|2005|121|Biografia|psicologia,romance||8170135|
+Árvore e folha|J.R.R. Tolkien|Tree and leaf|1964|112|Contemporâneo|história||9788595085664|
+Memória de Minhas Putas Tristes|Gabriel García Márquez|Memories of My Melancholy Whores|2005|128|Biografia|psicologia,romance||9786555871821|
 Viagens extensas e dilatadas do celebre arabe Abu-Abdallah|Ibn Batuta|Travels in Asia and Africa, 1325-1354|1840|398|Biografia|história,clássico||5405736|
 O que Jesus disse? o que Jesus na o disse?|Bart D. Ehrman|Misquoting Jesus|2005|245|Contemporâneo|religião,história||10265973|
-Quando deixamos de entender o mundo|Benjamín Labatut|When We Cease to Understand the World|2019|189|Contemporâneo|trabalho||14694486|
+Quando deixamos de entender o mundo|Benjamín Labatut|When We Cease to Understand the World|2019|192|Contemporâneo|trabalho||12919374|
 Só o tempo dirá|Jeffrey Archer|Only Time Will Tell|2011|446|Histórico|família,ambição,sociedade|As crônicas de Clifton#1|10526278|
 A morte em Veneza|Thomas Mann|Der Tod in Venedig|1912|128|Clássico|morte,romance,psicológico||11200160|
-O tempo desconjuntado|Philip K. Dick|Time out of joint|1959|272|Ficção científica|espaço,psicologia||15133844|
+O tempo desconjuntado|Philip K. Dick|Time out of joint|1959|272|Ficção científica|espaço,psicologia||9788556510662|
 O ultimo reduto|Patricia Cornwell|The last precinct|2000|468|Suspense|investigação,crime||6529380|
 Os catadores de conchas|Rosamunde Pilcher|The Shell Seekers|1987|700|Histórico|família,drama,romance|||
 Se você me entende por favor me explica|Pedro Salomão||2020|160|Poesia|||13873711|
-Baudolino|Umberto Eco||2000|459|Histórico|||12954101|
+Baudolino|Umberto Eco||2000|462|Histórico|||9788501921970|
 Cidade do fogo celestial|Cassandra Clare|City of Heavenly Fire|2014|725|Fantasia|sobrenatural,juventude,magia|Instrumentos mortais#6|12394032|
-Goosebumps - Acampamento Fantasma|Robert Lawrence Stine|Ghost Camp|2022|118|Terror|sobrenatural||278504|
+Goosebumps - Acampamento Fantasma|Robert Lawrence Stine|Ghost Camp|2022|128|Terror|sobrenatural||14412714|
 Marcovaldo|Italo Calvino||1966|121|Contemporâneo|||4628230|
 Mídia|Noam Chomsky|Media control|2013|112|Não ficção|guerra,política||15124085|
 O Livro de Enoque|Biblioteca Do Mundo||2019|194|Outro|escola||13571235|
 V|Thomas Pynchon||1963|496|Contemporâneo|psicologia||39757|
 Vingança Mortal|Nora Roberts|Vengeance in Death|2006|372|Suspense|investigação,crime||11343027|
 A cidade máxica|Edith Nesbit|Magic City|2022|192|Fantasia|magia||13673525|
-A última carta de amor|Jojo Moyes|The Last Letter from Your Lover|2010|432|Romance|romance,drama,família||15622378|
+A última carta de amor|Jojo Moyes|The Last Letter from Your Lover|2010|384|Romance|romance,drama,família||9788580579574|
 As Brigadas Fantasma|John Scalzi|The Ghost Brigades|2017|376|Ficção científica|espaço,guerra||10293557|
-Este Mundo Tenebroso|Frank E. Peretti|Piercing the darkness|2002|441|Contemporâneo|religião||842137|
+Este Mundo Tenebroso|Frank E. Peretti|Piercing the darkness|2002|468|Contemporâneo|religião||13175466|
 Habibi|Craig Thompson||2014|672|Quadrinhos|mitologia,religião||12390967|
 Khensani hosi =|António J. Fonseca Maheme||1999|295|Outro|escola||6389923|
 Maktub|Paulo Coelho||1994|191|Contemporâneo|contos||9082929|
-Máquinas como eu|Ian McEwan|Machines Like Me|2019|320|Ficção científica|tecnologia,romance,filosofia||10541630|
+Máquinas como eu|Ian McEwan|Machines Like Me|2019|304|Ficção científica|tecnologia,romance,filosofia||9788535932287|
 Misericórdia Ancilar|Ann Leckie|Ancillary Mercy|2023|336|Ficção científica|espaço||15268006|
 Os meninos diabólicos|Jean Cocteau|Les enfants terribles|1900|223|Clássico|família,história||5760016|
 Para Além dos Bosques Profundos|Paul Stewart|Beyond the Deepwoods|2007|288|Fantasia|||2421329|
-Príncipe mecânico|Cassandra Clare|Clockwork Prince|2011|406|Fantasia|romance,magia,sobrenatural|As peças infernais#2|6934916|
+Príncipe mecânico|Cassandra Clare|Clockwork Prince|2011|406|Fantasia|romance,magia,sobrenatural|As peças infernais#2|9788501092694|
 Bandolim do Capitão Corelli|Louis de Bernières|Captain Corelli's Mandolin|1996|534|Histórico|guerra,história,romance||12903284|
-Contos Peculiares|Ransom Riggs|Tales of the peculiar|2016|248|Fantasia|realeza,sobrenatural,juventude,contos||12217851|
+Contos Peculiares|Ransom Riggs|Tales of the peculiar|2016|208|Fantasia|realeza,sobrenatural,juventude,contos||9788551000533|
 Gold Bug|Federico Alonso||1974|79|Suspense|investigação,aventura,política,contos||11851580|
 O vigarista|Herman Melville|The confidence-man|1992|312|Infantojuvenil|crime,humor,psicologia,clássico||2892766|
 The Cold War|John Lewis Gaddis||2005|352|Contemporâneo|guerra,política,história||7318124|
 Um marido de faz de conta|Julia Quinn|The Girl with the Make-Believe Husband|2017|384|Romance|romance,comédia,sociedade|Os Rokesbys#2|13194173|
 Uma história da leitura|Alberto Manguel|A history of reading|1997|372|Contemporâneo|história||15016682|
-Flush|Virginia Woolf||1987|176|Histórico|história||1756473|
+Flush|Virginia Woolf||1987|160|Histórico|história||9788582851012|
 Idoru|William Gibson||1996|292|Ficção científica|amizade,psicologia||11650269|
 O Labirinto do Fauno|Guillermo del Toro|Pan's Labyrinth|2019|320|Fantasia|juventude||12566416|
 O terceiro homem|Graham Greene|The Third Man|1950|208|Suspense|intriga,crime|||
 Outsiders|Howard Saul Becker||1963|231|Não ficção|psicologia||8703750|
 A dama das camélias|Alexandre Dumas Filho|La Dame aux camélias|1848|240|Clássico|romance,drama,morte||2794097|
 A viagem|Virginia Woolf|Voyage Out|1993|382|Romance|juventude,política,romance,clássico||13542417|
-Chão em chamas|Juan Rulfo|The burning plain and other stories|1999|175|Contemporâneo|contos||8038971|
-Mapa dos Dias|Ransom Riggs|A Map of Days||448|Contemporâneo|sobrenatural,família||12370559|
+Chão em chamas|Juan Rulfo|The burning plain and other stories|1999|170|Contemporâneo|contos||12531665|
+Mapa dos Dias|Ransom Riggs|A Map of Days||448|Contemporâneo|sobrenatural,família||9788551003671|
 O beijo da mulher-aranha|Manuel Puig|El beso de la mujer araña|1976|280|Contemporâneo|política,lgbt,psicológico||5443170|
 O Desafio Da Noiva|Lynne Graham|The Greek Tycoon's Defiant Bride|2008|183|Romance|casamento,família,romance||15161529|
 Paixão Secreta|Lynne Graham|The Sheikh's Secret Babies|2016|183|Romance|realeza,romance||15165352|
@@ -7756,16 +7756,16 @@ O museu da inocência|Orhan Pamuk|Masumiyet Müzesi|2008|592|Contemporâneo|roma
 A morte de Vivek Oji|Akwaeke Emezi|The Death of Vivek Oji|2022|248|Contemporâneo|família,juventude,psicologia,lgbt||15208553|
 Asterix e Cleópatra|René Goscinny|Asterix and Cleopatra|1965|48|Quadrinhos|humor,história||499621|
 Emil e os detectives|Erich Kästner|Emil and the detectives|1990|152|Suspense|investigação,família,aventura||14020654|
-O céu de pedra|N. K. Jemisin|The Stone Sky|2017|456|Fantasia|distopia,magia,sobrevivência|A terra partida#3|8191910|
+O céu de pedra|N. K. Jemisin|The Stone Sky|2017|456|Fantasia|distopia,magia,sobrevivência|A terra partida#3|13124788|
 O poema do Cid|El Cid Campeador|The Tale of the Warrior Lord|1929|147|Poesia|história,clássico||12095972|
-Sorte|Alice Sebold|Lucky|2003|272|Biografia|psicologia||197629|
+Sorte|Alice Sebold|Lucky|2003|272|Biografia|psicologia||5278225|
 Uma Vez Em Paris|Diana Palmer|Once in Paris|1998|286|Romance|família,trabalho,romance||15241547|
-A Grande História da Evolução|Richard Dawkins|The Ancestor's Tale|2005|673|Não ficção|filosofia,ciência,história||8259991|
-Entremundos|Neil Gaiman|InterWorld|2014|239|Ficção científica|espaço||10482367|
+A Grande História da Evolução|Richard Dawkins|The Ancestor's Tale|2005|673|Não ficção|filosofia,ciência,história||12369794|
+Entremundos|Neil Gaiman|InterWorld|2014|248|Ficção científica|espaço||9788579801730|
 Náná|Émile Zola||1973|428|Contemporâneo|clássico||2981219|
 O homem que calculava|Malba Tahan|The man who counted|1974|224|Não ficção|||6828127|
 O livro dos amores risi veis|Milan Kundera|Laughable loves|1984|242|Romance|romance,contos||10391778|
-Vittorio, o vampiro -|Anne Rice|Vittorio the vampire|2000|304|Terror|vampiros,sobrenatural,história||209219|
+Vittorio, o vampiro -|Anne Rice|Vittorio the vampire|2000|208|Terror|vampiros,sobrenatural,história||9788532511546|
 Dos Delitos e das Penas|Cesare Beccaria|An essay on crimes and punishments|1798|184|Biografia|crime,filosofia,política,história||1827251|
 Java|Harvey M. Deitel||2001|968|Não ficção|tecnologia||10607076|
 O cavaleiro da morte|Bernard Cornwell|The Pale Horseman|2004|400|Histórico|guerra,história,aventura|Crônicas saxônicas#2|38813|
@@ -7773,7 +7773,7 @@ Quebra de Confiança|Harlan Coben|Deal Breaker|2011|272|Suspense|investigação,
 Resident Evil|S. D. Perry|Resident Evil: Nemesis|2013|232|Ficção científica|||15166702|
 Homo ludens|Johan Huizinga||1943|304|Não ficção|filosofia,política||14928464|
 Star Wars: Luz dos Jedi|Charles Soule|Star Wars|2021|407|Ficção científica|espaço,aventura||12907573|
-A Filha do Rei de Elfland|Mandy Holley|King of Elfland's Daughter|2020|240|Fantasia|||13060831|
+A Filha do Rei de Elfland|Mandy Holley|King of Elfland's Daughter|2020|242|Fantasia|||10509046|
 A P raia|Alex Garland|Beach|2000|448|Infantojuvenil|aventura||824274|
 A vencedora|David Baldacci|The Winner|2000|592|Suspense|crime,família||12658617|
 Animorphs|Katherine Applegate|The Predator|2000|156|Ficção científica|espaço||13722688|
@@ -7781,8 +7781,8 @@ Conversa na Catedral|Mario Vargas Llosa|Conversation in The Cathedral|1972|791|C
 Skinwalkers|Tony Hillerman||1990|299|Suspense|investigação||634678|
 Um porto seguro|Nicholas Sparks|Safe Haven|2010|352|Romance|romance,drama,reviravolta|||
 A bruxa de Portobello|Paulo Coelho||2006|296|Romance|infância,romance||47997|
-A Vida Pela Frente|Romain Gary|La Vie Devant Soi|2004|273|Não ficção|||15262681|
-Arsene Lupin Contra Herlock Sholmes|Maurice Leblanc|Arsène Lupin vs. Herlock Sholmes|2017|288|Contemporâneo|aventura||854402|
+A Vida Pela Frente|Romain Gary|La Vie Devant Soi|2004|269|Não ficção|||12370320|
+Arsene Lupin Contra Herlock Sholmes|Maurice Leblanc|Arsène Lupin vs. Herlock Sholmes|2017|240|Contemporâneo|aventura||12370145|
 Dias de abandono|Elena Ferrante|I giorni dell'abbandono|2002|256|Contemporâneo|casamento,solidão,psicológico||961726|
 Gelo|Anna Kavan|Ice|1967|158|Ficção científica|distopia,psicologia||7284072|
 O Arqueiro|Bernard Cornwell|Harlequin/The Archer's Tale|2001|448|Poesia|guerra,história||15232290|
@@ -7794,30 +7794,30 @@ Azul é a Cor Mais Quente|Jul' Maroh|Blue Is the Warmest Color|2013|160|Quadrinh
 CIMBELINO - Rei da Britânia|William Shakespeare|Cymbeline|1980|246|Contemporâneo|realeza,família,história,clássico||9147687|
 Diamantes Sao Eternos|Ian Fleming|Diamonds Are Forever|2002|248|Suspense|investigação,aventura||12390989|
 Escândalos na primavera|Lisa Kleypas|Scandal in Spring|2006|374|Romance|romance,amizade,casamento,adulto|As quatro estações do amor#4||
-O Duelo dos Neurocirurgiões|Sam Kean|Tale of the Dueling Neurosurgeons|2016|432|Não ficção|psicologia,história||12653090|
+O Duelo dos Neurocirurgiões|Sam Kean|Tale of the Dueling Neurosurgeons|2016|432|Não ficção|psicologia,história||12370127|
 O poeta|Michael Connelly|The Poet|1996|416|Suspense|investigação,crime,jornalismo||3809437|
 A casa de doces|Jennifer Egan|Candy House|2022|384|Contemporâneo|psicologia||15166854|
-A convenção das aves|Ransom Riggs|Conference of the Birds|2020|320|Fantasia|sobrenatural,juventude||15135281|
+A convenção das aves|Ransom Riggs|Conference of the Birds|2020|320|Fantasia|sobrenatural,juventude||9788551006238|
 A dama do lago|Raymond Chandler|The Lady in the Lake|1943|256|Suspense|crime,investigação|||
 A filha pródiga|Jeffrey Archer|The Prodigal Daughter|1982|464|Contemporâneo|família,trabalho,política||10526251|
 Duplo Crime|Tess Gerritsen|Body Double|2005|440|Suspense|investigação,crime,família,psicologia||15267061|
 Emmanuelle|Emmanuelle Arsan|||240|Romance|||14326614|
 O Último Homem Indomado|Carole Mortimer|Taming the Last St. Claire|2011|183|Romance|romance||15212725|
 Réquiem|Lauren Oliver|Requiem|2013|400|Ficção científica|distopia,romance,juventude|Delirium#3|7276611|
-Voltar para casa|Toni Morrison|Home|2016|145|Histórico|guerra,família,racismo||12679695|
+Voltar para casa|Toni Morrison|Home|2016|136|Histórico|guerra,família,racismo||9788535927122|
 Los Angeles: cidade proibida|James Ellroy|L.A. Confidential|1990|480|Suspense|crime,investigação,política,adulto|||
 Na margem do rio Piedra eu sentei e chorei|Paulo Coelho|By the River Piedra I sat down and wept|1994|236|Romance|amizade,religião,romance||8132466|
 O Coração De Giselle|Penny Jordan|The Reluctant Surrender|2011|183|Romance|romance||15161627|
 Rubaiyat de Omar Khayyam e Meus haikais|Omar Khayyam|Rubáiyát|1959|95|Poesia|história||8464063|
-Submissão|Michel Houellebecq|Soumission|2015|256|Contemporâneo|política,religião,sociedade||7347449|
+Submissão|Michel Houellebecq|Soumission|2015|256|Contemporâneo|política,religião,sociedade||12373828|
 Algoritmos Da Opressao|Safiya Umoja Noble|Algorithms of Oppression|2019|229|Não ficção|tecnologia,racismo||12856940|
 Amar em silêncio|Jessica Steele|Bad Neighbours|1994|187|Contemporâneo|||6683523|
-Comunhao Do Sangue|Anne Rice|Blood Communion|2020|224|Terror|vampiros,sobrenatural||15091012|
+Comunhao Do Sangue|Anne Rice|Blood Communion|2020|224|Terror|vampiros,sobrenatural||9786555320152|
 Mais lindo que a lua|Julia Quinn|Everything and the Moon|1997|344|Romance|romance,família,juventude|Irmãs Lyndon#1|4309815|
 Temporada de furacões|Fernanda Melchor|Temporada de huracanes|2017|216|Contemporâneo|crime,pobreza,adulto||14860005|
-Zelota|Reza Aslan|Zealot|2013|296|Biografia|religião,política,história||7265020|
+Zelota|Reza Aslan|Zealot|2013|336|Biografia|religião,política,história||12370079|
 A Sociedade de Preservação dos Kaiju|John Scalzi|Kaiju Preservation Society|2024|304|Ficção científica|aventura||15133843|
-Alex No País dos Números|Alex Bellos|Here's Looking at Euclid|2011|448|Não ficção|||7547079|
+Alex No País dos Números|Alex Bellos|Here's Looking at Euclid|2011|448|Não ficção|||12370385|
 Era dos extremos|Eric Hobsbawm|The age of extremes|1995|632|Não ficção|história||15202879|
 Estranho Irresistível|Christina Lauren|Beautiful stranger|2013|284|Romance|romance||15151171|
 Mais forte que o sol|Julia Quinn|Brighter Than the Sun|1997|382|Romance|romance,família,juventude|Irmãs Lyndon#2|236213|
@@ -7828,37 +7828,37 @@ Ainda estou aqui|Marcelo Rubens Paiva||2015|295|Biografia|brasil,família,polít
 Da divisão do trabalho social|Émile Durkheim|The division of labor in society|2010|536|Não ficção|filosofia,história||8170390|
 Fuenteovejuna|Lope de Vega|Fuente Ovejuna|1972|144|Contemporâneo|história,clássico||12347344|
 Lorna Doone|R. D. Blackmore||1955|660|Suspense|crime,guerra,família,aventura||2998324|
-Malavoglia, Os|Giovanni Verga|Mastro-don Gesualdo|1966|312|Contemporâneo|||762301|
+Malavoglia, Os|Giovanni Verga|Mastro-don Gesualdo|1966|332|Contemporâneo|||5282434|
 Mitologia dos orixás|J. Reginaldo Prandi||2001|591|Não ficção|mitologia,religião||13855333|
-O Homem sem Qualidades|Robert Musil|The man without qualities|1953|1774|Quadrinhos|história||253699|
+O Homem sem Qualidades|Robert Musil|The man without qualities|1953|1632|Quadrinhos|história||12374446|
 Segredos de uma noite de verão|Lisa Kleypas|Secrets of a Summer Night|2004|375|Romance|romance,amizade,casamento,adulto|As quatro estações do amor#1||
 Albert Camus|Olivier Todd||1996|434|Biografia|||542942|
 Animais da Fazenda|Brian Wildsmith|Farm Animals|2001||Infantojuvenil|||2123752|
 Flor da neve e o leque secreto|Lisa See|Snow Flower and the Secret Fan|2005|346|Histórico|amizade,tradição,mulheres||6785165|
-Ilusões Perdidas|Honoré de Balzac|Lost illusions|2011|654|Biografia|||2842241|
-O duplo|Fiódor Dostoiévski|Double|2021|150|Contemporâneo|||15224401|
+Ilusões Perdidas|Honoré de Balzac|Lost illusions|2011|664|Biografia|||12373066|
+O duplo|Fiódor Dostoiévski|Double|2021|256|Contemporâneo|||9788573264722|
 O Primeiro Homem|Albert Camus|The first man|1994|311|Contemporâneo|família||12727499|
 Os Intelectuais e a Sociedade|Thomas Sowell|Intellectuals and society|2011|510|Contemporâneo|psicologia,história||10466746|
-Princesa mecânica|Cassandra Clare|Clockwork Princess|2013|434|Fantasia|romance,magia,sobrenatural|As peças infernais#3|7317509|
-Sorte no amor|Lynn Painter|The Love Wager|2023|256|Romance|comédia,amizade,humor||15783539|
+Princesa mecânica|Cassandra Clare|Clockwork Princess|2013|434|Fantasia|romance,magia,sobrenatural|As peças infernais#3|9788501092700|
+Sorte no amor|Lynn Painter|The Love Wager|2023|256|Romance|comédia,amizade,humor||9788551010518|
 Thérèse Raquin|Émile Zola|Thérèse Raquin|1867|272|Clássico|crime,psicológico,casamento||979858|
 A Bucha a Maçonaria e o espírito liberal|Pedro Brasil Bandecchi||1978|141|Não ficção|história||15105675|
 A greve dos mendigos|Aminata Sow Fall|The beggar's strike, or, The dregs of society|1986|136|Contemporâneo|||15284978|
 A Viagem do Beagle|Charles Darwin|The voyage of the Beagle|2024|640|Não ficção|ciência,história||15088380|
 Assassino sem Rosto, O|Georges Simenon|Maigret and the enigmatic lett|1931|140|Suspense|investigação,crime||9245628|
-Bridget Jones|Helen Fielding||2000|352|Contemporâneo|humor,psicologia,clássico||13430802|
+Bridget Jones|Helen Fielding||2000|422|Contemporâneo|humor,psicologia,clássico||10332027|
 Istambul|Orhan Pamuk|Istanbul|2007|384|Biografia|família,história||12705968|
 O cemitério dos sem nome|Patricia Cornwell|From Potter's Field|1995|307|Suspense|investigação,crime||6646817|
 O Desassossego da Noite|Marieke Lucas Rijneveld|The Discomfort of Evening|2021|272|Contemporâneo|família,morte||15099809|
-Os Maias|Eça de Queirós||1888|717|Clássico|família,sociedade,romance||13156084|
+Os Maias|Eça de Queirós||1888|720|Clássico|família,sociedade,romance||8524536|
 Réquiem para um Sonho|Jr. Hubert Selby|Requiem for a dream|1978|272|Contemporâneo|família,psicologia||15222944|
 Será crime ser judeu?|Bernard Malamud|The fixer|1966|335|Suspense|crime||225215|
 Sonhos e Comboios|Denis Johnson|Train Dreams|2012|87|Histórico|história||15224403|
 A Anomalia|Hervé Le Tellier|Anomaly|2021|280|Contemporâneo|tecnologia||14834479|
-A Volta de Mary Poppins|Pamela L. Travers|Mary Poppins comes back|1935|296|Fantasia|magia,família,aventura||113112|
+A Volta de Mary Poppins|Pamela L. Travers|Mary Poppins comes back|1935|288|Fantasia|magia,família,aventura||12370167|
 Arthur e o desastre do computador|Marc Brown|Arthur's computer disaster|1997|32|Infantojuvenil|família,tecnologia||1318935|
 Justine|Lawrence Durrell||1960|256|Romance|romance,clássico||14375100|
-Nós matamos o cão tinhoso!|Luís Bernardo Honwana|We killed Mangy-Dog, & other stories|1964|117|Contemporâneo|||275040|
+Nós matamos o cão tinhoso!|Luís Bernardo Honwana|We killed Mangy-Dog, & other stories|1964|138|Contemporâneo|||12370699|
 O meu pé de laranja lima|José Mauro de Vasconcelos||1968|193|Infantojuvenil|brasil,infância,família||10786649|
 O ônibus mágico|Joanna Cole|The magic school bus explores the senses|2001|47|Infantojuvenil|||383998|
 Perto do coração selvagem|Clarice Lispector||1943|202|Literatura brasileira|solidão,psicológico||15127615|
@@ -7872,14 +7872,14 @@ Goosebumps - O Abominável Homem das Neves de Pasadena|Robert Lawrence Stine|Abo
 O Segundo Livro Da Selva|Gerardo Haro|Second Jungle Book|1951|208|Infantojuvenil|aventura,contos,clássico||14579702|
 Poder & Persuasão|Lynne Graham|Billionaire's Bridal Bargain|2016|183|Autoajuda|romance||15165275|
 Teatro de Sabbath, O|Philip Roth|Sabbath's theater|2000|451|Contemporâneo|humor,psicologia||9322661|
-Uma Mulher Sem Importância|Sonia Purnell|Woman of No Importance|2019|416|Biografia|guerra,história||12381775|
+Uma Mulher Sem Importância|Sonia Purnell|Woman of No Importance|2019|416|Biografia|guerra,história||12370279|
 Uma questão de honra|Jeffrey Archer|A Matter of Honor|1987|368|Suspense|família,aventura,morte||12617892|
 A Massai Branca|Corinne Hofmann|The White Masai|2000|368|Biografia|casamento||13194061|
 Feitiço Do Deserto|Lynne Graham|Desert Prince, Bride of Innocence|2010|183|Romance|realeza,casamento,família,romance||15149936|
-Goosebumps - O Latido do Cão Fantasma|Robert Lawrence Stine|The Barking Ghost|2009|144|Terror|magia,investigação||278498|
+Goosebumps - O Latido do Cão Fantasma|Robert Lawrence Stine|The Barking Ghost|2009|123|Terror|magia,investigação||14413197|
 Joan Miró|Joan Miró||1988|326|Biografia|||164574|
-Mil platôs|Gilles Deleuze|A thousand plateaus|2000|610|Não ficção|psicologia,filosofia||1254621|
-O Monstro das Cores|Anna Llenas|Color Monster|2015|44|Infantojuvenil|||12340415|
+Mil platôs|Gilles Deleuze|A thousand plateaus|2000|645|Não ficção|psicologia,filosofia||8695201|
+O Monstro das Cores|Anna Llenas|Color Monster|2015|44|Infantojuvenil|||10531324|
 O quinto personagem|Robertson Davies|Fifth business|1986|266|Contemporâneo|guerra,religião,história||14854817|
 Racismo sem racistas|Eduardo Bonilla-Silva|Racism Without Racists|2020|288|Não ficção|racismo||471017|
 Star Trek - Portal do Tempo|A. C. Crispin|Yesterday's Son|1991|160|Ficção científica|espaço||8198815|
@@ -7888,7 +7888,7 @@ Blackout - O amor tambem brilha no escuro|Nicola Yoon|Blackout|2019|291|Romance|
 Casais trocados|John Updike|Couples|1968|480|Romance|romance||6951043|
 Desafio Do Desejo|Lynne Graham|The Ruthless Magnate's Virgin Mistress|2009|183|Romance|família,trabalho,romance||15161270|
 Ecos da floresta|Liz Moore - undifferentiated|The God of the Woods|2026|416|Contemporâneo|||15204179|
-Elefantes não Dançam!|Mo Willems|Elephants cannot dance!|2015|57|Infantojuvenil|humor||10658024|
+Elefantes não Dançam!|Mo Willems|Elephants cannot dance!|2015|64|Infantojuvenil|humor||9788579624285|
 Filhos Adultos de Pais Emocionalmente Imaturos|Emma William||2022||Outro|escola||14601053|
 Os diários de pedra|Carol Shields|The stone diaries|1993|361|Contemporâneo|casamento,família||7155867|
 Suzane assassina e manipuladora|Ullisses Campbell||2020|280|Suspense|crime||11208564|
@@ -7899,37 +7899,37 @@ As bruxas de Eastwick|John Updike|The Witches of Eastwick|1984|368|Terror|sobren
 Desaparecido para sempre|Harlan Coben|Gone for good|2010|319|Suspense|investigação,família||15204245|
 Esposa De Aluguel|Phyllis Halldorson|Temporary bride|1983|158|Outro|escola||15160229|
 Filha de Sangue|Anne Bishop|Daughter of the Blood|2009|384|Ficção científica|magia,realeza,sobrenatural||15175720|
-Na praia|Ian McEwan|On Chesil Beach|2007|128|Romance|psicologia,romance,clássico||8698320|
+Na praia|Ian McEwan|On Chesil Beach|2007|136|Romance|psicologia,romance,clássico||9788535910421|
 O desaparecimento de Stephanie Mailer|Joël Dicker|The Disappearance of Stephanie Mailer|2018|576|Suspense|investigação,crime||12370558|
 Tia Júlia e o Escrevinhador|Mario Vargas Llosa|Aunt Julia and the Scriptwriter|2012|400|Histórico|humor,romance||12531951|
 Viver é ser amado|Henri J. M. Nouwen|Life of the Beloved|1992|119|Não ficção|religião||625991|
 A Rapariga de Antes|J. P. Delaney|Girl Before|2017|432|Suspense|psicologia||14686065|
 O Curioso Caso de Benjamin Button|Erico Koerich|Curious Case of Benjamin Button Illustrated|2009|76|Quadrinhos|contos,clássico||10060973|
 Os chifres de Filomena|David Small|Imogene's Antlers|1987|32|Fantasia|magia,humor||231710|
-Sulwe|Lupita Nyong'o||2019|48|Infantojuvenil|família,psicologia||12443383|
+Sulwe|Lupita Nyong'o||2019|48|Infantojuvenil|família,psicologia||12370701|
 O crime do padre Amaro|Eça de Queirós||1875|502|Clássico|religião,sociedade,romance||14376038|
 Onze minutos|Paulo Coelho||2003|255|Literatura brasileira|romance,psicológico,adulto||4314656|
-Quincas Borba|Machado de Assis||1891|288|Literatura brasileira|clássico,sátira||123420|dfded8
+Quincas Borba|Machado de Assis||1891|288|Literatura brasileira|clássico,sátira||12372642|
 Scaling up|Verne Harnish||2015|768|Autoajuda|trabalho||7363348|
 The self-aware universe|Amit Goswami||1993|319|Contemporâneo|filosofia,religião,ciência||4003413|
 Um caso de consciência|James Blish|A Case of Conscience|1988|208|Ficção científica|espaço,religião||8431207|
-A ideologia alemã|Karl Marx|The German ideology|1971|214|Não ficção|filosofia,política||10758265|
+A ideologia alemã|Karl Marx|The German ideology|1971|174|Não ficção|filosofia,política||9788533608207|
 Billy Budd, Marinheiro|Herman Melville|Billy Budd|2003|135|Histórico|aventura,clássico||13346804|
 Building Construction Illustrated|Francis D. K. Ching||2008|480|Não ficção|tecnologia||2423626|
 Discurso sobre o Colonialismo|Aimé Césaire|Discourse on colonialism|1978|136|Contemporâneo|filosofia,política,história||15096553|
 O ajudante|Bernard Malamud|The assistant|1957|246|Contemporâneo|família,psicologia,religião||224573|
-O labirinto da morte|Philip K. Dick|A maze of death|2001|240|Ficção científica|||15133845|
+O labirinto da morte|Philip K. Dick|A maze of death|2001|240|Ficção científica|||9788556512000|
 Organizacão estruturada de computadores|Andrew S. Tanenbaum|Structured computer organization|1976|449|Não ficção|tecnologia||10026961|
 Seduzida Por Vingança|Miranda Lee|The Billionaire's Bride of Vengeance|2009|183|Romance|casamento,família,romance||15210511|
 Sombras de Antepassados Esquecidos|Carl Sagan|Shadows of Forgotten Ancestors|1995|591|Outro|ciência||8212344|
 Teeteto|Platão|Theaetetus|2005|180|Contemporâneo|filosofia,clássico||2898698|
-Va onde seu coracao mandar|Susanna Tamaro|Follow your heart|1994|204|Contemporâneo|||6861912|
+Va onde seu coracao mandar|Susanna Tamaro|Follow your heart|1994|192|Contemporâneo|||12815231|
 A honra|Danielle Steel|Honor Thyself|2008|336|Suspense|investigação,crime,romance||10932032|
-Como Agarrar Uma Herdeira|Julia Quinn|To Catch an Heiress|2017|377|Histórico|romance||236214|
-Eu, Malika Oufkir|Malika Oufkir|Stolen Lives|2000|293|Biografia|política||545853|
-Infância, adolescência, juventude|Liev Tolstói|Childhood, boyhood, youth|1862|394|Histórico|infância,história,contos||2481474|
+Como Agarrar Uma Herdeira|Julia Quinn|To Catch an Heiress|2017|377|Histórico|romance||12376172|
+Eu, Malika Oufkir|Malika Oufkir|Stolen Lives|2000|329|Biografia|política||12778396|
+Infância, adolescência, juventude|Liev Tolstói|Childhood, boyhood, youth|1862|496|Histórico|infância,história,contos||9788593828829|
 Laços de família|Clarice Lispector||1960|168|Literatura brasileira|contos,psicológico,família,solidão||13679980|
-O Olhar da Mente|Oliver Sacks|The mind's eye|2010|263|Não ficção|psicologia||7711306|
+O Olhar da Mente|Oliver Sacks|The mind's eye|2010|278|Não ficção|psicologia||12369810|
 Rápido como um gafanhoto|Audrey Wood|Quick As a Cricket||32|Infantojuvenil|||651373|
 Rikki-Tikki-Tavi|Gerardo Haro||1893|48|Terror|||31179|
 Una aprendizagem; ou, O livro dos prazeres|Clarice Lispector|Apprenticeship or the Book of Pleasures|1973|126|Romance|psicologia,romance||7958146|
@@ -7938,7 +7938,7 @@ A Linguagem De Deus|Francis S. Collins|The Language of God|2007|304|Não ficçã
 Além Do Horizonte|Yvonne Whittal|Far horizons|1993|122|Contemporâneo|||15160321|
 As Verdes Colinas de Africa|Ernest Hemingway|Green Hills of Africa|1960|281|Biografia|clássico||12830028|
 Dominador e Apaixonado|Carole Mortimer|Reluctant Duke|2011|183|Romance|trabalho,romance||15212673|
-Katábasis|R. F. Kuang||2025|480|Fantasia|||15134689|
+Katábasis|R. F. Kuang||2025|480|Fantasia|||9788551012239|
 Mortalha para uma enfermeira|P. D. James|Shroud for a nightingale|1972|304|Suspense|investigação,crime,clássico||10806586|
 Mosca-varejeira|Patricia Cornwell|Blow Fly|2003|504|Suspense|investigação,crime,psicologia,morte||6802013|
 O cérebro de Broca|Carl Sagan|Broca's Brain|1979|398|Não ficção|espaço||6987034|
@@ -7953,19 +7953,19 @@ A natureza da mordida|Carla Madeira||2018|240|Literatura brasileira|amizade,dram
 A Oxford de Lyra|Philip Pullman|Lyra's Oxford|2003|58|Fantasia|||10533279|
 Asterix Legionário|René Goscinny|Asterix the Legionary|1974|48|Quadrinhos|||499636|
 Capitão Cueca e a saga sensacional do Fedor, o grande|Dav Pilkey|Captain Underpants and the Sensational Saga of Sir Stinks-a-Lot|2015|208|Infantojuvenil|humor||12594845|
-Longe da Árvore|Andrew Solomon|Far From the Tree|2013|962|Contemporâneo|crime,família,psicologia||8077358|
+Longe da Árvore|Andrew Solomon|Far From the Tree|2013|962|Contemporâneo|crime,família,psicologia||12369836|
 O sofrimento que cura|Henri J. M. Nouwen|The wounded healer|1972|104|Contemporâneo|psicologia,religião||10657827|
 Urth do Novo Sol|Gene Wolfe|The Urth of the New Sun|1987|322|Ficção científica|||8762922|
 Cherry|Nico Walker||2021|352|Romance|crime,guerra,psicologia,romance||15222457|
 Gabriela, cravo e canela|Jorge Amado||1958|336|Literatura brasileira|romance,sociedade||10303856|
-Niketche|Paulina Chiziane|The first wife|2002|334|Contemporâneo|||13179833|
+Niketche|Paulina Chiziane|The first wife|2002|334|Contemporâneo|||7104712|
 O menino do bosque|Harlan Coben|Boy from the Woods|2019|336|Suspense|investigação||12374723|
-Retrato em sépia|Isabel Allende|Retrato en sepia|2000|352|Histórico|família,memória,romance||12697200|
+Retrato em sépia|Isabel Allende|Retrato en sepia|2000|352|Histórico|família,memória,romance||9786558383857|
 Soldados de Salamina|Javier Cercas|Soldiers of Salamis|2003|224|Histórico|guerra,história||844087|
 A droga da obediência|Pedro Bandeira||1984|192|Infantojuvenil|juventude,crime,mistério|Os Karas#1|10645917|
 A Guerra do Fim do Mundo|Mario Vargas Llosa|The War of the End of the World|1981|608|Histórico|história||12373795|
 As Memorias De Cleopatra|Margaret George|The Memoirs Of Cleopatra|1997|976|Histórico|||8292260|
-C++|Deitel & Associates|C++ How to Program|1999|1130|Contemporâneo|tecnologia||1112449|
+C++|Deitel & Associates|C++ How to Program|1999|1168|Contemporâneo|tecnologia||12739102|
 Cruz de Ossos|Patricia Briggs|Bone Crossed|2011|285|Terror|vampiros,sobrenatural||7323175|
 El- Rei Henrique IV|William Shakespeare|Henry IV, Part 2|1613|168|Clássico|realeza,juventude,história,clássico||2889454|
 Esboço|Rachel Cusk|Outline|2019|192|Contemporâneo|amizade,psicologia||12370317|
@@ -7973,14 +7973,14 @@ Fugindo do amor|Jessica Steele|Runaway from Love|1993|288|Romance|romance||98397
 Manhattan transfer|John Dos Passos||1925|410|Clássico|||256047|
 Rainha Margot|Ricardo Abraham|Marguerite de Valois|2021|528|Histórico|realeza,história||2949493|
 Tablóide Americano|James Ellroy|American Tabloid|1998|702|Suspense|investigação,política||12870018|
-Último Suspiro do Mouro, O|Salman Rushdie|The Moor's last sigh|2000|440|Contemporâneo|família||14280996|
+Último Suspiro do Mouro, O|Salman Rushdie|The Moor's last sigh|2000|448|Contemporâneo|família||14206535|
 A história secreta da mulher maravilha|Jill Lepore|Secret History of Wonder Woman|2017|480|Quadrinhos|história,feminismo||8262442|
 A vida depois de Deus|Douglas Coupland|Life after God|1994|360|Contemporâneo|juventude,contos||9429232|
 A volúpia do pecado|Cassandra Rios||1956|368|Outro|escola||10286647|
-Alguma poesia|Carlos Drummond de Andrade||1930|140|Literatura brasileira|clássico,solidão,sociedade||12864352|
+Alguma poesia|Carlos Drummond de Andrade||1930|140|Literatura brasileira|clássico,solidão,sociedade||12370411|
 Contra o método|Paul K. Feyerabend|Against method|2007|374|Não ficção|filosofia||8632836|
 E Tem Outra Coisa|Eoin Colfer|And Another Thing|2011|368|Ficção científica|espaço,humor||12617868|
-Fique onde está e então corra|John Boyne|Stay where you are & then leave|2015|219|Infantojuvenil|guerra,família,história||8556604|
+Fique onde está e então corra|John Boyne|Stay where you are & then leave|2015|224|Infantojuvenil|guerra,família,história||9788565765404|
 Hellraiser: Renascido do Inferno|Clive Barker|Clive Barker's Hellraiser|2019|160|Quadrinhos|||15120849|
 O Homem Mais Rico Da Babilônia. Sete Chaves para a Liberdade Financeira.|Yovelina Del Jesus||2022||Outro|escola||15240021|
 O Livro de São Cipriano - O Tesouro do Feiticeiro|São Cipriano||2001|344|Não ficção|religião||13238927|
@@ -7992,30 +7992,30 @@ Tempo de Dádivas|Patrick Leigh Fermor|A time of gifts|1977|432|Não ficção|hi
 Uma família feliz|Raphael Montes||2024|352|Suspense|psicológico,brasil,família||14619561|fea8bd
 Vingança por nós|Robert Lawrence Stine|Revenge R Us|1999|118|Terror|magia,família||6802997|
 Besta Leviatã 2|Scott Westerfeld|Behemoth|2011|351|Ficção científica|realeza,guerra||14844208|
-Fugitivas|V.C. Andrews|Runaways|1998|352|Contemporâneo|infância||14598468|
+Fugitivas|V.C. Andrews|Runaways|1998|349|Contemporâneo|infância||10722858|
 Janela para a morte|Raymond Chandler|The high window|1942|265|Suspense|investigação||254508|
 Lembra-te|Mary Higgins Clark|Remember Me|1994|221|Suspense|investigação||6648639|
 Metafísica dos tubos|Amélie Nothomb|Métaphysique des tubes|2000|136|Contemporâneo|infância,psicológico,filosofia||15165335|
-O Coach de Um Trilhao de Dolares|Eric Schmidt|Trillion Dollar Coach|2019|352|Biografia|trabalho||13874493|
+O Coach de Um Trilhao de Dolares|Eric Schmidt|Trillion Dollar Coach|2019|240|Biografia|trabalho||12370244|
 Paradiso|José Lezama Lima||1984|612|Contemporâneo|família,lgbt,morte||15132416|
 Quando ela se foi|Harlan Coben|Long Lost|2011|250|Terror|investigação,crime,família,esporte||12462436|
 Rita Lee: uma autobiografia|Rita Lee||2016|294|Biografia|brasil,superação,família||10857793|
 Tintim e os Picaros|Hergé|Tintin and the Picaros|1993|64|Quadrinhos|humor,aventura,ciência||13820456|
 A bola de cristal|Margaret Millar|Beast in view|1955|160|Suspense|psicologia||542876|
 A maçã no escuro|Clarice Lispector||1961|277|Literatura brasileira|romance,psicológico,mistério,solidão||12694219|
-Enxaqueca|Oliver Sacks|Migraine|1996|429|Outro|||6647140|
+Enxaqueca|Oliver Sacks|Migraine|1996|440|Outro|||9788571645295|
 Naquele tempo|Nora Roberts|Remember When|2008|302|Suspense|investigação,romance||10790138|
 Nova York 2140|Kim Stanley Robinson|New York 2140|2019|656|Ficção científica|espaço,aventura||12370511|
 Novas sementes de contemplação|Thomas Merton|New seeds of contemplation|1963|297|Não ficção|religião||597853|
 Palestina|Joe Sacco|Palestine|2022|328|Quadrinhos|política,história,racismo||15108553|
 Segredo de Prata|Patricia Briggs|Silver Borne|2012|285|Terror|vampiros,sobrenatural,romance||7323176|
-Sempre em Movimento|Oliver Sacks|On the Move|2015|416|Biografia|história||12492600|
+Sempre em Movimento|Oliver Sacks|On the Move|2015|392|Biografia|história||9788535926132|
 Vitima das emocoes|Jessica Steele|Frozen enchantment|1991|189|Contemporâneo|||5071589|
 A ilha negra|Hergé|The black island|1975|62|Quadrinhos|investigação,humor,aventura||270098|
 A terra prometida|Eugene D. Genovese|Roll, Jordan, roll|1974|823|Não ficção|religião,história,racismo||254152|
-Agência|William Gibson|Agency|2026|416|Ficção científica|trabalho,tecnologia||15179263|
+Agência|William Gibson|Agency|2026|416|Ficção científica|trabalho,tecnologia||9788576577836|
 Boneshaker|Cherie Priest||2012|404|Ficção científica|família,história||14556648|
-Cartas a Malcolm|C. S. Lewis|Letters to Malcolm||132|Não ficção|religião||115632|
+Cartas a Malcolm|C. S. Lewis|Letters to Malcolm||128|Não ficção|religião||9788571670136|
 Ensaio sobre a Lucidez|José Saramago|Seeing|2004|325|Contemporâneo|política||13288200|
 Eugenie Grandet|Andres Marquez||2000|248|Contemporâneo|religião,história||2756636|
 Honra entre ladrões|Jeffrey Archer|Honour Among Thieves|1993|464|Suspense|investigação,crime,política||13012351|
@@ -8023,25 +8023,25 @@ Honra Silenciosa|Danielle Steel|Silent Honor|1997|432|Histórico|romance||281850
 Jogos extremos do espírito|Muniz Sodré||1994|139|Não ficção|psicologia||14826169|
 Mecânica Clássica|John R. Taylor|Classical Mechanics|2013|804|Não ficção|ciência||15127913|
 Noite Sem Fim|Sarah Morgan|A Night of No Return|2013|183|Romance|romance||15212728|
-Poeira Lunar|Arthur C. Clarke|A fall of moondust|1961|304|Ficção científica|||12953953|
+Poeira Lunar|Arthur C. Clarke|A fall of moondust|1961|312|Ficção científica|||9788576575122|
 Pós-Modernismo|Fredric Jameson|Postmodernism, or, the Cultural Logic of Late Capitalism|2002|438|Contemporâneo|filosofia||6289240|
 Seis passeios pelos bosques da ficção|Umberto Eco|Six walks in the fictional woods|1996|176|Contemporâneo|filosofia||15124181|
 A evolução do pensamento estratégico naval brasileiro|Armando A. F. Vidigal||1985|151|Não ficção|história||3987256|
-A Queda de Númenor|J.R.R. Tolkien|The Fall of Númenor|2022|336|Outro|escola||15137859|
+A Queda de Númenor|J.R.R. Tolkien|The Fall of Númenor|2022|336|Outro|escola||9786555113983|
 ABC da relatividade|Bertrand Russell|The ABC of relativity|1969|160|Não ficção|ciência||13269045|
 História da alimentação no Brasil|Luís da Câmara Cascudo||1963|926|Não ficção|||6711642|
-Mensagem|Fernando Pessoa||1934|93|Clássico|história,mitologia,poesia||13110453|
+Mensagem|Fernando Pessoa||1934|96|Clássico|história,mitologia,poesia||12972920|
 Sob O Sol Tropical|Anne Weale|Footprints in the sand|1993|122|Outro|||15160323|
 Soldados Cidadaos.|Stephen E. Ambrose|Citizen soldiers||528|Biografia|guerra,história||6602201|
 A condição pós-moderna|Jean-François Lyotard|The postmodern condition|1986|123|Contemporâneo|filosofia||8702542|
 Como Fazer Grandes Coisas|Bent Flyvbjerg|How Big Things Get Done|2024|360|Outro|escola||15119467|
 Estação Carandiru|Drauzio Varella||1999|368|Não ficção|brasil,crime,medicina||9429102|e8dedb
-Histórias de cronópios e de famas|Julio Cortázar|Cronopios and famas|1973|161|Contemporâneo|contos||598282|
+Histórias de cronópios e de famas|Julio Cortázar|Cronopios and famas|1973|139|Contemporâneo|contos||7376332|
 Linguagem Corporal|Richard Baker||2022||Outro|escola||13109253|
-A vida antes do homem|Margaret Atwood|Life before man|2005|317|Romance|romance||10212601|
+A vida antes do homem|Margaret Atwood|Life before man|2005|352|Romance|romance||9788532517869|
 Da Bauhaus ao nosso caos|Tom Wolfe|From Bauhaus to our house|1981|128|Não ficção|história||12389943|
 Frankenstein e outras histórias de horror|Junji Itō|Frankenstein|2021|412|Quadrinhos|sobrenatural,juventude||12004296|
-Noticia de um sequestro|Gabriel García Márquez|News of a kidnapping|1996|304|Contemporâneo|||2733784|
+Noticia de um sequestro|Gabriel García Márquez|News of a kidnapping|1996|320|Contemporâneo|||9786555872217|
 O filho de Rosemary|Ira Levin|Son of Rosemary|1997|281|Terror|família,psicologia||8401379|
 O homem duplicado|José Saramago|The Double|2002|316|Contemporâneo|psicologia||5372272|
 Os Charutos do Farao|Hergé|Cigars of the pharaoh|1983|62|Quadrinhos|investigação,humor,aventura||6838518|
@@ -8054,42 +8054,42 @@ Grande sertão: veredas|João Guimarães Rosa||1956|560|Literatura brasileira|se
 Nedjma|Kateb Yacine||1987|344|Contemporâneo|||7112857|
 O deserto dos tártaros|Dino Buzzati||1941|176|Outro|escola||15163091|
 O destino do tigre|Colleen Houck|Tiger's Destiny|2013|400|Fantasia|magia,infância||12390992|
-O jardim dos Finzi Contini|Giorgio Bassani|The garden of the Finzi-Continis|1962|200|Histórico|guerra,família||6296363|
+O jardim dos Finzi Contini|Giorgio Bassani|The garden of the Finzi-Continis|1962|293|Histórico|guerra,família||12369608|
 O sagrado e o profano|Mircea Eliade|The sacred and the profane|1956|159|Não ficção|mitologia,filosofia,religião,história||13346942|
-Toda A Verdade|David Baldacci|The Whole Truth|2011|496|Suspense|política||12657114|
+Toda A Verdade|David Baldacci|The Whole Truth|2011|448|Suspense|política||14538278|
 Um Amor Ideal|Miranda Lee|The Billionaire's Bride of Convenience|2009|183|Romance|romance||15210607|
 A desobediência civil|Henry David Thoreau|On the Duty of Civil Disobedience|1972|150|Poesia|filosofia,política,história||12372641|
-A Garota Marcada Para Morrer|David Lagercrantz|The Girl Who Lived Twice|2019|448|Suspense|investigação,crime||10328300|
+A Garota Marcada Para Morrer|David Lagercrantz|The Girl Who Lived Twice|2019|448|Suspense|investigação,crime||12373047|
 Confesso que vivi|Pablo Neruda|Memoirs|1975|339|Biografia|||15094432|
 Irmandade de Duna|Brian Herbert|Sisterhood of Dune|2024|640|Ficção científica|||15117942|
 Lady Killers|Tori Telfer||2018||Suspense|crime||12372792|
-Mulheres, cultura e política|Angela Y. Davis|Women, culture & politics|1989|238|Não ficção|racismo||419896|
+Mulheres, cultura e política|Angela Y. Davis|Women, culture & politics|1989|256|Não ficção|racismo||12919298|
 O fantasma de Anil|Michael Ondaatje|Anil's ghost|2001|307|Suspense|investigação,psicologia||229486|
 O fim de Eddy|Édouard Louis|End of Eddy|2025|160|Contemporâneo|lgbt||15145127|
 O livro branco|Han Kang|White Book|2023|160|Contemporâneo|família,psicologia,morte||14946062|
 O Que Aconteceu Com Annie|C. J. Tudor|Taking of Annie Thorne|2019|368|Suspense|||14569812|
-O Visitante Inesperado|Agatha Christie|The unexpected guest|2000|215|Suspense|investigação,crime,clássico||6755638|
+O Visitante Inesperado|Agatha Christie|The unexpected guest|2000|215|Suspense|investigação,crime,clássico||12854333|
 Os sertões|Euclides da Cunha||1902|600|Literatura brasileira|clássico,sertão,guerra,história||4921189|
 Ricky Ricota e seu Super-Robô contra as Aves Vigaristas de Vênus|Dav Pilkey|Ricky Ricotta's mighty robot vs. the voodoo vultures from Venus|2001|125|Infantojuvenil|humor||12928460|
 A Última Chance|Diana Palmer|The Texas Ranger|2002|286|Suspense|investigação,crime,romance||15241601|
-A Vida do Espírito|Hannah Arendt|The life of the mind|1981|521|Não ficção|filosofia,política||116286|
+A Vida do Espírito|Hannah Arendt|The life of the mind|1981|283|Não ficção|filosofia,política||15265495|
 Antología poética|Federico García Lorca|Lament for the death of a bullfighter and other poems|1946|158|Poesia|||224833|
 Caminho de pedras|Rachel de Queiroz||1937|181|Literatura brasileira|||10737008|
-Destruidor de mundos|Victoria Aveyard|Realm Breaker|2019|560|Fantasia|juventude,aventura||12919350|
+Destruidor de mundos|Victoria Aveyard|Realm Breaker|2019|560|Fantasia|juventude,aventura||9788555341496|
 Duas Irmãs, Um Duque|Eloisa James|The Duke is Mine|2014|360|Romance|família,história,romance||10750258|
-Mensagem De Saigon|Danielle Steel|Message from Nam|1990|348|Contemporâneo|guerra||15171448|
+Mensagem De Saigon|Danielle Steel|Message from Nam|1990|348|Contemporâneo|guerra||14373842|
 O Beijo - Serie Bruxos e Bruxas - Vol. 4|James Patterson|Kiss|2014|304|Fantasia|magia,família,aventura||13333954|
 Um caso arrumado|Graham Greene|A burnt-out case|1961|286|Contemporâneo|religião||15101416|
 A fortaleza de Sharpe|Bernard Cornwell|Sharpe's Fortress|1999|392|Histórico|guerra,história||8742317|
 A Jerusalem libertada|Torquato Tasso|Jerusalem delivered|1864|496|Poesia|história||5758129|
-Dançarinas e outras histórias|Margaret Atwood|Dancing girls and other stories|2003|242|Contemporâneo|contos||7393318|
+Dançarinas e outras histórias|Margaret Atwood|Dancing girls and other stories|2003|214|Contemporâneo|contos||13444107|
 Desejo Proibido|Diana Palmer|Enamored|1994|284|Romance|romance||15241393|
 Educação como prática da liberdade|Paulo Freire|Education for critical consciousness|1967|164|Não ficção|filosofia||629757|
 Godsgrave - O espetaculo sangrento|Jay Kristoff|Godsgrave|2018|592|Fantasia|||15173994|
 Infocracia|Byung-Chul Han|Infocracy|2022|112|Não ficção|filosofia,tecnologia||14838895|
 Manias, pânicos e crises|Charles Poor Kindleberger|Manias, Panics and Crashes|1978|432|Não ficção|trabalho,história||12390942|
 O auto da Compadecida|Ariano Suassuna||1955|208|Literatura brasileira|humor,sertão,religião||14643255|
-O Dia Em Que O Céu Caiu|Albert Uderzo|Asterix and the Falling Sky|2005|48|Quadrinhos|humor,história||499785|
+O Dia Em Que O Céu Caiu|Albert Uderzo|Asterix and the Falling Sky|2005|48|Quadrinhos|humor,história||13792068|
 O fator humano = The human factor|Graham Greene|The human factor|1978|338|Suspense|guerra||417434|
 O trato dos viventes|Luiz Felipe de Alencastro||2000|525|Não ficção|história,racismo||9826743|
 Ponto de origem|Patricia Cornwell|Point of origin|1998|418|Suspense|investigação,crime||15217822|
@@ -8108,35 +8108,35 @@ Virginia Woolf|Quentin Bell||1972|316|Biografia|||12198017|
 Viver para contá-la|Gabriel García Márquez|Vivir para contarla|2002|575|Biografia|família,juventude,história||10097398|
 A comed́ia humana|Aram Saroyan|The human comedy|1943|268|Contemporâneo|guerra,família||6691504|
 A trama do casamento|Jeffrey Eugenides|The marriage plot|2012|440|Autoajuda|amizade,psicologia,romance||15167715|
-Alice para Crianças|Lewis Carroll|Nursery Alice|1985|50|Fantasia|||8312713|
+Alice para Crianças|Lewis Carroll|Nursery Alice|1985|50|Fantasia|||9147173|
 Asterix Gladiador|Karin Peter|Asterix the Gladiator|1985|48|Quadrinhos|história||499625|
 Cartas de amor|Mariana O.S.C. Alcoforado|Five love-letters from a nun to a cavalier|1920|80|Clássico|||7246711|
 Cartas de amor ao cavaleiro de Chamilly|Gabriel de Guilleragues|Five love-letters from a nun to a cavalier|1872|112|Clássico|||9987690|
-Entre os atos|Virginia Woolf|Between the Acts|1991|203|Romance|psicologia,romance,clássico||12990690|
+Entre os atos|Virginia Woolf|Between the Acts|1991|192|Romance|psicologia,romance,clássico||9786559282234|
 Gênese da colônia Jaguari|José Newton Cardoso Marchiori||2000|406|Biografia|||8803585|
 História do Brasil|Boris Fausto||1994|688|Não ficção|história||8171450|
 Manon Lescaut|Sanchez Alejandro||2022|176|Histórico|aventura,história,romance,clássico||2843463|
 O beijo encantado|Eloisa James|A Kiss at Midnight|2011|395|Romance|realeza,romance||12512126|
-O eterno marido|Fiódor Dostoiévski|The eternal husband|1896|168|Romance|romance||15252117|
+O eterno marido|Fiódor Dostoiévski|The eternal husband|1896|216|Romance|romance||9788582850732|
 O grito do mocho|Patricia Highsmith|The cry of the owl|1988|272|Suspense|investigação,psicologia||660452|
 O Incidente Jesus I I|Bill Ransom e Frank Herbert|The Jesus incident|1990|412|Ficção científica|||14062234|
-O Jardim das Aflições|Olavo de Carvalho||2000|336|Não ficção|filosofia,religião||7269457|
+O Jardim das Aflições|Olavo de Carvalho||2000|336|Não ficção|filosofia,religião||15262655|
 Pai urso esta de volta|Else Holmelund Minarik|Father Bear Comes Home|1971|64|Infantojuvenil|família||13051986|
 Parasite Eve|Hideaki Sena||2025|320|Terror|||15141000|
-Pook's Hill Puck|Gerardo Haro|Puck of Pook's Hill|1906|216|Fantasia|espaço,aventura,história,clássico||2808699|
+Pook's Hill Puck|Gerardo Haro|Puck of Pook's Hill|1906|220|Fantasia|espaço,aventura,história,clássico||2963116|
 Rómula|George Eliot|Romola|1858|576|Histórico|família,psicologia,política,história||1856410|
-Vozes No Parque|Anthony Browne|Voices in the Park|1998|32|Infantojuvenil|amizade||553444|
+Vozes No Parque|Anthony Browne|Voices in the Park|1998|32|Infantojuvenil|amizade||12372661|
 Asterix Entre os Bretões|René Goscinny|Asterix in Britain|1985|48|Quadrinhos|história||499633|
 Bom de Cama|Jennifer Weiner|Good in bed|2002|376|Romance|humor,romance||6602718|
 Carta sobre la tolerancia|John Locke|A letter concerning toleration|2005|64|Não ficção|religião,política,história||2974391|
-Coisa Terrivel Que Aconteceu Com Barnaby Brocket|John Boyne|The Terrible Thing That Happened to Barnaby Brocket|2013|304|Fantasia|família,aventura||11727287|
+Coisa Terrivel Que Aconteceu Com Barnaby Brocket|John Boyne|The Terrible Thing That Happened to Barnaby Brocket|2013|264|Fantasia|família,aventura||12373097|
 Darwin e os Grandes Enigmas da Vida|Stephen Jay Gould|Ever since Darwin|1999|285|Não ficção|ciência,história||7121854|
 Livro|José Luís Peixoto||2010|263|Contemporâneo|||9530916|
 O tesouro da Sierra Madre|Bruno Traven|The treasure of the Sierra Madre|1934|320|Contemporâneo|aventura||15091522|
 Os Saos e os loucos|James Jones|The Thin Red Line||495|Contemporâneo|guerra||14912364|
 Pantaleão e as visitadoras|Mario Vargas Llosa|Captain Pantoja and the Special Service|1973|246|Suspense|humor||12544484|
 A Narrativa|Ursula K. Le Guin|Telling|2026|220|Ficção científica|aventura,religião||15284932|
-A Noite do Tigre|Yangsze Choo|Night Tiger|2020|496|Fantasia|mitologia,família,história||14794581|
+A Noite do Tigre|Yangsze Choo|Night Tiger|2020|384|Fantasia|mitologia,família,história||14583732|
 As leis da simplicidade|John Maeda|Laws of Simplicity|2006|100|Não ficção|||9769393|
 Astérix e os normandos|René Goscinny|Asterix and the Normans|1973|48|Quadrinhos|magia,humor,história||499637|
 Casa-grande & senzala|Gilberto Freyre||1933|600|Literatura brasileira|história,sociedade,clássico,racismo|||
@@ -8146,14 +8146,14 @@ No Woman no Cry|Rita Marley||2004|209|Biografia|||545858|
 O anel|Danielle Steel|The ring|1980|352|Romance|guerra,família,história,romance||11706487|
 O caminho|Miguel Delibes|The Path|1957|197|Contemporâneo|||11950090|
 O Estranho Conto da Ilha Panorama|Suehiro Maruo|Strange Tale of Panorama Island|2023|292|Quadrinhos|crime||14342798|
-O livro de areia|Jorge Luis Borges|The book of sand|1975|112|Poesia|contos||15101518|
-O Som do Amor|Jojo Moyes|Night Music|2016|432|Autoajuda|família,romance||12429448|
+O livro de areia|Jorge Luis Borges|The book of sand|1975|112|Poesia|contos||9788535913804|
+O Som do Amor|Jojo Moyes|Night Music|2016|304|Autoajuda|família,romance||9788551000663|
 Po-on|F. Sionil José||1990|325|Histórico|história||229890|
 Sobrevidas|Abdulrazak Gurnah|Afterlives|2022|336|Histórico|família,história,clássico||15096537|
 Último Desejo|Lynne Graham|Greek Tycoon's Disobedient Bride|2009|183|Romance|casamento,romance||15161239|
 Um Socialista anti-social|George Bernard Shaw|An unsocial socialist|1900|284|Clássico|humor||1861382|
 Azazel|Isaac Asimov||1995|221|Ficção científica|||13177421|
-Causas Nada Naturais|P. D. James|Unnatural Causes|2011|256|Suspense|investigação,crime,clássico||285201|
+Causas Nada Naturais|P. D. James|Unnatural Causes|2011|256|Suspense|investigação,crime,clássico||12369817|
 Conheça a umbanda|J. Edson Orphanake||1900|150|Outro|||15123361|
 Coração em Chamas|Nora Roberts|Chasing Fire|2000|472|Suspense|romance||11380367|
 De amor e desespero|Alice Walker|In love & trouble|1973|132|Contemporâneo|contos||8276699|
@@ -8165,7 +8165,7 @@ Meu país inventado|Isabel Allende|My Invented Country|2003|235|Não ficção|hi
 Noturnos|Kazuo Ishiguro|Nocturnes|2017|210|Contemporâneo|contos,clássico||12372593|
 O imbecil coletivo|Olavo de Carvalho||1996|383|Não ficção|humor||7269452|
 O retorno à cultura arcaica|Terence McKenna|The archaic revival|1992|288|Outro|||48365|
-Pense Como Um Artista|Will Gompertz|Think Like an Artist|2015|208|Autoajuda|psicologia||13079464|
+Pense Como Um Artista|Will Gompertz|Think Like an Artist|2015|208|Autoajuda|psicologia||12370114|
 Powershift|Alvin Toffler||1990|585|Não ficção|psicologia,trabalho,política,história||9972327|
 Rapsódia húngara|Jessica Steele|Hungarian Rhapsody|1994|187|Contemporâneo|||6628790|
 Sátántangó|László Krasznahorkai||1985|232|Ficção científica|distopia,clássico||15131932|
@@ -8175,32 +8175,32 @@ A Feira de S.Pedro|Edith Pargeter|Saint Peter's Fair|1983|305|Suspense|investiga
 Amor de perdição|Camilo Castelo Branco||1862|314|Clássico|romance,drama,família||13563458|
 Angústia|Graciliano Ramos||1936|260|Literatura brasileira|clássico,psicológico,solidão,drama||4524703|
 Armadilha Nupcial|Anne Hampson|Where Eagles Nest|1983|158|Outro|escola||15248133|
-Asterix nos Jogos Olímpicos|René Goscinny|Asterix at the Olympic Games|1980|48|Quadrinhos|humor,história||499641|
-Catarina de Médici|Leonie Frieda|Catherine de Medici|2019|464|Biografia|realeza,história||34104|
+Asterix nos Jogos Olímpicos|René Goscinny|Asterix at the Olympic Games|1980|48|Quadrinhos|humor,história||13444437|
+Catarina de Médici|Leonie Frieda|Catherine de Medici|2019|464|Biografia|realeza,história||12370232|
 É Um Livro|Lane Smith|It's a Book|2010||Infantojuvenil|humor,tecnologia||12374745|
-Guarda lunar|Tom Gauld|Mooncop|2019|96|Quadrinhos|espaço,investigação||7898513|
-Império Romano|Isaac Asimov|The Roman Empire|2023|304|Infantojuvenil|história||15138117|
+Guarda lunar|Tom Gauld|Mooncop|2019|96|Quadrinhos|espaço,investigação||12370305|
+Império Romano|Isaac Asimov|The Roman Empire|2023|304|Infantojuvenil|história||9788542224641|
 Medicina Macabra|Thomas Morris|Mystery of the Exploding Teeth|2020|432|Não ficção|humor,história||12371048|
 O Colosso de Maroussi|Henry Miller|The colossus of Maroussi|1975|288|Outro|||15227137|
-O Construtor De Pontes|Markus Zusak|Bridge of Clay|2019|592|Infantojuvenil|família,juventude,morte||14826899|
+O Construtor De Pontes|Markus Zusak|Bridge of Clay|2019|528|Infantojuvenil|família,juventude,morte||9788551003985|
 O Que te pertence|Garth Greenwell|What Belongs to You|2019|208|Contemporâneo|psicologia,lgbt||12370974|
 Raízes do Brasil|Sérgio Buarque de Holanda||1936|220|Literatura brasileira|história,sociedade,política,clássico||15131487|
-Repeteco|Bryan Lee O'Malley|Seconds|2016|321|Quadrinhos|romance||12180527|
+Repeteco|Bryan Lee O'Malley|Seconds|2016|336|Quadrinhos|romance||12370421|
 A era dos impérios|Eric Hobsbawm|The age of empire, 1875-1914|1989|586|Não ficção|história||15175293|
 Assassino a soldo|Graham Greene|A gun for sale|2003|267|Suspense|crime||11331256|
 Asterix e os Godos|René Goscinny|Asterix and the Goths|1963|48|Quadrinhos|juventude||499629|
 Asterix na Córsega|René Goscinny|Asterix in Corsica|1973|48|Quadrinhos|humor,história||499658|
 Astrologia, Psicologia e os Quatro Elementos|Stephen Arroyo|Astrology, psychology, and the four elements|1991|216|Não ficção|psicologia||15263440|
-Babilônia|Paul Kriwaczek|Babylon|2019|320|Não ficção|realeza,religião,política,história||10861944|
+Babilônia|Paul Kriwaczek|Babylon|2019|338|Não ficção|realeza,religião,política,história||12370149|
 Confissões de um peregrino|Paulo Coelho|Paulo Coelho|1999|201|Biografia|||3715659|
 Death Note|Tsugumi Ohba||2013|392|Quadrinhos|crime,morte||11274699|
 Ele Está de Volta|Timur Vermes|Look Who's Back|2014|384|Histórico|humor,política,história||14492308|
 Elegias de Duíno|Rainer Maria Rilke|Duineser Elegien|1923|101|Poesia|filosofia,morte,religião||14587898|
 Léxico familiar|Natalia Ginzburg|Family sayings|2001|256|Histórico|guerra||15141637|
 Lituma nos Andes|Mario Vargas Llosa|Death in the Andes|1994|270|Contemporâneo|política||12549617|
-Nêmesis|Philip Roth||2011|280|Contemporâneo|história||9322639|
-O Alienígena|Katherine Applegate|The Alien|1997|159|Ficção científica|espaço,aventura,romance||15241942|
-O Imperador|Ryszard Kapuściński|The Emperor|1978|164|Biografia|realeza,política,história||419783|
+Nêmesis|Philip Roth||2011|280|Contemporâneo|história||12369821|
+O Alienígena|Katherine Applegate|The Alien|1997|176|Ficção científica|espaço,aventura,romance||14534367|
+O Imperador|Ryszard Kapuściński|The Emperor|1978|165|Biografia|realeza,política,história||13849341|
 Os descobridores|Daniel J. Boorstin|The discoverers|1987|745|Não ficção|história||254242|
 Primavera num espelho partido|Mario Benedetti|Springtime in a Broken Mirror|2009|218|Contemporâneo|política||15111743|
 Setembro|Rosamunde Pilcher|September|1993|461|Romance|família,romance||6941007|
@@ -8216,9 +8216,9 @@ Gone, Baby, Gone|Dennis Lehane||1998|439|Suspense|investigação,crime||12678121
 Louca por compras no estrangeiro|Sophie Kinsella|Shopaholic Abroad|2003|329|Contemporâneo|humor,dinheiro||6395251|
 Manhattan - Louca e Desvairada|Nora Roberts|Truly, Madly Manhattan|2006|480|Romance|família,romance||11364629|
 O guardião da meia-noite|Rubens Saraceni||1991|206|Outro|escola||13491115|
-O reino do dragão de ouro|Isabel Allende|Kingdom of the Golden Dragon|2003|448|Ficção científica|família,juventude,aventura||12285|
+O reino do dragão de ouro|Isabel Allende|Kingdom of the Golden Dragon|2003|416|Ficção científica|família,juventude,aventura||9786558380849|
 100 barragens brasileiras|Paulo Teixeira da Cruz||1996|648|Não ficção|||13267253|
-A filha única|Guadalupe Nettel|Still Born|2019|200|Contemporâneo|amizade||13509692|
+A filha única|Guadalupe Nettel|Still Born|2019|240|Contemporâneo|amizade||14857354|
 Achámos Um Chapéu|Jon Klassen|We Found a Hat|2016|56|Infantojuvenil|amizade,humor||7442311|
 As meninas|Lygia Fagundes Telles||1973|230|Literatura brasileira|romance,amizade,política,drama||6506475|
 Férias|Marian Keyes|Rachel's Holiday|1998|560|Romance|humor,romance||15108930|
@@ -8229,12 +8229,12 @@ O Livro da Comunicação|Mikael Krogerus|Communication Book|2021|208|Não ficç�
 O Verão em que Hikaru Morreu Vol. 1|Mokumokuren|The Summer Hikaru Died, Vol. 1|2023|180|Quadrinhos|lgbt||15144813|
 Os três guinéus|Virginia Woolf|Three Guineas|1978|272|Contemporâneo|guerra,filosofia,história,feminismo||12990171|
 P de perigo|Sue Grafton|"P" is for peril|1988|352|Suspense|investigação||6551248|
-Senhora|José de Alencar||1875|256|Literatura brasileira|clássico,romance,casamento||5050225|ffffff
-Sonho de Prata|Neil Gaiman|Silver Dream|2015|241|Ficção científica|espaço||11223069|
+Senhora|José de Alencar||1875|256|Literatura brasileira|clássico,romance,casamento||12370636|
+Sonho de Prata|Neil Gaiman|Silver Dream|2015|248|Ficção científica|espaço||9788579802416|
 Akira vol. 2|Katsuhiro Otomo|Akira|1983|361|Quadrinhos|distopia,política,sobrevivência|Akira#2|814967|
 Akira vol. 6|Katsuhiro Ōtomo||2019|440|Quadrinhos|juventude,psicologia||11890306|
 As 7 bolas de cristal|Hergé|The seven crystal balls|1990|61|Quadrinhos|investigação,humor,aventura||10805620|
-As intermitências da morte|José Saramago||2005|214|Clássico|morte,sátira||14422897|
+As intermitências da morte|José Saramago||2005|208|Clássico|morte,sátira||12370432|
 Belos vencidos|Leonard Cohen|Beautiful losers|1966|260|Poesia|morte||8453559|
 Como ficar podre de rico na Ásia emergente|Mohsin Hamid|How to get filthy rich in rising Asia|2023|173|Autoajuda|dinheiro,trabalho,romance||15203754|
 Endomarketing de A a Z|Analisa de Medeiros Brum||2010|255|Não ficção|||12593275|
@@ -8245,7 +8245,7 @@ Metafísica|Aristóteles||1951|318|Não ficção|filosofia,ciência||14895853|
 Monstro do Pântano: Lição de Anatomia|Alan Moore|Swamp thing|1987|208|Quadrinhos|||15145123|
 O tigre|John Vaillant|Tiger|2014|376|Outro|||15219749|
 Os fastos|Ovídio|Fasti|1862|301|Poesia|religião,história||339885|
-Tesouro Escondido|Sharon Kendrick|Ruthless Greek's Return|2016|288|Romance|trabalho,romance||10958774|
+Tesouro Escondido|Sharon Kendrick|Ruthless Greek's Return|2016|192|Romance|trabalho,romance||15213891|
 Vendetta|Jackie Collins||1996|624|Romance|trabalho,romance||43305|
 A Garota Silenciosa|Tess Gerritsen|The silent girl|2014|368|Suspense|investigação||15284399|
 A menina que nunca chorava|Torey L Hayden|The tiger's child|1995|276|Biografia|||15163206|
@@ -8254,29 +8254,29 @@ A sagraç~ao da primavera|Modris Eksteins|Rites of spring|1991|396|Não ficção
 Akira vol. 3|Katsuhiro Otomo|Akira|1984|361|Quadrinhos|distopia,política,sobrevivência|Akira#3|814967|
 Asterix e a Foice de Ouro|René Goscinny|Asterix and the golden sickle|1985|48|Quadrinhos|humor,história||499627|
 Aventuras do brigadeiro Gérard|Arthur Conan Doyle|Adventures of Gerard|1910|168|Histórico|guerra,aventura,história,clássico||2981444|
-Casei com um Comunista|Philip Roth|I married a communist|2000|323|Contemporâneo|família,política||10659111|
+Casei com um Comunista|Philip Roth|I married a communist|2000|376|Contemporâneo|família,política||9788535925128|
 Escrito nos ossos|Simon Beckett|Written in Bone|2007|275|Suspense|investigação,crime||10752772|
 Ewe|Pierre Verger||1995|762|Não ficção|magia||5444716|
 História e consciência de classe|Lukács György|History and class consciousness|1962|598|Não ficção|política,história||8659116|
 O Diabo do Rio|Patricia Briggs|River Marked|2012|285|Romance|mitologia,sobrenatural,romance||7323177|
-O Homem de Areia|Lars Kepler|Sandman|2014|528|Suspense|investigação,crime||8806960|
+O Homem de Areia|Lars Kepler|Sandman|2014|517|Suspense|investigação,crime||12370602|
 O que é a propriedade|Pierre-Joseph Proudhon|What is property?|1975|248|Não ficção|filosofia,política||15230545|
 O que e ciencia, afinal?|A. F. Chalmers|What is this thing called science?|1982|226|Não ficção|filosofia,história||8702960|
 Os funcionários|Olga Ravn|Employees|2022|136|Contemporâneo|||15089653|
 Os Portais de Anúbis|Tim Powers|The Anubis Gates|1995|381|Ficção científica|magia||15101516|
 Os Románov. 1613-1918|Simon Sebag-Montefiore|Romanovs|2016|944|Biografia|realeza,história||12372590|
 Peças em fuga|Anne Michaels|Fugitive Pieces|1997|294|Contemporâneo|guerra,família,psicologia||418998|
-Terra sonâmbula|Mia Couto||1992|220|Contemporâneo|guerra,memória||4928575|
+Terra sonâmbula|Mia Couto||1992|220|Contemporâneo|guerra,memória||4928574|ffffff
 Umbanda|F. Rivas Neto||1990|238|Outro|religião||13330010|
 Zanoni|Baron Lytton Edward Bulwer Lytton||1842|484|Histórico|religião,romance,clássico||8157719|
 A estrela misteriosa|Hergé|The shooting star|1972|64|Quadrinhos|investigação,humor,aventura||10534082|
 A Ilha|Victoria Hislop|The Island|2005|408|Contemporâneo|família||15262207|
 A louca de Maigret|Georges Simenon|Maigret and the madwoman|1972|158|Suspense|investigação||12700635|
 A Odisséia de Asterix|René Goscinny|Asterix and the Black Gold|1981|48|Quadrinhos|aventura,história||498979|
-A Viúva|Fiona Barton|Widow|2017|324|Suspense|casamento,família,psicologia||8118487|
-As Afinidades Eletivas|Johann Wolfgang von Goethe|Elective affinities|2014|304|Contemporâneo|||103796|
+A Viúva|Fiona Barton|Widow|2017|402|Suspense|casamento,família,psicologia||12370554|
+As Afinidades Eletivas|Johann Wolfgang von Goethe|Elective affinities|2014|305|Contemporâneo|||12370654|
 As mulheres do deserto|Alice Hoffman|The dovekeepers|2013|475|Histórico|psicologia,romance||14811013|
-Asterix entre os Helvéticos|René Goscinny|Asterix in Switzerland|1980|48|Quadrinhos|juventude,humor,história||499649|
+Asterix entre os Helvéticos|René Goscinny|Asterix in Switzerland|1980|48|Quadrinhos|juventude,humor,história||13447493|
 Coma profundo|Douglas Coupland|Girlfriend in a coma|1998|284|Ficção científica|aventura||9625751|
 Desenvolvimento da personalidade|Flávio Fortes d' Andréa||1972|185|Não ficção|psicologia||6308552|
 Economia da vida humana|Robert Dodsley|The economy of human life|1814|130|Outro|||6881504|
@@ -8286,28 +8286,28 @@ Macunaíma|Mário de Andrade||1928|246|Literatura brasileira|humor,folclore,clá
 Marília de Dirceu|Tomás Antônio Gonzaga||1800|237|Outro|escola||7246712|
 O ano da morte de Ricardo Reis|José Saramago||1984|493|Contemporâneo|||10781832|
 O Caso Girasol|Hergé|The Calculus affair|1976|64|Quadrinhos|humor,aventura||10531428|
-O esquecido|Katherine Applegate|The Forgotten|2002|162|Ficção científica|espaço||385974|
+O esquecido|Katherine Applegate|The Forgotten|2002|162|Ficção científica|espaço||12728614|
 O Longo Amanhã|Leigh Brackett|The Long Tomorrow|1955|344|Ficção científica|sobrevivência||15267149|
-Olhos de cão azul|Gabriel García Márquez|Ojos De Perro Azul|1987|201|Contemporâneo|história,contos||10422380|
-Páradais|Fernanda Melchor||2022|144|Contemporâneo|crime||14860072|
+Olhos de cão azul|Gabriel García Márquez|Ojos De Perro Azul|1987|160|Contemporâneo|história,contos||9788501008619|
+Páradais|Fernanda Melchor||2022|144|Contemporâneo|crime||14860079|
 Persuasão e Sedução|Milton Miller & Rosanna Miller||2006|144|Contemporâneo|||2729943|
-Príncipe Cinderelo|Tony Ross|Prince Cinders|1995|32|Infantojuvenil|feericos,realeza,família,amizade||6873499|
-Solar|Ian McEwan||2010|332|Contemporâneo|humor||10541452|
+Príncipe Cinderelo|Tony Ross|Prince Cinders|1995|32|Infantojuvenil|feericos,realeza,família,amizade||12699693|
+Solar|Ian McEwan||2010|344|Contemporâneo|humor||9788535917512|
 A Casa Verde|Mario Vargas Llosa|The Green House|1971|406|Ficção científica|||12539493|
 Aqui Estamos N©s|Oliver Jeffers|Here We Are|2018|48|Infantojuvenil|família||12402957|
-Asterix na Hispânia|René Goscinny|Asterix in Spain|1985|48|Quadrinhos|humor,aventura,história||499645|
-Atenção plena - Mindfulness|Mark Williams|Mindfulness|2015|288|Autoajuda|psicologia||12377586|
+Asterix na Hispânia|René Goscinny|Asterix in Spain|1985|48|Quadrinhos|humor,aventura,história||13488883|
+Atenção plena - Mindfulness|Mark Williams|Mindfulness|2015|272|Autoajuda|psicologia||10453777|
 Aventura|Gabriel García Márquez|Clandestine in Chile|1993|105|Biografia|política,história||11604808|
 Carta Roubada|Cristian Lopez|Purloined Letter|2021|48|Suspense|investigação,contos||12902568|
 Crimes e Desejos|P. D. James|Devices and desires||466|Suspense|investigação,crime||288302|
 Dracul|Dacre Stoker||2018|432|Terror|vampiros,sobrenatural||15232694|
 Encruzilhadas|Jonathan Franzen|Crossroads|2023|600|Histórico|família||15166270|
 Goražde|Joe Sacco|Safe area Goražde|2019|248|Quadrinhos|guerra,política,história||15239449|
-Isso é Arte?|Will Gompertz|What Are You Looking At?|2013|464|Não ficção|história||13304029|
+Isso é Arte?|Will Gompertz|What Are You Looking At?|2013|464|Não ficção|história||12374731|
 Maigret e o fantasma|Georges Simenon|Maigret and the apparition|1964|148|Suspense|investigação||12700572|
 Marca Do Zorro|Erico Koerich|Curse of Capistrano Illustrated|2020|300|Contemporâneo|aventura,história,clássico||4760889|
 Margô está em apuros|Rufi Thorpe|Margo's Got Money Troubles|2025|304|Contemporâneo|||15121988|
-Morte no Seminário|P. D. James|Death in holy orders|2002|448|Suspense|investigação,crime,clássico||606547|
+Morte no Seminário|P. D. James|Death in holy orders|2002|496|Suspense|investigação,crime,clássico||12758724|
 O Incrível Rapaz que Comia Livros|Oliver Jeffers|Incredible Book Eating Boy|2009|32|Infantojuvenil|humor,hábitos||260311|
 o lotus azul|Hergé|The blue lotus|1974|62|Quadrinhos|humor,aventura||12698202|
 O polegar do violinista|Sam Kean|The violinist's thumb|2013|392|Contemporâneo|filosofia,ciência||15092305|
@@ -8318,9 +8318,9 @@ Tenda Da Sedução|Sarah Morgan|Woman in a Sheikh's World|2013|183|Romance|reale
 Um Estranho Caso de Culpa|Harlan Coben|Innocent|2007|367|Suspense|investigação,crime,psicologia||11734235|
 A Era Imoral|Deepti Kapoor|Age of Vice|2023|560|Contemporâneo|||15232357|
 Acordo Ultrajante|Sharon Kendrick|Carrying the Greek's Heir|2015|183|Romance|romance||15213888|
-Águas do norte|Ian McGuire|North Water|2021|500|Suspense|||13091870|
+Águas do norte|Ian McGuire|North Water|2021|336|Suspense|||12369604|
 Árvore de fumaça|Denis Johnson|Tree of Smoke|2007|649|Suspense|guerra||12924525|
-As bruxas|Stacy Schiff|Witches|2019|512|Contemporâneo|magia,religião,história||7377438|
+As bruxas|Stacy Schiff|Witches|2019|512|Contemporâneo|magia,religião,história||12370476|
 As confissões de uma adolescente|Camilla Gibb|Mouthing the words|2002|192|Contemporâneo|família||543154|
 Contendo a Democracia|Noam Chomsky|Deterring Democracy|2003|455|Não ficção|guerra,política||224828|
 Epitáfio para um espião|Eric Ambler|Epitaph for a Spy|1938|252|Suspense|investigação||1756100|
@@ -8335,29 +8335,29 @@ O filho de mil homens|Valter Hugo Mãe||2011|204|Contemporâneo|família,solidã
 O Futuro da Humanidade|Michio Kaku|The future of humanity|2019|368|Contemporâneo|espaço,ciência||12370242|
 Primeiro como tragédia, depois como farsa|Slavoj Žižek|First as tragedy, then as farce|2011|133|Não ficção|filosofia,dinheiro||8709317|
 Tomie vol. 1|Junji Itō|Tomie, Volume 1|2021|376|Outro|escola||11881273|
-Uma Senhora Toma Chá|David Salsburg|The Lady Tasting Tea|2009|352|Não ficção|história||580975|
+Uma Senhora Toma Chá|David Salsburg|The Lady Tasting Tea|2009|352|Não ficção|história||12370446|
 A Arte Queer do Fracasso|Jack Halberstam|The Queer Art of Failure|2020|258|Não ficção|psicologia||14653196|
 Astérix e o caldeirão|René Goscinny|Asterix and the Cauldron|1970|48|Quadrinhos|humor,história||13011149|
-Asterix e os Louros de César|René Goscinny|Asterix and the Laurel Wreath|1985|48|Quadrinhos|história||499651|
-Em defesa das causas perdidas|Slavoj Žižek|In defense of lost causes|2010|530|Não ficção|filosofia,política||12363426|
-História Das Crenças E Das Ideias Religiosas - II|Mircea Eliade|History of Religious Ideas, Volume 1|1978|508|Não ficção|mitologia,filosofia,religião,história||140597|
+Asterix e os Louros de César|René Goscinny|Asterix and the Laurel Wreath|1985|48|Quadrinhos|história||13463258|
+Em defesa das causas perdidas|Slavoj Žižek|In defense of lost causes|2010|530|Não ficção|filosofia,política||8612965|
+História Das Crenças E Das Ideias Religiosas - II|Mircea Eliade|History of Religious Ideas, Volume 1|1978|510|Não ficção|mitologia,filosofia,religião,história||12370454|
 O palhaço de deus|Tomie dePaola|The Clown of God|1978|48|Infantojuvenil|||116038|
-Os Diarios de Carrie|Candace Bushnell|Carrie Diaries|2010|389|Infantojuvenil|amizade,juventude||10210185|
+Os Diarios de Carrie|Candace Bushnell|Carrie Diaries|2010|415|Infantojuvenil|amizade,juventude||14553531|
 Que grande banquete!|Jonathan Coe|What a Carve Up!|1995|459|Biografia|família,humor,clássico||7926666|
-Respostas de um Astrofísico|Neil deGrasse Tyson|Letters from an Astrophysicist|2020|256|Biografia|ciência||14819519|
-Roda da Eternidade|Neil Gaiman|Eternity's Wheel|2017|276|Ficção científica|magia,espaço||10423629|
+Respostas de um Astrofísico|Neil deGrasse Tyson|Letters from an Astrophysicist|2020|272|Biografia|ciência||10661557|
+Roda da Eternidade|Neil Gaiman|Eternity's Wheel|2017|288|Ficção científica|magia,espaço||11223080|
 Tintin no pais do ouro negro|Hergé|Land of black gold|1962|64|Quadrinhos|humor,aventura||10508015|
 Véspera|Carla Madeira||2021|280|Literatura brasileira|família,drama||15136107|573a31
 1808|Laurentino Gomes||2007|352|Não ficção|brasil,história,política||9632319|
-A História do Corpo Humano|Daniel E. Lieberman|The Story of the Human Body: Evolution, Health, and Disease|2015|460|Não ficção|ciência||7318488|
+A História do Corpo Humano|Daniel E. Lieberman|The Story of the Human Body: Evolution, Health, and Disease|2015|460|Não ficção|ciência||12370100|
 A rebelde do deserto|Alwyn Hamilton|Rebel of the Sands|2016|288|Fantasia|magia,aventura,romance||15131493|
 Akira vol. 5|Katsuhiro Ōtomo||2019|416|Quadrinhos|juventude||11890285|
-As 1001 Horas de Asterix|René Goscinny|Asterix and the Magic Carpet|1987|48|Quadrinhos|magia,realeza,juventude,humor||498981|
+As 1001 Horas de Asterix|René Goscinny|Asterix and the Magic Carpet|1987|48|Quadrinhos|magia,realeza,juventude,humor||13792096|
 Avalon - o rgresso do rei artur -|Stephen R. Lawhead|Avalon|1999|448|Fantasia|||237826|
 Coração Rebelde|Nora Roberts|Irish rebel|2014|287|Romance|romance||15165075|
-Enclausurado|Ian McEwan|Nutshell|2016|203|Suspense|crime,família,psicologia,clássico||12059730|
+Enclausurado|Ian McEwan|Nutshell|2016|224|Suspense|crime,família,psicologia,clássico||12370419|
 Gertrude|Hermann Hesse||1994|237|Romance|romance||2136835|
-Historia Noturna|Carlo Ginzburg|Ecstasies|1989|339|Contemporâneo|magia,história||10990754|
+Historia Noturna|Carlo Ginzburg|Ecstasies|1989|352|Contemporâneo|magia,história||12377000|
 Homem No Escuro|Paul Auster|Man in the Dark|2008|165|Histórico|política,história||12369782|
 Iluminismo pirata|David Graeber|Pirate Enlightenment, or the Real Libertalia|2026|192|Não ficção|história||15253344|
 Minha vida, tr. do inglês|Isadora Duncan|My life|1927|359|Biografia|||4792615|
@@ -8368,12 +8368,12 @@ Objetos sólidos|Virginia Woolf|The complete shorter fiction of Virginia Woolf|1
 Olhos d'água|Conceição Evaristo||2014|116|Literatura brasileira|contos,racismo||10833000|e2e4e6
 Os Mares do Sul|Manuel Vázquez Montalbán|Southern Seas|2000|247|Suspense|investigação,crime||15239308|
 Paixão Em Veneza|Elizabeth Hunter|The lion's shadow|1982|158|Contemporâneo|||15247813|
-Para Entender Uma Fotografia|John Berger|Understanding a Photograph|2017|240|Não ficção|||7438926|
+Para Entender Uma Fotografia|John Berger|Understanding a Photograph|2017|240|Não ficção|||12375312|
 Pássaros na Boca|Samanta Schweblin|Mouthful of Birds|2011|224|Fantasia|magia,família,contos||14861005|
-Pelos Olhos de Maisie|Henry James|What Maisie Knew|1974|272|Contemporâneo|família,juventude,clássico||2319780|
+Pelos Olhos de Maisie|Henry James|What Maisie Knew|1974|330|Contemporâneo|família,juventude,clássico||12370613|
 Willow|Wayland Drew||1988|276|Fantasia|aventura||6798009|
 A moreninha|Joaquim Manuel de Macedo||1844|230|Literatura brasileira|romance,clássico,juventude,aconchego||15203760|
-A Senhora de Avalon|Marion Zimmer Bradley|Lady of Avalon|1997|480|Fantasia|história||2422965|
+A Senhora de Avalon|Marion Zimmer Bradley|Lady of Avalon|1997|480|Fantasia|história||12373053|
 As Crônicas de Spiderwick|Tony DiTerlizzi|Field Guide|2004|114|Fantasia|feericos||12360961|
 As mentiras que os homens contam|Luis Fernando Verissimo||2000|166|Outro|humor||4921054|
 Asterix e o Combate dos Chefes|René Goscinny|Asterix and the Big Fight|1985|48|Quadrinhos|juventude,história||13011129|
@@ -8383,25 +8383,25 @@ Cartas extraordinárias|Shaun Usher|Letters of Note|2014|368|Contemporâneo|hist
 Criptografia e segurança de redes|William Stallings|Cryptography and Network Security|2015|578|Não ficção|tecnologia||14561629|
 Elite de prata|Dani Francis|Silver Elite|2025|464|Outro|||15130060|
 Escrava Ou Rainha?|Carole Halston|Stand-in bride|1984|158|Outro|escola||15249083|
-Felicidade clandestina|Clarice Lispector||1971|160|Literatura brasileira|contos,infância||8604579|eeeddb
+Felicidade clandestina|Clarice Lispector||1971|160|Literatura brasileira|contos,infância||12369742|
 História de literatura portuguesa|António José Saraiva||1966|1122|Contemporâneo|história||6682877|
 Holocausto brasileiro|Daniela Arbex||2013|255|Não ficção|história,saúde,crime||13570611|
-Mayombe|Pepetela||1979|215|Contemporâneo|história||15263129|
+Mayombe|Pepetela||1979|286|Contemporâneo|história||12387448|
 Memorias d'um medico|Alexandre Dumas|Memoirs of a physician|1876|457|Clássico|história||14561003|
-Minima moralia|Theodor W. Adorno||2001|260|Biografia|filosofia,política,história||8695314|
-Morra, amor|Ariana Harwicz|Die, my Love|2019|124|Contemporâneo|família||12366710|
+Minima moralia|Theodor W. Adorno||2001|264|Biografia|filosofia,política,história||8695314|
+Morra, amor|Ariana Harwicz|Die, my Love|2019|124|Contemporâneo|família||14858401|
 Noite Na Taverna|Álvares de Azevedo||1855|144|Outro|escola||15235423|
 O Guia Definitivo do Mochileiro das Galaxias|Douglas Adams||2019|784|Outro|escola||12373037|
 O livro de cozinha de Apício|Apicius|The Roman cookery book|1997|240|Biografia|||13506727|
 Oito Crimes Perfeitos|Peter Swanson|Eight Perfect Murders|2021|304|Suspense|investigação||14652786|
-Os trabalhadores do mar|Victor Hugo|The toilers of the sea|1976|704|Contemporâneo|aventura||7433820|
+Os trabalhadores do mar|Victor Hugo|The toilers of the sea|1976|512|Contemporâneo|aventura||9786557111093|
 Primeira Investigação de Maigret, A|Georges Simenon|Maigret's first case|1948|192|Suspense|investigação,crime||13097908|
 Romeo e Julieta|Leonardo Pablo Federico Sanchez Alonso|Romeo und Julia|2020|110|Contemporâneo|||13335428|
 Um grito de longe|Muriel Spark|A far cry from Kensington|1988|189|Contemporâneo|||598332|
 A bruxa de Monte-Cordova|Camilo Castelo Branco||1867|236|Histórico|guerra,religião||7247359|
 A obra ao negro|Marguerite Yourcenar|The Abyss|1985|482|Contemporâneo|história,lgbt,clássico||15009138|
 A promessa do tigre|Colleen Houck||2014|140|Fantasia|magia,família||12390145|
-A Troca|Beth O'Leary|The Switch|2019|400|Romance|romance||12406865|
+A Troca|Beth O'Leary|The Switch|2019|336|Romance|romance||12370292|
 A Vida Inteligente no Universo|Carl Sagan|Intelligent life in the universe|1966|573|Outro|espaço,ciência||8212335|
 Achei que meu pai fosse Deus|Paul Auster|I Thought My Father Was God|2001|393|Biografia|história||15225405|
 Cidade de Deus|Paulo Lins||1997|550|Literatura brasileira|romance,crime,sociedade,adulto||3723960|
@@ -8424,7 +8424,7 @@ Seis Crimes|The Detection Club|Six Against the Yard|2018|304|Suspense|investiga�
 Solenoide|Mircea Cărtărescu|Solenoid|2024|784|Outro|escola||15162319|
 Victorian Psycho|Virginia Feito||2025|232|Outro|escola||15123928|
 Zazie no metro|Raymond Queneau|Zazie in the Metro|1959|207|Infantojuvenil|aventura,esporte||4667337|
-1 Página de Cada Vez|Adam J. Kurtz|1 Page at a Time|2014|384|Autoajuda|psicologia||8902061|
+1 Página de Cada Vez|Adam J. Kurtz|1 Page at a Time|2014|384|Autoajuda|psicologia||12370673|
 A cartomante|Machado de Assis||1999|324|Outro|||5428895|
 A Decisão De Um Homem|Abby Green|When Da Silva Breaks the Rules|2014|183|Romance|romance||15165102|
 A era do capital|Eric Hobsbawm|The age of capital, 1848-1875|1975|518|Não ficção|mitologia,história||15166111|
@@ -8436,12 +8436,12 @@ Akira vol. 4|Katsuhiro Ōtomo||2019|400|Quadrinhos|juventude,psicologia||1189025
 Ao Vivo do Corredor da Morte|Mumia Abu-Jamal|Live from death row|1995|215|Biografia|morte||3888775|
 Asterix e o Grande Fosso|Albert Uderzo|Asterix and the Great Divide|1980|48|Quadrinhos|história||498978|
 Bolinha vai a fazenda|Eric Hill|Spot goes to the farm|1994|22|Infantojuvenil|||259417|
-Caso Saint-Fiacre, O|Georges Simenon|Maigret goes home|1932|139|Suspense|investigação||12509730|
+Caso Saint-Fiacre, O|Georges Simenon|Maigret goes home|1932|150|Suspense|investigação||12698539|
 Como viver mais e melhor|Linus Pauling|How to live longer and feel better|1988|413|Não ficção|||234810|
 Coração Dividido|Janet Quin-Harkin|The Boy Next Door|1995|165|Contemporâneo|||15162658|
 Damas da lua|Jokha Alharthi|Celestial Bodies|2020|240|Contemporâneo|família||15160999|
 Dois irmãos|Milton Hatoum||2000|266|Literatura brasileira|romance,família,psicológico||13666597|
-Espere agora pelo ano passado|Philip K. Dick|Now wait for last year|1966|296|Ficção científica|espaço||15133846|
+Espere agora pelo ano passado|Philip K. Dick|Now wait for last year|1966|296|Ficção científica|espaço||9788556510730|
 Este livro comeu o meu cão!|Richard Byrne|This book just ate my dog!|2015|32|Infantojuvenil|humor,aventura||12390990|
 História de Vida de Buscón|Reynaga Elias|Pablo de Segovia, the Spanish Sharper|1882|183|Clássico|magia,história||3350973|
 Intrusos|Adrian Tomine|Killing and dying|2019|128|Quadrinhos|família||10628506|
@@ -8451,7 +8451,7 @@ Maigret em Nova York|Linda Coverdale|Maigret in New York|1947|203|Suspense|inves
 Monsenhor Quixote|Graham Greene|Monsignor Quixote|1982|223|Contemporâneo|humor,religião,história||15106237|
 Morte e vida severina|João Cabral de Melo Neto||1955|171|Poesia|sertão,pobreza||14824680|
 No País Dos Homens|Hisham Matar|In the Country of Men|2006|256|Histórico|juventude,história||12211774|
-O bom Jesus e o infame Cristo|Philip Pullman|Good Man Jesus and the Scoundrel Christ|2010|181|Histórico|religião||10995945|
+O bom Jesus e o infame Cristo|Philip Pullman|Good Man Jesus and the Scoundrel Christ|2010|184|Histórico|religião||9788535917628|
 O colecionador de lágrimas|Augusto Cury||2012|375|Histórico|guerra||15034640|
 O cru e o cozido|Claude Lévi-Strauss|The raw and the cooked|1964|446|Não ficção|mitologia,religião||7428470|
 O império marítimo português, 1415-1825|C. R. Boxer|The Portuguese seaborne empire, 1415-1825|1992|426|Não ficção|história||5442211|
@@ -8462,24 +8462,24 @@ Preso No Harém|Carol Marinelli|Banished to the Harem|2013|183|Romance|realeza,r
 Quem matou meu pai|Édouard Louis|Who Killed My Father|2023|72|Biografia|família||15145128|
 Querido diário orário, não é minha culpa se eu sei de tudo|Jim Benton|Dear Dumb Diary #8|2009|131|Infantojuvenil|amizade,humor||11701023|
 Residencia en la tierra|Pablo Neruda|Residence on earth|1974|205|Poesia|||4486291|
-Triste fim de Policarpo Quaresma|Lima Barreto||1915|270|Literatura brasileira|clássico,política,humor,sociedade||5459319|
+Triste fim de Policarpo Quaresma|Lima Barreto||1915|270|Literatura brasileira|clássico,política,humor,sociedade||10653568|
 Um grande projeto nacional|Dr Enéas Ferreira Carneiro||1994|184|Não ficção|política||13009201|
 Umbanda|João de Freitas||1969|155|Outro|||13566268|
 A Escolha De Giselle|Penny Jordan|Giselle's Choice|2011|183|Autoajuda|realeza,romance,clássico||15161650|
-A Sociedade Feudal|Marc Bloch|Feudal society|1968|512|Contemporâneo|história||8720519|
+A Sociedade Feudal|Marc Bloch|Feudal society|1968|535|Contemporâneo|história||10475034|
 Abismo Negro|Alan Dean Foster|The black hole|1979|246|Ficção científica|espaço||15228805|
 Adam, o amado de Deus|Henri J. M. Nouwen|Adam, God's beloved|1997|128|Biografia|psicologia||6585976|
 Advogado do diabo|Andrew Neiderman|The Devil's advocate|1990|300|Contemporâneo|||14304285|
 Arsène Lupin e a Agulha Oca|Maurice LeBlanc|Hollow Needle|1910|226|Suspense|investigação,aventura||13774937|
-As vidas dos santos|Leigh Bardugo|Lives of Saints|2019|136|Fantasia|magia,mitologia,juventude,contos||12369559|
+As vidas dos santos|Leigh Bardugo|Lives of Saints|2019|136|Fantasia|magia,mitologia,juventude,contos||9786555355208|
 Caderno proibido|Alba De Céspedes|Forbidden Notebook|1973|288|Contemporâneo|||15088411|
 Castigo de Amor|Barbara Cartland|Punished with Love|1980|160|Romance|romance||5069318|
-Conexão Casa Branca, A|Henry Patterson|The White House connection|2000|288|Terror|investigação,crime,aventura,política||11743785|
+Conexão Casa Branca, A|Henry Patterson|The White House connection|2000|288|Terror|investigação,crime,aventura,política||12266570|
 Desenvolvimento em crise|Ricardo Carneiro||2002|423|Não ficção|||5281275|
 Dorohedoro vol. 01|KyuÌ„ Hayashida|Dorohedoro, Vol. 1|2021|170|Quadrinhos|magia,história||11898369|
 Exocet|Henry Patterson||1984|256|Suspense|investigação,guerra||403076|
 Feitiço De Carnaval|Elizabeth Oldfield|His Sleeping Partner|1996|125|Romance|romance||15160234|
-Fúria|Salman Rushdie|Fury|2003|304|Contemporâneo|psicologia||12899776|
+Fúria|Salman Rushdie|Fury|2003|312|Contemporâneo|psicologia||9788535903591|
 Labirinto|Kate Mosse|Labyrinth|2005|564|Histórico|história,mistério,religião||10346027|
 Lorde Do Deserto|Diana Palmer|Lord of the Desert|2000|286|Romance|romance||15241587|
 Memórias de um sargento de milícias|Manuel Antônio de Almeida||1854|176|Literatura brasileira|clássico,humor,sociedade,história||8176058|
@@ -8497,13 +8497,13 @@ Asterix e a Grande Travessia|René Goscinny|Asterix and the Great Crossing|1999|
 Baba Yaga pôs um ovo|Dubravka Ugrešić|Baba Yaga Laid an Egg|2008|336|Ficção científica|lgbt,contos||14860185|
 Balas de Washington|Vijay Prashad|Washington Bullets|2024|168|Não ficção|história||14945799|
 Brasil: uma biografia|Lilia Moritz Schwarcz e Heloisa Murgel Starling||2015|694|Não ficção|brasil,história,política||14550488|
-Direito à Preguiça, O|Eugène Marsan|Right to Be Lazy|1893|120|Clássico|filosofia,história||6958115|
+Direito à Preguiça, O|Eugène Marsan|Right to Be Lazy|1893|79|Clássico|filosofia,história||8701591|
 George Bernard Shaw|Gerardo Haro||1950|130|Contemporâneo|história||1861883|
 Helena|Machado de Assis||1876|200|Literatura brasileira|romance,clássico,família,drama||6948484|
 Morangos mofados|Caio Fernando Abreu||1982|145|Literatura brasileira|contos,lgbt,psicológico,adulto||14657686|
 Nove noites|Bernardo Carvalho||2002|171|Literatura brasileira|romance,investigação,mistério||4297655|
 Novo Destino|Lucy Monroe|The Greek's pregnant lover|2010|183|Romance|romance||15162367|
-O Filho da Feiticeira|Kelly Regan Barnhill|Witch's Boy|2016|400|Fantasia|magia,família,amizade||12530345|
+O Filho da Feiticeira|Kelly Regan Barnhill|Witch's Boy|2016|400|Fantasia|magia,família,amizade||12460600|
 O prémio|Irving Wallace|The prize|1964|768|Contemporâneo|||9705289|
 O racismo explicado aos meus filhos|Nei Lopes||2007|206|Infantojuvenil|racismo||5490320|
 O Sr. Tigre Torna-Se Selvagem|Peter Brown|Mr. Tiger Goes Wild|2016|48|Infantojuvenil|psicologia||7360813|
@@ -8519,7 +8519,7 @@ A droga do amor|Pedro Bandeira||1994|175|Infantojuvenil|juventude,drama,mistéri
 A máquina de fazer espanhóis|Valter Hugo Mãe||2010|256|Contemporâneo|velhice,amizade||12921134|eadfcf
 A primeira vez|Joy Fielding|The first time|2002|390|Contemporâneo|família||475862|
 A verdadeira vida de Sebastião Knight|Vladimir Nabokov|The real life of Sebastian Knight|1961|200|Contemporâneo|contos||12917789|
-Almanaque das Curiosidades Matematicas - Professor|Ian Stewart|Professor Stewart's cabinet of mathematical curiosities|2009|310|Contemporâneo|||10798802|
+Almanaque das Curiosidades Matematicas - Professor|Ian Stewart|Professor Stewart's cabinet of mathematical curiosities|2009|320|Contemporâneo|||12370014|
 Asterix e o Presente de César|René Goscinny|Asterix and Caesar's Gift|1985|48|Quadrinhos|humor,aventura,história||499661|
 Auto da fé|Elias Canetti||1946|464|Contemporâneo|||892352|
 Banana Fish, Vol. 1|Akimi Yoshida|Banana Fish, Volume 1|2020|200|Quadrinhos|crime,lgbt||813952|
@@ -8529,19 +8529,19 @@ Coraraces Em Jogo|Barbara Cartland|Love is Innocent|1975|190|Romance|racismo,rom
 Dança da chuva|Dennis Lehane|Prayers for Rain|1999|296|Suspense|investigação,psicologia||12725131|
 Elegias|Sextus Propertius|Propertius|1780|221|Poesia|história,romance||584844|
 Enforcado, O|Georges Simenon|Maigret and the hundred gibbets|1931|123|Suspense|investigação,crime||14317514|
-Espelho Partido|Mercè Rodoreda|A broken mirror|1991|226|Histórico|família,contos||1513749|
-Freud Básico|Michael Kahn|Basic Freud|2003|226|Autoajuda|psicologia||12524882|
+Espelho Partido|Mercè Rodoreda|A broken mirror|1991|352|Histórico|família,contos||11005964|
+Freud Básico|Michael Kahn|Basic Freud|2003|226|Autoajuda|psicologia||5279010|
 Henfil na China|Henfil||1980|309|Outro|||6257296|
 Jogo duro|Mario Garnero||1988|274|Não ficção|política||9328500|
-Laços|Domenico Starnone|Ties|2017|150|Romance|casamento,família,romance||12379073|
-Lobinho, na escola de enganacao|Ian Whybrow|Little Wolf's book of badness|1995|130|Infantojuvenil|família||10570565|
+Laços|Domenico Starnone|Ties|2017|144|Romance|casamento,família,romance||12372783|
+Lobinho, na escola de enganacao|Ian Whybrow|Little Wolf's book of badness|1995|130|Infantojuvenil|família||11396760|
 O estado judeu|Theodor Herzl|Jewish State|1896|122|Biografia|história||14993569|
 O Fantasma|Danielle Steel|The Ghost|2000|360|Terror|sobrenatural,romance||4610864|
 O Grande Jogo|David Almond|Kit's Wilderness|2004|188|Terror|sobrenatural,família,aventura||8749531|
 O homem que sabia demais|David Leavitt|The man who knew too much|2005|221|Biografia|tecnologia,história,lgbt||12822733|
 O Museu da Rendição Incondicional|Dubravka Ugrešić|The Museum of Unconditional Surrender|1998|351|Contemporâneo|guerra,contos||14860288|
 Obras completas de Billy the Kid|Michael Ondaatje|The collected works of Billy the Kid|1970|118|Poesia|história||12945551|
-Onda|Suzy Lee|Wave|2017|40|Infantojuvenil|||2647280|
+Onda|Suzy Lee|Wave|2017|40|Infantojuvenil|||12372687|
 Os amantes|John Connolly|The Lovers|2009|360|Suspense|investigação,família||10636644|
 Pecado original|P. D. James|Original sin|2019|640|Suspense|investigação,clássico||14149936|
 Racismo estrutural|Silvio Almeida||2018|255|Não ficção|racismo,sociedade,política||13221281|
@@ -8557,12 +8557,12 @@ A Insurreição Que Vem|Comité invisible|The Coming Insurrection|2010|135|Não 
 A Viagem de Shuna|Hayao Miyazaki|Shuna's Journey|2026|160|Quadrinhos|||15277270|
 Amores do Diabo|Jacques Cazotte|The devil in love|1872|201|Fantasia|investigação||5402032|
 Arte poetica de Q. Horacio Flacco|Horace|The art of poetry|1758|218|Poesia|história||6319284|
-As Doze Tribos de Hattie|Ayana Mathis|Twelve Tribes of Hattie|2014|303|Histórico|família,história||12176841|
+As Doze Tribos de Hattie|Ayana Mathis|Twelve Tribes of Hattie|2014|320|Histórico|família,história||14819167|
 As Outras Pessoas|C. J. Tudor|Other People|2019|304|Suspense|psicologia,clássico||12372628|
 Balada de amor ao vento|Paulina Chiziane||1990|151|Contemporâneo|||13183553|
-Buracos Negros|Stephen Hawking|Black Holes|2016|64|Outro|||15134473|
+Buracos Negros|Stephen Hawking|Black Holes|2016|64|Outro|||9788551000984|
 Caderno de memórias coloniais|Isabela Figueiredo|Notebook of colonial memories|2009|221|Biografia|||12373837|
-Casa da Sabedoria|Jonathan Lyons|House of Wisdom|2011|248|Não ficção|história||7968452|
+Casa da Sabedoria|Jonathan Lyons|House of Wisdom|2011|272|Não ficção|história||12370453|
 Darkdawn: As cinzas da república|Jay Kristoff|Darkdawn|2019|704|Fantasia|clássico||15173993|
 Éramos seis|Maria José Dupré||1943|272|Infantojuvenil|família,drama,clássico||12648970|
 Ideias para adiar o fim do mundo|Ailton Krenak||2019|104|Não ficção|brasil,natureza||15283162|3c7d9c
@@ -8573,7 +8573,7 @@ Nostalgia|Mircea Cărtărescu||2018|416|Contemporâneo|contos||15235055|
 O Amor De Um Homem|Abby Green||2014|183|Romance|romance||15165095|
 O céu que nos oprime|Christine Leunens|Caging Skies|2020|252|Contemporâneo|história||14834390|
 O chalé|Danielle Steel|The Cottage|2002|366|Romance|amizade,romance||11960856|
-O corpo em que nasci|Guadalupe Nettel|Body Where I Was Born, The|2013|175|Histórico|família,juventude,psicologia||12628733|
+O corpo em que nasci|Guadalupe Nettel|Body Where I Was Born, The|2013|176|Histórico|família,juventude,psicologia||14857687|
 O grande massacre de gatos|Robert Darnton|The great cat massacre and other episodes in French cultural history|1984|298|Não ficção|história||13940383|
 O vôo das águias|Patrick Macnee|Flight of Eagles|1992|365|Suspense|guerra,família,aventura||10591203|
 Opio|Jean Cocteau|Opium|1966|176|Autoajuda|hábitos||457899|
@@ -8586,19 +8586,19 @@ Todas as almas|Julián Marías|All Souls|1990|224|Histórico|clássico||598328|
 Um Contrato com Deus|Will Eisner|A contract with God and other tenement stories|1984|200|Quadrinhos|||14422288|
 Uma casa assombrada|Virginia Woolf|A haunted house|1984|313|Contemporâneo|contos||10309128|
 A bolsa amarela|Lygia Bojunga||1976|136|Infantojuvenil|brasil,infância,família||13470796|d7e478
-A Menina dos Livros|Oliver Jeffers|A Child of Books|2018|40|Infantojuvenil|||7876743|
+A Menina dos Livros|Oliver Jeffers|A Child of Books|2018|40|Infantojuvenil|||12372665|
 As obras de Mâncio|Mencius|Mencius|1990|288|Contemporâneo|filosofia||10982832|
-Carne e pedra|Richard Sennett|Flesh and Stone|1994|432|Não ficção|história||106655|
+Carne e pedra|Richard Sennett|Flesh and Stone|1994|432|Não ficção|história||5278314|
 Como a não-violência protege o estado|Peter Gelderloos|How nonviolence protects the state|2010|182|Não ficção|ciência,política,racismo||1655842|
 Doce Traição|Maya Blake|Signed over to Santino|2017|183|Romance|romance,esporte||15149973|
-Enfermagem: Processos, Práticas e Recursos|Edited by Atena Editora||2021||Outro|escola||11521955|
+Enfermagem: Processos, Práticas e Recursos|Edited by Atena Editora||2021||Outro|escola||11571325|
 Fábulas de identidade|Northrop Frye|Fables of identity|1963|264|Poesia|mitologia,filosofia,história||9402644|
 Férias de Maigret, As|Georges Simenon|Maigret's Holiday|1951|192|Suspense|investigação,crime||977444|
 Goth|Otsu-ichi||2025|320|Suspense|investigação||15141001|
 Ilha dos Cães|Patricia Cornwell|Isle of Dogs|2001|390|Suspense|investigação||6932640|
 K© Iz Tuk?|Carson Ellis|Du Iz Tak?|2016|48|Infantojuvenil|||7879497|
 Missão no Árctico|Alistair MacLean|Ice Station Zebra|1969|262|Ficção científica|aventura,clássico||14984946|
-Noah Foge De Casa|John Boyne|Noah Barleywater Runs Away|2011|240|Fantasia|magia,aventura||11686744|
+Noah Foge De Casa|John Boyne|Noah Barleywater Runs Away|2011|200|Fantasia|magia,aventura||9788535919493|
 O Caderno|José Saramago|The notebook|2009|224|Biografia|política||12372577|
 O despertar do principe|Colleen Houck|Reawakened|2015|393|Infantojuvenil|mitologia,sobrenatural,família,aventura||11477216|
 O diário de Asta|Ruth Rendell|Asta's book|1994|437|Suspense|investigação,crime,família||7265584|
@@ -8614,7 +8614,7 @@ Todos os nomes|José Saramago||1997|336|Contemporâneo|sociedade,solidão,misté
 Um Romance Proibido|Anna DePalo|An Improper Affair|2008|183|Romance|romance||15160430|
 Uma menina estranha|Temple Grandin||1999|193|Biografia|||6729958|
 Vigilante: My Hero Academia Illegals vol. 05|Anri Yoshi|My Hero Academia|2021|192|Infantojuvenil|||11888014|
-Vitória, a rainha|Julia Baird|Victoria the Queen||696|Biografia|realeza,história||13057167|
+Vitória, a rainha|Julia Baird|Victoria the Queen||696|Biografia|realeza,história||12506866|
 A batalha do Apocalipse|Eduardo Spohr||2007|586|Fantasia|anjos,guerra,aventura||7021516|
 A ilustre casa de Ramires|Eça de Queirós|The illustrious house of Ramires|1900|457|Infantojuvenil|humor||9845975|
 A princesa apaixonada|Meg Cabot|Princess in Love|2002|255|Infantojuvenil|realeza,humor,filosofia,romance||13197912|
@@ -8625,7 +8625,7 @@ Auto da Barca do Inferno|Gil Vicente||1517|80|Clássico|religião,humor,morte||1
 Beleza Impura|Sharon Kendrick|A tainted beauty|2012|183|Romance|casamento,romance||15210760|
 Caim|José Saramago||2009|181|Outro|escola||9642663|
 Carrasco|Faye Kellerman|Hangman|2016|384|Suspense|investigação||15102932|
-Confissoes do Impostor Felix Krull|Thomas Mann|Confessions of Felix Krull, confidence man|1955|408|Contemporâneo|||13468690|
+Confissoes do Impostor Felix Krull|Thomas Mann|Confessions of Felix Krull, confidence man|1955|384|Contemporâneo|||12370435|
 Cuba Libre|Elmore Leonard||2000|405|Suspense|guerra,aventura,história||11397156|
 Dá uma ajuda|Donald J. Sobol|Encyclopedia Brown Lends a Hand|1974|96|Suspense|investigação||2325096|
 Dexter|Jeffry P. Lindsay||2010|270|Suspense|crime||12512857|
@@ -8638,16 +8638,16 @@ Java para leigos|Aaron E. Walsh|Java for dummies|1996|381|Não ficção|tecnolog
 Livros e os Dias, Os|Alberto Manguel|A reading diary|2005|224|Contemporâneo|||181911|
 Meu crespo é de rainha|Bell Hooks|Happy to be nappy|1999||Infantojuvenil|||12568619|
 Mr Gwyn|Alessandro Baricco||2011|183|Contemporâneo|psicologia||12728829|
-Naquele Dia|Dennis Lehane|Given Day|2008|724|Suspense|investigação,família,psicologia||13440896|
-No jardim do Ogro|Leïla Slimani|Adèle||240|Romance|casamento,psicologia,romance||8797848|
+Naquele Dia|Dennis Lehane|Given Day|2008|720|Suspense|investigação,família,psicologia||12370376|
+No jardim do Ogro|Leïla Slimani|Adèle||224|Romance|casamento,psicologia,romance||12919319|
 O Amor Pode Esperar|Katherine Applegate|Sharing Sam|1995|144|Infantojuvenil|amizade,romance||15163981|
 O cortiço|Aluísio Azevedo||1890|240|Literatura brasileira|clássico,sociedade||8176059|af6734
-O evangelho segundo Jesus Cristo|José Saramago||1991|464|Contemporâneo|religião,história,filosofia||10781763|
+O evangelho segundo Jesus Cristo|José Saramago||1991|445|Contemporâneo|religião,história,filosofia||7427765|
 O Presente Do Amor|Diane Schwemm|Don't Say Goodbye|2004|152|Infantojuvenil|juventude||15164048|
-O verão sem homens|Siri Hustvedt|The summer without men|2013|216|Contemporâneo|psicologia||10370816|
+O verão sem homens|Siri Hustvedt|The summer without men|2013|216|Contemporâneo|psicologia||12370410|
 Os escrúpulos de Maigret|Georges Simenon|Maigret has scruples|1959|183|Suspense|investigação||12686716|
 Paddington tenta ajudar|Michael Bond|Paddington Helps Out|1997|136|Infantojuvenil|aventura||15218269|
-Regras da Arte, As|Pierre Bourdieu|The rules of art|2000|408|Contemporâneo|filosofia,política,história||1518022|
+Regras da Arte, As|Pierre Bourdieu|The rules of art|2000|410|Contemporâneo|filosofia,política,história||8530096|
 Romanceiro da Inconfidência|Cecília Meireles||1953|200|Literatura brasileira|clássico,história,política|||
 Segredos Obscuros|Michael Hjorth|Dark secrets|2015|544|Suspense|investigação,crime,juventude,psicologia||15261161|
 Tri©Øngulo|Mac Barnett|Triangle|2017|54|Infantojuvenil|amizade,humor||8598554|
@@ -8660,12 +8660,12 @@ A escrava Isaura|Bernardo Guimarães||1875|208|Literatura brasileira|clássico,r
 A reliquia|Eça de Queirós|The relic|1887|316|Histórico|||13865273|
 A Traição dos Intelectuais|Julien Benda|The Treason of the Intellectuals|2007|284|Não ficção|filosofia,política||15262648|
 A transcendência do Ego|Jean-Paul Sartre|The transcendence of the ego|2013|72|Não ficção|||15246754|
-Administração: Organização, Direção e Controle da Atividade Organizacional 2|Edited by Atena Editora||2021||Outro|escola||11401333|
+Administração: Organização, Direção e Controle da Atividade Organizacional 2|Edited by Atena Editora||2021||Outro|escola||11570970|
 Anjos Rebeldes, Os|Robertson Davies|The rebel angels|2000|381|Histórico|contos||5278233|
 Ânsia De Viver|Danielle Steel|Wanderlust|1987|411|Romance|família,romance||15167893|
-As crônicas de medusa|Stephen Baxter|Medusa Chronicles|2016|412|Ficção científica|espaço,aventura,tecnologia||9932205|
+As crônicas de medusa|Stephen Baxter|Medusa Chronicles|2016|416|Ficção científica|espaço,aventura,tecnologia||14404415|
 Brancura|Jon Fosse|A Shining|2023|64|Contemporâneo|||15162887|
-Churchill & Orwell|Thomas E. Ricks|Churchill and Orwell|2019|352|Biografia|guerra,política,história||8457528|
+Churchill & Orwell|Thomas E. Ricks|Churchill and Orwell|2019|352|Biografia|guerra,política,história||12370181|
 Clarice|Nádia Battella Gotlib||1995|493|Biografia|||14001883|
 Continente Selvagem|Keith Lowe|Savage Continent|2017|520|Não ficção|história||12372611|
 Contos Moçambicanos do vale do Zambeze|Lourenço Joaquim da Costa Rosário||2001|96|Contemporâneo|||6995419|
@@ -8708,7 +8708,7 @@ Balthazar|Lawrence Durrell||1964|250|Histórico|guerra,amizade,romance,clássico
 Carta a D|Julie Rose|Letter to D|2018|104|Biografia|família,filosofia||15088425|
 Casa velha|Machado de Assis||1952|183|Literatura brasileira|história||10737739|
 Clea|Lawrence Durrell||1961|290|Romance|psicologia,romance,clássico||14931419|
-Como a Democracia Chega ao Fim|David Runciman|How Democracy Ends||249|Não ficção|política||14291750|
+Como a Democracia Chega ao Fim|David Runciman|How Democracy Ends||256|Não ficção|política||12370957|
 Dinheiro queimado|Ricardo Piglia|Money to burn|1997|179|Suspense|||7952482|
 Esaú e Jacó|Machado de Assis||1904|192|Literatura brasileira|romance,clássico,política,família||7975580|
 FULL HOUSE - A Difusão da Excelência de Platão a Darwin -|Stephen Jay Gould|Full House||244|Não ficção|filosofia,ciência,história||10011588|
@@ -8723,8 +8723,8 @@ O homem que matou Getúlio Vargas|Jô Soares||1998|342|Contemporâneo|política,
 O mundo está cheio de mulheres|Jackie Collins|The world is full of divorced women|1975|256|Contemporâneo|||8583579|
 O povo brasileiro|Darcy Ribeiro||1995|470|Literatura brasileira|história,brasil,sociedade,clássico||3842030|
 O primo Basílio|Eça de Queirós||1878|456|Clássico|casamento,sociedade||14376033|
-O Último Suspiro de César|Sam Kean|Caesar's Last Breath|2019|373|Não ficção|história||14820368|
-Os egípcios|Isaac Asimov|The Egyptians|2019|288|Infantojuvenil|história||12369556|
+O Último Suspiro de César|Sam Kean|Caesar's Last Breath|2019|384|Não ficção|história||12370180|
+Os egípcios|Isaac Asimov|The Egyptians|2019|288|Infantojuvenil|história||9786555354546|
 Os inquilinos|Bernard Malamud|The tenants|1971|230|Contemporâneo|||224735|
 Polaroids de figuras extintas|Douglas Coupland|Polaroids from the Dead|1996|198|Não ficção|história||13080969|
 Porque será que Os Romanos Usavam Togas|Fiona MacDonald|I wonder why Romans wore togas and other questions about Ancient Rome|2000|32|Infantojuvenil|história||500145|
@@ -8734,7 +8734,7 @@ Sagarana|João Guimarães Rosa||1946|416|Literatura brasileira|sertão,contos||1
 Vida e mortes de Faustino Cavaco ; organização de Rogério Rodrigues|Faustino Cavaco||1988|516|Biografia|||6858296|
 1889|Laurentino Gomes||2013|416|Não ficção|brasil,história,política||13896261|
 A chave de Salomão|José Rodrigues dos Santos||2014|622|Suspense|||13293132|
-A desumanização|Valter Hugo Mãe||2013|233|Contemporâneo|família,psicologia||12694849|
+A desumanização|Valter Hugo Mãe||2013|233|Contemporâneo|família,psicologia||12370346|
 A independência de Uma Mulher|Colleen McCullough|The independence of Miss Mary Bennet|2008|511|Histórico|história,romance||10765748|
 A pele de onagro|Honoré de Balzac|La peau de chagrin|1952|154|Romance|romance||8230685|
 A vida verdadeira de Domingos Xavier|José Luandino Vieira|The real life of Domingos Xavier|1974|128|Contemporâneo|||12578124|
@@ -8742,9 +8742,9 @@ A voz interior do amor|Henri J. M. Nouwen|The inner voice of love|1996|111|Não 
 Albertine Desaparecida|Reynaga Elias|Sweet Cheat Gone|2022|379|Contemporâneo|||12458744|
 Astérix e a Transitálica Vol. 37|Jean-Yves Ferri|Asterix and the Chariot Race|2017|48|Quadrinhos|humor||13128605|
 Autodomínio e o destino com os ciclos da vida|Harvey Spencer Lewis|Self Mastery and Fate with the Cycles of Life|1975|158|Autoajuda|||8155940|
-Cara, Cadê Meu País?|Michael Moore|Dude, where's my country?|2003|249|Terror|guerra,humor,política||6943973|
+Cara, Cadê Meu País?|Michael Moore|Dude, where's my country?|2003|288|Terror|guerra,humor,política||12058569|
 Cathedral|Nelson DeMille||1981|575|Terror|investigação,política||285292|
-Depois da Queda|Dennis Lehane|Since We Fell|2018|418|Suspense|psicologia||8367963|
+Depois da Queda|Dennis Lehane|Since We Fell|2018|432|Suspense|psicologia||12369948|
 Desejo Profundo|Maisey Yates|The prince's pregnant mistress|2017|183|Romance|realeza,casamento,romance||15211868|
 Diário|Etty Hillesum|An interrupted life|1983|281|Biografia|filosofia||6518708|
 Dr. Fischer de Genebra, ou A festa da bomba = Doctor Fischer of Geneva|Graham Greene|Doctor Fischer of Geneva, or, The bomb party|1980|143|Contemporâneo|||10397103|
@@ -8755,7 +8755,7 @@ Ilundo :espíritos e ritos angolanos|Oscar Ribas||1958|146|Não ficção|religi�
 Mar morto|Jorge Amado||1936|272|Contemporâneo|história||15273880|
 Mentiras e Verdades|Abby Green|Fonseca's Fury|2016|183|Romance|romance||15165394|
 Mountolive|Lawrence Durrell||1961|320|Contemporâneo|clássico||96036|
-O Beijo|Danielle Steel|The Kiss|2002|435|Romance|romance||6637098|
+O Beijo|Danielle Steel|The Kiss|2002|408|Romance|romance||12188318|
 O Castelo de Gelo|Tarjei Vesaas|The ice palace|1964|176|Outro|escola||14562122|
 O livro de Eva|Constance Beresford-Howe|The book of Eve|2003|191|Infantojuvenil|||10269125|
 O mundo pós-aniversário|Lionel Shriver|Post-Birthday World|2009|542|Romance|família,romance||12940054|
@@ -8767,15 +8767,15 @@ Orestes|Eurípides||1982|448|Poesia|mitologia||1131225|
 Os cadernos de don Rigoberto|Mario Vargas Llosa|The Notebooks of Don Rigoberto|1997|310|Contemporâneo|||12567572|
 Os Cárpatos no Nosso Jardim|Janet Frame|The Carpathians|1988|294|Contemporâneo|||15214021|
 Poesia|Ezra Pound|Selected poems|1983|186|Poesia|||376579|
-Recordações da minha inexistência|Rebecca Solnit|Recollections of My Non-Existence|2021|256|Biografia|||13938217|
+Recordações da minha inexistência|Rebecca Solnit|Recollections of My Non-Existence|2021|256|Biografia|||12370000|
 Rinha de galos|María Fernanda Ampuero|Cockfight|2021|128|Contemporâneo|||10227192|
 Seus Desejos, Uma Ordem|Maureen Child|Whatever Reilly wants--|2011|183|Romance|família,romance||15219801|
 Sushi|Marian Keyes|Sushi for Beginners|2001|471|Romance|amizade,humor,romance||14895905|
 Velhos costumes do meu sertão|Juvenal Lamartine||1965|134|Não ficção|||8755954|
 1822|Laurentino Gomes||2010|400|Não ficção|brasil,história,política||14392869|
-A descoberta do mundo|Clarice Lispector||1984|693|Literatura brasileira|história||12700373|
+A descoberta do mundo|Clarice Lispector||1984|781|Literatura brasileira|história||4919068|
 A Estranha Ordem das Coisas|Antonio R. Damasio|The Strange Order of Things|2017|384|Não ficção|||14423425|
-A Louca dos Gatos|Sarah Andersen|Herding Cats|2018|112|Quadrinhos|juventude,humor||8839503|
+A Louca dos Gatos|Sarah Andersen|Herding Cats|2018|112|Quadrinhos|juventude,humor||12370575|
 A vendedora de prosa|Daniel Pennac|Write to Kill|1999|288|Suspense|investigação,família,romance||914978|
 Agora que você já sabe|Betty Fairchild|Now that you know|1979|228|Não ficção|família,lgbt||5403474|
 Alex Através do Espelho|Alex Bellos|The grapes of math|2015|384|Não ficção|||12374728|
@@ -8791,8 +8791,8 @@ Corda bamba|Lygia Bojunga||1979|120|Infantojuvenil|infância,superação,drama||
 De amor e amizade|Clarice Lispector||2010|141|Infantojuvenil|||14097543|
 Filhos do Eden|Eduardo Spohr||2011||Fantasia|||10846699|
 Fúria de Maigret, A|Ros Schwartz|Maigret Gets Angry|1965|138|Suspense|investigação||116309|
-Inglaterra, inglaterra -|Julian Barnes|England, England|1999|272|Contemporâneo|aventura,política,história||10618899|
-Inverno de Praga|Madeleine Korbel Albright|Prague Winter|2014|467|Biografia|guerra,família,infância,história||12560578|
+Inglaterra, inglaterra -|Julian Barnes|England, England|1999|275|Contemporâneo|aventura,política,história||225823|
+Inverno de Praga|Madeleine Korbel Albright|Prague Winter|2014|480|Biografia|guerra,família,infância,história||14552128|
 Investigações lógicas|Edmund Husserl|Logical investigations|1900|877|Não ficção|filosofia||825995|
 J. K. Rowling|Sean Smith||2002|224|Fantasia|||74711|
 Ja ne precisa de ajuda|Joy Fielding|See Jane run|1994|496|Suspense|investigação,psicologia||529797|
@@ -8805,7 +8805,7 @@ O Livro de Horas|Rainer Maria Rilke|The book of hours|2009|365|Poesia|||14587861
 O Mistério De Uma Flor|Nora Roberts|Irish Rose|2014|287|Romance|romance||15165072|
 O Rei em Lisboa|Henry Patterson|To Catch a King|1980|304|Suspense|guerra,aventura||11730227|
 O sacrifício|Joe Hill|King Sorrow|2026|784|Terror|||15212329|
-O Sol Vermelho|Marion Zimmer Bradley|The Bloody Sun|1993|416|Ficção científica|||683290|
+O Sol Vermelho|Marion Zimmer Bradley|The Bloody Sun|1993|408|Ficção científica|||12033594|
 Os criadores|Daniel J. Boorstin|The Creators|1993|811|Não ficção|história||420579|
 Os cus de Judas|António Lobo Antunes|South of nowhere|1979|217|Histórico|ciência,história||14422818|
 Os Supridores|José Falero||2019|302|Outro|escola||12373761|
@@ -8821,11 +8821,11 @@ Vamos salvar o coelhinho|Nick Butterworth|The rescue party|1993|32|Infantojuveni
 Vencedor Do Coração|Maureen Child|The last reilly standing|2011|183|Romance|romance||15219802|
 Verão|Greg Bear|Dinosaur Summer|1998|325|Ficção científica|aventura||15248757|
 Verão no aquário|Lygia Fagundes Telles||1973|187|Outro|escola||12210950|
-ZeroZeroZero|Roberto Saviano|Zero Zero Zero|2014|401|Não ficção|crime,dinheiro||14263330|
-A Ciência da Sorte|Adam Kucharski|The Perfect Bet|2017|271|Não ficção|||12137979|
-A coragem da desesperanca|Slavoj Žižek|Courage of Hopelessness|2017|160|Não ficção|filosofia,política||8879883|
+ZeroZeroZero|Roberto Saviano|Zero Zero Zero|2014|444|Não ficção|crime,dinheiro||10310689|
+A Ciência da Sorte|Adam Kucharski|The Perfect Bet|2017|288|Não ficção|||12370143|
+A coragem da desesperanca|Slavoj Žižek|Courage of Hopelessness|2017|319|Não ficção|filosofia,política||12370163|
 A noite escura e mais eu|Lygia Fagundes Telles||1995|205|Literatura brasileira|||3842013|
-A viagem do elefante|José Saramago|Elephant's Journey|2008|260|Contemporâneo|história||14422894|
+A viagem do elefante|José Saramago|Elephant's Journey|2008|258|Contemporâneo|história||14422894|
 Abusado|Caco Barcellos||2003|464|Não ficção|crime,brasil,jornalismo||14204051|
 Acidente|Danielle Steel|Accident|1994|318|Romance|família,juventude,romance||9850307|
 Amigos|Eric Carle|Friends|2014||Infantojuvenil|amizade||9408611|
@@ -8839,7 +8839,7 @@ Clara dos Anjos|Lima Barreto||1948|170|Literatura brasileira|clássico,racismo,r
 Como Escrever Histórias|Raoni Marqs||2016|191|Outro|escola||12553789|
 Desaparecidas|Tess Gerritsen|Vanish|2012|474|Contemporâneo|investigação||15284388|
 Destino|Danielle Steel|Lightning|1995|382|Romance|casamento,família,psicologia,romance||10747887|
-Desvendando o Cosmo|Ian Stewart|Calculating the Cosmos|2019|352|Não ficção|espaço,ciência||12698056|
+Desvendando o Cosmo|Ian Stewart|Calculating the Cosmos|2019|352|Não ficção|espaço,ciência||12370192|
 Dezenove Luas|Margaret Stohl|Beautiful Redemption|2013|322|Infantojuvenil|sobrenatural||15167319|
 Do mundo fechado ao universo infinito|Alexandre Koyré|From the closed world to the infinite universe|1957|269|Não ficção|filosofia,ciência,história||8640550|
 Filoctetes|Sófocles|Philoctetes|1979|126|Poesia|mitologia,guerra,clássico||849727|
@@ -8848,7 +8848,7 @@ Guinness World Recordes 2005|Claire Folkard|Guinness world records, 2005|2005|28
 História das mulheres no Brasil|Mary Del Priore||1997|678|Não ficção|história||8332812|
 Historia de Gil Braz de Santilhana|Alain-René Lesage|The adventures of Gil Blas of Santillane|1782|284|Clássico|aventura||1788890|
 Hunter x Hunter vol. 03|Ayako Koike|Hunter × Hunter, Volume 3|2021|192|Quadrinhos|magia,aventura,psicologia||11887464|
-Little Lit|Art Spiegelman|Folklore & fairy tale funnies|2000|64|Infantojuvenil|||24899|
+Little Lit|Art Spiegelman|Folklore & fairy tale funnies|2000|64|Infantojuvenil|||9788535903997|
 Matilda na cidade|Christianna Brand|Nurse Matilda goes to town|2006|110|Fantasia|humor||14565802|
 Menino de engenho|José Lins do Rego||1932|160|Literatura brasileira|clássico,infância,família,história||15660166|
 Meu Suposto Namorado|Elizabeth Winfrey|My So-Called Boyfriend|2002|160|Romance|romance||15163928|
@@ -8858,7 +8858,7 @@ O Homem que Passeia|Jiro Taniguchi|The Walking Man|2017|244|Quadrinhos|||1188838
 O presente|Danielle Steel|The Gift|1994|252|Romance|juventude,morte,romance||8023598|
 O quase fim do mundo|Pepetela||2008|439|Contemporâneo|||15231566|
 O sapo bocarrão|Keith Faulkner|The wide-mouthed frog|1996||Infantojuvenil|||13520150|
-O Sonho De Mendeleiev|Paul Strathern|Mendeleyev's Dream|2002|308|Biografia|história||177235|
+O Sonho De Mendeleiev|Paul Strathern|Mendeleyev's Dream|2002|320|Biografia|história||12373810|
 O sonho dos heróis|Adolfo Bioy Casares|The Dream of Heroes|2005|208|Contemporâneo|||15229756|
 O vale das cobras|Hergé|The valley of the Cobras|1986|52|Quadrinhos|aventura||13316160|
 Overnight tapachula|Alberto Martins Torres||1985|247|Biografia|||5614614|
@@ -8876,16 +8876,16 @@ A Filha de Vercingétorix|Jean-Yves Ferri|Asterix and the Chieftain's Daughter|2
 A jangada de pedra|José Saramago||1986|320|Contemporâneo|||8176060|
 A nova desordem digital|D. Weinberg|Everything Is Miscellaneous|2007|273|Não ficção|psicologia,trabalho,tecnologia||12480825|
 A Ovelha Negra e Outras Fábulas|Augusto Monterroso|The Black Sheep And Other Fables|2014|96|Não ficção|||15111243|
-Agosto|Rubem Fonseca||1990|560|Literatura brasileira|romance,história,política,adulto||9327852|
+Agosto|Rubem Fonseca||1990|560|Literatura brasileira|romance,história,política,adulto||15286203|
 Algemas De Sedução|Caitlin Crews|Traded to the Desert Sheikh|2016|183|Romance|romance||15165141|
-Aniversario de Asterix e Obelix|René Goscinny|Asterix & Obelix's Birthday|2009|56|Quadrinhos|||10833925|
+Aniversario de Asterix e Obelix|René Goscinny|Asterix & Obelix's Birthday|2009|56|Quadrinhos|||8586343|
 As barbas do imperador|Lilia Moritz Schwarcz||1998|623|Biografia|brasil,história,realeza||9951262|
 As fenícias|Eurípides|The Phoenissae|1975|673|Poesia|mitologia,história||337433|
 As vidas de Chico Xavier|Marcel Souto Maior||1994|270|Biografia|religião||14345292|
-Asas da Loucura|Paul Hoffman|Wings of madness|2003|369|Infantojuvenil|história||546250|
+Asas da Loucura|Paul Hoffman|Wings of madness|2003|326|Infantojuvenil|história||9367534|
 Borboleta Tatuada, A|Philip Pullman|Butterfly Tattoo|2004|192|Suspense|investigação,psicologia,romance||11081510|
 Chuva de verão|Marguerite Duras|Summer rain|1991|144|Contemporâneo|família||14384|
-Comédia Infantil|Henning Mankell|Chronicler of the winds|1995|256|Contemporâneo|ciência||167497|
+Comédia Infantil|Henning Mankell|Chronicler of the winds|1995|256|Contemporâneo|ciência||5279694|
 Decompondo o arco-íris|Richard Dawkins|Unweaving the Rainbow|1999|352|Não ficção|filosofia,ciência||393017|
 Despareceu um carro dos bombeiros|Maj Sjöwall|The fire engine that disappeared||213|Suspense|investigação,crime||9827822|
 Diamante Imperfeito|Susan Stephens|The flaw in his diamond|2014|183|Romance|romance||15210235|
@@ -8903,7 +8903,7 @@ Limpa|Alia Trabucco Zerán|Clean|2023|232|Contemporâneo|||15092097|
 Maigret e o Homem do Banco|Georges Simenon|Maigret and the Man on the Bench|1953|181|Suspense|investigação,crime||115684|
 Maigret e o negociante de vinhos|Eileen Ellenbogen|Maigret and the wine merchant|1970|158|Suspense|investigação,crime||12691260|
 Max e os felinos|Moacyr Scliar||1981|160|Literatura brasileira|romance,guerra,história,sobrevivência||297325|
-Memorial de Aires|Machado de Assis||1908|200|Literatura brasileira|romance,clássico,psicológico,história||2664649|
+Memorial de Aires|Machado de Assis||1908|200|Literatura brasileira|romance,clássico,psicológico,história||12995137|
 Morri para viver|Andressa Urach||2015|240|Biografia|||13841787|
 Muito longe de casa|Paul Bowles|Too Far from Home|1992|568|Contemporâneo|contos||46254|
 Não é errado falar assim!|Marcos Bagno||2010|315|Não ficção|||13835289|
@@ -8912,16 +8912,16 @@ Nome de toureiro|Luis Sepúlveda|The name of a bullfighter|1994|189|Suspense|ave
 Nossa maior dádiva|Henri J. M. Nouwen|Our Greatest Gift|1994|102|Contemporâneo|religião,morte||5490280|
 O Banqueiro Anarquista|Fernando Pessoa|Anarchist Banker|1965|68|Contemporâneo|||14821550|
 O caderno rosa de Lori Lamby|Hilda Hilst||1990|86|Outro|escola||7315974|
-O Corpo|Bill Buford|The body|2004|256|Contemporâneo|família,psicologia,contos||95631|
+O Corpo|Bill Buford|The body|2004|256|Contemporâneo|família,psicologia,contos||12370363|
 O despertar de Jalna|Mazo de la Roche|The building of Jalna|1968|366|Contemporâneo|família||6970831|
 O Japão é um Lugar Estranho|Sir Peter Carey|Wrong about Japan|2004|176|Quadrinhos|família,história||15227605|
 O século de Schnitzler|Peter Gay|Schnitzler's century|2002|352|Não ficção|história||15111038|
 O último voo do flamingo|Mia Couto||2000|272|Contemporâneo|guerra,sociedade,magia||900721|
 Os Caminhos Do Amor|Barbara Cartland|Signpost to Love|2014|136|Histórico|história,romance||15214039|
 Os Doze Trabalhos de Asterix|René Goscinny|Twelve Tasks of Asterix|1976|56|Quadrinhos|história||2394506|
-Os Maiores Problemas Mátematicos de Todos Os Tempo|Ian Stewart|The Great Mathematical Problems|2014|340|Não ficção|história||7853208|
-Os Misterios dos Numeros|Marcus du Sautoy|Number Mysteries|2013|304|Não ficção|||10792154|
-Os Planetas|Dava Sobel|The Planets|2005|288|Não ficção|||109368|
+Os Maiores Problemas Mátematicos de Todos Os Tempo|Ian Stewart|The Great Mathematical Problems|2014|352|Não ficção|história||12370460|
+Os Misterios dos Numeros|Marcus du Sautoy|Number Mysteries|2013|304|Não ficção|||12369522|
+Os Planetas|Dava Sobel|The Planets|2005|276|Não ficção|||12373771|
 Poesia completa|Cecília Benevides de Carvalho Meireles||1994|1956|Outro|escola||15105687|
 Raízes judaicas no Brasil|Flávio Mendes Carvalho||1992|416|Outro|||5763682|
 Ripley debaixo de agua|Patricia Highsmith|Ripley under water|1994|309|Suspense|investigação,crime||420733|
@@ -8946,7 +8946,7 @@ Angélica|Lygia Bojunga||1975|140|Infantojuvenil|infância,família,drama||33505
 Angola Janga|Marcelo D'Salete||2017|430|Quadrinhos|racismo,história,guerra||10887880|
 Apaixonada|Dixie Browning|East of today|1983|158|Romance|romance||15248522|
 As Traquínias|Sófocles|Women of Trachis|1984|66|Contemporâneo|mitologia||1534839|
-Bisa Bia, Bisa Bel|Ana Maria Machado||1981|100|Infantojuvenil|família,infância,contos||1645072|
+Bisa Bia, Bisa Bel|Ana Maria Machado||1981|100|Infantojuvenil|família,infância,contos||10496543|
 Botânica|Aylthon Brandão Joly||1966|634|Infantojuvenil|||6296329|
 Brian Wildsmith's Quantos Animais Sao?|Brian Wildsmith|Animals to Count|2003||Infantojuvenil|||2123749|
 Canção de Mim Mesmo|Walt Whitman|Song of Myself|1950|112|Poesia|||10808322|
@@ -8960,14 +8960,14 @@ Em Algum Lugar nas Estrelas|Clare Vanderpool|Navigating Early|2016|288|Infantoju
 Enigma na escuridão|Ruth Rendell|A sleeping life|1978|206|Suspense|investigação||70595|
 Eu Quero a Lua|Jonathan Emmett|Bringing down the moon|2016|32|Infantojuvenil|||14533503|
 Final De Verão|Danielle Steel|Summer's End|1996|318|Romance|casamento,romance||15167900|
-Futebol|Alex Bellos||2002|416|Contemporâneo|história,esporte||844024|
-Globalização|Joseph E. Stiglitz|Making Globalization Work|2007|374|Não ficção|||6962234|
+Futebol|Alex Bellos||2002|407|Contemporâneo|história,esporte||5281092|
+Globalização|Joseph E. Stiglitz|Making Globalization Work|2007|384|Não ficção|||12369763|
 Hippolyto de Seneca, e Fedra de Racine|Sêneca|Phaedra|1813|122|Clássico|mitologia||565506|
 História secreta do Brasil|Vitor Manuel Adrião||2004|421|Não ficção|mitologia,história||5478900|
 Histórias que os jornais não contam|Moacyr Scliar||2009|180|Outro|escola||13637383|
 Homens Sedutores|Elise Title|Valentine Bachelors|1995|223|Contemporâneo|||15160236|
 Hotel|Nelson Andrade||1999|246|Não ficção|||4920533|
-Ilíada|Homero|Ilias|-750|560|Clássico|guerra,mitologia,história||643208|
+Ilíada|Homero|Ilias|-750|560|Clássico|guerra,mitologia,história||12919407|
 Impossivel|Danielle Steel|Impossible|2005|324|Romance|romance||240170|
 Incidente em Antares|Erico Verissimo||1971|420|Literatura brasileira|romance,sobrenatural,política,história||9938112|
 J.b|Archibald MacLeish||1957|113|Contemporâneo|religião||4679058|
@@ -8975,8 +8975,8 @@ Jóia Sem Preço|Catherine George|Under the Brazilian Sun|2012|183|Romance|roman
 Lavoura arcaica|Raduan Nassar||1975|196|Contemporâneo|||6769901|
 Lendo imagens|Alberto Manguel|Reading pictures|2001|352|Não ficção|psicologia||230519|
 Maigret e os crimes do cais|Georges Simenon|Lock No. 1|1933|151|Suspense|investigação||12702857|
-Menina bonita do laço de fita|Ana Maria Machado||1986|30|Infantojuvenil|infância,racismo,contos||7150381|
-Mérito|Rachel Cusk|Kudos|2021|240|Contemporâneo|família,psicologia||14802858|
+Menina bonita do laço de fita|Ana Maria Machado||1986|30|Infantojuvenil|infância,racismo,contos||14624330|
+Mérito|Rachel Cusk|Kudos|2021|240|Contemporâneo|família,psicologia||12369607|
 Mestre das Chamas|Joe Hill||2024|640|Ficção científica|distopia,psicologia||15123939|
 Morte na Alta Sociedade|Georges Simenon|Maigret in society|1962|121|Suspense|investigação||15235417|
 Mortos famosos|Ben Elton|Dead Famous|2001|381|Suspense|investigação,humor||366685|
@@ -9034,7 +9034,7 @@ Como Obelix Caiu no Caldeirão do Druída Quando Era Pequeno|René Goscinny|How 
 Conte-me seus sonhos|Sidney Sheldon||1999|348|Suspense|crime||8167713|
 Contos orientais|Marguerite Yourcenar|Oriental tales|1986|158|Biografia|contos||13251760|
 Criatividade e dependência na civilização industrial|Celso Furtado|Accumulation and Development|1978|181|Não ficção|tecnologia,história||4368664|
-De Primatas a Astronautas|Leonard Mlodinow|The upright thinkers|2015|352|Não ficção|história||12607712|
+De Primatas a Astronautas|Leonard Mlodinow|The upright thinkers|2015|416|Não ficção|história||12370109|
 Debaixo da minha pele|Doris Lessing|Under My Skin|1994|455|Biografia|||10747007|
 Desejo|Elfriede Jelinek|Lust|2013|240|Romance|história,romance||14433711|
 Do It For Me, Please!|Jay Vaughn||2023||Infantojuvenil|família||14721026|
@@ -9048,7 +9048,7 @@ Flicts|Ziraldo||1969|40|Infantojuvenil|infância,contos,amizade||3344596|
 Formação do Brasil contemporâneo|Caio Prado Júnior||1942|400|Não ficção|brasil,história,política|||
 Fundamentos de Matemática Elementar|Osvaldo Dolce||1993||Outro|||13570823|
 História Da Inglaterra|Jane Austen|The History of England|2019|64|Infantojuvenil|humor,história,contos,clássico||11644988|
-Infinitesimal|Amir Alexander||2016|352|Não ficção|história||10375559|
+Infinitesimal|Amir Alexander||2016|368|Não ficção|história||12370120|
 Isola|Allegra Goodman||2026|512|Histórico|sobrevivência||15143409|
 Jogo Perigoso|Sharon Kendrick|Playing the Greek's Game|2012|183|Romance|romance||15210748|
 Juntos Para Sempre|Cameron Dokey|TOGETHER FOREVER|1997|166|Contemporâneo|||15163753|
@@ -9070,8 +9070,8 @@ O homem sem talento|Yoshiharu Tsuge||2019|240|Quadrinhos|||11881637|
 O mulato|Aluísio Azevedo||1881|250|Literatura brasileira|clássico,racismo,sociedade,drama||12905849|
 O natal maravilhoso do bolinha|Eric Hill|Spot's magical Christmas||26|Infantojuvenil|||11718791|
 O Outro Lado da Bola|Alvaro Campos||2018|216|Contemporâneo|esporte||12385405|
-O Professor do Desejo|Philip Roth|The professor of desire|2013|263|Contemporâneo|||10832417|
-O Rei Artur - e os Cavaleiros da Tavola Redonda|Rosalind Kerven|King Arthur|2019|64|Infantojuvenil|||552070|
+O Professor do Desejo|Philip Roth|The professor of desire|2013|263|Contemporâneo|||12370399|
+O Rei Artur - e os Cavaleiros da Tavola Redonda|Rosalind Kerven|King Arthur|2019|64|Infantojuvenil|||12370745|
 O sapo está com medo|Max Velthuijs|Frog is frightened|1995|22|Infantojuvenil|||11484095|
 O seminário|Jacques Lacan|The Seminar of Jacques Lacan: Book I|1986|366|Outro|||8703566|
 O Vestido|Carlos Herculano Lopes||2004|199|Contemporâneo|||4920990|
@@ -9079,11 +9079,11 @@ Oito Regras Simples para Namorar com a Minha Filha|W. Bruce Cameron|8 Simple Rul
 Os donos do poder|Raymundo Faoro||1958|832|Não ficção|brasil,história,política||15132612|
 Os sarilhos perseguem-me|Ross Macdonald|Trouble Follows Me|1972|196|Suspense|investigação,crime||15143947|
 Pedro E O Capitan|Mario Benedetti|Pedro and the captain||100|Suspense|||12872258|
-Prazer em queimar|Ray Bradbury|A Pleasure To Burn|2020|416|Ficção científica|história||15123950|
+Prazer em queimar|Ray Bradbury|A Pleasure To Burn|2020|416|Ficção científica|história||9786555670127|
 Prova|Ágota Kristóf|The proof||154|Contemporâneo|guerra||7979182|
 Quanto menos soubermos, melhor dormimos|David Satter|The less you know, the better you sleep|2022|208|Não ficção|política||15234049|
 Quero Que Você Me Use|Caitlin Crews|Scandalize Me|2014|254|Romance|romance,esporte||15217914|
-Recordações do escrivão Isaías Caminha|Lima Barreto||1909|200|Literatura brasileira|clássico,racismo,academia,sociedade||5314344|
+Recordações do escrivão Isaías Caminha|Lima Barreto||1909|200|Literatura brasileira|clássico,racismo,academia,sociedade||11833021|
 Republica Luminosa|Lisa Dillman|A Luminous Republic||160|Infantojuvenil|||12370965|
 Rock - o grito e o mito|Roberto Muggiati||1973|118|Não ficção|história||14851359|
 Rumo A Outro Verao|Janet Frame|Towards Another Summer|2007|280|Histórico|psicologia||15213683|
@@ -9102,19 +9102,19 @@ Viva o povo brasileiro|João Ubaldo Ribeiro||1984|673|Literatura brasileira|roma
 A Cona de Irene|Louis Aragon|Irene's Cunt|1983|96|Romance|||13181102|
 A confissao da leoa|Mia Couto|Confessions of the lioness|2012|272|Contemporâneo|||9056848|
 A confissão de Lúcio|Mário de Sá-Carneiro|Lúcio's confession|1914|122|Clássico|||13321109|
-A Cor da Liberdade. Os Anos de Presidencia|Nelson Mandela|Dare not linger|2018|358|Biografia|política,história||9677748|
+A Cor da Liberdade. Os Anos de Presidencia|Nelson Mandela|Dare not linger|2018|384|Biografia|política,história||12370166|
 A educação do estóico|Fernando Pessoa|The education of the stoic|2001|112|Contemporâneo|história||13465238|
 A história de Mary Wakefield|Mazo de la Roche|Mary Wakefield|1968|304|Fantasia|casamento,família,romance||13910773|
 A Linguagem Do Amor|Kate Emburg|The language of love|2002|135|Infantojuvenil|juventude||15162653|
 A Lua do Deserto|Faye Kellerman|Moon music|2000|440|Suspense|investigação,crime||15103469|
-A Paixão De A|Alessandro Baricco|Emmaus|2011|144|Contemporâneo|juventude,religião||13097913|
+A Paixão De A|Alessandro Baricco|Emmaus|2011|144|Contemporâneo|juventude,religião||14624792|
 A vida como ela é|Nelson Rodrigues||1951|300|Literatura brasileira|contos,drama,sociedade,adulto||8232152|
 Aforismos para a sabedoria de vida|Arthur Schopenhauer||2002|276|Não ficção|filosofia||9444800|
 Aïda|Giuseppe Verdi||1800|144|Não ficção|história||1936068|
 Alexander Graham Bell|Katherine B. Shippen|Alexander Graham Bell invents the telephone|1964|151|Biografia|||12689951|
 Asterix e os Índios|Albert Uderzo|Asterix Conquers America|1997|48|Quadrinhos|aventura,história||499724|
 Comando Vermelho, a história secreta do crime organizado|Carlos Amorim||1993|277|Não ficção|crime,história||14094677|
-Comida de Verdade|Yotam Ottolenghi|Plenty More||339|Não ficção|||12184263|
+Comida de Verdade|Yotam Ottolenghi|Plenty More||352|Não ficção|||12370978|
 Como ler literatura|Terry Eagleton|How to Read Literature|2022|224|Contemporâneo|filosofia,história||15096608|
 Contos populares do Brasil|Sílvio Romero||1897|363|Clássico|||6770503|
 Coração Vingador|Sharon Kendrick|Seduced by the Sultan|2014|183|Romance|romance||15213021|
@@ -9131,7 +9131,7 @@ Galvez, imperador do Acre|Márcio Souza|The Emperor of the Amazon|1976|196|Conte
 Herança e testamento|Vigdis Hjorth|Will and Testament|2021|320|Autoajuda|família||14859696|
 Históritas da noite|Rafik Schami|Damascus nights|1989|262|Contemporâneo|amizade||12547304|
 Ifigenia em Aulide|Eurípides|Iphigeneia at Aulis|1974|139|Contemporâneo|mitologia,história,clássico||8245369|
-Inventores e Suas Ideias Brilhantes|Dr. Mike Goldsmith|Inventors and Their Bright Ideas|2011|207|Infantojuvenil|tecnologia,história||10766965|
+Inventores e Suas Ideias Brilhantes|Dr. Mike Goldsmith|Inventors and Their Bright Ideas|2011|208|Infantojuvenil|tecnologia,história||12369816|
 Irresistíveis|Christina Lauren|Beautiful|2017|374|Romance|romance||15151219|
 Jerusalém|Gonçalo M. Tavares||2005|251|Contemporâneo|contos||7394578|
 Livro sobre nada|Manoel de Barros||1996|85|Poesia|infância,filosofia,humor||7987746|
@@ -9139,17 +9139,17 @@ Lutar por Moçambique|Eduardo Mondlane|The struggle for Mozambique|1975|251|Não
 Magia no coração|Karen Templeton|A Marriage-Minded Man|2012|217|Romance|casamento,família,romance||6645291|
 Mais Que Um Amigo|Elizabeth Winfrey|More than a friend|2004|160|Contemporâneo|juventude||15163759|
 Mbelele e outros contos|Aníbal Aleluia||1987|207|Outro|escola||7354286|
-Minha irmã é diferente|Betty Ren Wright|My Sister is Different|1981|31|Infantojuvenil|família||9295640|
+Minha irmã é diferente|Betty Ren Wright|My Sister is Different|1981|31|Infantojuvenil|família||10587333|
 Mulher com veu|Ruth Rendell|The veiled one|1988|288|Suspense|investigação||10628819|
 Mundo do fim do mundo|Luis Sepúlveda||1989|122|Contemporâneo|aventura||5514320|
-Nonnonba|Shigeru Mizuki||2018|424|Quadrinhos|família,infância||11888408|
+Nonnonba|Shigeru Mizuki||2018|423|Quadrinhos|família,infância||11888402|
 O anjo Esmeralda|Don DeLillo|The angel Esmeralda|2012|224|Contemporâneo|espaço,contos||12737241|
 O fantástico mistério de Feiurinha|Pedro Bandeira||1986|100|Infantojuvenil|humor,mistério,infância||13806767|
 O Grande Fedor|Clare Clark|The great stink||382|Suspense|investigação,crime,guerra,psicologia||15252216|
 O livro da viagem|Bernard Werber||1997|160|Poesia|||977619|
 O Mundo Onírico do Lord Dunsany|Lord Dunsany|Dreamer's Tales|2026|128|Fantasia|contos||15220642|
 O nariz de Cleópatra|Daniel J. Boorstin|Cleopatra's Nose|1995|227|Não ficção|história||3804509|
-O Original de Laura|Vladimir Nabokov|The original of Laura|2009|278|Contemporâneo|||6831645|
+O Original de Laura|Vladimir Nabokov|The original of Laura|2009|304|Contemporâneo|||9788579620027|
 O primeiro baile de Agarico|Geneviève Huriet|Periwinkle at the Full Moon Ball|2002|30|Infantojuvenil|||4035865|
 O Sequestro do Metrô|John Godey|The Taking of Pelham One Two Three|1973|256|Suspense|crime,aventura||15234086|
 Os cem melhores contos brasileiros do século|Italo Moriconi||2000|618|Literatura brasileira|contos||13131571|
@@ -9172,7 +9172,7 @@ A correspondência de Fradique Mendes|Eça de Queirós|The correspondence of Fra
 A Lanterna mágica de Mólotov|Rachel Polonsky|Molotov's magic lantern|2018|368|Contemporâneo|política,história||12370953|
 A lição de anatomia|Philip Roth|The anatomy lesson|2015|291|Contemporâneo|psicologia||8294939|
 A rapariga do Lion d'Or|Sebastian Faulks|The girl at the Lion d'Or|2003|256|Histórico|infância,história,romance||78388|
-A Sorte do Agora|Matthew Quick|The good luck of right now|2015|284|Contemporâneo|família,juventude,humor,morte||8181088|
+A Sorte do Agora|Matthew Quick|The good luck of right now|2015|284|Contemporâneo|família,juventude,humor,morte||12372737|
 Além do oceano|Maja Lunde|End of the Ocean|2021|352|Ficção científica|distopia,família,sobrevivência||14626735|
 Antologia do cadáver esquisito|organizada por Mário Cesariny||1989|100|Poesia|||3900965|
 Antologia poética|Carlos Drummond de Andrade|The minus sign|1962|271|Biografia|||9963149|
@@ -9183,9 +9183,9 @@ Carne eléctrica|Ruth Rendell|Live flesh|1986|272|Suspense|investigação,crime,
 Casa de pensão|Aluísio Azevedo||1884|240|Literatura brasileira|clássico,sociedade,drama,psicológico|||
 Clarice Lispector|Clarice Lispector||1981|189|Literatura brasileira|história||13549467|
 Contos novos|Mário de Andrade||1947|109|Outro|escola||13162751|
-De Flor em Flor|JonArno Lawson|Footpath flowers|2017|32|Infantojuvenil|família||10199860|
+De Flor em Flor|JonArno Lawson|Footpath flowers|2017|32|Infantojuvenil|família||12370769|
 Del Gobierno representativo|John Stuart Mill|Considerations on representative government|1869|256|Clássico|política||5264379|
-Desonrada|Mukhtar Mai|In the Name of Honor|2007|192|Biografia|história||760127|
+Desonrada|Mukhtar Mai|In the Name of Honor|2007|172|Biografia|história||15238489|
 Dialetica negativa|Theodor W. Adorno|Negative Dialectics|2009|349|Não ficção|filosofia||8637876|
 --E disse o velho militante José Correia Leite|José Correia Leite||1992|301|Biografia|racismo||5298934|
 Falsas Apostas|Maya Blake|Diamond Deal with the Greek|2017|183|Contemporâneo|esporte||15149967|
@@ -9199,7 +9199,7 @@ Lei Maria da Penha|Alice Bianchini||2013|270|Não ficção|família||13478778|
 Luuanda|José Luandino Vieira||1963|168|Contemporâneo|||1227772|
 Marcante|Kathleen O'Reilly|Beyond Breathless|2014|220|Romance|trabalho,romance||15221787|
 Marketing 3.0|Philip Kotler||2010|215|Não ficção|||12863093|
-No Sótão|Hiawyn Oram|In the attic|2017|29|Infantojuvenil|||6604484|
+No Sótão|Hiawyn Oram|In the attic|2017|29|Infantojuvenil|||12372664|
 O Amigo do Deserto|Pablo d'Ors|The Friend of the Desert|2019|184|Contemporâneo|||15171295|
 O enigma do mandarim|Ruth Rendell|The speaker of Mandarin|1983|216|Suspense|investigação||11717552|
 O espetáculo das raças|Lilia Moritz Schwarcz||1993|287|Não ficção|história,racismo||10643639|
@@ -9239,13 +9239,13 @@ A formação das almas|José Murilo de Carvalho|The formation of souls|1990|166|
 A guerra das coroas|Christian Jacq|War of the crowns|2007|389|Histórico|realeza,história||11818715|
 A incrível e fascinante história do Capitão Mouro|Georges Latif Bourdoukan||1997|216|Contemporâneo|história||13823637|
 A linguagem da paixão|Mario Vargas Llosa|The Language of Passion|2002|343|Contemporâneo|política,história||11402587|
-A literatura no Brasil|Afrânio Coutinho||1955||Literatura brasileira|história||4132823|
+A literatura no Brasil|Afrânio Coutinho||1955||Literatura brasileira|história||4919469|
 A mão e a luva|Machado de Assis||1937|96|Outro|escola||7956170|
 A mulher que matou os peixes|Clarice Lispector||1968|62|Infantojuvenil|||12373059|
 A turma da Rua Quinze|Marçal Aquino||1989|128|Infantojuvenil|juventude,amizade,drama||13219753|
 A Última Cartada|Jennie Lucas|Dealing Her Final Card|2013|183|Romance|romance||15211336|
 Adultério|Paulo Coelho||2014|224|Romance|romance,casamento,drama||9758244|
-Advogado do Diabo, O|Morris West|The devil's advocate|1980|304|Suspense|guerra,religião||11618663|
+Advogado do Diabo, O|Morris West|The devil's advocate|1980|319|Suspense|guerra,religião||13982613|
 Água de barrela|Eliana Alves Cruz||2016|180|Literatura brasileira|romance,racismo,família,história|||
 Anjos da morte|Eduardo Spohr||2013|590|Fantasia|mitologia,guerra,sobrenatural|Filhos do Éden#2|12603131|
 Aprender a rezar na era da técnica|Gonçalo M. Tavares|Learning to pray in the age of technology|2007|342|Romance|política,romance||12956435|
@@ -9256,11 +9256,11 @@ Breve História da Bebedeira|Mark Forsyth|A Short history of drunkenness|2024|26
 Clarissa|Erico Verissimo||1933|230|Literatura brasileira|romance,juventude,família,clássico|||
 Como cultivar uma vida de leitura|C. S. Lewis|Reading Life|2020|176|Outro|escola||15092912|
 Como Lidar com a Adversidade|Dr. Christopher Hamilton|How to Deal with Adversity|2015|224|Autoajuda|psicologia,filosofia||12370219|
-Como Manter A Mente Sa|Philippa Perry|How to Stay Sane|2012|131|Autoajuda|psicologia||7127152|
+Como Manter A Mente Sa|Philippa Perry|How to Stay Sane|2012|171|Autoajuda|psicologia||12370483|
 Da hora, da onda, da Vinci|Jon Scieszka|Da wild, da crazy, da Vinci|2006|97|Infantojuvenil|humor||8332811|
 Dementia 21 1|Shintaro Kago|Dementia 21, Vol. 1|2020|280|Quadrinhos|||11881704|
 Desbravadores da Mátematica|Ian Stewart|Significant figures|2017|305|Biografia|filosofia,tecnologia,história||12370479|
-Direito: Ramificações, Interpretações e Ambiguidades|Edited by Atena Editora||2021||Outro|escola||11595285|
+Direito: Ramificações, Interpretações e Ambiguidades|Edited by Atena Editora||2021||Outro|escola||11571473|
 E Choviam Pássaros|Jocelyne Saucier|And the Birds Rained Down|2023|200|Contemporâneo|||15209070|
 Edisto|Padgett Powell||1984|183|Contemporâneo|juventude||13046794|
 Elementos de direito processual penal|José Frederico Marques||1961||Outro|||13854127|
@@ -9272,7 +9272,7 @@ Eurico o presbytero|Alexandre Herculano||1859|326|Outro|escola||13008271|
 Fidel e a religião|Fidel Castro|Fidel and religion|1985|314|Não ficção|religião,política,história||4115585|
 Fim|Fernanda Torres||2014|203|Literatura brasileira|amizade,morte||12671256|
 História de Portugal|António Gonçalves Mattoso||1939|450|Infantojuvenil|história||3897070|
-Iaiá Garcia|Machado de Assis||1878|190|Literatura brasileira|romance,clássico,sociedade,família||2664648|
+Iaiá Garcia|Machado de Assis||1878|190|Literatura brasileira|romance,clássico,sociedade,família||10424624|
 Inocência|Visconde de Taunay||1872|200|Literatura brasileira|clássico,sertão,romance,drama||14987743|
 Introdução ao Brasil|Organizador||1999||Literatura brasileira|||3715689|
 Jubiabá|Jorge Amado||1935|300|Literatura brasileira|romance,racismo,sociedade,história||4199702|
@@ -9280,7 +9280,7 @@ Manipulação e controle da opinião pública|Roberto Ramos||1987|130|Não ficç
 Marcha para a morte|Shigeru Mizuki|Onward Towards Our Noble Deaths|2019|368|Quadrinhos|guerra||11888555|
 Minha Nova Mãe|Betty Ren Wright|My new mom and me|1981|30|Infantojuvenil|casamento,família||9295634|
 Mulheres extraordinárias|Charlotte Gordon|Romantic Outlaws|2020|624|Biografia|||15154131|
-Nem tudo era italiano|Carlos José Ferreira dos Santos||1998|195|Não ficção|||5431700|
+Nem tudo era italiano|Carlos José Ferreira dos Santos||1998|195|Não ficção|||5431699|
 No Escuro da Noite|James Ellroy|Because the Night||288|Suspense|investigação||14776138|
 Noites tropicais|Nelson Motta||2000|461|Biografia|brasil,juventude,história||3715376|
 O Amor Chegou De Surpresa|Arlynn Presser|Love Changes Everything|1999|128|Outro|escola||15163972|
@@ -9298,7 +9298,7 @@ O retorno do barão de Wenckheim|László Krasznahorkai|Baron Wenckheim's Homeco
 O Santo das Sombras|Gareth Hanrahan|Shadow Saint|2022|632|Contemporâneo|clássico||15232690|
 O tempo esquecido|Anita Brookner|Latecomers|1988|196|Contemporâneo|amizade||11691016|
 O vencedor está só|Paulo Coelho||2008|397|Romance|romance||12808937|
-Oeste|Carys Davies|West|2018|128|Histórico|família||15124867|
+Oeste|Carys Davies|West|2018|128|Histórico|família||12370601|
 Os japoneses|Célia Sakurai||2007|368|Não ficção|mitologia,religião,história||12592785|
 Os limites da lei|Scott Turow|Limitations|2006|236|Suspense|||8703586|
 Os restos mortais|Fernando Tavares Sabino||1995|55|Suspense|crime||8332800|
@@ -9307,30 +9307,30 @@ Pântano de sangue|Pedro Bandeira||1987|192|Infantojuvenil|crime,mistério,juven
 Par Perfeito|Leanne Banks|Underfoot|2006|284|Romance|romance||15149930|
 Para viver um grande amor|Vinícius de Moraes||1962|240|Outro|escola||12372579|
 Porque será que O Sol Nasce|Brenda Walpole|I Wonder Why the Sun Rises|1996|32|Infantojuvenil|||500524|
-Psicologia: Identidade Profissional e Compromisso Social 2|Edited by Atena Editora||2021||Outro|escola||11594631|
+Psicologia: Identidade Profissional e Compromisso Social 2|Edited by Atena Editora||2021||Outro|escola||11571294|
 Raposa|Dubravka Ugrešić|Fox|2018|320|Contemporâneo|||14860354|
 Rota 66|Caco Barcellos||1992|352|Não ficção|crime,brasil,política||12945826|
-Sistema Nervoso|Lina Meruane|Nervous System|2019|240|Contemporâneo|família,psicologia||14864207|
+Sistema Nervoso|Lina Meruane|Nervous System|2019|240|Contemporâneo|família,psicologia||12369658|
 Terra Fresca da sua Tumba|Giovanna Rivero|Fresh Dirt from the Grave|2021|192|Contemporâneo|contos||14861347|
 Tristes Armas|Marina Mayoral||2005|152|Infantojuvenil|||7316871|
 Uarda|Georg Moritz Ebers||2020|520|Romance|história,romance||2751566|
-Últimas Mensagens Recebidas|Emily Trunko|The last message received|2017|176|Infantojuvenil|||13826489|
+Últimas Mensagens Recebidas|Emily Trunko|The last message received|2017|176|Infantojuvenil|||12370576|
 Zero|Ignácio de Loyola Brandão||1975|240|Literatura brasileira|distopia,política,sociedade,adulto||4235297|
-A arca de Noé|Vinícius de Moraes||1970|75|Poesia|||12372670|
+A arca de Noé|Vinícius de Moraes||1970|75|Poesia|||12658075|
 A História da Mitologia Para Quem Tem Pressa|Mark Daniels||2015|200|Contemporâneo|mitologia,religião,história,contos||14312103|
-A hospedeira|Stephenie Meyer||2009|557|Contemporâneo|||13258087|
+A hospedeira|Stephenie Meyer||2009|560|Contemporâneo|||9788598078595|
 A mulher que escreveu a Bíblia|Moacyr Scliar||1999|300|Literatura brasileira|romance,humor,religião,história||3715763|
 A Noiva Roubada|Christie Ridgway|His Forbidden Fiancee|2008|183|Romance|romance||15160412|
 A obscena senhora D|Hilda Hilst||1982|120|Literatura brasileira|romance,psicológico,solidão,adulto||10855081|
 Alguns morrem assim|Ross Macdonald|The way some people die|1951|192|Suspense|investigação,crime||15141215|
 Amor Desvendado|Annie West|Sheikh's Princess Bride|2016|183|Romance|romance||15165130|
 Antes do baile verde|Lygia Fagundes Telles||1970|190|Literatura brasileira|contos,psicológico,família,solidão|||
-Ao Coração da Tempestade|Will Eisner|To the heart of the storm|2000|206|Quadrinhos|guerra||8790453|
+Ao Coração da Tempestade|Will Eisner|To the heart of the storm|2000|208|Quadrinhos|guerra||12369808|
 As homicidas|Alia Trabucco Zerán|When Women Kill|2023|232|Suspense|crime,história||15092113|
 As horas nuas|Lygia Fagundes Telles||1989|212|Literatura brasileira|romance,psicológico,solidão,morte||11431045|
-As mil e uma noites|Anônimo|Alf layla wa-layla|1704|0|Fantasia|contos,magia,aventura|||
+As mil e uma noites|Anônimo|Alf layla wa-layla|1704||Fantasia|contos,magia,aventura|||
 As visionárias|Wolfram Eilenberger|Visionaries|2019|396|Biografia|filosofia,história||12919370|
-Atlas|Jorge Luis Borges||2018|141|Contemporâneo|||11877035|
+Atlas|Jorge Luis Borges||2018|144|Contemporâneo|||9788535917123|
 Bagagem|Adélia Prado||1976|153|Poesia|família,religião,feminismo|||
 Bangüê|José Lins do Rêgo||1934|180|Outro|escola||3908471|
 Cabocla|Rui Ribeiro Couto||1931|226|Outro|escola||14342020|
@@ -9344,7 +9344,7 @@ Contos fluminenses|Machado de Assis||1870|297|Outro|escola||13760284|
 Do estado liberal ao estado social|Paulo Bonavides||1961|239|Outro|||6752318|
 Dois hotéis em Lisboa|David Leavitt|Two Hotel Francforts|2014|292|Histórico|guerra,lgbt,romance||10749532|
 Dos alimentos|Yussef Said Cahali||1984|878|Outro|||13490447|
-Engenharia de Produção: Além dos Produtos e Sistemas Produtivos 2|Edited by Atena Editora||2021||Outro|escola||11571425|
+Engenharia de Produção: Além dos Produtos e Sistemas Produtivos 2|Edited by Atena Editora||2021||Outro|escola||11571499|
 Ensaio De Um Beijo|Elizabeth Bernard|How to kiss a guy|2004|158|Outro|escola||15163497|
 Escândalo Perfeito|Melanie Milburne|Deserving of his diamonds?|2012|183|Contemporâneo|||15219809|
 Fabiola|Nicholas Patrick Wiseman||1856|385|Clássico|religião,história||13842646|
@@ -9375,7 +9375,7 @@ O nu despido|Bernard Malamud|Idiots first|1963|212|Contemporâneo|contos||930397
 O pescoço da girafa|Judith Schalansky|The Giraffe's Neck|2016|232|Contemporâneo|ciência||14859527|
 O santo inquérito|Dias Gomes||1966|152|Outro|escola||7265525|
 O triunfo de Katie Byrne|Barbara Taylor Bradford|The triumph of Katie Byrne|2001|338|Suspense|crime,amizade,juventude,psicologia||6571291|
-Ofensas Pessoais|Scott Turow|Personal injuries|2000|403|Suspense|investigação||9293422|
+Ofensas Pessoais|Scott Turow|Personal injuries|2000|408|Suspense|investigação||8093556|
 Onde tu pertences|Barbara Taylor Bradford|Where you belong|1999|515|Romance|guerra,juventude,história,romance||226126|
 Os colegas|Lygia Bojunga||1972|130|Infantojuvenil|infância,amizade,aventura|||
 Os Misterios Matematicos do Professor Stewart|Ian Stewart|Professor Stewart's Casebook of Mathematical Mysteries|2015|307|Não ficção|||12370108|
@@ -9383,12 +9383,12 @@ Os suicidiocídios /cHoward Engel ; traduzido do inglês por Fernanda Pinto Rodr
 Outros Tempos, Outros Mundos|Robert Silverberg|Parsecs and parables|1970|202|Ficção científica|||15230613|
 Palais-Royal|Richard Sennett||1986|300|Contemporâneo|||13076577|
 Panorama do teatro brasileiro|Sábato Magaldi||1962|274|Contemporâneo|história||7056403|
-Para não esquecer|Clarice Lispector||1978|170|Literatura brasileira|sociedade,filosofia,infância||12343173|
+Para não esquecer|Clarice Lispector||1978|170|Literatura brasileira|sociedade,filosofia,infância||12369744|
 Paz em Paris 1919|Margaret Olwen Macmillan|Paris 1919|2004|608|Não ficção|guerra,história||228097|
 Pequena história da agricultura no Brasil|Tamás Szmrecsányi||1990|102|Não ficção|história||6941139|
 Português básico|Adriano de Gama Kury||1990|323|Não ficção|||10571180|
 Portuguese Phrasebook|Lexus|Portugese|1996|272|Não ficção|||911548|
-Problema no Paraíso|Slavoj Žižek|Trouble in paradise|2015|233|Não ficção|história||12367141|
+Problema no Paraíso|Slavoj Žižek|Trouble in paradise|2015|264|Não ficção|história||12370110|
 Quarup|Antonio Callado||1967|470|Literatura brasileira|romance,política,história,sociedade||6964782|
 Que farei quando tudo arde?|António Lobo Antunes|What can I do when everything's on fire?|2001|637|Contemporâneo|||9471294|
 Que seja em segredo|Pesquisa E Introdução||1998|125|Poesia|religião||3760319|
@@ -9397,21 +9397,21 @@ Ravelstein|Saul Bellow||2001|213|Biografia|amizade,psicologia,política||8023610
 S|John Updike||1989|279|Romance|romance||291222|
 Sabor|Katherine Garbera|Sizzle|2013|219|Romance|romance||15220130|
 Saúde da mente, saúde do espírito|Gerald G. May|Care of Mind/Care of Spirit|1986|256|Não ficção|psicologia,religião||32385|
-Stephenie Meyer|Marc Shapiro||2010|211|Infantojuvenil|juventude||15162998|
+Stephenie Meyer|Marc Shapiro||2010|211|Infantojuvenil|juventude||15163002|
 Suave|Lori Wilde|Smooth Sailing|2013|220|Romance|romance||15220134|
 Tenda dos milagres|Jorge Amado||1969|320|Literatura brasileira|romance,racismo,religião,história||15285628|
 Terra do Fogo|Francisco Coloane|Tierra del Fuego|1996|187|Contemporâneo|aventura||8127175|
 Tu Consegues Noddy|Enid Blyton|Do-it-yourself Noddy|2005|27|Infantojuvenil|||14589532|
 Um apartamento em Urano|Paul B. Preciado|Apartment on Uranus|2020|320|Biografia|política||15127354|
-Um Preco Muito Alto|Carl Hart|High Price|2014|340|Biografia|infância,psicologia,tecnologia||12493059|
+Um Preco Muito Alto|Carl Hart|High Price|2014|352|Biografia|infância,psicologia,tecnologia||12370093|
 Um projeto de espiritualidade integral|Caio Fábio||1992|107|Não ficção|religião||10123160|
-Você nasceu para isso|Michelle Sacks|You Were Made for This|2019|400|Suspense|casamento,amizade||12399881|
+Você nasceu para isso|Michelle Sacks|You Were Made for This|2019|352|Suspense|casamento,amizade||12372624|
 Xingu|Cláudio Villas Bôas||1970|270|Não ficção|história||7933362|
 100 Escovadas Antes de ir Para a Cama|Melissa Panarello||2004||Contemporâneo|||9984686|
-A aguia e a galinha|Leonardo Boff||1997|206|Não ficção|filosofia||4919109|
+A aguia e a galinha|Leonardo Boff||1997|206|Não ficção|filosofia||4919108|
 A Arte de Coleccionar Moscas|Fredrik Sjöberg|Fly Trap|2025|176|Biografia|história||15236145|
 A Gorda|Isabela Figueiredo||2018|208|Contemporâneo|||12371007|
-A Ilha Caribou|David Vann|Caribou Island|2014|293|Contemporâneo|casamento,família||10233606|
+A Ilha Caribou|David Vann|Caribou Island|2014|293|Contemporâneo|casamento,família||10493490|
 À Mesa com Simenon e Maigret|Robert J. Courtine||1999|183|Contemporâneo|investigação||9158615|
 A nobreza medieval portuguesa|José Mattoso||1981|423|Não ficção|história||5540047|
 A república dos sonhos|Nélida Piñon||1984|480|Literatura brasileira|romance,família,história,política||13272394|
@@ -9435,17 +9435,17 @@ Borges e os orangotangos eternos|Luis Fernando Verissimo|Borges and the Eternal 
 Chatô, o rei do Brasil|Fernando Morais||1994|732|Biografia|brasil,política,história||10979557|
 Cinzas do Norte|Milton Hatoum||2005|311|Literatura brasileira|romance,família,história,política||4919354|
 Colonização italiana de Ascurra|José E. Finardi||1976|201|Biografia|história||14421809|
-Como evitar preocupações e começar a viver|Dale Carnegie||1951|320|Autoajuda|||15227458|
+Como evitar preocupações e começar a viver|Dale Carnegie||1951|320|Autoajuda|||9788543111117|
 Crime em Montparnassse|Howard Engel|Murder in Montparnasse|1997|297|Suspense|investigação,crime,história||7962262|
 Crime em Viena|E. C. R. Lorac|Murder in Vienna|1956|256|Contemporâneo|clássico||9509495|
 Da Terra Ao Céu|Isaac Asimov|From earth to heaven|1971|194|Não ficção|||13776074|
-Dama Negra, A|Michael Morpurgo|Black Queen|2000|89|Infantojuvenil|magia||367026|
+Dama Negra, A|Michael Morpurgo|Black Queen|2000|89|Infantojuvenil|magia||12375360|
 Descoberta No Harém|Annie West|Sultan's Harem Bride|2016|183|Romance|romance||15165126|
 Don Fernando|Fernand Fournier Aubry||1972|530|Biografia|||15244464|
 Dora, Doralina|Rachel de Queiroz||1975|250|Literatura brasileira|romance,feminismo,sertão,família||5348508|
 Ébano|Alberto Vázquez-Figueroa||1976|254|Contemporâneo|||12932647|
 Educação infantil e percepção matemática|Sergio Lorenzato||2011|201|Não ficção|||13172930|
-Einstein o prazer de pensar|Françoise Balibar|Einstein|2008|144|Biografia|ciência||596334|
+Einstein o prazer de pensar|Françoise Balibar|Einstein|2008|144|Biografia|ciência||10645918|
 Elogio da mentira|Patrícia Melo|In praise of lies|1998|187|Contemporâneo|||3760003|
 Estorvo|Chico Buarque||1991|120|Literatura brasileira|romance,psicológico,crime,solidão|||
 Explicação dos pássaros|António Lobo Antunes|An explanation of the birds|1981|251|Romance|casamento,filosofia,romance||11349358|
@@ -9459,11 +9459,11 @@ Histórias extraordinárias|Edgar Allan Poe|Tales of the Grotesque and Arabesque
 Húmus|Raul Brandão||1920|271|Clássico|||13010310|
 Irresistível Desejo|Susan Crosby|Bound by the Baby|2008|183|Romance|romance||15160423|
 Isadora|Peter Kurth||2001|652|Biografia|||9267936|
-Joana Darc e Suas Batalhas|Phil Robins|Joan of Arc and Her Marching Orders|2010|208|Infantojuvenil|religião,história||10771559|
+Joana Darc e Suas Batalhas|Phil Robins|Joan of Arc and Her Marching Orders|2010|208|Infantojuvenil|religião,história||12369811|
 Jogos de Poder|Jules Boykoff|Power games|2024|348|Não ficção|política,história||15228747|
 Jonas Savimbi|Fred Bridgland||1988|512|Biografia|guerra,ciência,história||6720360|
 Laços De Sangue|Caitlin Crews|Protecting the Desert Heir|2016|183|Romance|romance||15165137|
-Linhagens do estado absolutista|Perry Anderson|Lineages of the absolutist state|2016|573|Não ficção|política,história||4490934|
+Linhagens do estado absolutista|Perry Anderson|Lineages of the absolutist state|2016|573|Não ficção|política,história||12919320|
 Literaturas africanas de expressão portuguesa|Pires Laranjeira||1995|423|Contemporâneo|história||6963915|
 Lucíola|José de Alencar||1862|190|Literatura brasileira|romance,clássico,sociedade,drama||15621588|
 Menino de asas|Homero Homem||1977|150|Infantojuvenil|aventura,superação,juventude|||
@@ -9476,11 +9476,11 @@ O Clube dos Anjos|Luis Fernando Verissimo||1998|130|Contemporâneo|||5464059|
 O espiritismo, a magia e as sete linhas de Umbanda|Leal de Souza||2019|313|Não ficção|religião||13855165|
 O livro das ignorãças|Manoel de Barros||1993|107|Poesia|infância,filosofia,humor||12729144|
 O lustre|Clarice Lispector||1946|200|Literatura brasileira|romance,psicológico,família,solidão||12369740|
-O matador|Patrícia Melo||1995|208|Suspense|crime,violência,brasil||4920241|
+O matador|Patrícia Melo||1995|208|Suspense|crime,violência,brasil||4920243|
 O meu novo livro de palavras|Jane Bunting|My first action word book|1996|45|Infantojuvenil|||551512|
 O preço de um cão|Patricia Highsmith|Dog's Ransom|1987|256|Suspense|investigação||93449|
-O Rei das Sombras|Javier Cercas|Lord of All the Dead|2018|320|Biografia|guerra,família,história,romance||12382834|
-O Romance Luminoso|Mario Levrero|The Luminous Novel|2005|431|Contemporâneo|||11555637|
+O Rei das Sombras|Javier Cercas|Lord of All the Dead|2018|288|Biografia|guerra,família,história,romance||12370349|
+O Romance Luminoso|Mario Levrero|The Luminous Novel|2005|542|Contemporâneo|||12370436|
 O Segredo De Malory|Diane Namm|Never Tell Ben|1996|136|Infantojuvenil|||15164050|
 O selvagem da ópera|Rubem Fonseca||1994|246|Contemporâneo|||14628953|
 O universalismo europeu|Immanuel Maurice Wallerstein|European universalism|2006|144|Não ficção|política||15264724|
@@ -9575,7 +9575,7 @@ O bichinho da maçã|Ziraldo||1982|40|Infantojuvenil|infância,amizade,contos|||
 O coronel e o lobisomem|José Cândido de Carvalho||1964|420|Literatura brasileira|romance,folclore,humor,sertão|||
 O homem mais inteligente da história|Augusto Cury||2016|265|Autoajuda|religião,filosofia|||
 O jogo do camaleão|Marçal Aquino||1992|150|Infantojuvenil|mistério,juventude,crime||11095652|
-O labirinto dos espíritos|Carlos Ruiz Zafón|El laberinto de los espíritus|2016|656|Contemporâneo|livros,mistério,história|O cemitério dos livros esquecidos#4|13770059|
+O labirinto dos espíritos|Carlos Ruiz Zafón|El laberinto de los espíritus|2016|656|Contemporâneo|livros,mistério,história|O cemitério dos livros esquecidos#4|9788543810591|
 O mistério do cinco estrelas|Marcos Rey||1981|150|Infantojuvenil|mistério,crime,investigação||10861408|
 O saci|Monteiro Lobato|Saci-Pererê|1921|109|Fantasia|folclore,brasil,infância|||
 O senhor embaixador|Erico Verissimo||1965|270|Literatura brasileira|romance,política,história,sociedade|||
@@ -9593,7 +9593,7 @@ Vito Grandam: uma história de vôos|Ziraldo||1995|60|Infantojuvenil|aventura,vi
 A árvore que dava dinheiro|Domingos Pellegrini||1991|150|Infantojuvenil|brasil,aventura,família||15166704|
 A bela borboleta|Ziraldo||1980|40|Infantojuvenil|infância,contos,aconchego|||
 A caçadora|Kate Quinn|The Huntress|2019|560|Histórico|guerra,espionagem,mulheres||8797450|
-A canção da espada|Bernard Cornwell|Sword Song|2007|0|Histórico|guerra,história,aventura|Crônicas saxônicas#4|12385400|
+A canção da espada|Bernard Cornwell|Sword Song|2007||Histórico|guerra,história,aventura|Crônicas saxônicas#4|12385400|
 A canção do carrasco|Norman Mailer|The Executioner's Song|1979||Contemporâneo||||
 A catedral do mar|Ildefonso Falcones|La catedral del mar|2006|576|Histórico|família,religião,sociedade||4904621|
 A chave de vidro|Dashiell Hammett|The Glass Key|1931|240|Suspense|crime,política|||
@@ -9603,23 +9603,23 @@ A ditadura encurralada|Elio Gaspari||2004|416|Não ficção|brasil,história,pol
 A ditadura escancarada|Elio Gaspari||2002|368|Não ficção|brasil,história,política||13193899|
 A droga da amizade|Pedro Bandeira||2014|180|Infantojuvenil|juventude,amizade,mistério|Os Karas#6||
 A elegância do ouriço|Muriel Barbery|L'Élégance du hérisson|2006|336|Contemporâneo|filosofia,amizade,sociedade|||
-A espada dos reis|Bernard Cornwell|Sword of Kings|2019|0|Histórico|guerra,história,aventura|Crônicas saxônicas#12||
+A espada dos reis|Bernard Cornwell|Sword of Kings|2019||Histórico|guerra,história,aventura|Crônicas saxônicas#12||
 A fábula das três cores|Ziraldo||1985|40|Infantojuvenil|infância,contos,amizade|||
 A falta que ama|Carlos Drummond de Andrade||1968|189|Poesia|solidão,morte,romance|||
 A flor de lis e o leão|Maurice Druon|Le Lys et le Lion|1960|392|Histórico|realeza,guerra,política|Os reis malditos#6||
 A fórmula preferida do professor|Yoko Ogawa|Hakase no aishita sūshiki|2003|240|Contemporâneo|aconchego,memória,amizade|||
 A gaivota|Anton Tchekhov|Chaika|1896|128|Clássico|romance,drama,solidão|||
 A Good Scent from a Strange Mountain|Robert Olen Butler||1992||Contemporâneo||||
-A guerra do lobo|Bernard Cornwell|War of the Wolf|2018|0|Histórico|guerra,história,aventura|Crônicas saxônicas#11||
+A guerra do lobo|Bernard Cornwell|War of the Wolf|2018||Histórico|guerra,história,aventura|Crônicas saxônicas#11||
 A ilha do doutor Moreau|H. G. Wells|The Island of Doctor Moreau|1896|224|Ficção científica|ciência,sobrevivência,clássico|||
 A lanterna das memórias perdidas|Sanaka Hiiragi|The Lantern of Lost Memories|2019|192|Contemporâneo|aconchego,memória,morte||14646965|c94534
 A lei dos varões|Maurice Druon|La Loi des mâles|1960|382|Histórico|realeza,intriga,política|Os reis malditos#4|976557|
-A lentidão|Milan Kundera|La Lenteur|1995|144|Contemporâneo|filosofia,memória,humor|||
+A lentidão|Milan Kundera|La Lenteur|1995|144|Contemporâneo|filosofia,memória,humor||9786557828311|
 A lista de Schindler|Thomas Keneally|Schindler's Ark|1982||Contemporâneo||||
 A loba de França|Maurice Druon|La Louve de France|1960|416|Histórico|realeza,guerra,intriga|Os reis malditos#5|10860596|
 A marca de uma lágrima|Pedro Bandeira||1985|190|Infantojuvenil|juventude,mistério,crime||10837745|
-A marca humana|Philip Roth|The Human Stain|2000|384|Contemporâneo|racismo,psicológico,sociedade||9322633|
-A mentira perfeita|Carina Rissi||2016|0|Romance|romance,drama,segredos|||
+A marca humana|Philip Roth|The Human Stain|2000|408|Contemporâneo|racismo,psicológico,sociedade||9788535924305|
+A mentira perfeita|Carina Rissi||2016||Romance|romance,drama,segredos|||
 A mulher da areia|Kōbō Abe|Suna no onna|1962|240|Contemporâneo|sobrevivência,psicológico,filosofia|||
 A noite da espera|Milton Hatoum||2017|200|Literatura brasileira|romance,família,história,viagem||13159871|
 A normalista|Adolfo Caminha||1893|220|Literatura brasileira|clássico,sociedade,romance,drama||6144625|
@@ -9639,21 +9639,21 @@ A supremacia Bourne|Robert Ludlum|The Bourne Supremacy|1986|560|Suspense|intriga
 A Thousand Acres|Jane Smiley||1991||Contemporâneo||||
 A vaca e o hipogrifo|Mário Quintana||1977|132|Poesia|filosofia,humor,aconchego|||
 A vida invisível de Eurídice Gusmão|Martha Batalha||2016|192|Literatura brasileira|família,feminismo,casamento|||
-Abril despedaçado|Ismail Kadare|Broken April|1980|0|Histórico|família,vingança,sociedade||8317501|
+Abril despedaçado|Ismail Kadare|Broken April|1980||Histórico|família,vingança,sociedade||8317501|
 Advise and Consent|Allen Drury||1959||Contemporâneo||||
 Alice Adams|Booth Tarkington||1921||Contemporâneo||||
 Almas mortas|Nikolai Gógol|Mertvye dushi|1842|432|Clássico|sátira,sociedade|||
-Amavisse|Hilda Hilst||1989|0|Poesia|romance,morte,filosofia|||
-Amor sob encomenda|Carina Rissi||2021|0|Romance|romance,comédia,trabalho|||
-Amsterdam|Ian McEwan|Amsterdam|1998|176|Contemporâneo|sociedade,drama,psicológico||241742|
+Amavisse|Hilda Hilst||1989||Poesia|romance,morte,filosofia|||
+Amor sob encomenda|Carina Rissi||2021||Romance|romance,comédia,trabalho|||
+Amsterdam|Ian McEwan|Amsterdam|1998|176|Contemporâneo|sociedade,drama,psicológico||9788580863130|
 Analectos|Confúcio|Lunyu|-450|200|Clássico|filosofia,sociedade||9341970|
 Angle of Repose|Wallace Stegner||1971||Contemporâneo||||
 Anjo da morte|Pedro Bandeira||1988|180|Infantojuvenil|crime,mistério,juventude|Os Karas#3|10201433|
 Ansiedade: como enfrentar o mal do século|Augusto Cury||2014|200|Autoajuda|saúde mental,psicologia||12336764|
 Antes que o café esfrie|Toshikazu Kawaguchi|Before the Coffee Gets Cold|2015|208|Contemporâneo|aconchego,viagem no tempo,café|Antes que o café esfrie#1|9334159|c7bca3
-Arakawa Under the Bridge, vol. 1|Hikaru Nakamura|Arakawa Under the Bridge|2010|0|Quadrinhos|comédia,romance,amizade|Arakawa Under the Bridge#1||
+Arakawa Under the Bridge, vol. 1|Hikaru Nakamura|Arakawa Under the Bridge|2010||Quadrinhos|comédia,romance,amizade|Arakawa Under the Bridge#1||
 Arrowsmith|Sinclair Lewis||1925||Contemporâneo||||
-Astronauta: Magnetar|Danilo Beyruth||2012|0|Quadrinhos|ciência,aventura,espaço||10839638|
+Astronauta: Magnetar|Danilo Beyruth||2012||Quadrinhos|ciência,aventura,espaço||10839638|
 Ataque dos Titãs|Hajime Isayama|Shingeki no Kyojin|2009|192|Quadrinhos|guerra,sobrevivência,drama|Ataque dos Titãs#1||
 Azincourt|Bernard Cornwell|Agincourt|2001|448|Histórico|guerra,aventura,história||7114406|
 Becos da memória|Conceição Evaristo||2006|200|Literatura brasileira|romance,família,racismo,história|||
@@ -9662,17 +9662,17 @@ Belém do Grão-Pará|Dalcídio Jurandir||1960|400|Literatura brasileira|romance
 Bem-vindos ao Rio|Marcos Rey||1986|150|Infantojuvenil|brasil,aventura,juventude|||
 Bestiário|Julio Cortázar|Bestiario|1951|176|Terror|contos,sobrenatural,psicológico||5721778|
 Bhagavad Gita|Anônimo|Bhagavad Gita|-200|160|Clássico|religião,filosofia,mitologia||13500199|
-Black Clover, vol. 1|Yūki Tabata|Black Clover|2015|0|Quadrinhos|magia,aventura,amizade|Black Clover#1|15245589|
+Black Clover, vol. 1|Yūki Tabata|Black Clover|2015||Quadrinhos|magia,aventura,amizade|Black Clover#1|15245589|
 Bleach Remix, vol. 1|Tite Kubo|Bleach|2001|552|Quadrinhos|sobrenatural,aventura,guerra|Bleach#1|7962182|
 Bleach Remix, vol. 2|Tite Kubo|Bleach|2001|416|Quadrinhos|sobrenatural,aventura,guerra|Bleach#2|7962182|
 Blue Lock, vol. 1|Muneyuki Kaneshiro e Yusuke Nomura|Blue Lock|2018|200|Quadrinhos|amizade,drama,juventude|Blue Lock#1|15645387|
-Blue Period, vol. 1|Tsubasa Yamaguchi|Blue Period|2017|0|Quadrinhos|drama,juventude,superação|Blue Period#1||
+Blue Period, vol. 1|Tsubasa Yamaguchi|Blue Period|2017||Quadrinhos|drama,juventude,superação|Blue Period#1||
 Bodas de sangue|Federico García Lorca|Bodas de sangre|1933|128|Clássico|romance,família,morte||5268273|
 Bom dia, Verônica|Ilana Casoy e Raphael Montes||2016|256|Suspense|crime,brasil,investigação|||
 Breathing Lessons|Anne Tyler||1988||Contemporâneo||||
 Breve história de sete assassinatos|Marlon James|A Brief History of Seven Killings|2014||Contemporâneo||||
 Broquéis|Cruz e Sousa||1893|124|Literatura brasileira|clássico,solidão,morte||3760373|
-Caçadores de bruxas|Raphael Draccon||2007|0|Fantasia|dragões,magia,aventura|Dragões de éter#1||
+Caçadores de bruxas|Raphael Draccon||2007||Fantasia|dragões,magia,aventura|Dragões de éter#1||
 Caetés|Graciliano Ramos||1933|240|Literatura brasileira|clássico,sociedade,política,história||11599789|
 Café com Deus Pai|Junior Rostirola||2023|400|Autoajuda|religião,hábitos|||
 Canto geral|Pablo Neruda|Canto general|1950|447|Poesia|história,política,guerra||4909630|
@@ -9681,8 +9681,8 @@ Carmen: uma biografia|Ruy Castro||2005|597|Biografia|brasil,história,drama|||
 Carta de uma desconhecida|Stefan Zweig|Brief einer Unbekannten|1922|96|Clássico|romance,clássico,solidão|||
 Casa de bonecas|Henrik Ibsen|Et dukkehjem|1879|160|Clássico|casamento,feminismo,família|||
 Casais inteligentes enriquecem juntos|Gustavo Cerbasi||2004|256|Autoajuda|dinheiro,casamento||10864640|
-Cazuza, só as mães são felizes|Lucinha Araújo||1997|0|Biografia|família,drama,saúde||13952461|
-Cenas de abril|Ana Cristina César||1979|0|Poesia|juventude,romance,solidão|||
+Cazuza, só as mães são felizes|Lucinha Araújo||1997||Biografia|família,drama,saúde||13952461|
+Cenas de abril|Ana Cristina César||1979||Poesia|juventude,romance,solidão|||
 Chainsaw Man, vol. 2|Tatsuki Fujimoto|Chainsaw Man|2019|192|Quadrinhos|sobrenatural,aventura,adulto|Chainsaw Man#2|12794652|
 Chove nos campos de Cachoeira|Dalcídio Jurandir||1941|300|Literatura brasileira|romance,sociedade,trabalho,política|||
 Círculos de chuva|Raphael Draccon||2010|472|Fantasia|dragões,magia,aventura|Dragões de éter#3||
@@ -9690,41 +9690,41 @@ Coelho cai|John Updike|Rabbit at Rest|1990||Contemporâneo||||
 Coelho cresce|John Updike|Rabbit Is Rich|1981||Contemporâneo||||
 Com meus olhos de cão|Hilda Hilst||1986|110|Literatura brasileira|romance,solidão,psicológico,adulto|||
 Conclave|Robert Harris|Conclave|2016|344|Suspense|política,religião,intriga||8918792|
-Conectadas|Clara Alves||2019|0|Romance|lgbt,juventude,tecnologia||10833776|
+Conectadas|Clara Alves||2019||Romance|lgbt,juventude,tecnologia||10833776|
 Confiança|Hernan Diaz|Trust|2022||Contemporâneo||||
 Contos de amor, de loucura e de morte|Horacio Quiroga|Cuentos de amor, de locura y de muerte|1917|160|Terror|contos,psicológico,clássico||99816|
 Contos de Andersen|Hans Christian Andersen|Eventyr|1835|104|Fantasia|contos,magia,infância||13470721|
 Coração tão branco|Javier Marías|Corazón tan blanco|1992|400|Contemporâneo|casamento,psicológico,política|||
-Corações de neve|Raphael Draccon||2008|0|Fantasia|dragões,magia,aventura|Dragões de éter#2||
+Corações de neve|Raphael Draccon||2008||Fantasia|dragões,magia,aventura|Dragões de éter#2||
 Corpo|Carlos Drummond de Andrade||1984|124|Poesia|romance,filosofia,morte|||
 Corrida infernal|Marcos Rey||1990|150|Infantojuvenil|aventura,juventude||10864259|
 Crise nas Infinitas Terras|Marv Wolfman|Crisis on Infinite Earths|1985|320|Quadrinhos|aventura,reviravolta,guerra||749280|
-Crônica do pássaro de corda|Haruki Murakami|Nejimaki-dori kuronikuru|1994|720|Contemporâneo|mistério,guerra,psicológico|||
+Crônica do pássaro de corda|Haruki Murakami|Nejimaki-dori kuronikuru|1994|768|Contemporâneo|mistério,guerra,psicológico||9788556520562|
 Cuidado com o que deseja|Jeffrey Archer|Be Careful What You Wish For|2014|400|Histórico|família,ambição,sociedade|As crônicas de Clifton#4|10526285|
-Cumbe|Marcelo D'Salete||2014|0|Quadrinhos|racismo,história,drama|||
-Cupidos não se apaixonam|Clara Alves||2025|0|Romance|comédia,lgbt,juventude|||
+Cumbe|Marcelo D'Salete||2014||Quadrinhos|racismo,história,drama|||
+Cupidos não se apaixonam|Clara Alves||2025||Romance|comédia,lgbt,juventude|||
 Dandadan, vol. 1|Yukinobu Tatsu|Dandadan|2021|210|Quadrinhos|sobrenatural,aventura,humor|Dandadan#1||
-Dandadan, vol. 2|Yukinobu Tatsu|Dandadan|2021|0|Quadrinhos|sobrenatural,aventura,humor|Dandadan#2||
+Dandadan, vol. 2|Yukinobu Tatsu|Dandadan|2021||Quadrinhos|sobrenatural,aventura,humor|Dandadan#2||
 Dias de sangue e estrelas|Laini Taylor|Days of Blood and Starlight|2012|448|Fantasia|romance,guerra,magia|Feita de fumaça e osso#2|7243752|
 Dinheiro do céu|Marcos Rey||1985|150|Infantojuvenil|crime,aventura,juventude||15167328|
 Dinheiro: os segredos de quem tem|Gustavo Cerbasi||2003|256|Autoajuda|dinheiro,hábitos||10232662|
-Dispersão|Mário de Sá-Carneiro||1914|0|Poesia|solidão,morte,romance||13770110|
+Dispersão|Mário de Sá-Carneiro||1914||Poesia|solidão,morte,romance||13770110|
 Do desejo|Hilda Hilst||1992|142|Poesia|romance,filosofia,morte|||
 Do mil ao milhão: sem cortar o cafezinho|Thiago Nigro||2018|192|Autoajuda|dinheiro,hábitos||9700842|
-Dois Irmãos|Fábio Moon e Gabriel Bá||2015|0|Quadrinhos|família,brasil,drama|||
+Dois Irmãos|Fábio Moon e Gabriel Bá||2015||Quadrinhos|família,brasil,drama|||
 Dois perdidos numa noite suja|Plínio Marcos||1966|80|Literatura brasileira|drama,crime,sociedade,adulto|||
 Droga de americana!|Pedro Bandeira||1999|180|Infantojuvenil|juventude,mistério,drama|Os Karas#5|13836860|
 Dual|Sophia de Mello Breyner Andresen||1972|81|Poesia|filosofia,romance,morte|||
-É chegada a hora|Jeffrey Archer|Cometh the Hour|2016|0|Histórico|família,intriga,política|As crônicas de Clifton#6||
+É chegada a hora|Jeffrey Archer|Cometh the Hour|2016||Histórico|família,intriga,política|As crônicas de Clifton#6||
 Édipo Rei|Sófocles|Oidipous Tyrannos|-429|128|Clássico|mitologia,família,mistério||11528220|
 Eis aqui um homem|Jeffrey Archer|This Was a Man|2016|552|Histórico|família,política,sociedade|As crônicas de Clifton#7|10526348|
 Eles eram muitos cavalos|Luiz Ruffato||2001|200|Literatura brasileira|romance,sociedade,trabalho||6280014|
 Emília no país da gramática|Monteiro Lobato||1934|130|Infantojuvenil|infância,clássico,humor||8198784|
 Empire Falls|Richard Russo||2001||Contemporâneo||||
 Epopeia de Gilgamesh|Anônimo|Gilgamesh|-2100|240|Clássico|mitologia,aventura,morte|||
-Era uma vez no outono|Lisa Kleypas|It Happened One Autumn|2005|0|Romance|romance,amizade,casamento,adulto|As quatro estações do amor#2||
+Era uma vez no outono|Lisa Kleypas|It Happened One Autumn|2005||Romance|romance,amizade,casamento,adulto|As quatro estações do amor#2||
 Escuta, Formosa Márcia|Marcello Quintanilha||2021|128|Quadrinhos|drama,família,sociedade||12554062|
-Espelho mágico|Mário Quintana||1945|0|Poesia|infância,humor,filosofia|||
+Espelho mágico|Mário Quintana||1945||Poesia|infância,humor,filosofia|||
 Estrela da manhã|Manuel Bandeira||1936|117|Poesia|solidão,romance,morte||15105655|
 Estrela solitária: um brasileiro chamado Garrincha|Ruy Castro||1995|520|Biografia|brasil,superação,história||3841929|
 Ética a Nicômaco|Aristóteles|Ethika Nikomacheia|-350|400|Clássico|filosofia,psicologia||10540191|
@@ -9735,24 +9735,24 @@ Excalibur|Bernard Cornwell|Excalibur|1997|496|Histórico|guerra,aventura,mitolog
 Fábulas fabulosas|Millôr Fernandes||1964|150|Literatura brasileira|humor,filosofia,contos,política||9539662|
 Febeapá|Stanislaw Ponte Preta||1966|200|Literatura brasileira|humor,política,história,sociedade||13127930|
 Flesh|David Szalay||2025||Contemporâneo||||
-Frieren e a jornada para o além, vol. 1|Kanehito Yamada e Tsukasa Abe|Sousou no Frieren|2020|0|Quadrinhos|magia,aventura,drama|Frieren#1||
-Frieren e a jornada para o além, vol. 2|Kanehito Yamada e Tsukasa Abe|Sousou no Frieren|2020|0|Quadrinhos|magia,aventura,drama|Frieren#2||
+Frieren e a jornada para o além, vol. 1|Kanehito Yamada e Tsukasa Abe|Sousou no Frieren|2020||Quadrinhos|magia,aventura,drama|Frieren#1||
+Frieren e a jornada para o além, vol. 2|Kanehito Yamada e Tsukasa Abe|Sousou no Frieren|2020||Quadrinhos|magia,aventura,drama|Frieren#2||
 Fullmetal Alchemist - Especial, vol. 1|Hiromu Arakawa|Fullmetal Alchemist|2001|192|Quadrinhos|magia,aventura,drama|Fullmetal Alchemist#1|15595892|
 Fullmetal Alchemist - Especial, vol. 2|Hiromu Arakawa|Fullmetal Alchemist|2001|176|Quadrinhos|magia,aventura,drama|Fullmetal Alchemist#2|15595892|
 G.|John Berger||1972||Contemporâneo||||
 Garotas de Xangai|Lisa See|Shanghai Girls|2009|336|Histórico|família,imigração,guerra||6287533|
 Garra de campeão|Marcos Rey||1988|150|Infantojuvenil|superação,juventude,aventura||11000789|
-Gestão da emoção|Augusto Cury||2013|0|Autoajuda|saúde mental,psicologia|||
+Gestão da emoção|Augusto Cury||2013||Autoajuda|saúde mental,psicologia|||
 Gincana da morte|Marcos Rey||1997|150|Infantojuvenil|mistério,juventude,crime|||
-GTO, vol. 1|Tōru Fujisawa|GTO|1997|0|Quadrinhos|comédia,academia,juventude|GTO#1||
-Guerreiros da tempestade|Bernard Cornwell|Warriors of the Storm|2015|0|Histórico|guerra,história,aventura|Crônicas saxônicas#9||
+GTO, vol. 1|Tōru Fujisawa|GTO|1997||Quadrinhos|comédia,academia,juventude|GTO#1||
+Guerreiros da tempestade|Bernard Cornwell|Warriors of the Storm|2015||Histórico|guerra,história,aventura|Crônicas saxônicas#9||
 Heartstopper vol. 2: minha pessoa favorita|Alice Oseman|Heartstopper Volume Two|2019|320|Quadrinhos|lgbt,juventude,romance|Heartstopper#2|9020890|
 Heartstopper vol. 3: um passo adiante|Alice Oseman|Heartstopper Volume Three|2020|320|Quadrinhos|lgbt,juventude,romance|Heartstopper#3|9020890|
 Heartstopper vol. 4: de mãos dadas|Alice Oseman|Heartstopper Volume Four|2020|320|Quadrinhos|lgbt,juventude,amizade|Heartstopper#4|9020890|
 Heat and Dust|Ruth Prawer Jhabvala||1975||Contemporâneo||||
 Hedda Gabler|Henrik Ibsen|Hedda Gabler|1890|160|Clássico|casamento,psicológico,sociedade||12481427|
 Heidi|Johanna Spyri|Heidi|1880|300|Infantojuvenil|família,infância,amizade||2668686|
-Herdeiros de Atlântida|Eduardo Spohr||2011|0|Fantasia|mitologia,guerra,sobrenatural|Filhos do Éden#1||
+Herdeiros de Atlântida|Eduardo Spohr||2011||Fantasia|mitologia,guerra,sobrenatural|Filhos do Éden#1||
 História da menina perdida|Elena Ferrante|Storia della bambina perduta|2014|432|Contemporâneo|amizade,família,casamento|Série napolitana#4|14844202|
 História das invenções|Monteiro Lobato||1935|180|Infantojuvenil|ciência,tecnologia,infância||14545948|
 História de quem foge e de quem fica|Elena Ferrante|Storia di chi fugge e di chi resta|2013|496|Contemporâneo|amizade,família,juventude|Série napolitana#3|7387164|
@@ -9770,9 +9770,9 @@ Infância|Graciliano Ramos||1945|276|Biografia|infância,família,brasil||951728
 Inteligência multifocal|Augusto Cury||1998|200|Autoajuda|psicologia,filosofia|||
 Invenção de Orfeu|Jorge de Lima||1952|669|Poesia|mitologia,religião,clássico|||
 Ironweed|William Kennedy||1983||Contemporâneo||||
-Kafka à beira-mar|Haruki Murakami|Kafka on the Shore|2002|576|Contemporâneo|magia,juventude||4982600|d6dc99
+Kafka à beira-mar|Haruki Murakami|Kafka on the Shore|2002|576|Contemporâneo|magia,juventude||9788560281428|
 Kagurabachi, vol. 1|Takeru Hokazono|Kagurabachi|2023|206|Quadrinhos|aventura,drama,vingança|Kagurabachi#1||
-Kamisama Hajimemashita, vol. 1|Julietta Suzuki|Kamisama Hajimemashita|2008|0|Quadrinhos|sobrenatural,romance,comédia|Kamisama Hajimemashita#1|12001378|
+Kamisama Hajimemashita, vol. 1|Julietta Suzuki|Kamisama Hajimemashita|2008||Quadrinhos|sobrenatural,romance,comédia|Kamisama Hajimemashita#1|12001378|
 Kim Jiyoung, nascida em 1982|Cho Nam-joo|82-nyeon saeng Kim Ji-yeong|2016|208|Contemporâneo|feminismo,família,trabalho|||
 Kitchen|Banana Yoshimoto|Kitchen|1988|176|Contemporâneo|aconchego,luto,amizade||15636002|
 Last Orders|Graham Swift||1996||Contemporâneo||||
@@ -9798,7 +9798,7 @@ Mentes perigosas|Ana Beatriz Barbosa Silva||2008|256|Não ficção|psicologia,cr
 Meus verdes anos|José Lins do Rego||1956|351|Biografia|infância,família,brasil|||
 Milkman|Anna Burns||2018||Contemporâneo||||
 Minha avó pede desculpas|Fredrik Backman|Min mormor hälsar att hon är ledsen|2013|256|Contemporâneo|família,infância,amizade|||
-Minha breve história|Stephen Hawking|My Brief History|2013|144|Biografia|ciência,superação,saúde||12666077|
+Minha breve história|Stephen Hawking|My Brief History|2013|144|Biografia|ciência,superação,saúde||9788580574258|
 Modernidade líquida|Zygmunt Bauman|Liquid Modernity|2000|272|Não ficção|sociedade,filosofia||10373556|
 Mongólia|Bernardo Carvalho||2003|187|Literatura brasileira|romance,viagem,psicológico,filosofia||4314612|
 Moon Tiger|Penelope Lively||1987||Contemporâneo||||
@@ -9806,7 +9806,7 @@ Morte dos reis|Bernard Cornwell|Death of Kings|2010|338|Histórico|guerra,histó
 Movimento perpétuo|António Gedeão||1956|70|Poesia|filosofia,ciência,sociedade|||
 Na rota do perigo|Marcos Rey||1991|150|Infantojuvenil|aventura,juventude,crime|||
 Na vertigem do dia|Ferreira Gullar||1980|106|Poesia|política,brasil,filosofia|||
-Não é como nos filmes|Lynn Painter|Not Like the Movies|2024|0|Romance|comédia,juventude,amizade|Melhor do que nos filmes#2||
+Não é como nos filmes|Lynn Painter|Not Like the Movies|2024|416|Romance|comédia,juventude,amizade|Melhor do que nos filmes#2|9788551014158|
 Não nascemos prontos!|Mário Sérgio Cortella||2006|176|Autoajuda|filosofia,psicologia|||
 Naruto Gold, vol. 1|Masashi Kishimoto|Naruto|1999|246|Quadrinhos|aventura,amizade,guerra|Naruto#1|14312799|
 Naruto Gold, vol. 2|Masashi Kishimoto|Naruto|2000|246|Quadrinhos|aventura,amizade,guerra|Naruto#2|14312799|
@@ -9825,7 +9825,7 @@ O avesso da pele|Jeferson Tenório||2020|192|Literatura brasileira|racismo,famí
 O boneco de neve|Jo Nesbø|Snømannen|2007|464|Suspense|investigação,crime,psicológico|||
 O cabeleira|Franklin Távora||1876|150|Literatura brasileira|clássico,sertão,aventura,história||7048200|
 O caminho estreito para os confins do Norte|Richard Flanagan|The Narrow Road to the Deep North|2013||Contemporâneo||||
-O castelo|Franz Kafka|Das Schloss|1926|336|Clássico|sociedade,solidão,filosofia|||
+O castelo|Franz Kafka|Das Schloss|1926|368|Clássico|sociedade,solidão,filosofia||9788535911749|
 O cobrador|Rubem Fonseca||1979|150|Literatura brasileira|contos,crime,sociedade,adulto|||
 O código da rosa|Kate Quinn|The Rose Code|2021|602|Histórico|guerra,espionagem,mulheres||10331561|
 O coração disparado|Adélia Prado||1978|111|Poesia|religião,família,feminismo|||
@@ -9840,11 +9840,11 @@ O guerreiro pagão|Bernard Cornwell|The Pagan Lord|2013|320|Histórico|guerra,hi
 O hipnotizador|Lars Kepler|Hypnotisören|2009|480|Suspense|investigação,crime,psicológico|||
 O homem que sorria|Henning Mankell|Mannen som log|1994|400|Suspense|investigação,crime||12394045|
 O Horla|Guy de Maupassant|Le Horla|1887|96|Terror|sobrenatural,psicológico,contos|||
-O inimigo de Deus|Bernard Cornwell|Enemy of God|1996|0|Histórico|guerra,aventura,religião|As crônicas de Artur#2||
+O inimigo de Deus|Bernard Cornwell|Enemy of God|1996||Histórico|guerra,aventura,religião|As crônicas de Artur#2||
 O invasor|Marçal Aquino||2002|160|Suspense|crime,violência,brasil||4920599|
 O irmão alemão|Chico Buarque||2014|300|Literatura brasileira|romance,família,história,mistério|||
 O legado de Humboldt|Saul Bellow|Humboldt's Gift|1975||Contemporâneo||||
-O livro das semelhanças|Ana Martins Marques||2015|0|Poesia|filosofia,infância,família|||
+O livro das semelhanças|Ana Martins Marques||2015||Poesia|filosofia,infância,família|||
 O mal-estar na civilização|Sigmund Freud|Das Unbehagen in der Kultur|1930|136|Não ficção|psicologia,filosofia,sociedade||6458773|
 O mar|John Banville|The Sea|2005||Contemporâneo||||
 O mar, o mar|Iris Murdoch|The Sea, the Sea|1978||Contemporâneo||||
@@ -9862,7 +9862,7 @@ O Picapau Amarelo|Monteiro Lobato||1939|130|Infantojuvenil|infância,clássico,h
 O Planeta Lilás|Ziraldo||1979|40|Infantojuvenil|espaço,infância,contos|||
 O poço do Visconde|Monteiro Lobato||1937|130|Infantojuvenil|aventura,infância,clássico||8199584|
 O poder da ação|Paulo Vieira||2015|256|Autoajuda|hábitos,superação||10308649|
-O portador do fogo|Bernard Cornwell|The Flame Bearer|2016|0|Histórico|guerra,história,aventura|Crônicas saxônicas#10||
+O portador do fogo|Bernard Cornwell|The Flame Bearer|2016||Histórico|guerra,história,aventura|Crônicas saxônicas#10||
 O preço da desigualdade|Joseph E. Stiglitz|The Price of Inequality|2012|400|Não ficção|dinheiro,sociedade,política||9328023|
 O quarto protocolo|Frederick Forsyth|The Fourth Protocol|1977|432|Suspense|intriga,política||7155689|
 O rei de ferro|Maurice Druon|Le Roi de fer|1955|286|Histórico|realeza,intriga,política|Os reis malditos#1|976669|
@@ -9871,14 +9871,14 @@ O remédio maravilhoso de Jorge|Roald Dahl|George's Marvellous Medicine|1981|110
 O resto é silêncio|Erico Verissimo||1943|320|Literatura brasileira|romance,política,guerra,história||15621605|
 O rio do meio|Lya Luft||1996|190|Literatura brasileira|romance,família,psicológico||3775795|
 O robô que virou gente|Ivan Jaf||1999|150|Infantojuvenil|tecnologia,humor,juventude|||
-O segredo mais bem guardado|Jeffrey Archer|The Best Kept Secret|2013|0|Histórico|família,ambição,sociedade|As crônicas de Clifton#3||
-O senhor da guerra|Bernard Cornwell|War Lord|2020|0|Histórico|guerra,história,aventura|Crônicas saxônicas#13||
+O segredo mais bem guardado|Jeffrey Archer|The Best Kept Secret|2013||Histórico|família,ambição,sociedade|As crônicas de Clifton#3||
+O senhor da guerra|Bernard Cornwell|War Lord|2020||Histórico|guerra,história,aventura|Crônicas saxônicas#13||
 O silêncio da chuva|Luiz Alfredo Garcia-Roza||1996|208|Suspense|investigação,crime,brasil||3723965|
 O sol na cabeça|Geovani Martins||2018|200|Literatura brasileira|contos,sociedade,racismo,juventude|||
 O sol se põe em São Paulo|Bernardo Carvalho||2007|240|Literatura brasileira|romance,psicológico,solidão,sociedade|||
 O som da montanha|Yasunari Kawabata|Yama no oto|1954|256|Contemporâneo|família,memória,solidão|||
 O super tênis|Ivan Jaf||1996|150|Infantojuvenil|juventude,humor,superação|||
-O trono vazio|Bernard Cornwell|The Empty Throne|2014|0|Histórico|guerra,história,aventura|Crônicas saxônicas#8||
+O trono vazio|Bernard Cornwell|The Empty Throne|2014||Histórico|guerra,história,aventura|Crônicas saxônicas#8||
 O ultimato Bourne|Robert Ludlum|The Bourne Ultimatum|1990|560|Suspense|intriga,política,aventura||5412522|
 Oblomov|Ivan Gontcharov|Oblomov|1859|560|Clássico|solidão,sociedade,filosofia||977940|
 Offshore|Penelope Fitzgerald||1979||Contemporâneo||||
@@ -9890,7 +9890,7 @@ Oração: experimentando a intimidade com Deus|Timothy Keller|Prayer|2014|368|Au
 Orbital|Samantha Harvey||2023||Contemporâneo||||
 Os amantes sem dinheiro|Eugénio de Andrade||1950|66|Poesia|romance,solidão,juventude|||
 Os cães de Riga|Henning Mankell|Hundarna i Riga|1992|400|Suspense|investigação,crime||6752617|
-Os doze trabalhos de Hércules|Monteiro Lobato||1939|0|Fantasia|mitologia,aventura,infância||8198803|
+Os doze trabalhos de Hércules|Monteiro Lobato||1939||Fantasia|mitologia,aventura,infância||8198803|
 Os dragões não conhecem o paraíso|Caio Fernando Abreu||1988|250|Literatura brasileira|romance,lgbt,psicológico,morte||5742003|
 Os gremlins|Roald Dahl|The Gremlins|1943|90|Infantojuvenil|aventura,humor,magia||12894960|
 Os passageiros do futuro|Wilson Rocha||1987|150|Infantojuvenil|tecnologia,aventura,espaço|||
@@ -9903,13 +9903,13 @@ Oscar e Lucinda|Peter Carey|Oscar and Lucinda|1988|448|Contemporâneo|romance,re
 P.S. Eu te amo|Cecelia Ahern|P.S. I Love You|2004|384|Romance|romance,drama,família||4995410|
 Paddy Clarke Ha Ha Ha|Roddy Doyle||1993||Contemporâneo||||
 Paixão ao entardecer|Lisa Kleypas|Love in the Afternoon|2010|339|Romance|romance,sociedade,família,adulto|Os Hathaways#5|7246579|
-Paraíso perdido|Eduardo Spohr||2015|0|Fantasia|mitologia,guerra,sobrenatural|Filhos do Éden#3||
+Paraíso perdido|Eduardo Spohr||2015||Fantasia|mitologia,guerra,sobrenatural|Filhos do Éden#3||
 Pau-Brasil|Oswald de Andrade||1925|145|Poesia|brasil,humor,história||13223271|
 Pequena coreografia do adeus|Aline Bei||2021|140|Literatura brasileira|romance,família,morte,solidão||12064640|
 Pequeno manual antirracista|Djamila Ribeiro||2019|136|Não ficção|racismo,brasil|||
 Perdas e ganhos|Lya Luft||2003|160|Autoajuda|saúde mental,família||4314785|
 Pixinguinha: vida e obra|Sérgio Cabral||1997|283|Biografia|brasil,história,drama||5475550|
-Polonaises|Paulo Leminski||1980|0|Poesia|brasil,humor,romance|||
+Polonaises|Paulo Leminski||1980||Poesia|brasil,humor,romance|||
 Por favor, cuide da mamãe|Shin Kyung-sook|Eommeul budtakhae|2008|304|Contemporâneo|família,luto,memória|||
 Por que construí Brasília|Juscelino Kubitschek||1975|370|Biografia|política,história,brasil|||
 Prenda-me se for capaz|Frank W. Abagnale|Catch Me If You Can|1980|222|Biografia|crime,aventura,investigação||882362|
@@ -9917,8 +9917,8 @@ Prisioneiros da mente|Augusto Cury||2018|318|Literatura brasileira|psicologia,fa
 Procura-se um marido|Carina Rissi||2012|476|Romance|comédia,casamento,humor|||
 Prophet Song|Paul Lynch||2023||Contemporâneo||||
 Qual é a tua obra?|Mário Sérgio Cortella||2007|160|Autoajuda|trabalho,filosofia|||
-Quando a noite cai|Carina Rissi||2017|0|Romance|romance,drama,mistério|||
-Quando éramos órfãos|Kazuo Ishiguro|When We Were Orphans|2000|352|Histórico|infância,mistério,guerra||37122|
+Quando a noite cai|Carina Rissi||2017||Romance|romance,drama,mistério|||
+Quando éramos órfãos|Kazuo Ishiguro|When We Were Orphans|2000|400|Histórico|infância,mistério,guerra||9788535930207|
 Quando: os segredos científicos do timing perfeito|Daniel H. Pink|When|2018|288|Autoajuda|hábitos,psicologia||8552540|
 Quando um rei perde a França|Maurice Druon|Quand un roi perd la France|1960|311|Histórico|realeza,guerra,política|Os reis malditos#7|976722|
 Quem ama, educa!|Içami Tiba||2002|240|Autoajuda|família,infância|||
@@ -9927,10 +9927,10 @@ Quem tem medo do feminismo negro?|Djamila Ribeiro||2018|208|Não ficção|femini
 Querida konbini|Sayaka Murata|Konbini ningen|2016|176|Contemporâneo|trabalho,solidão,sociedade|||
 Ressurreição|Machado de Assis||1872|256|Literatura brasileira|clássico,romance,psicológico|||
 Rilke shake|Angélica Freitas||2007|61|Poesia|humor,feminismo,lgbt||5531470|
-Ritos de passagem|William Golding|Rites of Passage|1980||Contemporâneo||||
+Ritos de passagem|William Golding|Rites of Passage|1980|216|Contemporâneo|||9788556521347|
 Romance real|Clara Alves||2022|264|Romance|romance,conto de fadas,superação|||
 Romancero gitano|Federico García Lorca|Romancero gitano|1928|112|Poesia|folclore,romance,morte||5985528|
-Sábado|Ian McEwan|Saturday|2005|288|Contemporâneo|sociedade,família,drama||11280683|
+Sábado|Ian McEwan|Saturday|2005|304|Contemporâneo|sociedade,família,drama||9788535922462|
 Sacred Hunger|Barry Unsworth||1992||Contemporâneo||||
 Saga|Erico Verissimo||1940|300|Literatura brasileira|romance,guerra,história,aventura|||
 Sakamoto Days, vol. 1|Yuto Suzuki|Sakamoto Days|2020|192|Quadrinhos|aventura,crime,família|Sakamoto Days#1||
@@ -9973,15 +9973,15 @@ The Siege of Krishnapur|J. G. Farrell||1973||Contemporâneo||||
 The Stories of John Cheever|John Cheever||1978||Contemporâneo||||
 Tia Nota Dez|Ziraldo||1996|24|Infantojuvenil|infância,família,humor|||
 Tinkers|Paul Harding||2009||Contemporâneo||||
-Tintim no país dos sovietes|Hergé|Tintin in the Land of the Soviets|1930|0|Quadrinhos|aventura,humor,política|Tintim#1||
-Tio Tungstênio|Oliver Sacks|Uncle Tungsten|2001|352|Biografia|ciência,família,infância||10104781|
+Tintim no país dos sovietes|Hergé|Tintin in the Land of the Soviets|1930||Quadrinhos|aventura,humor,política|Tintim#1||
+Tio Tungstênio|Oliver Sacks|Uncle Tungsten|2001|340|Biografia|ciência,família,infância||9788535902709|
 Tio Vânia|Anton Tchekhov|Dyadya Vanya|1899|128|Clássico|família,drama,solidão|||
 Tokyo Ghoul, vol. 2|Sui Ishida|Tokyo Ghoul|2012|202|Quadrinhos|sobrenatural,drama,adulto|Tokyo Ghoul#2||
 True History of the Kelly Gang|Peter Carey||2000||Contemporâneo||||
-Tudo é árido. Mas o amor floresce|Bruno Lago||2026|0|Ficção científica|distopia,romance,sertão|||
-Turma da Mônica - Laços|Vitor Cafaggi e Lu Cafaggi||2013|0|Quadrinhos|infância,amizade,família|||
-Turma da Mônica - Lembranças|Vitor Cafaggi e Lu Cafaggi||2017|0|Quadrinhos|infância,família,drama|||
-Turma da Mônica - Lições|Vitor Cafaggi e Lu Cafaggi||2015|0|Quadrinhos|infância,amizade,drama|||
+Tudo é árido. Mas o amor floresce|Bruno Lago||2026||Ficção científica|distopia,romance,sertão|||
+Turma da Mônica - Laços|Vitor Cafaggi e Lu Cafaggi||2013||Quadrinhos|infância,amizade,família|||
+Turma da Mônica - Lembranças|Vitor Cafaggi e Lu Cafaggi||2017||Quadrinhos|infância,família,drama|||
+Turma da Mônica - Lições|Vitor Cafaggi e Lu Cafaggi||2015||Quadrinhos|infância,amizade,drama|||
 Um ano inesquecível|Paula Pimenta, Babi Dewet, Bruna Vieira e Thalita Rebouças||2015|400|Romance|juventude,romance,escola|||
 Um cadáver ouve rádio|Marcos Rey||1983|150|Infantojuvenil|crime,investigação,mistério|||
 Um herói do nosso tempo|Mikhail Lérmontov|Geroy nashego vremeni|1840|256|Clássico|psicológico,romance|||
@@ -9989,7 +9989,7 @@ Um homem sem profissão|Oswald de Andrade||1954|133|Biografia|brasil,história,f
 Uma aprendizagem ou O livro dos prazeres|Clarice Lispector||1969|180|Literatura brasileira|romance,psicológico,feminismo,filosofia||8005536|
 Uma noiva rebelde|Julia Quinn|First Comes Scandal|2020|272|Romance|romance,sociedade,superação|Os Rokesbys#4|9330663|
 Uma questão pessoal|Kenzaburō Ōe|Kojinteki na taiken|1964|208|Contemporâneo|família,psicológico,sociedade||8261246|
-Uma tocha na escuridão|Sabaa Tahir|A Torch Against the Night|2016|0|Fantasia|guerra,juventude,romance|Uma chama entre as cinzas#2||
+Uma tocha na escuridão|Sabaa Tahir|A Torch Against the Night|2016||Fantasia|guerra,juventude,romance|Uma chama entre as cinzas#2||
 Uma verdade inconveniente|Al Gore|An Inconvenient Truth|2006|328|Não ficção|ciência,sociedade||401109|
 Vá aonde seu coração mandar|Susanna Tamaro|Va' dove ti porta il cuore|1994|192|Contemporâneo|família,memória,luto||15624079|
 Vaga música|Cecília Meireles||1942|282|Poesia|solidão,filosofia,morte|||
@@ -9997,7 +9997,7 @@ Vernon God Little|DBC Pierre||2003||Contemporâneo||||
 Vida|Keith Richards|Life|2010|552|Biografia|juventude,drama,aventura||12343363|
 Vida e época de Michael K|J. M. Coetzee|Life & Times of Michael K|1983||Contemporâneo||||
 Vidas desperdiçadas|Zygmunt Bauman|Wasted Lives|2004|240|Não ficção|sociedade,política||3346132|
-Você é insubstituível|Augusto Cury||2014|0|Autoajuda|psicologia,superação||13072660|
+Você é insubstituível|Augusto Cury||2014||Autoajuda|psicologia,superação||13072660|
 X, vol. 1|CLAMP|X|1992|188|Quadrinhos|sobrenatural,drama,guerra|X#1|813932|
 Yotsuba&!, vol. 1|Kiyohiko Azuma|Yotsuba&!|2003|215|Quadrinhos|infância,família,humor|Yotsuba&!#1||`;
 // posições em LINHAS

@@ -1,12 +1,16 @@
-import * as D from './dados.js'; import * as A from './arte.js'; import { LINHAS, LISTAS, CONTADOS } from './catalogo.js'; import * as C from './conta.js'; import * as T from './temas.js'; import * as Etq from './tags.js'; import * as Op from './opinioes.js';
+import * as D from './dados.js'; import * as A from './arte.js'; import { LISTAS, CONTADOS } from './catalogo.js'; import * as C from './conta.js'; import * as T from './temas.js'; import * as Etq from './tags.js'; import * as Op from './opinioes.js';
 const $ = (s, r = document) => r.querySelector(s), esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]), ic = A.icone;
-const cat = D.lerCatalogo(LINHAS), calmo = matchMedia('(prefers-reduced-motion: reduce)'), CHAVE = 'bookpaw';
+const cat = D.catalogo, calmo = matchMedia('(prefers-reduced-motion: reduce)'), CHAVE = 'bookpaw';
 const tela = $('#tela'), folha = $('#folha'), leitura = $('#leitura');
 let d = ler(), aba = 'casa', edita = false, filtro = { estado: 'lido', ano: '' }, loja = 'temas', colecao = '', ql = '', q = '', genero = '', mes = D.dia().slice(0, 7), achados = { q: '', lista: [], estado: '' }, sel = { semana: 6, mes: new Date().getMonth(), dia: '' };
 
 function ler() { let t = null; try { t = localStorage.getItem(CHAVE); return t ? D.limpar(JSON.parse(t)) : D.novo(); } catch { if (t) try { localStorage.setItem(CHAVE + '-ruim', t); } catch { /* full */ } return D.novo(); } }
 let antes = D.retrato(d);
 function salvar() { D.carimbar(d, antes); antes = D.retrato(d); C.sujar(); return gravar(); }
+function reverHistorico() {
+  const novos = D.recompensar(d);
+  if (novos.length && salvar()) avisar(novos.some(x => x.item) ? 'Novo item em Números → Conquistas → Descobertas.' : 'Novas conquistas em Números.');
+}
 function gravar() { try { localStorage.setItem(CHAVE, JSON.stringify(d)); return true; } catch { avisar('O aparelho não deixou guardar. Faça um backup em Ajustes.'); return false; } }
 let tAviso; function avisar(t) { const a = $('#aviso'); a.textContent = t; (folha.open ? folha : leitura.open ? leitura : document.body).append(a); a.classList.add('on'); clearTimeout(tAviso); tAviso = setTimeout(() => { a.classList.remove('on'); document.body.append(a); }, 3200); }
 const n1 = (v) => v.toLocaleString('pt-BR', { maximumFractionDigits: 0 }), tempo = (s) => { const m = Math.round(s / 60), h = Math.floor(m / 60); return h ? `${h}h${m % 60 ? String(m % 60).padStart(2, '0') : ''}` : `${m} min`; };
@@ -25,13 +29,19 @@ const carregar = (u) => new Promise((ok, no) => { const i = new Image(); i.cross
 /** Four covers at a time, last asked first: what is on screen now goes ahead of what was scrolled past. */
 const esperaCapa = []; let baixando = 0;
 function proximaCapa() { while (baixando < 4 && esperaCapa.length) { const [c, ok, no] = esperaCapa.pop(); baixando++; carregar(`https://covers.openlibrary.org/b/id/${c}-M.jpg`).then(A.capaDeFoto).then(ok, no).finally(() => { baixando--; proximaCapa(); }); } }
-function baixar(c) { if (!fotos.has(c)) { const p = new Promise((ok, no) => esperaCapa.push([c, ok, no])); fotos.set(c, p); p.catch(() => fotos.delete(c)); queueMicrotask(proximaCapa); } return fotos.get(c); }
+function baixar(c) {
+  // Os IDs da Open Library e os ISBNs de 13 dígitos das capas locais não se sobrepõem.
+  if (c >= 1e12) return import('./capas-br.js').then(({ CAPAS }) => {
+    if (!CAPAS[c]) throw Error('Capa indisponível');
+    return CAPAS[c];
+  });
+  if (!fotos.has(c)) { const p = new Promise((ok, no) => esperaCapa.push([c, ok, no])); fotos.set(c, p); p.catch(() => fotos.delete(c)); queueMicrotask(proximaCapa); } return fotos.get(c); }
 const pend = new Map(); let np = 0;
 const olho = new IntersectionObserver((es) => es.forEach((e) => { if (!e.isIntersecting) return; olho.unobserve(e.target); const b = pend.get(e.target.dataset.c); pend.delete(e.target.dataset.c); if (!b) return; const g = e.target.getContext('2d'), por = (u) => carregar(u).then((i) => g.drawImage(i, 0, 0)); g.drawImage(A.capaFeita(b), 0, 0); if (b.img) por(b.img).catch(() => {}); else if (b.capa) baixar(b.capa).then((r) => por(r.url)).catch(() => {}); }));
 const capa = (b, cls = '') => { const k = 'c' + np++; pend.set(k, b); return `<canvas class="capa ${cls}" width="32" height="48" data-c="${k}" aria-hidden="true"></canvas>`; };
 const ligarCapas = (r) => r.querySelectorAll('canvas[data-c]').forEach((c) => olho.observe(c));
 /** Keeps the pixel cover of the books in the library, so the shelf works offline. */
-let guardando = false; async function guardarCapas() { if (guardando) return; guardando = true; try { for (const b of d.livros.filter((x) => x.capa && !x.img)) { try { const r = await baixar(b.capa); if (!d.livros.includes(b) || b.img) continue; b.img = r.url; b.cor = r.cor; if (!salvar()) { b.img = ''; break; } } catch { if (!navigator.onLine) break; } } } finally { guardando = false; } }
+let guardando = false; async function guardarCapas() { if (guardando) return; guardando = true; try { for (const b of d.livros.filter((x) => x.capa && !x.img)) { try { const idCapa = b.capa, r = await baixar(idCapa); if (idCapa !== b.capa || !d.livros.includes(b) || b.img) continue; b.img = r.url; b.cor = r.cor; if (!salvar()) { b.img = ''; break; } } catch { if (!navigator.onLine) break; } } } finally { guardando = false; } }
 
 /* ---------- room ---------- */
 const PADRAO = { 'estante-carvalho': [53, 6], janela: [-40, -28], 'sofa-creme': [-22, 46], luminaria: [-77, 20], 'mesa-centro': [-18, 76], criado: [55, 46], lareira: [-38, 5], poltrona: [56, 62], 'poltrona-mostarda': [56, 62], 'sofa-rosa': [-22, 46], 'sofa-azul': [-22, 46], 'tapete-redondo': [-18, 74], 'tapete-listrado': [-18, 74], relogio: [7, -60], luzinhas: [-36, -86], costela: [14, 14], cacto: [18, 12], 'quadro-gato': [8, -28], 'quadro-mar': [6, -30], mapa: [5, -26], prateleira: [3, -24], 'janela-azul': [-40, -28], arranhador: [68, 74], vitrola: [64, 40], globo: [14, 16], pufe: [30, 70], 'pilha-livros': [22, 30], 'cama-pet': [34, 74] };
@@ -107,7 +117,8 @@ function livros() { return `<div class="pag"><h1>Livros</h1><label class="busca"
 function resultado() {
   mostra = []; const L = (l, f) => `<div class="lista">${l.map((x) => { const b = x.livro || x; mostra.push(b); return linha(b, 'previa', mostra.length - 1, f ? f(x) : ''); }).join('')}</div>`;
   if (q.trim()) {
-    const loc = D.buscar(cat, q), ks = new Set(loc.map(D.chave)), rede = achados.q === q.trim() ? achados.lista.filter((b) => !ks.has(D.chave(b))) : [];
+    const loc = achados.q === q.trim() && achados.edicao ? [achados.edicao] : D.buscar(cat, q);
+    const ks = new Set(loc.map(D.chave)), rede = achados.q === q.trim() ? achados.lista.filter((b) => !ks.has(D.chave(b))) : [];
     return `${loc.length ? L(loc, popCurta) : ''}${rede.length ? `<h2>Na Open Library</h2>${L(rede, popCurta)}` : ''}${achados.estado && achados.q === q.trim() ? `<p class="sub" role="status">${achados.estado}</p>` : ''}<button class="b" data-a="criar">${ic('mais')}Criar este livro</button>`;
   }
   const dela = (b) => !genero || b.genero === genero, voce = top === 'voce'; let l, vazio = '';
@@ -123,7 +134,7 @@ function temasTela(bt) {
   if (!c) return `<div class="grade temas">${Object.entries(T.COLECOES).map(([k, v]) => [k, v, leuTema(k)]).sort((a, b) => !!b[2] - !!a[2]).map(([k, v, l]) => { const n = [...v.itens, ...v.fundos], m = n.filter((x) => d.itens.includes(x)).length; return `<button class="item" data-a="colecao" data-v="${k}"><span class="fig"><span data-fig="${v.itens[0]}"></span></span><span>${v.nome}</span><span class="por px">${l ? 'Metade do preço' : m ? `${m} de ${n.length}` : `${n.length} itens`}</span></button>`; }).join('')}</div>`;
   const l = leuTema(colecao); return `<div class="topo"><h2>${c.nome}</h2><button class="b" data-a="colecao" data-v="">${ic('volta')}Temas</button></div>${l ? `<p class="sub">Metade do preço, porque você leu ${esc(l.titulo)}.</p>` : ''}<div class="grade">${c.itens.map((k) => bt(k, A.ITENS[k].nome, metade(k, A.ITENS[k].preco), d.itens.includes(k), `<span data-fig="${k}"></span>`)).join('')}${c.fundos.map((k) => { const [t, x] = k.split(':'), v = (t === 'parede' ? A.PAREDES : A.PISOS)[x]; return bt(k, v.nome, metade(k, v.preco), d.itens.includes(k), `<canvas class="amostra" width="64" height="56" data-fundo="${k}"></canvas>`); }).join('')}</div>`;
 }
-const nomesLoja = () => ({ ...Object.fromEntries(Object.entries(A.ITENS).map(([k, t]) => [k, t.nome])), ...Object.fromEntries([['parede', A.PAREDES], ['piso', A.PISOS]].flatMap(([t, l]) => Object.entries(l).map(([k, v]) => [`${t}:${k}`, v.nome]))), ...Object.fromEntries(Object.entries(A.PETS).map(([k, t]) => ['pet:' + k, t.nome])) });
+const nomesLoja = () => ({ ...Object.fromEntries(Object.entries(A.ITENS).filter(([, t]) => !t.exclusivo).map(([k, t]) => [k, t.nome])), ...Object.fromEntries([['parede', A.PAREDES], ['piso', A.PISOS]].flatMap(([t, l]) => Object.entries(l).map(([k, v]) => [`${t}:${k}`, v.nome]))), ...Object.fromEntries(Object.entries(A.PETS).map(([k, t]) => ['pet:' + k, t.nome])) });
 const figura = (k) => /^(parede|piso):/.test(k) ? `<canvas class="amostra" width="64" height="56" data-fundo="${k}"></canvas>` : `<span data-fig="${k}"></span>`;
 function achadosLoja(bt) {
   const l = Etq.buscarItens(ql, nomesLoja(), T.COLECOES, T.colecaoDe, D.norm);
@@ -134,7 +145,7 @@ function pintaLoja() { const r = $('#loja'); if (!r) return; const n = document.
 function lojaTela() {
   const L = { temas: 'Temas', moveis: 'Móveis', parede: 'Parede', tapete: 'Tapetes', fundo: 'Papel e piso', pets: 'Bichos', extra: 'Folga' }, tipo = { moveis: 'chao', parede: 'parede', tapete: 'tapete' }[loja]; let it;
   const bt = (k, nome, preco, tem, fig) => `<button class="item" data-a="comprar" data-v="${k}"><span class="fig">${fig}</span><span>${nome}</span>${tem ? '<span class="por px">É seu</span>' : moeda(preco)}</button>`;
-  if (tipo) it = Object.entries(A.ITENS).filter(([k]) => onde(k) === tipo && !T.colecaoDe(k)).map(([k, t]) => bt(k, t.nome, t.preco, d.itens.includes(k), `<span data-fig="${k}"></span>`));
+  if (tipo) it = Object.entries(A.ITENS).filter(([k, t]) => !t.exclusivo && onde(k) === tipo && !T.colecaoDe(k)).map(([k, t]) => bt(k, t.nome, t.preco, d.itens.includes(k), `<span data-fig="${k}"></span>`));
   else if (loja === 'pets') it = Object.entries(A.PETS).map(([k, t]) => bt('pet:' + k, t.nome, A.PRECO_PET, d.pets.includes(k), `<span data-fig="pet:${k}"></span>`));
   else if (loja === 'extra') it = [bt('folga', 'Dia de folga', 90, false, ic('folga', 'g'))];
   else if (loja === 'temas') it = [];
@@ -148,12 +159,78 @@ function numeros() {
   const lidosAno = d.livros.filter((b) => b.estado === 'lido' && b.fim.startsWith(ano)), pm = MES.map((_, i) => lidosAno.filter((b) => +b.fim.slice(5, 7) === i + 1).length), ng = {}; d.livros.filter((b) => b.estado === 'lido').forEach((b) => { ng[b.genero] = (ng[b.genero] || 0) + 1; }); const gs = Object.entries(ng).sort((a, b) => b[1] - a[1]), top = gs.slice(0, 6), resto = gs.slice(6).reduce((a, x) => a + x[1], 0); if (resto) top.push(['Demais', resto]);
   const [a, m] = mes.split('-').map(Number), n = new Date(a, m, 0).getDate(), ini = new Date(a, m - 1, 1).getDay(), dk = sel.dia.startsWith(mes) ? sel.dia : '', x = pd[dk], f = (t, v, s = '') => `<div class="ficha"><b>${v}</b><span class="sub">${t}${s}</span></div>`, su = (l) => l.reduce((p, c) => p + c, 0);
   return `<div class="pag"><div class="topo"><h1>Números</h1><button class="b" data-a="metas">Metas</button></div>
+  <button class="b largo" data-a="conquistas">${ic('trofeu')} Conquistas · ${totalGanho()} de ${D.CONQUISTAS.length}${ic('volta','p seta')}</button>
   <section class="ficha"><h2>${su(min) ? tempo(su(min) * 60) : '0 min'} em 7 dias</h2><p class="sub">${['Domingo', 'Segunda', 'Terça', 'Quarta', 'Quinta', 'Sexta', 'Sábado'][ds[sel.semana]]}: ${min[sel.semana]} min, ${pd[dias[sel.semana]]?.pag || 0} páginas. Meta: ${d.metas.minutos} min</p>${colunas(min, ds.map((i) => SEM[i]), dias.map((k, i) => `${dataPt(k)}: ${min[i]} minutos`), sel.semana, 'semana', d.metas.minutos)}</section>
   <div class="fatos">${f('lendo, no total', tempo(r.seg))}${f(r.livros === 1 ? 'livro lido' : 'livros lidos', n1(r.livros))}${f('páginas viradas', n1(r.paginas))}${f('páginas por hora', r.ritmo ? n1(r.ritmo) : '–')}${f('maior ofensiva', r.melhor + (r.melhor === 1 ? ' dia' : ' dias'))}${f(r.sessoes === 1 ? 'leitura' : 'leituras', n1(r.sessoes), r.sessoes ? `, ${tempo(r.seg / r.sessoes)} em média` : '')}</div>
   <section class="ficha"><h2>${lidosAno.length} de ${d.metas.livros} livros em ${ano}</h2><div class="prog"><i style="width:${Math.min(100, lidosAno.length / d.metas.livros * 100)}%"></i></div><p class="sub" style="margin-top:10px">${MESL[sel.mes]}: ${pm[sel.mes]} ${pm[sel.mes] === 1 ? 'livro' : 'livros'}</p>${colunas(pm, MES.map((x) => x[0].toUpperCase()), pm.map((v, i) => `${MESL[i]}: ${v} livros`), sel.mes, 'mesbarra')}</section>
   <section class="ficha"><div class="topo"><button class="icb" data-a="mes" data-v="-1" aria-label="Mês anterior">${ic('volta')}</button><h2>${MESL[m - 1]} ${a}</h2><button class="icb" data-a="mes" data-v="1" aria-label="Próximo mês" ${mes >= hoje.slice(0, 7) ? 'disabled style="visibility:hidden"' : ''}><span style="transform:scaleX(-1)">${ic('volta')}</span></button></div><p class="sub">${dk ? `${dataPt(dk)}: ${x ? `${tempo(x.seg)}, ${x.pag} páginas` : d.diasFolga.includes(dk) ? 'dia de folga' : 'sem leitura'}` : 'Cor mais forte, mais tempo lido.'}</p><div class="cal">${SEM.map((s) => `<span>${s}</span>`).join('')}${'<i></i>'.repeat(ini)}${[...Array(n)].map((_, i) => { const k = `${mes}-${String(i + 1).padStart(2, '0')}`, s = pd[k]?.seg || 0, nv = !pd[k] ? 0 : s >= d.metas.minutos * 60 ? 3 : s >= d.metas.minutos * 30 ? 2 : 1; return `<button data-a="dia" data-v="${k}" data-n="${nv}" class="${k === hoje ? 'hoje' : ''} ${d.diasFolga.includes(k) ? 'fg' : ''}" aria-label="${i + 1}: ${tempo(s)}">${i + 1}</button>`; }).join('')}</div></section>
   ${top.length ? `<section class="ficha"><h2>Gêneros lidos</h2><div style="margin-top:8px">${top.map(([g, v]) => `<div class="hb"><span>${g}</span><i style="width:${v / top[0][1] * 100}%"></i><b>${v}</b></div>`).join('')}</div></section>` : ''}
-  <section class="ficha"><h2>Conquistas, ${Object.keys(d.conquistas).length} de ${D.CONQUISTAS.length}</h2>${D.CONQUISTAS.map((c) => `<div class="conq ${d.conquistas[c.id] ? '' : 'nao'}">${ic('trofeu', 'g')}<span><h3>${c.nome}</h3><span class="sub">${c.texto}${!d.conquistas[c.id] && c.alvo > 1 ? ` (${n1(Math.min(c.alvo, c.valor(r)))} de ${n1(c.alvo)})` : ''}</span></span>${d.conquistas[c.id] ? ic('certo') : moeda(c.moedas)}</div>`).join('')}</section></div>`;
+  </div>`;
+}
+
+const totalGanho = () => D.CONQUISTAS.filter(c => d.conquistas[c.id]).length;
+const faixa = (n, alvo) => `<span class="prog"><i style="width:${Math.min(100, n / alvo * 100)}%"></i></span>`;
+const descobertos = () => D.segredos.regras.filter(r => d.itens.includes(r.item));
+const vitrine = r => `<article class="ficha presente">
+  <span data-fig="${r.item}"></span><div><h3>${A.ITENS[r.item].nome}</h3>
+  <p class="sub">${r.livros.length === 1 ? esc(r.livros[0].titulo) : r.grupo + ' · ' + r.livros.length + ' livros'}</p></div>
+  <button class="b largo" data-a="usar" data-v="${r.item}">Usar no cômodo</button></article>`;
+
+function conquistas() {
+  const r = D.resumo(d), itens = descobertos();
+  const grupos = D.GRUPOS.map(({ nome, icone, lista, dica }) => {
+    const feitas = lista.filter(c => d.conquistas[c.id]).length, proxima = lista.find(c => !d.conquistas[c.id]);
+    const horas = icone === 'relogio';
+    const valor = c => horas ? r.seg / 3600 : c.valor(r);
+    const progresso = c => horas ? tempo(r.seg) : `${n1(Math.min(c.alvo, valor(c)))} de ${n1(c.alvo)}`;
+    return `<details class="ficha grupo">
+      <summary>${ic(icone, 'g')}<span><span class="titulo-grupo px">${nome} <span>${feitas}/${lista.length}</span></span>
+        ${proxima ? `<span class="sub">${proxima.texto}${horas || proxima.alvo > 1 ? ' · ' + progresso(proxima) : ''}</span>${faixa(valor(proxima), proxima.alvo)}` : '<span class="por">Grupo completo</span>'}
+      </span>${ic('volta','p')}</summary>
+      ${dica ? `<p class="sub dica">${dica}</p>` : ''}
+      ${lista.map(c => {
+        const data = d.conquistas[c.id];
+        return `<div class="conq"><span>${ic(data ? 'certo' : 'trofeu')}</span>
+          <div><h3>${c.nome}</h3><p class="sub">${c.texto}</p>
+          ${data ? `<span class="por">Ganha em ${esc(dataPt(String(data)))}</span>` : horas || c.alvo > 1 ? `<span class="sub">${progresso(c)}</span>` : ''}</div>
+          ${moeda(c.moedas)}</div>`;
+      }).join('')}</details>`;
+  }).join('');
+  abrir(`${cab('Conquistas', totalGanho() + ' de ' + D.CONQUISTAS.length + ' concluídas')}
+    ${itens.length ? `<details class="ficha grupo"><summary>${ic('coracao','g')}<span class="px">Descobertas · ${itens.length}</span>${ic('volta','p')}</summary>
+      <div class="acoes">${itens.map(vitrine).join('')}</div></details>` : ''}${grupos}`);
+}
+
+function painelRecompensas() {
+  const lista = D.segredos.progresso(d);
+  const grupos = new Map();
+  for (const r of lista) {
+    if (!grupos.has(r.grupo)) grupos.set(r.grupo, []);
+    grupos.get(r.grupo).push(r);
+  }
+  abrir(`${cab('Recompensas secretas', lista.length + ' itens exclusivos · ' + lista.filter(r => r.tem).length + ' na sua conta')}
+    <p class="sub">Só para administração. Cada título conta uma vez, ao terminar a leitura no Bookpaw. Vale qualquer ordem. Abrir a prévia não libera o item.</p>
+    ${[...grupos].map(([nome, regras]) => `<details class="ficha grupo" ${nome === 'Harry Potter' ? 'open' : ''}>
+      <summary>${ic('trofeu')}<span class="px">${nome}</span>${ic('volta','p')}</summary>
+      ${regras.map(r => `<div class="presente"><span data-fig="${r.item}"></span>
+        <div><h3>${A.ITENS[r.item].nome}</h3><p class="sub">${r.livros.length === 1 ? 'Terminar este livro' : 'Terminar os ' + r.livros.length + ' livros'}</p>
+        <span class="por">${r.tem ? 'Já ganhou' : r.feitos.length + ' de ' + r.livros.length}</span></div>
+        <ul class="volumes">${r.livros.map(b => `<li>${r.feitos.includes(b) ? '<b>✓ </b>' : ''}${esc(b.titulo)} · ${esc(b.autor)}</li>`).join('')}</ul>
+        </div>`).join('')}</details>`).join('')}`);
+}
+
+// A permissão vem do perfil autenticado, nunca do apelido ou do backup local.
+async function mostrarPainel(botao, abrirAgora = false) {
+  const sessao = C.conta.sessao;
+  if (!C.dentro()) return;
+  try {
+    const perfil = await C.pede('GET', '/perfil');
+    if (C.conta.sessao !== sessao || !botao.isConnected || !folha.open || !perfil.modera) return;
+    if (abrirAgora) return painelRecompensas();
+    botao.insertAdjacentHTML('afterend', '<button class="b largo" data-a="segredos">Recompensas secretas</button>');
+  } catch {
+    if (abrirAgora) avisar('Conecte-se para conferir a permissão da conta.');
+  }
 }
 
 /* ---------- sheets ---------- */
@@ -174,9 +251,24 @@ function verLivro(b) {
 let edic = null, lista = []; // the editions file is big: only read when someone asks for it
 const btEdicao = (b) => { const l = [D.posicao(cat, b) < 0 ? '' : `data-a="edicoes">${ic('estante')}Trocar edição`, C.ligada && Op.temChave(b) ? `data-a="oplivro">${ic('estrela')}Opiniões` : ''].filter(Boolean); return l.length === 2 ? `<div class="dois">${l.map((x) => `<button class="b" ${x}</button>`).join('')}</div>` : l.map((x) => `<button class="b largo" ${x}</button>`).join(''); };
 async function edicoes() {
-  const b = previaDe || aberto, i = D.posicao(cat, b); try { edic ||= (await import('./edicoes.js')).EDICOES.split('\n'); } catch { return avisar('Não consegui abrir as edições.'); } if (!folha.open || (previaDe || aberto) !== b) return;
-  lista = D.lerEdicoes(edic[i]); const nome = { br: '', pt: 'Portugal', en: 'em inglês' };
-  abrir(`${cab('Qual é a sua edição?', `${esc(b.titulo)}<br>Muda a capa e o número de páginas.`)}${lista.length ? `<div class="lista">${lista.map((e, j) => `<button class="linha" data-a="edicao" data-v="${j}" ${e.capa === b.capa && e.paginas === b.paginas ? 'aria-current="true"' : ''}>${capa({ ...b, img: '', cor: '', capa: e.capa })}<span><h3>${n1(e.paginas)} páginas</h3><span class="sub">${[esc(e.editora), e.ano || '', nome[e.de]].filter(Boolean).join(' · ')}</span>${e.capa ? '' : '<span class="por">Sem capa</span>'}</span>${e.capa === b.capa && e.paginas === b.paginas ? ic('certo') : ''}</button>`).join('')}</div>` : '<p class="ficha">Não achei outras edições deste livro.</p>'}<p class="sub">Não achou a sua? Na estante, dá para digitar as páginas e usar uma foto da capa.</p><button class="b largo" data-a="voltaLivro">${ic('volta')}Voltar</button>`);
+  const b = previaDe || aberto, i = D.posicao(cat, b);
+  try { await carregarEdicoes(); } catch { return avisar('Não consegui abrir as edições.'); }
+  if (!folha.open || (previaDe || aberto) !== b) return;
+  lista = D.lerEdicoes(edic[i]);
+  const nome = { br: 'Brasil', pt: 'Português', en: 'Inglês' }, formato = { B: 'Impresso', E: 'E-book' };
+  const atual = D.edicaoAtual(b, lista);
+  const opcoes = lista.map((e, j) => {
+    const ficha = [nome[e.de], formato[e.formato], esc(e.editora), e.ano || ''].filter(Boolean).join(' · ');
+    const paginas = e.paginas ? n1(e.paginas) + ' páginas' : 'Manter páginas atuais';
+    return `<button class="linha" data-a="edicao" data-v="${j}" ${j === atual ? 'aria-current="true"' : ''}>
+      ${capa({ ...b, img: '', cor: '', capa: e.capa })}<span><h3>${paginas}</h3><span class="sub">${ficha}</span>
+      ${e.isbn ? `<br><span class="sub">ISBN ${esc(e.isbn)}</span>` : ''}${e.capa ? '' : '<span class="por">Sem capa</span>'}</span>
+      ${j === atual ? ic('certo') : ''}</button>`;
+  }).join('');
+  abrir(`${cab('Qual é a sua edição?', esc(cat[i]?.titulo || b.titulo))}
+    ${lista.length ? `<div class="lista">${opcoes}</div>` : '<p class="ficha">Não achei outras edições deste livro.</p>'}
+    <p class="sub">Não achou a sua? Na estante, dá para digitar as páginas e usar uma foto da capa.</p>
+    <button class="b largo" data-a="voltaLivro">${ic('volta')}Voltar</button>`);
 }
 function previa(b) { const j = D.achar(d, b); if (j) return verLivro(j); previaDe = b; aberto = null; abrir(`${cab(esc(b.titulo), `${esc(b.autor)}<br>${esc(b.genero || '')}${b.ano ? ` · ${b.ano}` : ''}${b.paginas ? ` · ${b.paginas} páginas` : ''}${b.serie ? `<br>${esc(b.serie)}, livro ${b.n}` : ''}`, capa(b, 'g'))}${popTabela(b)}<div class="acoes"><button class="b acao largo" data-a="guardar" data-v="lendo">Estou lendo</button><div class="dois"><button class="b" data-a="guardar" data-v="quero">Quero ler</button><button class="b" data-a="guardar" data-v="lido">Já li</button></div>${btEdicao(b)}</div>`); }
 function criar() { const isbn = /^[\dxX\s-]{10,17}$/.test(q.trim()); abrir(`${cab('Criar livro')}<form id="novo" class="acoes" style="gap:12px"><label class="campo">Título<input name="titulo" required maxlength="200" value="${isbn ? '' : esc(q.trim())}"></label><label class="campo">Autor<input name="autor" maxlength="120"></label><div class="dois"><label class="campo">Páginas<input name="paginas" inputmode="numeric" maxlength="5"></label><label class="campo">Gênero<select name="genero">${D.GENEROS.map((g) => `<option ${g === 'Outro' ? 'selected' : ''}>${g}</option>`).join('')}</select></label></div><button class="b acao largo">Continuar</button></form>`); }
@@ -194,7 +286,19 @@ let fim = null;
 const modos = (b) => `<div class="chips" role="group" aria-label="Acompanhar por">${[['', 'Por página'], ['pct', 'Por porcentagem']].map(([k, n]) => `<button type="button" class="chip" data-a="modo" data-v="${k}" aria-pressed="${b.modo === k}">${n}</button>`).join('')}</div>`;
 function rotuloFim(b) { const p = b.modo === 'pct', i = $('#fim').elements.pag; $('#rpag').textContent = p ? 'Parei em (%)' : 'Parei na página'; i.placeholder = p ? b.pct : b.pagina || 0; i.maxLength = p ? 3 : 5; i.value = ''; }
 function telaFim(b, seg, manual) { fim = { livro: b.id, manual, nota: b.nota, seg, min0: Math.round(seg / 60) }; const longo = seg > 4 * 3600; abrir(`${cab(manual ? 'Registrar leitura' : 'Como foi?', esc(b.titulo))}${longo ? `<p class="alerta">O timer ficou ${tempo(seg)} ligado. Confira os minutos.</p>` : ''}<form id="fim" class="acoes" style="gap:12px"><div class="dois"><label class="campo">Minutos<input name="min" inputmode="numeric" maxlength="4" value="${manual ? '' : Math.round(seg / 60)}"></label><label class="campo"><span id="rpag"></span><input name="pag" inputmode="numeric" maxlength="5"></label></div>${modos(b)}${manual ? `<label class="campo">Dia<input type="date" name="dia" max="${D.dia()}" value="${D.dia()}" required></label>` : ''}<label class="marca"><input type="checkbox" name="fim" data-a="acabou"> Terminei o livro</label><div id="notaf" hidden>${estrelas(b.nota)}</div><button class="b acao largo">Guardar</button></form>`); rotuloFim(b); }
-function ganhos(g, b) { const t = g.reduce((a, x) => a + x.moedas, 0), o = D.ofensiva(d); if (!t) { avisar('Leitura guardada.'); return; } plim(); window.Casca?.vibrar?.(40, 90); abrir(`<div style="display:grid;justify-items:center;gap:6px;text-align:center"><span data-fig="pet:${d.pet || 'laranja'}"></span><h1 style="display:flex;gap:8px;align-items:center">${ic('moeda', 'g')}+${n1(t)}</h1><p class="sub">${o.leu ? `${o.n} ${o.n === 1 ? 'dia' : 'dias seguidos'} de leitura` : esc(b.titulo)}</p></div><div>${g.map((x) => `<div class="ganho"><span>${x.conquista ? 'Conquista: ' : ''}${esc(x.texto)}${x.folga ? ' e 1 folga' : ''}</span>${moeda(x.moedas)}</div>`).join('')}</div><button class="b acao largo" data-a="fechar">Certo</button>`); }
+function ganhos(g, b) {
+  const t = g.reduce((a, x) => a + x.moedas, 0), o = D.ofensiva(d);
+  const itens = g.filter(x => x.item).map(x => D.segredos.regras.find(r => r.item === x.item));
+  if (!t && !itens.length) { avisar('Leitura guardada.'); return; }
+  plim(); window.Casca?.vibrar?.(40, 90);
+  abrir(`${itens.length ? `<h2>${itens.length === 1 ? 'Você descobriu um item secreto!' : 'Você descobriu itens secretos!'}</h2>${itens.map(vitrine).join('')}` : ''}
+    <div style="display:grid;justify-items:center;gap:8px;text-align:center">
+    ${itens.length ? '' : `<span data-fig="pet:${d.pet || 'laranja'}"></span>`}
+    ${t ? `<h1 style="display:flex;gap:8px;align-items:center">${ic('moeda', 'g')}+${n1(t)}</h1>` : ''}
+    <p class="sub">${o.leu ? `${o.n} ${o.n === 1 ? 'dia' : 'dias seguidos'} de leitura` : esc(b.titulo)}</p></div>
+    <div class="lista-ganhos">${g.filter(x => !x.item).map(x => `<div class="ganho"><span>${x.conquista ? 'Conquista · ' : ''}${esc(x.texto)}${x.folga ? ' e 1 folga' : ''}</span>${moeda(x.moedas)}</div>`).join('')}</div>
+    <div class="fim-ganhos"><button class="b acao largo" data-a="fechar">Certo</button></div>`);
+}
 
 /* ---------- import, export ---------- */
 /* ---------- account ---------- */
@@ -207,11 +311,12 @@ function telaConta() {
   const novato = !d.inicio; if (novato && $('#inicio')) { const f = $('#inicio'); come = { ...come, nome: f.nome.value, min: f.min.value }; }
   if (!C.dentro()) { abrir(`${novato ? '<h2>Entrar</h2>' : cab('Entrar')}<p class="sub">Seus livros, leituras, moedas e cômodo iguais em todos os aparelhos. É opcional.</p><div id="google"></div><p class="sub">Guardamos o primeiro nome e o código da sua conta Google, não o e-mail. <a href="privacidade.html">Privacidade</a>.</p>${novato ? '<button class="b largo" data-a="comeco">Voltar</button>' : ''}`, novato); prepararBotao(); return; }
   abrir(`${cab(C.conta.nome ? 'Conta de ' + esc(C.conta.nome) : 'Sua conta')}<p class="sub" id="emdia">${estadoConta()}</p><button class="b acao largo" data-a="sincroniza">Atualizar agora</button><button class="b largo" data-a="comunidade">Comunidade</button><div class="dois"><button class="b" data-a="sair">Sair</button><button class="b" data-a="excluir">Excluir conta</button></div><p class="sub">Saindo, os livros continuam neste aparelho.</p>`);
+  mostrarPainel(folha.querySelector('[data-a=comunidade]'));
 }
 /** Puts the joined data on screen, keeping the objects that open sheets point to. */
 function aplicar(n) {
   const velhos = new Map(d.livros.map((b) => [b.id, b])); n.livros = n.livros.map((b) => { const v = velhos.get(b.id); if (!v) return b; for (const k in v) if (!(k in b)) delete v[k]; return Object.assign(v, b); });
-  n.ajustes = d.ajustes; d = n; arrumar(); gravar(); antes = D.retrato(d); if (!d.timer && leitura.open) leitura.close(); if (d.inicio && folha.dataset.fixa) { folha.dataset.fixa = ''; fechar(); ir('casa'); }
+  n.ajustes = d.ajustes; d = n; arrumar(); gravar(); antes = D.retrato(d); reverHistorico(); if (!d.timer && leitura.open) leitura.close(); if (d.inicio && folha.dataset.fixa) { folha.dataset.fixa = ''; fechar(); ir('casa'); }
   const f = document.activeElement; if (!folha.open && !(f && f.matches('input,select,textarea'))) refaz(); guardarCapas();
 }
 C.ligar({ dados: () => d, aplicar, pode: () => !pega && !edita, saiu: () => avisar('Sua sessão terminou. Entre de novo em Ajustes.'), mudou: () => { const e = $('#emdia'); if (e) e.textContent = estadoConta(); } });
@@ -232,7 +337,7 @@ function conferirLista(txt) { const r = D.lerImportacao(txt); imp = r.livros.sli
 function pedir(aceita, f) { const i = document.createElement('input'); i.type = 'file'; if (aceita) i.accept = aceita; i.style.display = 'none'; i.onchange = () => { const a = i.files[0]; i.remove(); if (a) f(a); }; document.body.append(i); i.click(); }
 async function texto(a) { if (a.size > 30e6) throw Error('grande'); const b = await a.arrayBuffer(), u = new Uint8Array(b); if (u[0] === 255 && u[1] === 254) return new TextDecoder('utf-16le').decode(b); try { return new TextDecoder('utf-8', { fatal: true }).decode(b); } catch { return new TextDecoder('windows-1252').decode(b); } }
 async function entregar(nome, tipo, txt) { if (window.Casca?.salvar) return window.Casca.salvar(nome, tipo, txt); const a = new File([txt], nome, { type: tipo }); if (/iPhone|iPad/.test(navigator.userAgent) && navigator.canShare?.({ files: [a] })) { try { await navigator.share({ files: [a] }); return; } catch (e) { if (e.name === 'AbortError') return; } } const l = document.createElement('a'); l.href = URL.createObjectURL(a); l.download = nome; l.click(); setTimeout(() => URL.revokeObjectURL(l.href), 30000); }
-function ajustes() { const ios = /iPhone|iPad/.test(navigator.userAgent) && !navigator.standalone; abrir(`${cab('Ajustes')}${ios ? '<p class="alerta">Para usar como app e não perder os dados: toque em Compartilhar e depois em Adicionar à Tela de Início.</p>' : ''}${C.ligada ? `<button class="b largo" data-a="conta">${C.dentro() ? `Conta${C.conta.nome ? ' de ' + esc(C.conta.nome) : ''}` : 'Entrar com Google'}</button>` : ''}<div class="campo">Tema<div class="chips">${[['auto', 'Do aparelho'], ['claro', 'Claro'], ['escuro', 'Escuro']].map(([k, n]) => `<button class="chip" data-a="tema" data-v="${k}" aria-pressed="${d.ajustes.tema === k}">${n}</button>`).join('')}</div></div><label class="marca"><input type="checkbox" data-a="som" ${d.ajustes.som ? 'checked' : ''}> Sons</label><label class="campo">Nome do bicho<input data-campo="nomePet" maxlength="20" value="${esc(d.nomePet)}"></label><button class="b largo" data-a="metas">Metas</button><button class="b largo" data-a="importar">Importar livros</button><div class="dois"><button class="b" data-a="backup">Fazer backup</button><button class="b" data-a="restaurar">Restaurar</button></div><p class="sub">${d.backup ? `Último backup: ${dataPt(D.dia(d.backup))}.` : C.dentro() ? 'Seus livros estão na sua conta.' : 'Tudo fica só neste aparelho.'}${C.dentro() ? '' : ' Para trocar de celular, leve o arquivo do backup.'}</p><div class="dois"><button class="b" data-a="csv">Lista em CSV</button><button class="b" data-a="apagar">Apagar tudo</button></div><p class="sub">Capas e busca: <a href="https://openlibrary.org" target="_blank" rel="noopener">Open Library</a>. <a href="privacidade.html">Privacidade</a>.</p>`); }
+function ajustes() { const ios = /iPhone|iPad/.test(navigator.userAgent) && !navigator.standalone; abrir(`${cab('Ajustes')}${ios ? '<p class="alerta">Para usar como app e não perder os dados: toque em Compartilhar e depois em Adicionar à Tela de Início.</p>' : ''}${C.ligada ? `<button class="b largo" data-a="conta">${C.dentro() ? `Conta${C.conta.nome ? ' de ' + esc(C.conta.nome) : ''}` : 'Entrar com Google'}</button>` : ''}<div class="campo">Tema<div class="chips">${[['auto', 'Do aparelho'], ['claro', 'Claro'], ['escuro', 'Escuro']].map(([k, n]) => `<button class="chip" data-a="tema" data-v="${k}" aria-pressed="${d.ajustes.tema === k}">${n}</button>`).join('')}</div></div><label class="marca"><input type="checkbox" data-a="som" ${d.ajustes.som ? 'checked' : ''}> Sons</label><label class="campo">Nome do bicho<input data-campo="nomePet" maxlength="20" value="${esc(d.nomePet)}"></label><button class="b largo" data-a="metas">Metas</button><button class="b largo" data-a="importar">Importar livros</button><div class="dois"><button class="b" data-a="backup">Fazer backup</button><button class="b" data-a="restaurar">Restaurar</button></div><p class="sub">${d.backup ? `Último backup: ${dataPt(D.dia(d.backup))}.` : C.dentro() ? 'Seus livros estão na sua conta.' : 'Tudo fica só neste aparelho.'}${C.dentro() ? '' : ' Para trocar de celular, leve o arquivo do backup.'}</p><div class="dois"><button class="b" data-a="csv">Lista em CSV</button><button class="b" data-a="apagar">Apagar tudo</button></div><p class="sub">Catálogo e capas de <a href="https://openlibrary.org" target="_blank" rel="noopener">Open Library</a> e <a href="https://bau.kafka.com.br/" target="_blank" rel="noopener">BAU</a>. <a href="privacidade.html">Privacidade</a>.</p>`); }
 const metas = () => abrir(`${cab('Metas')}<form id="metas" class="acoes" style="gap:12px"><div class="dois"><label class="campo">Minutos por dia<input name="minutos" inputmode="numeric" maxlength="3" value="${d.metas.minutos}"></label><label class="campo">Livros no ano<input name="livros" inputmode="numeric" maxlength="3" value="${d.metas.livros}"></label></div><p class="sub">Meta do dia: 15 moedas. Meta do ano: 300.</p><button class="b acao largo">Guardar</button></form>`);
 const confirma = (t, sub, a, b) => abrir(`${cab(t, sub)}<div class="dois"><button class="b" data-a="fechar">Cancelar</button><button class="b acao" data-a="${a}">${b}</button></div>`);
 let come = { pet: 'laranja', min: 20 };
@@ -241,9 +346,19 @@ const boasVindas = () => abrir(`<h1>Quem vai ler com você?</h1><div class="grad
 /* ---------- online search ---------- */
 let tBusca, pedido;
 const limpaISBN = (s) => s.replace(/[\s-]/g, '').toUpperCase();
+async function carregarEdicoes() {
+  edic ||= (await import('./edicoes.js')).EDICOES.split('\n');
+  return edic;
+}
 async function buscarRede() {
   const t = q.trim(); if (t.length < 3) return; pedido?.abort(); const c = pedido = new AbortController(), isbn = /^(\d{9}[\dX]|\d{13})$/.test(limpaISBN(t)) ? limpaISBN(t) : ''; achados = { q: t, lista: [], estado: 'Buscando na Open Library…' }; pintaRes(); const fimT = setTimeout(() => c.abort(), 15000), J = (u) => fetch(u, { signal: c.signal }).then((r) => { if (!r.ok) throw Error(r.status); return r.json(); });
   try {
+    if (isbn) {
+      const linhas = await carregarEdicoes().catch(() => null);
+      if (pedido !== c) return;
+      const edicao = linhas && D.buscarIsbn(cat, linhas, isbn);
+      if (edicao) { achados = { q: t, lista: [], edicao }; return; }
+    }
     const p = [J(`https://openlibrary.org/search.json?${isbn ? 'isbn=' + isbn : 'q=' + encodeURIComponent(t)}&lang=pt&limit=15&fields=key,title,author_name,cover_i,number_of_pages_median,first_publish_year,subject,editions,editions.key,editions.title,editions.language,editions.cover_i`).then((r) => r.docs.filter((x) => x.title).map((x) => { const e = x.editions?.docs?.[0]; return { ...x, pt: e?.language?.includes('por') && e.title ? e : null }; }).map((x) => ({ titulo: (x.pt?.title || x.title).trim(), autor: x.author_name?.[0] || '', paginas: x.number_of_pages_median || 0, ano: x.first_publish_year || 0, capa: x.pt?.cover_i || x.cover_i || 0, genero: generoDe(x.subject), temas: [] })))]; if (isbn) p.unshift(J(`https://brasilapi.com.br/api/isbn/v1/${isbn}`).then((x) => [{ titulo: x.title, autor: x.authors?.[0] || '', paginas: x.page_count || 0, ano: x.year || 0, genero: generoDe(x.subjects), temas: [], capa: 0 }]));
     const r = await Promise.allSettled(p); if (pedido !== c) return; const ok = r.filter((x) => x.status === 'fulfilled').flatMap((x) => x.value), v = new Map(); for (const b of ok) { const k = D.chave(b), a = v.get(k); if (!a) v.set(k, b); else { a.capa ||= b.capa; a.paginas ||= b.paginas; } } const falhou = r.every((x) => x.status === 'rejected');
     achados = { q: t, lista: [...v.values()], estado: falhou ? 'A busca na internet não respondeu. Você pode criar o livro.' : ok.length ? '' : 'Nada na Open Library.' };
@@ -258,11 +373,12 @@ const num = (v, mx = 99999) => { const n = parseInt(String(v).replace(/\D/g, '')
 function compra(k) {
   let nome, preco, tem; if (k === 'folga') { nome = 'Dia de folga'; preco = 90; tem = d.folgas >= 3; } else if (k.startsWith('pet:')) { nome = A.PETS[k.slice(4)].nome; preco = A.PRECO_PET; tem = d.pets.includes(k.slice(4)); } else if (k.includes(':')) { const [t, x] = k.split(':'), v = (t === 'parede' ? A.PAREDES : A.PISOS)[x]; nome = v.nome; preco = metade(k, v.preco); tem = !preco || d.itens.includes(k); } else { nome = A.ITENS[k].nome; preco = metade(k, A.ITENS[k].preco); tem = d.itens.includes(k); } return { nome, preco, tem };
 }
-function usar(k) { if (k.startsWith('pet:')) d.pet = k.slice(4); else if (k.includes(':')) { const [t, x] = k.split(':'); d[t] = x; } else if (k !== 'folga' && !d.comodo.some((c) => c.i === k)) por(k); arrumar(); salvar(); }
+function usar(k) { if (A.ITENS[k]?.exclusivo && !d.itens.includes(k)) return; if (k.startsWith('pet:')) d.pet = k.slice(4); else if (k.includes(':')) { const [t, x] = k.split(':'); d[t] = x; } else if (k !== 'folga' && !d.comodo.some((c) => c.i === k)) por(k); arrumar(); salvar(); }
 const AC = {
+  conquistas, segredos: (_, botao) => mostrarPainel(botao, true),
   edicoes, voltaLivro: () => previaDe ? previa(previaDe) : verLivro(aberto), edicao: (v) => { const e = lista[v]; if (previaDe) return previa(D.trocarEdicao({ ...previaDe }, e)); D.trocarEdicao(aberto, e); salvar(); guardarCapas().then(() => { if (aba !== 'numeros') desenhar(); }); desenhar(); verLivro(aberto); },
   ir: (v) => ir(v), fechar, filtro: (v) => { filtro.estado = v; desenhar(); }, ano: (v) => { filtro.ano = v; desenhar(); }, colecao: (v) => { colecao = v; desenhar(); tela.scrollTop = 0; }, loja: (v) => { loja = v; colecao = ''; const x = $('.chips').scrollLeft; desenhar(); $('.chips').scrollLeft = x; }, genero: (v) => { genero = genero === v ? '' : v; quantos = 10; pintaRes(); }, top: (v) => { top = v; quantos = 10; pintaRes(); }, vermais: () => { quantos += 10; pintaRes(); }, ajustes, metas, importar, criar,
-  decorar: () => { edita = true; desenhar(); }, pronto: () => { edita = false; salvar(); desenhar(); }, por: (v, e) => { const t = d.comodo.some((c) => c.i === v); if (t) d.comodo = d.comodo.filter((c) => c.i !== v); else por(v); escolhido = t ? '' : v; e.setAttribute('aria-pressed', !t); salvar(); pintar(); }, parede: (v, e) => fundoDe('parede', v, e), piso: (v, e) => fundoDe('piso', v, e),
+  decorar: () => { edita = true; desenhar(); }, pronto: () => { edita = false; salvar(); desenhar(); }, por: (v, e) => { if (!d.itens.includes(v)) return; const t = d.comodo.some((c) => c.i === v); if (t) d.comodo = d.comodo.filter((c) => c.i !== v); else por(v); escolhido = t ? '' : v; e.setAttribute('aria-pressed', !t); salvar(); pintar(); }, parede: (v, e) => fundoDe('parede', v, e), piso: (v, e) => fundoDe('piso', v, e),
   livro: (v) => { const b = livro(v); if (b) verLivro(b); }, previa: (v) => previa(mostra[v]), trocar: () => { const l = d.livros.filter((b) => b.estado === 'lendo'); if (d.timer) return telaLeitura(); if (l.length < 2) return verLivro(atual()); abrir(`${cab('Qual livro agora?')}<div class="lista">${l.map((b) => `<button class="linha" data-a="vira" data-v="${b.id}">${capa(b)}<span><h3>${esc(b.titulo)}</h3><span class="sub">${esc(b.autor)}</span></span></button>`).join('')}</div>`); }, vira: (v) => { livro(v).aberto = Date.now(); salvar(); fechar(); desenhar(); },
   guardar: (v) => { const b = D.porLivro(d, { ...previaDe, estado: v }); if (v === 'lendo') b.comecou = D.dia(); salvar(); guardarCapas(); if (v === 'lido') { desenhar(); return verLivro(b); } fechar(); if (v === 'lendo') ir('casa'); else { desenhar(); avisar('Guardado em Quero ler.'); } },
   estado: (v) => { const b = aberto; if (b.estado === v) return; if (v === 'lido' && b.estado === 'lendo') { const g = D.registrar(d, { livro: b.id, terminou: true }); salvar(); desenhar(); return ganhos(g, b); } b.estado = v; if (v === 'lido') { b.fim = D.dia(); b.pagina = b.paginas; b.pct = 100; } else { b.fim = ''; if (v === 'lendo') { b.aberto = Date.now(); if (b.paginas && b.pagina >= b.paginas) b.pagina = 0; if (b.pct >= 100) D.porPct(b, 0); } } salvar(); desenhar(); verLivro(b); },
@@ -271,10 +387,10 @@ const AC = {
   tirar: () => confirma('Tirar da estante?', `${esc(aberto.titulo)}. O tempo lido continua nos números.`, 'tirarsim', 'Tirar'), tirarsim: () => { if (d.timer?.livro === aberto.id) return avisar('Finalize a leitura aberta primeiro.'); d.livros = d.livros.filter((b) => b !== aberto); salvar(); fechar(); desenhar(); },
   foto: () => pedir('image/*', async (a) => { const u = URL.createObjectURL(a); try { const r = A.capaDeFoto(await carregar(u)); aberto.img = r.url; aberto.cor = r.cor; salvar(); desenhar(); verLivro(aberto); } catch { avisar('Não consegui abrir essa imagem.'); } finally { URL.revokeObjectURL(u); } }),
   ler: (v) => lerAgora(v), manual: (v) => telaFim(livro(v), 0, true), minimizar: sairLeitura, pausa: () => { if (d.timer.desde) D.pausar(d); else D.continuar(d); salvar(); telaLeitura(); }, finalizar: () => { D.pausar(d); salvar(); const b = livro(d.timer.livro), s = D.segundos(d); telaLeitura(); telaFim(b, s, false); }, descartar: () => { D.pausar(d); salvar(); telaLeitura(); confirma('Descartar esta leitura?', `${tempo(D.segundos(d))} não serão guardados.`, 'descartasim', 'Descartar'); }, descartasim: () => { d.timer = null; salvar(); fechar(); sairLeitura(); }, acabou: (v, e) => { $('#notaf').hidden = !e.checked; },
-  ofensiva: () => { const o = D.ofensiva(d), f = 7 - o.n % 7; abrir(`${cab(`${o.n} ${o.n === 1 ? 'dia' : 'dias'} de ofensiva`, o.leu ? 'Hoje já conta.' : 'Leia hoje para continuar.')}<p>${o.n && o.n % 7 === 0 && o.leu ? 'Semana fechada.' : `Faltam ${f} ${f === 1 ? 'dia' : 'dias'} para ganhar 70 moedas e uma folga.`}</p><p style="display:flex;gap:8px;align-items:center">${ic('folga')}${d.folgas} ${d.folgas === 1 ? 'folga guardada' : 'folgas guardadas'}</p><p class="sub">A folga cobre sozinha um dia sem ler.</p>`); },
-  comprar: (k) => { const c = compra(k), fig = k === 'folga' ? ic('folga', 'g') : /^(parede|piso):/.test(k) ? `<canvas class="amostra" style="width:128px;height:112px" width="64" height="56" data-fundo="${k}"></canvas>` : `<span data-fig="${k}"></span>`, f = c.preco - d.moedas; abrir(`${cab(c.nome)}<div style="display:grid;place-items:center;min-height:90px">${fig}</div>${c.tem ? (k === 'folga' ? '<p>Você já tem 3 folgas guardadas.</p>' : `<button class="b acao largo" data-a="usar" data-v="${k}">${k.startsWith('pet:') ? 'Chamar' : 'Usar no cômodo'}</button>`) : f > 0 ? `<p>Custa ${n1(c.preco)}. Faltam ${n1(f)} moedas, ou ${n1(f)} minutos de leitura.</p>` : `<button class="b acao largo" data-a="pagar" data-v="${k}">Comprar por ${n1(c.preco)}${ic('moeda')}</button>`}${etiquetas(k)}`); },
+  ofensiva: () => { const o = D.ofensiva(d), f = 7 - o.n % 7; abrir(`${cab(`${o.n} ${o.n === 1 ? 'dia' : 'dias'} de ofensiva`, o.leu ? 'Hoje já conta.' : 'Leia hoje para continuar.')}<p>${o.n && o.n % 7 === 0 && o.leu ? 'Semana fechada.' : `Faltam ${f} ${f === 1 ? 'dia' : 'dias'} para ganhar 70 moedas e uma folga.`}</p><p style="display:flex;gap:8px;align-items:center">${ic('folga')}${d.folgas} ${d.folgas === 1 ? 'folga guardada' : 'folgas guardadas'}</p><p class="sub">A folga cobre sozinha um dia sem ler.</p><button class="b largo" data-a="conquistas">Ver conquistas</button>`); },
+  comprar: (k) => { if (A.ITENS[k]?.exclusivo) return; const c = compra(k), fig = k === 'folga' ? ic('folga', 'g') : /^(parede|piso):/.test(k) ? `<canvas class="amostra" style="width:128px;height:112px" width="64" height="56" data-fundo="${k}"></canvas>` : `<span data-fig="${k}"></span>`, f = c.preco - d.moedas; abrir(`${cab(c.nome)}<div style="display:grid;place-items:center;min-height:90px">${fig}</div>${c.tem ? (k === 'folga' ? '<p>Você já tem 3 folgas guardadas.</p>' : `<button class="b acao largo" data-a="usar" data-v="${k}">${k.startsWith('pet:') ? 'Chamar' : 'Usar no cômodo'}</button>`) : f > 0 ? `<p>Custa ${n1(c.preco)}. Faltam ${n1(f)} moedas, ou ${n1(f)} minutos de leitura.</p>` : `<button class="b acao largo" data-a="pagar" data-v="${k}">Comprar por ${n1(c.preco)}${ic('moeda')}</button>`}${etiquetas(k)}`); },
   tag: (v) => { ql = v; fechar(); if (aba === 'loja') desenhar(); else ir('loja'); tela.scrollTop = 0; },
-  pagar: (k) => { const c = compra(k); if (c.tem || d.moedas < c.preco) return; d.moedas -= c.preco; if (k === 'folga') d.folgas++; else if (k.startsWith('pet:')) d.pets.push(k.slice(4)); else d.itens.push(k); usar(k); plim(); fechar(); if (k === 'folga') desenhar(); else ir('casa'); }, usar: (k) => { usar(k); fechar(); ir('casa'); },
+  pagar: (k) => { if (A.ITENS[k]?.exclusivo) return; const c = compra(k); if (c.tem || d.moedas < c.preco) return; d.moedas -= c.preco; if (k === 'folga') d.folgas++; else if (k.startsWith('pet:')) d.pets.push(k.slice(4)); else d.itens.push(k); usar(k); plim(); fechar(); if (k === 'folga') desenhar(); else ir('casa'); }, usar: (k) => { usar(k); fechar(); ir('casa'); },
   semana: (v) => { sel.semana = +v; refaz(); }, mesbarra: (v) => { sel.mes = +v; refaz(); }, dia: (v) => { sel.dia = v; refaz(); }, mes: (v) => { const [a, m] = mes.split('-').map(Number), x = new Date(a, m - 1 + +v, 1, 12); mes = D.dia(x.getTime()).slice(0, 7); refaz(); },
   tema: (v) => { d.ajustes.tema = v; salvar(); tema(); ajustes(); }, som: (v, e) => { d.ajustes.som = e.checked; salvar(); if (e.checked) plim(); },
   arquivo: () => pedir('', async (a) => { try { conferirLista(await texto(a)); } catch { avisar('Não consegui ler esse arquivo.'); } }), lerlista: () => { const t = $('#colar').value; if (t.trim()) conferirLista(t); else avisar('Cole a lista primeiro.'); },
@@ -284,7 +400,7 @@ const AC = {
   excluir: () => confirma('Excluir a conta?', 'A cópia na conta é apagada e os outros aparelhos deixam de receber mudanças. Os livros deste aparelho ficam.', 'excluirsim', 'Excluir'), excluirsim: async (v, e) => { e.disabled = true; try { await C.excluir(); fechar(); avisar('Conta excluída.'); } catch { e.disabled = false; avisar('Não consegui excluir agora. Tente de novo.'); } },
   contasim: async () => { const r = chegou; chegou = null; folha.dataset.fixa = ''; fechar(); zerar(); await assumir(r); }, contanao: () => { C.largar(chegou); chegou = null; folha.dataset.fixa = ''; fechar(); },
   backup: async () => { eBackup = true; if (!window.Casca?.salvar) { d.backup = Date.now(); salvar(); } await entregar(`bookpaw-${D.dia()}.json`, 'application/json', JSON.stringify({ app: 'bookpaw', dados: d })); }, csv: () => { eBackup = false; return entregar(`livros-${D.dia()}.csv`, 'text/csv', '\ufeff' + D.paraCSV(d)); },
-  restaurar: () => pedir('', async (a) => { try { novoD = D.restaurar(await texto(a)); confirma('Trocar pelos dados do arquivo?', `No arquivo: livros ${novoD.livros.length}, leituras ${novoD.sessoes.length}. Aqui, e será trocado: livros ${d.livros.length}, leituras ${d.sessoes.length}.`, 'restaurasim', 'Trocar'); } catch { avisar('Esse arquivo não é um backup do Bookpaw.'); } }), restaurasim: () => { novoD.sinc = d.sinc; for (const s of novoD.sessoes) if (d.sinc.fora[s.id]) s.id = D.id(); d = novoD; arrumar(); salvar(); tema(); fechar(); ir('casa'); avisar('Backup restaurado.'); },
+  restaurar: () => pedir('', async (a) => { try { novoD = D.restaurar(await texto(a)); confirma('Trocar pelos dados do arquivo?', `No arquivo: livros ${novoD.livros.length}, leituras ${novoD.sessoes.length}. Aqui, e será trocado: livros ${d.livros.length}, leituras ${d.sessoes.length}.`, 'restaurasim', 'Trocar'); } catch { avisar('Esse arquivo não é um backup do Bookpaw.'); } }), restaurasim: () => { novoD.sinc = d.sinc; for (const s of novoD.sessoes) if (d.sinc.fora[s.id]) s.id = D.id(); d = novoD; arrumar(); salvar(); reverHistorico(); tema(); fechar(); ir('casa'); avisar('Backup restaurado.'); },
   apagar: () => confirma('Apagar tudo?', `Livros, leituras, moedas e cômodo somem deste aparelho. ${C.dentro() ? 'A cópia da sua conta continua: entre de novo para trazer tudo.' : 'Não dá para desfazer.'}`, 'apagasim', 'Apagar'), apagasim: () => { if (C.dentro()) C.sair(); C.esquecer(); d = D.novo(); antes = D.retrato(d); localStorage.removeItem(CHAVE); localStorage.removeItem(CHAVE + '-ruim'); tema(); ir('casa'); boasVindas(); },
   escolhepet: (v) => { const f = $('#inicio'); come = { pet: v, nome: f.nome.value, min: f.min.value }; boasVindas(); },
 };
@@ -308,7 +424,7 @@ document.addEventListener('visibilitychange', () => { if (!document.hidden) volt
 window.voltar = () => { if (folha.open) { if (folha.dataset.fixa) return false; fechar(); return true; } if (leitura.open) { sairLeitura(); return true; } if (edita) { AC.pronto(); return true; } if (aba !== 'casa') { ir('casa'); return true; } return false; };
 let eBackup = false; window.salvou = (ok) => { if (ok && eBackup) { d.backup = Date.now(); salvar(); } avisar(ok ? 'Arquivo guardado.' : 'Não consegui guardar o arquivo.'); }; window.retomar = voltouAqui; window.pausar = () => {};
 
-arrumar(); tema(); desenhar(); if (!d.inicio) boasVindas(); else { voltouAqui(); if (d.timer) telaLeitura(); guardarCapas(); }
+arrumar(); reverHistorico(); tema(); desenhar(); if (!d.inicio) boasVindas(); else { voltouAqui(); if (d.timer) telaLeitura(); guardarCapas(); }
 entrando().then((e) => { if (!e && location.hash === '#conta' && C.ligada) telaConta(); });
 if (!window.Casca && 'serviceWorker' in navigator && location.protocol === 'https:') {
   // A new version only takes over out of sight and with nothing open: never during a reading. The saved data is not touched.
