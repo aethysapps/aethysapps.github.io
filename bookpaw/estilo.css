@@ -54,3 +54,4 @@ dialog { border: 0; padding: 0; color: inherit; background: none; max-width: non
 
 /* Google's own button colours (their brand rules) */
 .google { display: flex; align-items: center; justify-content: center; gap: 12px; min-height: 48px; padding: 0 16px; background: #fff; color: #1f1f1f; border: 1px solid #747775; font: 500 1rem/1.2 system-ui, Roboto, sans-serif; text-decoration: none; } .google[aria-disabled] { color: #5f6368; } .google svg { flex: none; } #google { min-height: 48px; display: grid; gap: 8px; }
+.pop { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 4px; } .pop span { display: grid; font-size: 14px; } .pop b { font-size: 22px; line-height: 1.15; }

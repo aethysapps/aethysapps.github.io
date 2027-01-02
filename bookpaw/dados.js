@@ -9,10 +9,17 @@ export const ESTADOS = { lendo: 'Lendo', quero: 'Quero ler', lido: 'Lido', parad
 export function lerCatalogo(txt) {
   return txt.split('\n').map((l) => {
     const [titulo, autor, original, ano, paginas, genero, temas, serie, capa, cor] = l.split('|'), [s, n] = (serie || '').split('#');
-    return { titulo, autor, original, ano: +ano || 0, paginas: +paginas || 0, genero, temas: temas ? temas.split(',').filter((t) => t !== 'adulto') : [], adulto: /(^|,)adulto(,|$)/.test(temas), serie: s || '', n: +n || 0, capa: +capa || 0, cor: cor ? '#' + cor : '', busca: norm(`${titulo} ${autor} ${original} ${s || ''}`) };
+    return { titulo, autor, original, ano: +ano || 0, paginas: +paginas || 0, genero, temas: temas ? temas.split(',').filter((t) => t !== 'adulto') : [], adulto: /(^|,)adulto(,|$)/.test(temas), serie: s || '', n: +n || 0, capa: +capa || 0, cor: cor ? '#' + cor : '', get busca() { const v = norm(`${titulo} ${autor} ${original} ${s || ''}`); Object.defineProperty(this, 'busca', { value: v }); return v; } };
   });
 }
 export const chave = (b) => norm(String(b.titulo).split(':')[0]) + '|' + norm(b.autor).split(' ').pop();
+/** Catalogue by key and theme frequency, worked out once: with 10 thousand books it is too much for each tap. */
+const indices = new WeakMap(), CONHECIDOS = 3000;
+function indice(cat) {
+  let x = indices.get(cat); if (x) return x; x = { k: new Map(), freq: {}, l: [] };
+  cat.forEach((c, i) => { const k = chave(c); if (!x.k.has(k)) x.k.set(k, c); for (const t of c.temas) x.freq[t] = (x.freq[t] || 0) + 1; if (i < CONHECIDOS || c.original || c.genero === 'Literatura brasileira') x.l.push({ c, k, a: norm(c.autor) }); });
+  indices.set(cat, x); return x;
+}
 export function buscar(cat, q, max = 30) {
   const ps = norm(q).split(' ').filter(Boolean); if (!ps.length) return [];
   const t = norm(q);
@@ -131,21 +138,26 @@ export function falta(d, b) {
   const r = p >= 5 && s >= 300 ? p / s : resumo(d).ritmo / 3600; return r && b.paginas > b.pagina ? Math.round((b.paginas - b.pagina) / r / 60) : 0;
 }
 
+/** Position of a book by readers: overall and inside its genre, and by editions in Brazil. null when it isn't in the catalogue or nobody was counted. */
+const posicoes = new WeakMap();
+export function popularidade(cat, b, brasil = [], contados = cat.length) {
+  let p = posicoes.get(cat); if (!p) { p = new Map(); const g = {}; cat.forEach((c, i) => { if (i < contados) p.set(c, { geral: i + 1, genero: (g[c.genero] = (g[c.genero] || 0) + 1), brasil: 0 }); }); brasil.forEach((i, j) => { const x = p.get(cat[i]) || { geral: 0, genero: 0 }; x.brasil = j + 1; p.set(cat[i], x); }); posicoes.set(cat, p); }
+  const c = indice(cat).k.get(chave(b)), x = c && p.get(c); return x ? { ...x, nome: c.genero } : null;
+}
 /* ---- suggestions: what the reader finished, weighted by the rating ---- */
-export function sugerir(d, cat, max = 12) {
-  const tem = new Set(d.livros.map(chave)), idx = new Map(cat.map((c) => [chave(c), c])), base = [];
+export function sugerir(d, cat, max = 12, serve = () => true) {
+  const tem = new Set(d.livros.map(chave)), { k: idx, freq, l: conhecidos } = indice(cat), base = [];
   for (const b of d.livros) {
     if (b.estado === 'quero') continue;
     const c = idx.get(chave(b)) || b, peso = b.estado === 'parado' ? -0.6 : b.nota ? [0, -1, -0.5, 0.5, 1.2, 1.7][b.nota] : b.estado === 'lido' ? 1 : 0.8;
     base.push({ b, c, peso, a: norm(c.autor) });
   }
   if (!base.some((x) => x.peso > 0)) return [];
-  const freq = {}; for (const c of cat) for (const t of c.temas) freq[t] = (freq[t] || 0) + 1;
   const raro = (t) => 1 / Math.log2(2 + (freq[t] || 1) / 4), lst = [];
-  for (const c of cat) {
-    if (tem.has(chave(c))) continue;
+  for (const { c, k, a: ac } of conhecidos) {
+    if (tem.has(k) || !serve(c)) continue;
     let seq = null; if (c.serie && c.n > 1) { seq = base.find((x) => x.c.serie === c.serie && x.c.n === c.n - 1 && x.b.estado === 'lido' && x.peso > 0); if (!seq) continue; }
-    let s = 0, melhor = null; const ac = norm(c.autor), pr = c.temas.map((t) => [t, 1.3 * raro(t)]);
+    let s = 0, melhor = null; const pr = c.temas.map((t) => [t, 1.3 * raro(t)]);
     for (const x of base) {
       const v = (x.c.genero === c.genero ? 1 : 0) + pr.reduce((a, [t, r]) => a + (x.c.temas?.includes(t) ? r : 0), 0) + (x.a === ac ? 1.6 : 0);
       if (!v) continue; s += v * x.peso; if (x.peso > 0 && (!melhor || v * x.peso > melhor.v)) melhor = { v: v * x.peso, b: x.b };
