@@ -9,7 +9,7 @@ export const ESTADOS = { lendo: 'Lendo', quero: 'Quero ler', lido: 'Lido', parad
 export function lerCatalogo(txt) {
   return txt.split('\n').map((l) => {
     const [titulo, autor, original, ano, paginas, genero, temas, serie, capa, cor] = l.split('|'), [s, n] = (serie || '').split('#');
-    return { titulo, autor, original, ano: +ano || 0, paginas: +paginas || 0, genero, temas: temas ? temas.split(',') : [], serie: s || '', n: +n || 0, capa: +capa || 0, cor: cor ? '#' + cor : '', busca: norm(`${titulo} ${autor} ${original} ${s || ''}`) };
+    return { titulo, autor, original, ano: +ano || 0, paginas: +paginas || 0, genero, temas: temas ? temas.split(',').filter((t) => t !== 'adulto') : [], adulto: /(^|,)adulto(,|$)/.test(temas), serie: s || '', n: +n || 0, capa: +capa || 0, cor: cor ? '#' + cor : '', busca: norm(`${titulo} ${autor} ${original} ${s || ''}`) };
   });
 }
 export const chave = (b) => norm(String(b.titulo).split(':')[0]) + '|' + norm(b.autor).split(' ').pop();
@@ -24,16 +24,21 @@ const INICIAIS = 60;
 export const novo = () => ({
   v: 1, livros: [], sessoes: [], timer: null, moedas: INICIAIS, folgas: 1, diasFolga: [], premios: {}, conquistas: {},
   metas: { minutos: 20, livros: 12 }, itens: ['estante-carvalho', 'janela', 'sofa-creme', 'luminaria'], comodo: null, parede: 'creme', piso: 'tabua',
-  pets: [], pet: '', nomePet: '', inicio: '', ajustes: { tema: 'auto', som: true }, backup: 0, sinc: { dev: Math.random().toString(36).slice(2, 12), livros: {}, fora: {}, alias: {}, perfil: {}, cart: {} },
+  pets: [], pet: '', nomePet: '', inicio: '', ajustes: { tema: 'auto', som: true, pct: false }, backup: 0, sinc: { dev: Math.random().toString(36).slice(2, 12), livros: {}, fora: {}, alias: {}, perfil: {}, cart: {} },
 });
 let cont = 0;
 export const id = () => Date.now().toString(36) + (cont++ % 1296).toString(36).padStart(2, '0');
 
 export function porLivro(d, e) {
-  const b = { id: id(), titulo: e.titulo.trim(), autor: (e.autor || '').trim(), paginas: +e.paginas || 0, genero: e.genero || 'Outro', temas: e.temas || [], serie: e.serie || '', n: e.n || 0, capa: e.capa || 0, img: e.img || '', cor: e.cor || '', estado: e.estado || 'quero', pagina: 0, nota: e.nota || 0, criado: Date.now(), fim: '' };
-  if (b.estado === 'lido') { b.pagina = b.paginas; b.fim = e.fim === undefined ? dia() : e.fim; }
+  const b = { id: id(), titulo: e.titulo.trim(), autor: (e.autor || '').trim(), paginas: +e.paginas || 0, genero: e.genero || 'Outro', temas: e.temas || [], serie: e.serie || '', n: e.n || 0, capa: e.capa || 0, img: e.img || '', cor: e.cor || '', estado: e.estado || 'quero', pagina: 0, modo: d.ajustes.pct ? 'pct' : '', pct: 0, nota: e.nota || 0, criado: Date.now(), fim: '' };
+  if (b.estado === 'lido') { b.pagina = b.paginas; b.pct = 100; b.fim = e.fim === undefined ? dia() : e.fim; }
   d.livros.push(b); return b;
 }
+/* ---- progress: by page, or by percentage (b.modo === 'pct'). With a known number of pages both move together. ---- */
+export const pct = (b) => b.modo === 'pct' ? b.pct || 0 : b.paginas ? Math.min(100, Math.floor(b.pagina / b.paginas * 100)) : 0;
+export const onde = (b) => b.modo === 'pct' ? `${pct(b)}%` : b.paginas ? `página ${b.pagina} de ${b.paginas}` : b.pagina ? `página ${b.pagina}` : '';
+export function porPct(b, v) { b.pct = Math.max(0, Math.min(100, Math.round(+v) || 0)); if (b.paginas) b.pagina = Math.round(b.paginas * b.pct / 100); }
+export function mudarModo(d, b, modo) { if (modo === 'pct' && b.modo !== 'pct') b.pct = pct(b); b.modo = modo; d.ajustes.pct = modo === 'pct'; }
 export const achar = (d, e) => { const k = chave(e); return d.livros.find((b) => chave(b) === k); };
 
 /* ---- timer: only timestamps are kept, so it survives a closed app ---- */
@@ -44,8 +49,8 @@ export const continuar = (d, t = Date.now()) => { if (d.timer && !d.timer.desde)
 
 /* ---- reading log ---- */
 export const MINIMO = 60; // seconds that make a day count
-export function porDia(d) { const m = {}; for (const s of d.sessoes) { const x = m[s.dia] ||= { seg: 0, pag: 0 }; x.seg += s.seg; x.pag += s.pag; } return m; }
-const contou = (x) => !!x && (x.seg >= MINIMO || x.pag > 0);
+export function porDia(d) { const m = {}; for (const s of d.sessoes) { const x = m[s.dia] ||= { seg: 0, pag: 0, pc: 0 }; x.seg += s.seg; x.pag += s.pag; x.pc += s.pc || 0; } return m; }
+const contou = (x) => !!x && (x.seg >= MINIMO || x.pag > 0 || x.pc > 0);
 export function ofensiva(d, hoje = dia()) {
   const m = porDia(d), f = new Set(d.diasFolga), leu = contou(m[hoje]); let n = leu ? 1 : 0, k = somaDia(hoje, -1);
   while (contou(m[k]) || f.has(k)) { if (contou(m[k])) n++; k = somaDia(k, -1); }
@@ -65,17 +70,18 @@ export function usarFolgas(d, hoje = dia()) {
 }
 const premio = (d, k, moedas, texto, out) => { if (d.premios[k]) return; d.premios[k] = 1; d.moedas += moedas; out.push({ moedas, texto }); };
 
-export function registrar(d, { livro, seg = 0, pagina = null, terminou = false, nota = 0, t = Date.now() }) {
+export function registrar(d, { livro, seg = 0, pagina = null, pct: ate = null, terminou = false, nota = 0, t = Date.now() }) {
   const b = d.livros.find((x) => x.id === livro), ganhos = [], k = dia(t); if (!b) return ganhos;
-  let pag = 0;
-  if (terminou && b.paginas) pagina = b.paginas;
+  let pag = 0, pc = 0;
+  if (b.modo === 'pct') { const a = b.pct || 0, pg = b.pagina; if (terminou) ate = 100; if (ate !== null && !Number.isNaN(+ate)) { porPct(b, ate); pc = Math.max(0, b.pct - a); pag = Math.max(0, b.pagina - pg); } pagina = null; }
+  if (terminou && b.paginas && b.modo !== 'pct') pagina = b.paginas;
   if (pagina !== null && !Number.isNaN(+pagina)) { const p = Math.max(0, b.paginas ? Math.min(+pagina, b.paginas) : +pagina); pag = Math.max(0, p - b.pagina); b.pagina = p; }
   seg = Math.round(seg);
   if (b.estado !== 'lido') { b.estado = 'lendo'; b.comecou ||= k; }
-  if (seg > 0 || pag > 0) {
-    d.sessoes.push({ id: id(), livro, dia: k, t, seg, pag });
-    // one coin a minute; pages without a clock count half a minute each
-    const m = Math.min(240, seg >= 30 ? Math.round(seg / 60) : Math.round(pag / 2)); if (m > 0) { d.moedas += m; ganhos.push({ moedas: m, texto: 'Leitura' }); }
+  if (seg > 0 || pag > 0 || pc > 0) {
+    d.sessoes.push({ id: id(), livro, dia: k, t, seg, pag, ...(pc ? { pc } : {}) });
+    // one coin a minute; pages without a clock count half a minute each, and 1% of a book of unknown size counts one minute
+    const m = Math.min(240, seg >= 30 ? Math.round(seg / 60) : Math.round(b.paginas ? pag / 2 : pag / 2 + pc)); if (m > 0) { d.moedas += m; ganhos.push({ moedas: m, texto: 'Leitura' }); }
   }
   if (terminou) { b.estado = 'lido'; b.fim = k; if (nota) b.nota = nota; premio(d, 'livro:' + b.id, 50 + Math.min(100, Math.round(b.paginas / 10)), 'Livro terminado', ganhos); }
   return ganhos.concat(conferir(d, k));
@@ -120,6 +126,7 @@ export function resumo(d) {
 }
 /** Minutes left in a book at this reader's own pace (0 = unknown). */
 export function falta(d, b) {
+  if (b.modo === 'pct' && !b.paginas) { let s = 0, p = 0; for (const x of d.sessoes) if (x.livro === b.id && x.seg && x.pc) { s += x.seg; p += x.pc; } return p >= 2 && s >= 300 && b.pct < 100 ? Math.round((100 - b.pct) * s / p / 60) : 0; }
   let s = 0, p = 0; for (const x of d.sessoes) if (x.livro === b.id && x.seg && x.pag) { s += x.seg; p += x.pag; }
   const r = p >= 5 && s >= 300 ? p / s : resumo(d).ritmo / 3600; return r && b.paginas > b.pagina ? Math.round((b.paginas - b.pagina) / r / 60) : 0;
 }
@@ -130,7 +137,7 @@ export function sugerir(d, cat, max = 12) {
   for (const b of d.livros) {
     if (b.estado === 'quero') continue;
     const c = idx.get(chave(b)) || b, peso = b.estado === 'parado' ? -0.6 : b.nota ? [0, -1, -0.5, 0.5, 1.2, 1.7][b.nota] : b.estado === 'lido' ? 1 : 0.8;
-    base.push({ b, c, peso });
+    base.push({ b, c, peso, a: norm(c.autor) });
   }
   if (!base.some((x) => x.peso > 0)) return [];
   const freq = {}; for (const c of cat) for (const t of c.temas) freq[t] = (freq[t] || 0) + 1;
@@ -138,10 +145,9 @@ export function sugerir(d, cat, max = 12) {
   for (const c of cat) {
     if (tem.has(chave(c))) continue;
     let seq = null; if (c.serie && c.n > 1) { seq = base.find((x) => x.c.serie === c.serie && x.c.n === c.n - 1 && x.b.estado === 'lido' && x.peso > 0); if (!seq) continue; }
-    let s = 0, melhor = null;
+    let s = 0, melhor = null; const ac = norm(c.autor), pr = c.temas.map((t) => [t, 1.3 * raro(t)]);
     for (const x of base) {
-      const comuns = c.temas.filter((t) => x.c.temas?.includes(t));
-      const v = (x.c.genero === c.genero ? 1 : 0) + comuns.reduce((a, t) => a + 1.3 * raro(t), 0) + (norm(x.c.autor) === norm(c.autor) ? 1.6 : 0);
+      const v = (x.c.genero === c.genero ? 1 : 0) + pr.reduce((a, [t, r]) => a + (x.c.temas?.includes(t) ? r : 0), 0) + (x.a === ac ? 1.6 : 0);
       if (!v) continue; s += v * x.peso; if (x.peso > 0 && (!melhor || v * x.peso > melhor.v)) melhor = { v: v * x.peso, b: x.b };
     }
     s = s / Math.sqrt(base.length) + (melhor ? melhor.v : 0);
@@ -197,13 +203,13 @@ export function restaurar(txt) {
 }
 export function limpar(x) {
   const b = novo(), d = { ...b, ...x }, s = (v, n = 300) => typeof v === 'string' ? v.slice(0, n) : '', num = (v) => Number.isFinite(+v) ? Math.max(0, +v) : 0, lista = (v) => Array.isArray(v) ? v.filter((i) => typeof i === 'string') : [], obj = (v, p) => v && typeof v === 'object' && !Array.isArray(v) ? v : p;
-  d.livros = (Array.isArray(d.livros) ? d.livros : []).filter((l) => l && s(l.id) && s(l.titulo)).map((l) => ({ ...l, id: s(l.id, 40).replace(/[^\w-]/g, ''), titulo: s(l.titulo), autor: s(l.autor), genero: GENEROS.includes(l.genero) ? l.genero : 'Outro', temas: lista(l.temas), serie: s(l.serie), n: num(l.n), paginas: num(l.paginas), pagina: num(l.pagina), nota: Math.min(5, num(l.nota)), capa: num(l.capa), img: /^data:image\/(png|webp|jpeg);base64,[\w+/=]+$/.test(l.img) ? l.img : '', cor: /^#[0-9a-f]{6}$/i.test(l.cor) ? l.cor : '', estado: ESTADOS[l.estado] ? l.estado : 'quero', fim: s(l.fim, 10) }));
+  d.livros = (Array.isArray(d.livros) ? d.livros : []).filter((l) => l && s(l.id) && s(l.titulo)).map((l) => ({ ...l, id: s(l.id, 40).replace(/[^\w-]/g, ''), titulo: s(l.titulo), autor: s(l.autor), genero: GENEROS.includes(l.genero) ? l.genero : 'Outro', temas: lista(l.temas), serie: s(l.serie), n: num(l.n), paginas: num(l.paginas), pagina: num(l.pagina), modo: l.modo === 'pct' ? 'pct' : '', pct: Math.min(100, Math.round(num(l.pct))), nota: Math.min(5, num(l.nota)), capa: num(l.capa), img: /^data:image\/(png|webp|jpeg);base64,[\w+/=]+$/.test(l.img) ? l.img : '', cor: /^#[0-9a-f]{6}$/i.test(l.cor) ? l.cor : '', estado: ESTADOS[l.estado] ? l.estado : 'quero', fim: s(l.fim, 10) }));
   const ids = new Set(d.livros.map((l) => l.id));
-  d.sessoes = (Array.isArray(d.sessoes) ? d.sessoes : []).filter((e) => e && /^\d{4}-\d\d-\d\d$/.test(e.dia)).map((e) => ({ id: s(e.id, 40), livro: s(e.livro, 40), dia: e.dia, t: num(e.t), seg: num(e.seg), pag: num(e.pag) }));
+  d.sessoes = (Array.isArray(d.sessoes) ? d.sessoes : []).filter((e) => e && /^\d{4}-\d\d-\d\d$/.test(e.dia)).map((e) => ({ id: s(e.id, 40), livro: s(e.livro, 40), dia: e.dia, t: num(e.t), seg: num(e.seg), pag: num(e.pag), ...(num(e.pc) ? { pc: num(e.pc) } : {}) }));
   d.timer = d.timer && ids.has(d.timer.livro) ? { livro: d.timer.livro, inicio: num(d.timer.inicio), desde: num(d.timer.desde), soma: num(d.timer.soma) } : null;
   d.moedas = num(d.moedas); d.folgas = Math.min(3, num(d.folgas)); d.diasFolga = lista(d.diasFolga); d.itens = lista(d.itens); d.pets = lista(d.pets); d.pet = s(d.pet); d.nomePet = s(d.nomePet, 20);
   d.premios = obj(d.premios, {}); d.conquistas = obj(d.conquistas, {}); const m = obj(d.metas, b.metas); d.metas = { minutos: Math.min(600, num(m.minutos)) || 20, livros: Math.min(999, num(m.livros)) || 12 };
-  d.ajustes = { tema: ['auto', 'claro', 'escuro'].includes(d.ajustes?.tema) ? d.ajustes.tema : 'auto', som: d.ajustes?.som !== false };
+  d.ajustes = { tema: ['auto', 'claro', 'escuro'].includes(d.ajustes?.tema) ? d.ajustes.tema : 'auto', som: d.ajustes?.som !== false, pct: d.ajustes?.pct === true };
   const z = obj(x.sinc, {}), nums = (o) => Object.fromEntries(Object.entries(obj(o, {})).filter(([k, v]) => k !== '__proto__' && Number.isFinite(v)));
   d.sinc = { dev: s(z.dev, 20) || b.sinc.dev, livros: nums(z.livros), fora: nums(z.fora), alias: Object.fromEntries(Object.entries(obj(z.alias, {})).filter(([k, v]) => k !== '__proto__' && typeof v === 'string')), perfil: nums(z.perfil), cart: Object.fromEntries(Object.entries(obj(z.cart, {})).filter(([k, v]) => k !== '__proto__' && Array.isArray(v) && v.length === 2 && v.every(Number.isFinite))) };
   if (!Object.keys(d.sinc.cart).length && d.moedas !== INICIAIS) d.sinc.cart[d.sinc.dev] = [d.moedas - INICIAIS, 1]; // saves from before the account existed
