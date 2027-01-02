@@ -138,6 +138,14 @@ export function falta(d, b) {
   const r = p >= 5 && s >= 300 ? p / s : resumo(d).ritmo / 3600; return r && b.paginas > b.pagina ? Math.round((b.paginas - b.pagina) / r / 60) : 0;
 }
 
+/** Line of this book in the catalogue, or -1. */
+export const posicao = (cat, b) => { const c = indice(cat).k.get(chave(b)); return c ? cat.indexOf(c) : -1; };
+export const lerEdicoes = (l) => l ? l.split('|').map((e) => { const [de, editora, ano, paginas, capa] = e.split('~'); return { de, editora, ano: +ano || 0, paginas: +paginas || 0, capa: +capa || 0 }; }) : [];
+/** Pages and cover of another edition. The place in the book is kept; what was read stays read. */
+export function trocarEdicao(b, e) {
+  const antes = b.paginas; if (e.capa && e.capa !== b.capa) { b.capa = e.capa; b.img = ''; b.cor = ''; } b.paginas = e.paginas; if (!b.estado) return b;
+  if (b.estado === 'lido') b.pagina = b.paginas; else if (b.modo === 'pct') b.pagina = Math.round(b.paginas * (b.pct || 0) / 100); else if (antes && b.pagina) b.pagina = Math.min(b.paginas, Math.round(b.pagina * b.paginas / antes)); return b;
+}
 /** Position of a book by readers: overall and inside its genre, and by editions in Brazil. null when it isn't in the catalogue or nobody was counted. */
 const posicoes = new WeakMap();
 export function popularidade(cat, b, brasil = [], contados = cat.length) {
