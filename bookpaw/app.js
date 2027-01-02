@@ -6,8 +6,8 @@ const tela = $('#tela'), folha = $('#folha'), leitura = $('#leitura');
 let d = ler(), aba = 'casa', edita = false, filtro = { estado: 'lido', ano: '' }, loja = 'temas', colecao = '', ql = '', q = '', genero = '', mes = D.dia().slice(0, 7), achados = { q: '', lista: [], estado: '' }, sel = { semana: 6, mes: new Date().getMonth(), dia: '' };
 
 function ler() { let t = null; try { t = localStorage.getItem(CHAVE); return t ? D.limpar(JSON.parse(t)) : D.novo(); } catch { if (t) try { localStorage.setItem(CHAVE + '-ruim', t); } catch { /* full */ } return D.novo(); } }
-let antes = D.retrato(d); const quantosLidos = () => d.livros.filter((b) => b.estado === 'lido').length; let lidosAntes = quantosLidos();
-function salvar() { const l = quantosLidos(); if (l > lidosAntes) setTimeout(reverHistorico); lidosAntes = l; D.carimbar(d, antes); antes = D.retrato(d); C.sujar(); return gravar(); }
+let antes = D.retrato(d);
+function salvar() { if (d.livros.some(b => b.estado === 'lido' && !antes.lidos.has(b.id))) setTimeout(reverHistorico); D.carimbar(d, antes); antes = D.retrato(d); C.sujar(); return gravar(); }
 function reverHistorico() {
   const novos = D.recompensar(d);
   if (novos.length && salvar()) { const i = novos.filter(x => x.item); avisar(i.length === 1 ? `Item secreto: ${A.ITENS[i[0].item].nome}! Está em Loja, Meus itens.` : i.length ? `${i.length} itens secretos novos em Loja, Meus itens.` : 'Novas conquistas em Números.'); if (i.length) plim(); if (aba !== 'casa' && !folha.open) refaz(); }
@@ -130,7 +130,7 @@ function casa() {
   const o = D.ofensiva(d), b = atual(), m = D.porDia(d)[D.dia()], feito = Math.floor((m?.seg || 0) / 60);
   const topo = edita ? `<div class="topo"><div class="abinhas">${[['itens', 'Itens'], ['parede', 'Parede'], ['piso', 'Piso']].map(([k, n]) => `<button class="chip" data-a="decora" data-v="${k}" aria-pressed="${decora === k}">${n}</button>`).join('')}</div><button class="b acao" data-a="pronto">${ic('certo')}Pronto</button></div>` : '';
   return `<div class="casa">${topo || `<div class="topo"><div class="conta"><button class="placar px ${o.leu ? '' : 'apagado'}" data-a="ofensiva" aria-label="${o.n} ${o.n === 1 ? 'dia seguido' : 'dias seguidos'}">${ic('fogo')}${o.n}</button><span class="sub">${feito >= d.metas.minutos ? 'meta feita' : `${feito} de ${d.metas.minutos} min`}</span></div><div class="conta"><button class="placar px" data-a="ir" data-v="loja" aria-label="${d.moedas} moedas">${ic('moeda')}${n1(d.moedas)}</button><button class="icb" data-a="ajustes" aria-label="Ajustes">${ic('ajustes')}</button></div></div>`}
-  <div class="sala ${edita ? 'edita' : ''}"><canvas ${edita ? 'tabindex="0"' : ''} role="img" aria-label="Seu cômodo, com ${naEstante().length} livros na estante${d.nomePet ? ' e ' + esc(d.nomePet) : ''}"></canvas><button class="icb desliza esq" data-a="rola" data-v="-1" aria-label="Ver à esquerda" hidden>${ic('volta')}</button><button class="icb desliza dir" data-a="rola" data-v="1" aria-label="Ver à direita" hidden>${ic('volta')}</button>${edita ? '' : `<button class="icb" data-a="decorar" aria-label="Decorar">${ic('pincel')}</button>${Sala.botaoLaser(d)}`}</div>${edita ? bandeja() : ''}${b ? `<div class="agora"><button data-a="livro" data-v="${b.id}" aria-label="Ver ${esc(b.titulo)}">${capa(b)}</button><button class="t" data-a="trocar"><h2>${esc(b.titulo)}</h2><span class="sub" style="font-family:Atkinson">${D.onde(b) || esc(b.autor)}</span>${b.paginas || b.modo === 'pct' ? `<div class="prog"><i style="width:${D.pct(b)}%"></i></div>` : ''}</button><button class="b acao" data-a="ler" data-v="${b.id}">${ic('play')}${d.timer ? 'Voltar' : 'Ler'}</button></div>` : `<div class="agora"><div class="vazio"><h2>Nenhum livro aberto</h2><span class="sub">Escolha o que você está lendo.</span></div><button class="b acao" data-a="ir" data-v="livros">${ic('mais')}Livro</button></div>`}</div>`;
+  <div class="sala ${edita ? 'edita' : ''}"><canvas ${edita ? 'tabindex="0"' : ''} role="img" aria-label="Seu cômodo, com ${naEstante().length} livros na estante${d.nomePet ? ' e ' + esc(d.nomePet) : ''}"></canvas><button class="icb desliza esq" data-a="rola" data-v="-1" aria-label="Ver à esquerda" hidden>${ic('volta')}</button><button class="icb desliza dir" data-a="rola" data-v="1" aria-label="Ver à direita" hidden>${ic('volta')}</button>${edita ? '' : `<button class="icb" data-a="decorar" aria-label="Decorar">${ic('pincel')}</button>${Sala.botaoLaser(d)}`}</div>${edita ? bandeja() : ''}${b ? `<div class="agora"><button data-a="livro" data-v="${b.id}" aria-label="Ver ${esc(b.titulo)}">${capa(b)}</button><button class="t" data-a="trocar"><h2>${esc(b.titulo)}</h2><span class="sub" style="font-family:Atkinson">${D.onde(b) || esc(b.autor)}</span>${b.paginas || b.modo === 'pct' ? `<div class="prog"><i style="width:${D.pct(b)}%"></i></div>` : ''}</button><button class="b acao" data-a="ler" data-v="${b.id}">${ic('play')}${d.timer ? 'Voltar' : b.formato === 'A' ? 'Timer' : 'Ler'}</button></div>` : `<div class="agora"><div class="vazio"><h2>Nenhum livro aberto</h2><span class="sub">Escolha o que você está lendo.</span></div><button class="b acao" data-a="ir" data-v="livros">${ic('mais')}Livro</button></div>`}</div>`;
 }
 /** Below the room, over the space of the book and the tabs, so the room keeps the size it has outside. */
 let decora = 'itens';
@@ -173,7 +173,7 @@ const pop = (b) => D.popularidade(cat, b, LISTAS.brasil, CONTADOS), lugar = (n) 
 /** Short, for a search result: overall and the best of the other two. */
 const popCurta = (b) => { const p = pop(b); if (!p) return ''; const br = p.brasil && (!p.genero || p.brasil < p.genero), x = [p.geral && `${lugar(p.geral)} no geral`, br ? `${lugar(p.brasil)} no Brasil` : p.genero && `${lugar(p.genero)} em ${p.nome}`].filter(Boolean); return `<span class="por">${x.join(' · ')}</span>`; };
 const popTabela = (b) => { const p = pop(b); return p ? `<div><p class="sub">Popularidade entre os ${n1(cat.length)} livros</p><div class="pop">${[[p.geral, 'no geral'], [p.genero, `em ${p.nome}`], [p.brasil, 'no Brasil']].filter((x) => x[0]).map(([n, r]) => `<span><b>${lugar(n)}</b>${r}</span>`).join('')}</div></div>` : ''; };
-const linha = (b, a, v, extra = '') => `<button class="linha" data-a="${a}" data-v="${v}">${capa(b)}<span><h3>${esc(b.titulo)}</h3><span class="sub">${[esc(b.autor), b.paginas ? `${b.paginas} p.` : ''].filter(Boolean).join(' · ')}</span>${extra}</span>${D.achar(d, b) ? ic('certo') : ic('mais')}</button>`;
+const linha = (b, a, v, extra = '') => `<button class="linha" data-a="${a}" data-v="${v}">${capa(b)}<span><h3>${esc(b.titulo)}</h3><span class="sub">${[esc(b.autor), b.formato === 'A' ? 'Audiolivro' : b.paginas ? `${b.paginas} p.` : ''].filter(Boolean).join(' · ')}</span>${extra}</span>${D.achar(d, b) ? ic('certo') : ic('mais')}</button>`;
 let tok = null; const doTok = () => { if (!tok) { const m = new Map(BOOKTOK.map((k) => [k, null])); for (const b of cat) { const k = `${b.titulo}|${b.autor}`; if (m.has(k) && !m.get(k)) m.set(k, b); } tok = [...m.values()].filter(Boolean); } return tok; };
 let mostra = [], top = 'voce', quantos = 10;
 const TOPS = { voce: ['Para você'], alta: ['Em alta', 'Mais guardados e lidos nos últimos seis meses, na Open Library.'], booktok: ['BookTok', 'Os mais citados em rankings do BookTok, de 2021 a 2026.'], mundo: ['Mais lidos', 'Livros com mais leitores no mundo, na Open Library.'], brasil: ['No Brasil', 'Livros com mais edições brasileiras registradas na Open Library.'], nota: ['Bem avaliados', 'Melhores notas dos leitores da Open Library.'], nobel: ['Nobel', 'Autores que ganharam o Nobel de Literatura.'], booker: ['Booker', 'Vencedores do Booker Prize.'], pulitzer: ['Pulitzer', 'Vencedores do Pulitzer de ficção.'] };
@@ -295,7 +295,8 @@ function painelRecompensas() {
     grupos.get(r.grupo).push(r);
   }
   abrir(`${cab('Recompensas secretas', lista.length + ' itens exclusivos · ' + lista.filter(r => r.tem).length + ' na sua conta')}
-    <p class="sub">Só para administração. Cada título conta uma vez, ao terminar a leitura no Bookpaw. Vale qualquer ordem. Abrir a prévia não libera o item.</p>
+    <label class="busca">${ic('lupa')}<input type="search" id="busca-premio" autocomplete="off" placeholder="Item, livro, saga ou autor" aria-label="Buscar recompensa secreta"></label>
+    <p class="sub" id="resumo-premio" role="status">Cada livro lido conta uma vez, inclusive os marcados com “Já li”. Vale qualquer ordem. A prévia não libera itens.</p>
     ${[...grupos].map(([nome, regras]) => `<details class="ficha grupo" ${nome === 'Harry Potter' ? 'open' : ''}>
       <summary>${ic('trofeu')}<span class="px">${nome}</span>${ic('volta','p')}</summary>
       ${regras.map(r => `<div class="presente"><span data-fig="${r.item}"></span>
@@ -303,6 +304,33 @@ function painelRecompensas() {
         <span class="por">${r.tem ? 'Já ganhou' : r.feitos.length + ' de ' + r.livros.length}</span></div>
         <ul class="volumes">${r.livros.map(b => `<li>${r.feitos.includes(b) ? '<b>✓ </b>' : ''}${esc(b.titulo)} · ${esc(b.autor)}</li>`).join('')}</ul>
         </div>`).join('')}</details>`).join('')}`);
+  const campo = $('#busca-premio'), resumo = $('#resumo-premio'), dica = resumo.textContent;
+  const secoes = [...folha.querySelectorAll('details')].map(secao => {
+    const nome = $('summary', secao).textContent;
+    const cartoes = [...secao.querySelectorAll('.presente')].map(el => {
+      const item = $('[data-fig]', el).dataset.fig;
+      const livros = lista.find(r => r.item === item).livros;
+      const termos = D.norm([nome, A.ITENS[item].nome, ...livros.flatMap(b => [b.titulo, b.original, b.autor])].join(' '));
+      return { el, termos };
+    });
+    return { secao, cartoes, aberta: secao.open };
+  });
+  campo.addEventListener('input', () => {
+    const palavras = D.norm(campo.value).split(' ').filter(Boolean);
+    let total = 0;
+    for (const grupo of secoes) {
+      const { secao, cartoes } = grupo;
+      let n = 0;
+      for (const { el, termos } of cartoes) {
+        el.hidden = !palavras.every(p => termos.includes(p));
+        if (!el.hidden) n++;
+      }
+      total += n;
+      secao.hidden = !n;
+      secao.open = palavras.length ? !!n : grupo.aberta;
+    }
+    resumo.textContent = !palavras.length ? dica : !total ? 'Nenhuma recompensa encontrada.' : total === 1 ? '1 item' : total + ' itens';
+  });
 }
 
 // A permissão vem do perfil autenticado, nunca do apelido ou do backup local.
@@ -326,37 +354,53 @@ const fechar = () => { if (folha.open) folha.close(); }; const cab = (t, sub = '
 folha.addEventListener('cancel', (e) => { if (folha.dataset.fixa) e.preventDefault(); }); leitura.addEventListener('cancel', (e) => { e.preventDefault(); sairLeitura(); }); folha.addEventListener('click', (e) => { if (e.target === folha && !folha.dataset.fixa) { const r = folha.getBoundingClientRect(); if (e.clientY < r.top || e.clientX < r.left || e.clientX > r.right) fechar(); } });
 const estrelas = (n) => `<div class="estrelas" role="group" aria-label="Sua nota">${[1, 2, 3, 4, 5].map((i) => `<button type="button" class="${i <= n ? 'on' : ''}" data-a="nota" data-v="${i}" aria-label="${i} de 5" aria-pressed="${i === n}">${ic('estrela')}</button>`).join('')}</div>`;
 let aberto = null, previaDe = null;
+const fichaAudio = b => b.formato === 'A' ? `<br>Audiolivro${b.duracao ? ' · ' + tempo(b.duracao * 60) : ''}${b.narrador ? '<br>Narração de ' + esc(b.narrador) : ''}` : '';
 function verLivro(b) {
   aberto = b; previaDe = null; const s = d.sessoes.filter((x) => x.livro === b.id), f = b.estado === 'lendo' ? D.falta(d, b) : 0, seg = s.reduce((a, x) => a + x.seg, 0);
-  abrir(`${cab(esc(b.titulo), `${esc(b.autor)}${b.autor ? '<br>' : ''}${esc(b.genero)}${seg ? `<br>${tempo(seg)} lidos` : ''}${f ? `<br>faltam uns ${tempo(f * 60)}` : ''}`, capa(b, 'g'))}
+  abrir(`${cab(esc(b.titulo), `${esc(b.autor)}${b.autor ? '<br>' : ''}${esc(b.genero)}${fichaAudio(b)}${seg ? `<br>${tempo(seg)} de leitura` : ''}${f ? `<br>faltam uns ${tempo(f * 60)}` : ''}`, capa(b, 'g'))}
   <div class="chips quebra">${Object.entries(D.ESTADOS).map(([k, n]) => `<button class="chip" data-a="estado" data-v="${k}" aria-pressed="${b.estado === k}">${n}</button>`).join('')}</div>${b.estado === 'lido' ? estrelas(b.nota) : ''}
-  ${b.estado === 'lendo' ? `<button class="b acao largo" data-a="ler" data-v="${b.id}">${ic('play')}Ler agora</button><button class="b largo" data-a="manual" data-v="${b.id}">Registrar sem timer</button>` : ''}
-  <div class="dois"><label class="campo">Páginas<input inputmode="numeric" data-campo="paginas" value="${b.paginas || ''}"></label>${b.estado === 'lido' ? `<label class="campo">Terminado em<input type="date" data-campo="fim" max="${D.dia()}" value="${b.fim}"></label>` : b.modo === 'pct' ? `<label class="campo">Lido até (%)<input inputmode="numeric" maxlength="3" data-campo="pct" value="${b.pct || ''}"></label>` : `<label class="campo">Página atual<input inputmode="numeric" data-campo="pagina" value="${b.pagina || ''}"></label>`}</div>${b.estado === 'lido' ? '' : modos(b)}${btEdicao(b)}<label class="campo">Gênero<select data-campo="genero">${D.GENEROS.map((g) => `<option ${g === b.genero ? 'selected' : ''}>${g}</option>`).join('')}</select></label>
+  ${b.estado === 'lendo' ? `<button class="b acao largo" data-a="ler" data-v="${b.id}">${ic('play')}${b.formato === 'A' ? 'Cronometrar escuta' : 'Ler agora'}</button><button class="b largo" data-a="manual" data-v="${b.id}">Registrar sem timer</button>` : ''}
+  <div class="dois">${b.formato === 'A' ? `<label class="campo">Duração (min)<input inputmode="numeric" maxlength="5" data-campo="duracao" placeholder="Opcional" value="${b.duracao || ''}"></label>` : `<label class="campo">Páginas<input inputmode="numeric" data-campo="paginas" value="${b.paginas || ''}"></label>`}${b.estado === 'lido' ? `<label class="campo">Terminado em<input type="date" data-campo="fim" max="${D.dia()}" value="${b.fim}"></label>` : b.modo === 'pct' ? `<label class="campo">${b.formato === 'A' ? 'Ouvi' : 'Lido'} até (%)<input inputmode="numeric" maxlength="3" data-campo="pct" value="${b.pct || ''}"></label>` : `<label class="campo">Página atual<input inputmode="numeric" data-campo="pagina" value="${b.pagina || ''}"></label>`}</div>${b.estado === 'lido' ? '' : modos(b)}${btEdicao(b)}<label class="campo">Gênero<select data-campo="genero">${D.GENEROS.map((g) => `<option ${g === b.genero ? 'selected' : ''}>${g}</option>`).join('')}</select></label>
   <div class="dois"><button class="b" data-a="foto">Foto da capa</button><button class="b" data-a="tirar">${ic('lixo')}Tirar</button></div>`);
 }
 let edic = null, lista = []; // the editions file is big: only read when someone asks for it
-const btEdicao = (b) => { const l = [D.posicao(cat, b) < 0 ? '' : `data-a="edicoes">${ic('estante')}Trocar edição`, C.ligada && Op.temChave(b) ? `data-a="oplivro">${ic('estrela')}Opiniões` : ''].filter(Boolean); return l.length === 2 ? `<div class="dois">${l.map((x) => `<button class="b" ${x}</button>`).join('')}</div>` : l.map((x) => `<button class="b largo" ${x}</button>`).join(''); };
-async function edicoes() {
+const btEdicao = (b) => { const l = [`data-a="edicoes">${ic('estante')}Trocar edição`, C.ligada && Op.temChave(b) ? `data-a="oplivro">${ic('estrela')}Opiniões` : ''].filter(Boolean); return l.length === 2 ? `<div class="dois">${l.map((x) => `<button class="b" ${x}</button>`).join('')}</div>` : l.map((x) => `<button class="b largo" ${x}</button>`).join(''); };
+async function edicoes(filtro = '') {
   const b = previaDe || aberto, i = D.posicao(cat, b);
   try { await carregarEdicoes(); } catch { return avisar('Não consegui abrir as edições.'); }
   if (!folha.open || (previaDe || aberto) !== b) return;
   lista = D.lerEdicoes(edic[i]);
-  const nome = { br: 'Brasil', pt: 'Português', en: 'Inglês' }, formato = { B: 'Impresso', E: 'E-book' };
+  const nome = { br: 'Brasil', pt: 'Português', en: 'Inglês' }, formato = { B: 'Impresso', E: 'E-book', A: 'Audiolivro' };
   const atual = D.edicaoAtual(b, lista);
+  const grupos = [['', 'Todas'], ['A', 'Áudio'], ['br', 'Brasil'], ['E', 'E-book'], ['pt', 'Outras em português'], ['en', 'Inglês']];
+  const inclui = (e, k) => !k || e.de === k || e.formato === k;
+  const filtros = grupos.filter(([k]) => lista.some(e => inclui(e, k)));
   const opcoes = lista.map((e, j) => {
+    if (!inclui(e, filtro)) return '';
     const ficha = [nome[e.de], formato[e.formato], esc(e.editora), e.ano || ''].filter(Boolean).join(' · ');
-    const paginas = e.paginas ? n1(e.paginas) + ' páginas' : 'Manter páginas atuais';
+    const paginas = e.formato === 'A' ? (e.duracao ? tempo(e.duracao * 60) : 'Audiolivro') : e.paginas ? n1(e.paginas) + ' páginas' : 'Manter páginas atuais';
     return `<button class="linha" data-a="edicao" data-v="${j}" ${j === atual ? 'aria-current="true"' : ''}>
       ${capa({ ...b, img: '', cor: '', capa: e.capa })}<span><h3>${paginas}</h3><span class="sub">${ficha}</span>
+      ${e.narrador ? `<br><span class="sub">Narração de ${esc(e.narrador)}</span>` : ''}
       ${e.isbn ? `<br><span class="sub">ISBN ${esc(e.isbn)}</span>` : ''}${e.capa ? '' : '<span class="por">Sem capa</span>'}</span>
       ${j === atual ? ic('certo') : ''}</button>`;
   }).join('');
   abrir(`${cab('Qual é a sua edição?', esc(cat[i]?.titulo || b.titulo))}
+    ${filtros.length > 1 ? `<div class="chips quebra" role="group" aria-label="Filtrar edições">${filtros.map(([k,n]) => `<button class="chip" data-a="filtrarEdicoes" data-v="${k}" aria-pressed="${k === filtro}">${n}</button>`).join('')}</div>` : ''}
     ${lista.length ? `<div class="lista">${opcoes}</div>` : '<p class="ficha">Não achei outras edições deste livro.</p>'}
-    <p class="sub">Não achou a sua? Na estante, dá para digitar as páginas e usar uma foto da capa.</p>
+    <button class="b largo" data-a="formatoLivre">${b.formato === 'A' ? 'Voltar ao texto' : lista.some(e => e.formato === 'A') ? 'Cadastrar outro áudio' : 'Usar como audiolivro'}</button>
+    <p class="sub">Na estante, você pode ajustar as páginas ou a duração e usar uma foto da capa. Ouça no seu app de áudio e registre o progresso aqui.</p>
     <button class="b largo" data-a="voltaLivro">${ic('volta')}Voltar</button>`);
 }
-function previa(b) { const j = D.achar(d, b); if (j) return verLivro(j); previaDe = b; aberto = null; abrir(`${cab(esc(b.titulo), `${esc(b.autor)}<br>${esc(b.genero || '')}${b.ano ? ` · ${b.ano}` : ''}${b.paginas ? ` · ${b.paginas} páginas` : ''}${b.serie ? `<br>${esc(b.serie)}, livro ${b.n}` : ''}`, capa(b, 'g'))}${popTabela(b)}<div class="acoes"><button class="b acao largo" data-a="guardar" data-v="lendo">Estou lendo</button><div class="dois"><button class="b" data-a="guardar" data-v="quero">Quero ler</button><button class="b" data-a="guardar" data-v="lido">Já li</button></div>${btEdicao(b)}</div>`); }
+function escolherEdicao(e) {
+  if (previaDe) return previa(D.trocarEdicao({ ...previaDe }, e));
+  D.trocarEdicao(aberto, e);
+  salvar();
+  guardarCapas().then(() => { if (aba !== 'numeros') desenhar(); });
+  desenhar();
+  verLivro(aberto);
+}
+function previa(b) { const j = D.achar(d, b); if (j) return verLivro(j); previaDe = b; aberto = null; abrir(`${cab(esc(b.titulo), `${esc(b.autor)}<br>${esc(b.genero || '')}${fichaAudio(b)}${b.ano ? ` · ${b.ano}` : ''}${b.paginas ? ` · ${b.paginas} páginas` : ''}${b.serie ? `<br>${esc(b.serie)}, livro ${b.n}` : ''}`, capa(b, 'g'))}${popTabela(b)}<div class="acoes"><button class="b acao largo" data-a="guardar" data-v="lendo">${b.formato === 'A' ? 'Estou ouvindo' : 'Estou lendo'}</button><div class="dois"><button class="b" data-a="guardar" data-v="quero">Quero ler</button><button class="b" data-a="guardar" data-v="lido">Já li</button></div>${btEdicao(b)}</div>`); }
 function criar() { const isbn = /^[\dxX\s-]{10,17}$/.test(q.trim()); abrir(`${cab('Criar livro')}<form id="novo" class="acoes" style="gap:12px"><label class="campo">Título<input name="titulo" required maxlength="200" value="${isbn ? '' : esc(q.trim())}"></label><label class="campo">Autor<input name="autor" maxlength="120"></label><div class="dois"><label class="campo">Páginas<input name="paginas" inputmode="numeric" maxlength="5"></label><label class="campo">Gênero<select name="genero">${D.GENEROS.map((g) => `<option ${g === 'Outro' ? 'selected' : ''}>${g}</option>`).join('')}</select></label></div><button class="b acao largo">Continuar</button></form>`); }
 
 /* ---------- reading ---------- */
@@ -369,9 +413,9 @@ function relogio() {
 }
 const sairLeitura = () => { if (leitura.open) leitura.close(); tema(); desenhar(); };
 let fim = null;
-const modos = (b) => `<div class="chips" role="group" aria-label="Acompanhar por">${[['', 'Por página'], ['pct', 'Por porcentagem']].map(([k, n]) => `<button type="button" class="chip" data-a="modo" data-v="${k}" aria-pressed="${b.modo === k}">${n}</button>`).join('')}</div>`;
+const modos = (b) => b.formato === 'A' ? `<p class="sub">${b.duracao ? 'Deixe a porcentagem em branco para avançar pelos minutos em velocidade normal. Se ouviu em outra velocidade, informe onde parou.' : 'Registre os minutos e a porcentagem ou preencha a duração para calcular o progresso.'}</p>` : `<div class="chips" role="group" aria-label="Acompanhar por">${[['', 'Por página'], ['pct', 'Por porcentagem']].map(([k, n]) => `<button type="button" class="chip" data-a="modo" data-v="${k}" aria-pressed="${b.modo === k}">${n}</button>`).join('')}</div>`;
 function rotuloFim(b) { const p = b.modo === 'pct', i = $('#fim').elements.pag; $('#rpag').textContent = p ? 'Parei em (%)' : 'Parei na página'; i.placeholder = p ? b.pct : b.pagina || 0; i.maxLength = p ? 3 : 5; i.value = ''; }
-function telaFim(b, seg, manual) { fim = { livro: b.id, manual, nota: b.nota, seg, min0: Math.round(seg / 60) }; const longo = seg > 4 * 3600; abrir(`${cab(manual ? 'Registrar leitura' : 'Como foi?', esc(b.titulo))}${longo ? `<p class="alerta">O timer ficou ${tempo(seg)} ligado. Confira os minutos.</p>` : ''}<form id="fim" class="acoes" style="gap:12px"><div class="dois"><label class="campo">Minutos<input name="min" inputmode="numeric" maxlength="4" value="${manual ? '' : Math.round(seg / 60)}"></label><label class="campo"><span id="rpag"></span><input name="pag" inputmode="numeric" maxlength="5"></label></div>${modos(b)}${manual ? `<label class="campo">Dia<input type="date" name="dia" max="${D.dia()}" value="${D.dia()}" required></label>` : ''}<label class="marca"><input type="checkbox" name="fim" data-a="acabou"> Terminei o livro</label><div id="notaf" hidden>${estrelas(b.nota)}</div><button class="b acao largo">Guardar</button></form>`); rotuloFim(b); }
+function telaFim(b, seg, manual) { fim = { livro: b.id, manual, nota: b.nota, seg, min0: Math.round(seg / 60) }; const longo = seg > 4 * 3600; abrir(`${cab(b.formato === 'A' ? 'Registrar escuta' : manual ? 'Registrar leitura' : 'Como foi?', esc(b.titulo))}${longo ? `<p class="alerta">O timer ficou ${tempo(seg)} ligado. Confira os minutos.</p>` : ''}<form id="fim" class="acoes" style="gap:12px"><div class="dois"><label class="campo">Minutos<input name="min" inputmode="numeric" maxlength="4" value="${manual ? '' : Math.round(seg / 60)}"></label><label class="campo"><span id="rpag"></span><input name="pag" inputmode="numeric" maxlength="5"></label></div>${modos(b)}${manual ? `<label class="campo">Dia<input type="date" name="dia" max="${D.dia()}" value="${D.dia()}" required></label>` : ''}<label class="marca"><input type="checkbox" name="fim" data-a="acabou"> Terminei o livro</label><div id="notaf" hidden>${estrelas(b.nota)}</div><button class="b acao largo">Guardar</button></form>`); rotuloFim(b); }
 function ganhos(g, b) {
   const t = g.reduce((a, x) => a + x.moedas, 0), o = D.ofensiva(d);
   const itens = g.filter(x => x.item).map(x => D.segredos.regras.find(r => r.item === x.item));
@@ -470,7 +514,14 @@ const espaco = () => { const a = Sala.ampliacoes(d); return `<p>A sala cresce pa
 const AC = {
   ver: (k) => Sala.ver(k), verfecha: () => Sala.fecharVer(), laser: (_, e) => Sala.alternaLaser(e),
   conquistas, segredos: (_, botao) => mostrarPainel(botao, true),
-  edicoes, voltaLivro: () => previaDe ? previa(previaDe) : verLivro(aberto), edicao: (v) => { const e = lista[v]; if (previaDe) return previa(D.trocarEdicao({ ...previaDe }, e)); D.trocarEdicao(aberto, e); salvar(); guardarCapas().then(() => { if (aba !== 'numeros') desenhar(); }); desenhar(); verLivro(aberto); },
+  edicoes: () => edicoes(), filtrarEdicoes: (v) => edicoes(v),
+  formatoLivre: () => {
+    const b = previaDe || aberto;
+    if (b.formato !== 'A') return escolherEdicao({ formato: 'A' });
+    const original = cat[D.posicao(cat, b)];
+    escolherEdicao({ formato: '', capa: original?.capa || 0 });
+  },
+  voltaLivro: () => previaDe ? previa(previaDe) : verLivro(aberto), edicao: (v) => escolherEdicao(lista[v]),
   ir: (v) => ir(v), fechar, filtro: (v) => { filtro.estado = v; desenhar(); }, ano: (v) => { filtro.ano = v; desenhar(); }, colecao: (v) => { colecao = v; desenhar(); tela.scrollTop = 0; }, loja: (v) => { loja = v; colecao = ''; const x = $('.chips').scrollLeft; desenhar(); tela.scrollTop = 0; $('.chips').scrollLeft = x; }, genero: (v) => { genero = genero === v ? '' : v; quantos = 10; pintaRes(); }, top: (v) => { top = v; quantos = 10; pintaRes(); }, vermais: () => { quantos += 10; pintaRes(); }, ajustes, metas, importar, criar,
   decorar: () => colocar(''), decora: (v) => { decora = v; desenhar(); }, rola: (v) => rolarAte(cam + v * geo.W * 0.6), frente: () => camadaDe(1), tras: () => camadaDe(-1), maior: () => tamanhoDe(1), menor: () => tamanhoDe(-1), tiraitem: () => { if (!escolhido || escolhido === 'pet') return; d.comodo = d.comodo.filter((c) => c.i !== escolhido); salvar(); escolher(''); pintar(); }, vertam: (v) => Sala.tamanhoVer(+v), pronto: () => { edita = false; salvar(); desenhar(); }, por: (v) => { if (!d.itens.includes(v)) return; if (!d.comodo.some((c) => c.i === v)) { por(v); salvar(); } escolhido = v; pintar(); ferramentas(); focar(v); }, parede: (v, e) => fundoDe('parede', v, e), piso: (v, e) => fundoDe('piso', v, e),
   livro: (v) => { const b = livro(v); if (b) verLivro(b); }, previa: (v) => previa(mostra[v]), trocar: () => { const l = d.livros.filter((b) => b.estado === 'lendo'); if (d.timer) return telaLeitura(); if (l.length < 2) return verLivro(atual()); abrir(`${cab('Qual livro agora?')}<div class="lista">${l.map((b) => `<button class="linha" data-a="vira" data-v="${b.id}">${capa(b)}<span><h3>${esc(b.titulo)}</h3><span class="sub">${esc(b.autor)}</span></span></button>`).join('')}</div>`); }, vira: (v) => { livro(v).aberto = Date.now(); salvar(); fechar(); desenhar(); },
@@ -504,7 +555,7 @@ const opin = Op.criar({ $, esc, ic, abrir, cab, avisar, C, dataPt, n1, dados: ()
 folha.addEventListener('input', opin.digitou);
 let novoD; const refaz = () => { const y = tela.scrollTop; desenhar(); tela.scrollTop = y; }, fundoDe = (t, v, e) => { d[t] = v; salvar(); pintar(); const s = e.parentNode.scrollLeft; e.parentNode.querySelectorAll(`[data-a=${t}]`).forEach((x) => x.setAttribute('aria-pressed', x === e)); e.parentNode.scrollLeft = s; };
 document.addEventListener('click', (e) => { const b = e.target.closest('[data-a]'); if (b && !b.disabled) AC[b.dataset.a]?.(b.dataset.v, b); });
-document.addEventListener('change', (e) => { const c = e.target.dataset.campo; if (!c) return; const v = e.target.value; if (c === 'nomePet') d.nomePet = v.trim(); else if (c === 'genero') aberto.genero = v; else if (c === 'fim') aberto.fim = v > D.dia() ? D.dia() : v; else if (c === 'pct') { D.porPct(aberto, num(v) || 0); e.target.value = aberto.pct || ''; } else { aberto[c] = num(v) || 0; if (c === 'paginas' && aberto.modo === 'pct') D.porPct(aberto, aberto.pct); if (aberto.paginas && aberto.pagina > aberto.paginas) aberto.pagina = aberto.paginas; if (aberto.estado === 'lido') aberto.pagina = aberto.paginas; } salvar(); desenhar(); });
+document.addEventListener('change', (e) => { const c = e.target.dataset.campo; if (!c) return; const v = e.target.value; if (c === 'nomePet') d.nomePet = v.trim(); else if (c === 'genero') aberto.genero = v; else if (c === 'fim') aberto.fim = v > D.dia() ? D.dia() : v; else if (c === 'pct') { D.porPct(aberto, num(v) || 0); e.target.value = aberto.pct || ''; } else { aberto[c] = num(v) || 0; if (c === 'duracao') delete aberto.segOuvidos; if (c === 'paginas' && aberto.modo === 'pct') D.porPct(aberto, aberto.pct); if (aberto.paginas && aberto.pagina > aberto.paginas) aberto.pagina = aberto.paginas; if (aberto.estado === 'lido') aberto.pagina = aberto.paginas; } salvar(); desenhar(); });
 document.addEventListener('submit', (e) => {
   e.preventDefault(); const f = e.target, v = (k) => f.elements[k]?.value ?? '';
   if (['apelido', 'opiniao', 'resposta'].includes(f.id)) return opin.enviar(f);

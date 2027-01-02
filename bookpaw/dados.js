@@ -66,14 +66,18 @@ export const id = () => Date.now().toString(36) + (cont++ % 1296).toString(36).p
 export function porLivro(d, e) {
   const b = { id: id(), titulo: e.titulo.trim(), autor: (e.autor || '').trim(), paginas: +e.paginas || 0, genero: e.genero || 'Outro', temas: e.temas || [], serie: e.serie || '', n: e.n || 0, capa: e.capa || 0, img: e.img || '', cor: e.cor || '', estado: e.estado || 'quero', pagina: 0, modo: d.ajustes.pct ? 'pct' : '', pct: 0, nota: e.nota || 0, criado: Date.now(), fim: '' };
   if (e.isbn) b.isbn = e.isbn;
+  if (e.formato === 'A') {
+    b.paginas = e.paginasPapel || 0;
+    trocarEdicao(b, e);
+  } else if (e.formato) b.formato = e.formato;
   if (b.estado === 'lido') { b.pagina = b.paginas; b.pct = 100; b.fim = e.fim === undefined ? dia() : e.fim; }
   d.livros.push(b); return b;
 }
 /* ---- progress: by page, or by percentage (b.modo === 'pct'). With a known number of pages both move together. ---- */
 export const pct = (b) => b.modo === 'pct' ? b.pct || 0 : b.paginas ? Math.min(100, Math.floor(b.pagina / b.paginas * 100)) : 0;
-export const onde = (b) => b.modo === 'pct' ? `${pct(b)}%` : b.paginas ? `página ${b.pagina} de ${b.paginas}` : b.pagina ? `página ${b.pagina}` : '';
-export function porPct(b, v) { b.pct = Math.max(0, Math.min(100, Math.round(+v) || 0)); if (b.paginas) b.pagina = Math.round(b.paginas * b.pct / 100); }
-export function mudarModo(d, b, modo) { if (modo === 'pct' && b.modo !== 'pct') b.pct = pct(b); b.modo = modo; d.ajustes.pct = modo === 'pct'; }
+export const onde = (b) => b.formato === 'A' ? `Audiolivro · ${pct(b)}%` : b.modo === 'pct' ? `${pct(b)}%` : b.paginas ? `página ${b.pagina} de ${b.paginas}` : b.pagina ? `página ${b.pagina}` : '';
+export function porPct(b, v) { delete b.segOuvidos; b.pct = Math.max(0, Math.min(100, Math.round(+v) || 0)); if (b.paginas) b.pagina = Math.round(b.paginas * b.pct / 100); }
+export function mudarModo(d, b, modo) { if (b.formato === 'A') return; if (modo === 'pct' && b.modo !== 'pct') b.pct = pct(b); b.modo = modo; d.ajustes.pct = modo === 'pct'; }
 export const achar = (d, e) => { const k = chave(e); return d.livros.find((b) => chave(b) === k); };
 
 /* ---- timer: only timestamps are kept, so it survives a closed app ---- */
@@ -108,13 +112,21 @@ const premio = (d, k, moedas, texto, out) => { if (d.premios[k]) return; d.premi
 export function registrar(d, { livro, seg = 0, pagina = null, pct: ate = null, terminou = false, nota = 0, t = Date.now() }) {
   const b = d.livros.find((x) => x.id === livro), ganhos = [], k = dia(t); if (!b) return ganhos;
   let pag = 0, pc = 0;
+  // O tempo de sessão e a posição na gravação podem diferir (velocidade de reprodução).
+  let posicao = null;
+  if (b.formato === 'A' && b.duracao && ate === null && !terminou && seg > 0) {
+    const total = b.duracao * 60;
+    posicao = Math.min(total, (b.segOuvidos ?? total * b.pct / 100) + seg);
+    ate = Math.floor(posicao * 100 / total);
+  }
   if (b.modo === 'pct') { const a = b.pct || 0, pg = b.pagina; if (terminou) ate = 100; if (ate !== null && !Number.isNaN(+ate)) { porPct(b, ate); pc = Math.max(0, b.pct - a); pag = Math.max(0, b.pagina - pg); } pagina = null; }
   if (terminou && b.paginas && b.modo !== 'pct') pagina = b.paginas;
   if (pagina !== null && !Number.isNaN(+pagina)) { const p = Math.max(0, b.paginas ? Math.min(+pagina, b.paginas) : +pagina); pag = Math.max(0, p - b.pagina); b.pagina = p; }
+  if (posicao !== null) b.segOuvidos = posicao;
   seg = Math.round(seg);
   if (b.estado !== 'lido') { b.estado = 'lendo'; b.comecou ||= k; }
   if (seg > 0 || pag > 0 || pc > 0) {
-    d.sessoes.push({ id: id(), livro, dia: k, t, seg, pag, ...(pc ? { pc } : {}) });
+    d.sessoes.push({ id: id(), livro, dia: k, t, seg, pag, ...(b.formato === 'A' ? { audio: true } : {}), ...(pc ? { pc } : {}) });
     // one coin a minute; pages without a clock count half a minute each, and 1% of a book of unknown size counts one minute
     const m = Math.min(240, seg >= 30 ? Math.round(seg / 60) : Math.round(b.paginas ? pag / 2 : pag / 2 + pc)); if (m > 0) { d.moedas += m; ganhos.push({ moedas: m, texto: 'Leitura' }); }
   }
@@ -152,8 +164,8 @@ function niveis(campo, descricao, lista) {
 export const GRUPOS = [
   { nome: 'Ofensiva', icone: 'fogo', dica: 'Vale sua maior sequência. A cada 7 dias de leitura você também ganha 70 moedas e uma folga, até guardar 3.', lista: niveis('melhor', n => n + ' dias seguidos', [
     ['dias3', 'Pegando gosto', 3, 30], ['dias7', 'Semana completa', 7, 40],
-    ['dias14', 'Duas semanas', 14, 70], ['dias30', 'Mês inteiro', 30, 200],
-    ['dias60', 'Fogo aceso', 60, 300], ['dias100', 'Centenário', 100, 500],
+    ['dias14', 'Duas semanas', 14, 70], ['dias21', 'Três semanas', 21, 110], ['dias30', 'Mês inteiro', 30, 200],
+    ['dias60', 'Fogo aceso', 60, 300], ['dias90', 'Uma estação', 90, 420], ['dias100', 'Centenário', 100, 500],
     ['dias180', 'Meio ano', 180, 750], ['dias365', 'Volta ao sol', 365, 1200],
   ]) },
   { nome: 'Páginas', icone: 'estante', dica: 'Somam-se as páginas das leituras registradas. A porcentagem também conta quando o livro tem total de páginas.', lista: niveis('paginas', n => 'Virar ' + n + ' páginas', [
@@ -162,11 +174,12 @@ export const GRUPOS = [
     ['pag1000', 'Mil páginas', 1000, 60], ['pag2500', 'Pilha de livros', 2500, 120],
     ['pag5000', 'Coleção de peso', 5000, 200], ['pag10000', 'Dez mil páginas', 10000, 350],
     ['pag25000', 'Estante dupla', 25000, 600], ['pag50000', 'Biblioteca de bolso', 50000, 1000],
+    ['pag100000', 'Cem mil páginas', 100000, 1500],
   ]) },
   { nome: 'Livros', icone: 'trofeu', dica: 'Termine um livro em leitura no Bookpaw. Livros importados ou guardados direto como lidos não contam.', lista: niveis('contados', n => 'Terminar ' + n + ' livros', [
     ['livro1', 'Ponto final', 1, 40, 'Terminar um livro'], ['livro3', 'Trio de histórias', 3, 55],
     ['livro5', 'Prateleira cheia', 5, 80], ['livro12', 'Um por mês', 12, 150],
-    ['livro30', 'Rato de biblioteca', 30, 300], ['livro50', 'Cinquenta finais', 50, 400],
+    ['livro20', 'Vinte histórias', 20, 220], ['livro30', 'Rato de biblioteca', 30, 300], ['livro50', 'Cinquenta finais', 50, 400],
     ['livro100', 'Cem histórias', 100, 700], ['livro200', 'Acervo pessoal', 200, 1200],
   ]) },
   { nome: 'Tempo de leitura', icone: 'relogio', lista: niveis('horas', n => 'Somar ' + n + ' horas', [
@@ -184,6 +197,16 @@ export const GRUPOS = [
     ['generos3', 'Novos caminhos', 3, 40], ['generos5', 'De tudo um pouco', 5, 80],
     ['generos8', 'Além da estante', 8, 150], ['generos12', 'Muitos mundos', 12, 300],
   ]) },
+  { nome: 'Autores', icone: 'coracao', dica: 'Cada autor conta uma vez nos livros que você terminou em leitura no Bookpaw.', lista: niveis('autores', n => 'Ler livros de ' + n + ' autores', [
+    ['autores3', 'Três vozes', 3, 30], ['autores5', 'Clube de autores', 5, 50],
+    ['autores10', 'Dez assinaturas', 10, 100], ['autores25', 'Feira do livro', 25, 200],
+    ['autores50', 'Festival literário', 50, 380],
+  ]) },
+  { nome: 'Metas diárias', icone: 'certo', dica: 'Cada dia em que você ganhou o bônus da meta conta uma vez. Os dias podem ser espaçados.', lista: niveis('metasDiarias', n => 'Bater a meta em ' + n + ' dias', [
+    ['metas3', 'Três metas', 3, 25], ['metas10', 'Dez dias em dia', 10, 50],
+    ['metas30', 'Trinta marcas', 30, 120], ['metas100', 'Cem metas', 100, 300],
+    ['metas365', 'Calendário completo', 365, 800],
+  ]) },
   { nome: 'Desafios', icone: 'estrela', lista: [
     { id: 'hora1', nome: 'Só mais um capítulo', texto: 'Ler 1 hora de uma vez', alvo: 60, moedas: 40, valor: r => r.maior },
     { id: 'coruja', nome: 'Coruja', texto: 'Ler depois das 23h', alvo: 1, moedas: 30, valor: r => r.noite },
@@ -198,11 +221,14 @@ export function resumo(d) {
   const lidos = d.livros.filter((b) => b.estado === 'lido');
   // Imported books are in the shelf and in the totals, but only books finished here give prizes.
   const aqui = lidos.filter((b) => d.premios['livro:' + b.id]);
+  r.autores = new Set(aqui.map(b => norm(b.autor)).filter(Boolean)).size;
+  r.metasDiarias = Object.keys(d.premios).filter(k => /^meta:\d{4}-\d{2}-\d{2}$/.test(k)).length;
   r.livros = lidos.length; r.contados = aqui.length; r.generos = new Set(aqui.map((b) => b.genero).filter((g) => g !== 'Outro')).size; r.tijolo = aqui.some((b) => b.paginas >= 600) ? 1 : 0;
   r.horas = Math.floor(r.seg / 3600); r.melhor = melhorOfensiva(d); r.ritmo = sp >= 300 ? pp / (sp / 3600) : 0; return r;
 }
 /** Minutes left in a book at this reader's own pace (0 = unknown). */
 export function falta(d, b) {
+  if (b.formato === 'A' && b.duracao) return Math.round(b.duracao * (100 - pct(b)) / 100);
   if (b.modo === 'pct' && !b.paginas) { let s = 0, p = 0; for (const x of d.sessoes) if (x.livro === b.id && x.seg && x.pc) { s += x.seg; p += x.pc; } return p >= 2 && s >= 300 && b.pct < 100 ? Math.round((100 - b.pct) * s / p / 60) : 0; }
   let s = 0, p = 0; for (const x of d.sessoes) if (x.livro === b.id && x.seg && x.pag) { s += x.seg; p += x.pag; }
   const r = p >= 5 && s >= 300 ? p / s : resumo(d).ritmo / 3600; return r && b.paginas > b.pagina ? Math.round((b.paginas - b.pagina) / r / 60) : 0;
@@ -211,12 +237,12 @@ export function falta(d, b) {
 /** Line of this book in the catalogue, or -1. */
 export const posicao = (cat, b) => { const c = indice(cat).k.get(chave(b)); return c ? cat.indexOf(c) : -1; };
 export const lerEdicoes = (l) => l ? l.split('|').map((e) => {
-  const [de, editora, ano, paginas, capa, isbn = '', formato = ''] = e.split('~');
-  return { de, editora, ano: +ano || 0, paginas: +paginas || 0, capa: +capa || 0, isbn, formato };
+  const [de, editora, ano, paginas, capa, isbn = '', formato = '', narrador = '', duracao = ''] = e.split('~');
+  return { de, editora, ano: +ano || 0, paginas: +paginas || 0, capa: +capa || 0, isbn, formato, narrador, duracao: +duracao || 0 };
 }) : [];
 export function edicaoAtual(b, lista) {
   const i = b.isbn ? lista.findIndex((e) => e.isbn === b.isbn) : -1;
-  return i >= 0 ? i : lista.findIndex((e) => e.capa === b.capa && (!e.paginas || e.paginas === b.paginas));
+  return i >= 0 ? i : lista.findIndex((e) => (e.formato === 'A') === (b.formato === 'A') && !!e.capa && e.capa === b.capa && (!e.paginas || e.paginas === b.paginas));
 }
 export function buscarIsbn(cat, linhas, isbn) {
   if (/^\d{9}[\dX]$/.test(isbn)) {
@@ -233,13 +259,34 @@ export function buscarIsbn(cat, linhas, isbn) {
 }
 /** Pages and cover of another edition. The place in the book is kept; what was read stays read. */
 export function trocarEdicao(b, e) {
-  const antes = b.paginas;
+  const antes = b.paginas, audio = b.formato === 'A';
   if (e.de === 'br') {
     const c = indice(catalogo).k.get(chave(b));
     if (c?.traduzido && norm(b.titulo) === norm(c.original)) b.titulo = c.titulo;
   }
   if (e.isbn) b.isbn = e.isbn; else delete b.isbn;
   if (e.capa && e.capa !== b.capa) { b.capa = e.capa; b.img = ''; b.cor = ''; }
+  if (e.formato === 'A') {
+    if (!audio) {
+      b.paginasPapel = b.paginas;
+      b.modoPapel = b.modo || '';
+      b.pct = b.estado === 'lido' ? 100 : pct(b);
+      b.paginaPapel = b.pagina || 0;
+      b.pctPapel = b.pct;
+    }
+    if (!audio || b.duracao !== e.duracao) delete b.segOuvidos;
+    Object.assign(b, { formato: 'A', narrador: e.narrador || '', duracao: e.duracao || 0, modo: 'pct', paginas: 0, pagina: 0 });
+    return b;
+  }
+  b.formato = e.formato || '';
+  if (audio) {
+    b.paginas = e.paginas || b.paginasPapel || 0;
+    b.modo = b.paginas ? b.modoPapel || '' : 'pct';
+    b.pagina = b.estado === 'lido' ? b.paginas : b.pct === b.pctPapel && b.paginas === b.paginasPapel
+      ? b.paginaPapel : Math.round(b.paginas * b.pct / 100);
+    for (const k of ['duracao','narrador','segOuvidos','paginasPapel','paginaPapel','pctPapel','modoPapel']) delete b[k];
+    return b;
+  }
   if (!e.paginas) return b;
   b.paginas = e.paginas; if (!b.estado) return b;
   if (b.estado === 'lido') b.pagina = b.paginas; else if (b.modo === 'pct') b.pagina = Math.round(b.paginas * (b.pct || 0) / 100); else if (antes && b.pagina) b.pagina = Math.min(b.paginas, Math.round(b.pagina * b.paginas / antes)); return b;
@@ -322,8 +369,13 @@ export function restaurar(txt) {
 export function limpar(x) {
   const b = novo(), d = { ...b, ...x }, s = (v, n = 300) => typeof v === 'string' ? v.slice(0, n) : '', num = (v) => Number.isFinite(+v) ? Math.max(0, +v) : 0, lista = (v) => Array.isArray(v) ? v.filter((i) => typeof i === 'string') : [], obj = (v, p) => v && typeof v === 'object' && !Array.isArray(v) ? v : p;
   d.livros = (Array.isArray(d.livros) ? d.livros : []).filter((l) => l && s(l.id) && s(l.titulo)).map((l) => ({ ...l, id: s(l.id, 40).replace(/[^\w-]/g, ''), titulo: s(l.titulo), autor: s(l.autor), genero: GENEROS.includes(l.genero) ? l.genero : 'Outro', temas: lista(l.temas), serie: s(l.serie), n: num(l.n), paginas: num(l.paginas), pagina: num(l.pagina), modo: l.modo === 'pct' ? 'pct' : '', pct: Math.min(100, Math.round(num(l.pct))), nota: Math.min(5, num(l.nota)), capa: num(l.capa), img: /^data:image\/(png|webp|jpeg);base64,[\w+/=]+$/.test(l.img) ? l.img : '', cor: /^#[0-9a-f]{6}$/i.test(l.cor) ? l.cor : '', estado: ESTADOS[l.estado] ? l.estado : 'quero', fim: s(l.fim, 10) })); for (const l of d.livros) if (!Number.isFinite(l.pos)) delete l.pos;
+  for (const l of d.livros) if (l.formato === 'A') {
+    Object.assign(l, { paginas: 0, pagina: 0, modo: 'pct', narrador: s(l.narrador), duracao: Math.min(99999, num(l.duracao)), modoPapel: l.modoPapel === 'pct' ? 'pct' : '' });
+    for (const k of ['paginasPapel','paginaPapel','pctPapel']) l[k] = num(l[k]);
+    if (l.segOuvidos != null) l.segOuvidos = Math.min(l.duracao * 60, num(l.segOuvidos));
+  }
   const ids = new Set(d.livros.map((l) => l.id));
-  d.sessoes = (Array.isArray(d.sessoes) ? d.sessoes : []).filter((e) => e && /^\d{4}-\d\d-\d\d$/.test(e.dia)).map((e) => ({ id: s(e.id, 40), livro: s(e.livro, 40), dia: e.dia, t: num(e.t), seg: num(e.seg), pag: num(e.pag), ...(num(e.pc) ? { pc: num(e.pc) } : {}) }));
+  d.sessoes = (Array.isArray(d.sessoes) ? d.sessoes : []).filter((e) => e && /^\d{4}-\d\d-\d\d$/.test(e.dia)).map((e) => ({ id: s(e.id, 40), livro: s(e.livro, 40), dia: e.dia, t: num(e.t), seg: num(e.seg), pag: e.audio ? 0 : num(e.pag), ...(e.audio ? { audio: true } : {}), ...(num(e.pc) ? { pc: num(e.pc) } : {}) }));
   d.timer = d.timer && ids.has(d.timer.livro) ? { livro: d.timer.livro, inicio: num(d.timer.inicio), desde: num(d.timer.desde), soma: num(d.timer.soma) } : null;
   d.moedas = num(d.moedas); d.folgas = Math.min(3, num(d.folgas)); d.diasFolga = lista(d.diasFolga); d.itens = lista(d.itens); d.desejos = [...new Set(lista(d.desejos))].slice(0, 400); d.ordem = ORDENS[d.ordem] ? d.ordem : 'data'; d.pets = lista(d.pets); d.pet = s(d.pet); d.nomePet = s(d.nomePet, 20);
   d.premios = obj(d.premios, {}); d.conquistas = obj(d.conquistas, {}); const m = obj(d.metas, b.metas); d.metas = { minutos: Math.min(600, num(m.minutos)) || 20, livros: Math.min(999, num(m.livros)) || 12 };
@@ -341,7 +393,7 @@ export function limpar(x) {
 const PERFIL = ['metas', 'comodo', 'parede', 'piso', 'pet', 'nomePet', 'folgas', 'desejos', 'ordem'];
 const copia = (x) => JSON.parse(JSON.stringify(x)); // old WebViews have no structuredClone
 const semCapa = ({ img, cor, ...b }) => JSON.stringify(b);
-export const retrato = (d) => ({ livros: new Map(d.livros.map((b) => [b.id, { t: semCapa(b), img: b.img, cor: b.cor }])), sessoes: d.sessoes.map((s) => s.id), conquistas: new Set(Object.keys(d.conquistas)), moedas: d.moedas, perfil: Object.fromEntries(PERFIL.map((k) => [k, JSON.stringify(d[k])])) });
+export const retrato = (d) => ({ lidos: new Set(d.livros.filter(b => b.estado === 'lido').map(b => b.id)), livros: new Map(d.livros.map((b) => [b.id, { t: semCapa(b), img: b.img, cor: b.cor }])), sessoes: d.sessoes.map((s) => s.id), conquistas: new Set(Object.keys(d.conquistas)), moedas: d.moedas, perfil: Object.fromEntries(PERFIL.map((k) => [k, JSON.stringify(d[k])])) });
 /** Call at every save, with the portrait of the previous one. A cover that just finished downloading is not a change. */
 export function carimbar(d, antes, t = Date.now()) {
   const z = d.sinc, ids = new Set(d.livros.map((b) => b.id)), ss = new Set(d.sessoes.map((s) => s.id));

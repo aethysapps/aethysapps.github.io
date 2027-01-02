@@ -96,3 +96,7 @@ dialog { border: 0; padding: 0; color: inherit; background: none; max-width: non
 .fim-ganhos { position: sticky; bottom: 0; background: var(--papel); padding-top: 4px; }
 .lista-ganhos .ganho { padding: 4px 0; gap: 8px; }
 .presente.ficha { padding: 8px; gap: 8px; }
+
+.grupo[hidden], .grupo .presente[hidden] { display: none; }
+#folha:has(#busca-premio) { height: calc(100% - max(24px, env(safe-area-inset-top))); align-content: start; }
+#busca-premio::placeholder { color: var(--tinta2); opacity: 1; }

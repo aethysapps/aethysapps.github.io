@@ -13,12 +13,32 @@ const sagas = [
   ['Fundação', 3, 'planeta', 'galaxia'],
   ['Para todos os garotos', 3, 'carta', 'coracoes'],
   ['Os Karas', 6, 'lupa', 'chave'],
+  ['O povo do ar', 3, 'espinho', 'diadema'],
+  ['Six of Crows', 2, 'pluma', 'corvos'],
+  ['A seleção', 5, 'vestido', 'palacio'],
+  ['Os heróis do Olimpo', 5, 'vento', 'argo'],
+  ['Divergente', 3, 'andorinha', 'roda'],
+  ['Mistborn', 3, 'metal', 'brumas'],
+  ['Fronteiras do universo', 3, 'bussola', 'aurora'],
+  ['O problema dos três corpos', 3, 'sois', 'orbita'],
+  ['As crônicas dos Kane', 3, 'olho', 'piramides'],
+  ['Desventuras em série', 13, 'guarda-chuva', 'farolete'],
+  ['A Torre Negra', 7, 'deserto', 'torre'],
+  ['Série napolitana', 4, 'sapato', 'napoles'],
 ];
 const colecoes = [
   ['Machado de Assis', 'pena', ['Memórias póstumas de Brás Cubas', 'Quincas Borba', 'Dom Casmurro']],
   ['Jane Austen', 'leque', ['Orgulho e preconceito', 'Razão e sensibilidade', 'Emma']],
   ['Clássicos do terror', 'morcego', ['Drácula', 'Frankenstein', 'O médico e o monstro']],
   ['O pequeno príncipe', 'asteroide', ['O pequeno príncipe']],
+  ['Clarice Lispector', 'estrela', ['A hora da estrela', 'Água viva', 'Laços de família']],
+  ['José de Alencar', 'ipe', ['Senhora', 'Iracema', 'O guarani']],
+  ['Sertão brasileiro', 'mandacaru', ['Vidas secas', 'O quinze', 'Grande sertão: veredas']],
+  ['Sherlock Holmes', 'violino', ['Um estudo em vermelho', 'O signo dos quatro', 'O cão dos Baskerville', 'O vale do medo']],
+  ['Irmãs Brontë', 'charneca', ['Jane Eyre', 'O morro dos ventos uivantes', 'A inquilina de Wildfell Hall']],
+  ['Júlio Verne', 'submarino', ['A volta ao mundo em 80 dias', 'Viagem ao centro da Terra', 'Vinte mil léguas submarinas']],
+  ['Alice', 'relogio', ['Alice no país das maravilhas', 'Alice através do espelho']],
+  ['Aventuras no mar', 'baleia', ['A ilha do tesouro', 'Moby Dick', 'O velho e o mar']],
 ];
 
 export function criarSegredos(cat, chave) {
