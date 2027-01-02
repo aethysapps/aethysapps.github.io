@@ -5,9 +5,11 @@ const H = (c) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16));
 const X = (r, g, b) => '#' + [r, g, b].map((v) => Math.max(0, Math.min(255, Math.round(v))).toString(16).padStart(2, '0')).join('');
 export const tom = (c, k) => { const [r, g, b] = H(c); return k < 0 ? X(r * (1 + k) + 30 * -k, g * (1 + k), b * (1 + k) + 22 * -k) : X(r + (255 - r) * k, g + (248 - g) * k, b + (230 - b) * k); };
 export const tela = (w, h) => { const c = document.createElement('canvas'); c.width = w; c.height = h; return c; };
+let troca = null; // sala.js: repaints a lamp's pixels when it is off, before the outline is made
+export function comTroca(cor, f) { troca = cor; try { return f(); } finally { troca = null; } }
 function spr(w, h, f, borda = true) {
   const c = tela(w + 2, h + 2), g = c.getContext('2d', { willReadFrequently: true }); g.translate(1, 1);
-  const r = (x, y, l, a, cor) => { g.fillStyle = cor; g.fillRect(x, y, l, a); };
+  const r = (x, y, l, a, cor) => { if (troca) cor = troca(cor, y); if (!cor) return; g.fillStyle = cor; g.fillRect(x, y, l, a); };
   f({ r, p: (x, y, cor) => r(x, y, 1, 1, cor), apaga: (x, y, l = 1, a = 1) => g.clearRect(x, y, l, a),
     // ellipse by rows, without smoothing
     o: (cx, cy, rx, ry, cor) => { for (let y = -ry; y <= ry; y++) { const l = Math.round(rx * Math.sqrt(Math.max(0, 1 - (y * y) / ((ry + 0.4) * (ry + 0.4))))); r(cx - l, cy + y, l * 2 + 1, 1, cor); } },
@@ -192,6 +194,8 @@ export function capaDeFoto(img) {
 
 /* ---------- icons: 12x12 maps to crisp SVG ---------- */
 const I = {
+  olho: ['............', '............', '....aaaa....', '..aa....aa..', '.a...aa...a.', 'a...aaaa...a', 'a...aaaa...a', '.a...aa...a.', '..aa....aa..', '....aaaa....', '............', '............'],
+  laser: ['.........b..', '........bbb.', '.........b..', '.......b....', '............', '.....b......', '............', '...aa.......', '..aaaa......', '.aaaa.......', 'aaaa........', '.aa.........'],
   casa: ['.....aa.....', '....aaaa....', '...aaaaaa...', '..aaaaaaaa..', '.aaaaaaaaaa.', 'aaaaaaaaaaaa', '..aaaaaaaa..', '..aaa..aaa..', '..aaa..aaa..', '..aaa..aaa..', '..aaa..aaa..', '............'],
   estante: ['............', 'aaa.aa......', 'a.a.aa.aaa..', 'aaa.aa.a.a..', 'aaa.aa.aaa..', 'aaa.aa.aaaa.', 'aaa.aa..aaa.', 'a.a.aa..aaa.', 'aaa.aa..aaaa', '............', 'aaaaaaaaaaaa', '............'],
   lupa: ['...aaaa.....', '..a....a....', '.a......a...', '.a......a...', '.a......a...', '.a......a...', '..a....a....', '...aaaaaa...', '........aa..', '.........aa.', '..........aa', '............'],
@@ -214,7 +218,7 @@ const I = {
   trofeu: ['..aaaaaaaa..', 'aaacbbbbaaaa', 'a.acbbbba..a', 'a.acbbbba..a', '.aacbbbbaaa.', '...acbba....', '....abba....', '.....aa.....', '.....aa.....', '....abba....', '...aabbaa...', '...aaaaaa...'],
   coracao: ['............', '..aa....aa..', '.aaaa..aaaa.', 'aabaaaaaaaaa', 'aabaaaaaaaaa', 'aaaaaaaaaaaa', '.aaaaaaaaaa.', '..aaaaaaaa..', '...aaaaaa...', '....aaaa....', '.....aa.....', '............'],
 };
-const PAL = { fogo: ['#d9573f', '#f0a040', '#fbe6a0'], moeda: ['#a8701f', '#e8b040', '#fbe6a0'], folga: ['#54508a', '#a9a6d6'], trofeu: ['#a8701f', '#e8b040', '#fbe6a0'], coracao: ['#d9573f', '#f6c0b0'] };
+const PAL = { laser: ['currentColor', '#e0392f'], fogo: ['#d9573f', '#f0a040', '#fbe6a0'], moeda: ['#a8701f', '#e8b040', '#fbe6a0'], folga: ['#54508a', '#a9a6d6'], trofeu: ['#a8701f', '#e8b040', '#fbe6a0'], coracao: ['#d9573f', '#f6c0b0'] };
 export function icone(n, cls = '') {
   const cam = {}; I[n].forEach((l, y) => { for (const m of l.matchAll(/a+|b+|c+/g)) (cam[m[0][0]] ||= []).push(`M${m.index} ${y}h${m[0].length}v1h-${m[0].length}z`); });
   return `<svg class="ic ${cls}" viewBox="0 0 12 12" aria-hidden="true" shape-rendering="crispEdges">${Object.entries(cam).map(([k, d]) => `<path fill="${PAL[n]?.['abc'.indexOf(k)] || 'currentColor'}" d="${d.join('')}"/>`).join('')}</svg>`;
