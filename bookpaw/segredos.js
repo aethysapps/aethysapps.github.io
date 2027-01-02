@@ -46,7 +46,7 @@ export function criarSegredos(cat, chave) {
   function progresso(d) {
     const lidos = new Set();
     for (const b of d.livros) {
-      if (!d.premios['livro:' + b.id]) continue;
+      if (b.estado !== 'lido' && !d.premios['livro:' + b.id]) continue; // finished here or marked as read
       const livro = indice.get(chave(b));
       if (livro) lidos.add(livro);
     }

@@ -4,6 +4,38 @@ import * as A from './arte.js';
 
 export const LASER = { nome: 'Laser', preco: 80 };
 
+/* ---------- size, place and depth of each piece ---------- */
+export const TAMANHOS = [0.5, 0.75, 1, 1.25, 1.5, 2];
+const PEQUENO = { 'esfera-alada': 0.5, 'relogio-bolso': 0.5, broche: 0.5, 'anel-veludo': 0.5, 'carta-lacrada': 0.5, varinha: 0.75 }; // drawn bigger than they should look
+export const tamanho = (c) => c.i === 'pet' ? 1 : c.e || PEQUENO[c.i] || 1;
+/** Next size up (1) or down (-1), or 0 when there is none or it would not fit in the room. */
+export function outroTamanho(c, dir, s) { if (c.i === 'pet') return 0; const e = TAMANHOS[TAMANHOS.indexOf(tamanho(c)) + dir]; return e && (dir < 0 || e <= 1 || s.height * e <= 130 && s.width * e <= 170) ? e : 0; }
+const PRESO = /^(janela|bandeira-|cachecol-)|^(porta-redonda|luzinhas|arco-flores|varal-cordel|polaroides|meia-natal|lanterna-papel|estandarte-dragao|camisa-time|prateleira|pocoes|teia|flamula)$|^secreto-(raio|flecha|anel|lampiao|maca|abelha|adaga|rosa|planeta|carta|lupa)$/;
+const SOLTO = new Set('cacto globo pilha-livros secreto-pedra secreto-castelo chapeu-bruxo coroa dragao ovo-dragao anfora lira maquina-escrever abobora candelabro corvo balao foguete robo rosa-redoma raposa bule buque bonsai anel-veludo ninho-dragoes expresso barco-papel varinha bola-cristal mandragora livro-monstro caneca elmo busto paraquedas binoculos lupa-grande cachimbo telefone gramofone lua-luminaria cartola radio carta-lacrada ramen katana gato-sorte pilha-manga patins taca bola-basquete tulipas urso bolo vela-aroma navio-garrafa farol concha polvo ampulheta pena-tinteiro candeeiro globo-celeste cofrinho despertador garrafa-cafe presentes globo-neve dinossauro ovo-dino samambaia vulcao microscopio regador girassois cesta moinho violao'.split(' '));
+/** Where a piece may go: 'parede' (wall only), 'tapete', 'chao' (floor only) or 'livre' (anywhere, also on top of furniture). */
+export function lugar(i) { const o = A.ITENS[i]?.onde || 'chao'; return o === 'parede' ? PRESO.test(i) ? o : 'livre' : SOLTO.has(i) ? 'livre' : o; }
+/** Highest and lowest base allowed, from the floor line. */
+export function limites(i, g, h) { const l = i === 'pet' ? 'chao' : lugar(i), teto = Math.ceil(h) - g.chao + 1, fim = g.H - g.chao - 1; return l === 'parede' ? [teto, Math.max(teto, -9)] : l === 'livre' ? [Math.min(teto, fim), fim] : [2, fim]; }
+const APOIO = /^(estante|mesa|criado|lareira|penteadeira|vitrola|cofre|bau|aquario|videogame|prateleira|coluna)|^cha$/;
+const natural = (c, y) => { const l = lugar(c.i); return l === 'parede' ? -1000 : l === 'tapete' ? -500 : l === 'livre' && y < 2 ? (A.ITENS[c.i].onde === 'parede' ? -1000 : -900) : y; };
+/** Every piece with its box and depth, from back to front. A small object standing on furniture is drawn in front of it. */
+export function ordem(comodo, caixa) {
+  const l = comodo.map((c, n) => { const b = caixa(c); return { c, b, z: (c.i === 'pet' ? fundura(c) : c.z ?? natural(c, b.base)) + n * 1e-5 }; });
+  const apoios = l.filter((p) => APOIO.test(p.c.i));
+  for (const [n, p] of l.entries()) if (p.c.z == null && p.c.i !== 'pet' && lugar(p.c.i) === 'livre') { const px = p.b.x + p.b.w / 2, py = p.b.y + p.b.h; for (const a of apoios) if (a !== p && px >= a.b.x && px <= a.b.x + a.b.w && py >= a.b.y - 2 && py < a.b.y + a.b.h - 2) p.z = Math.max(p.z, a.z + 0.25 + n * 1e-5); }
+  return l.sort((a, b) => a.z - b.z);
+}
+/** Depth that puts a piece just past the next one it touches, to the front (1) or to the back (-1); null when there is none. */
+export function passar(lista, i, dir) {
+  const k = lista.findIndex((p) => p.c.i === i); if (k < 0) return null; const a = lista[k].b;
+  for (let j = k + dir; j >= 0 && j < lista.length; j += dir) { const b = lista[j].b; if (a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h) { const fora = lista[j + dir]; return fora ? (lista[j].z + fora.z) / 2 : lista[j].z + dir; } }
+  return null;
+}
+
+/* ---------- a bigger room: three steps to buy, three that come with the collection ---------- */
+export const AMPLIAR = [250, 400, 600], MARCOS = [12, 30, 60], PASSO = 88, INICIAIS = ['estante-carvalho', 'janela', 'sofa-creme', 'luminaria'];
+export function ampliacoes(d) { const itens = d.itens.filter((i) => A.ITENS[i] && !INICIAIS.includes(i)).length, compradas = AMPLIAR.filter((_, n) => d.itens.includes(`sala-${n + 1}`)).length, ganhas = MARCOS.filter((m) => itens >= m).length; return { itens, compradas, ganhas, total: compradas + ganhas, extra: (compradas + ganhas) * PASSO, falta: MARCOS.find((m) => itens < m) || 0 }; }
+
 /* ---------- what the pet does with each thing (first match wins) ---------- */
 export const USOS = [
   { acao: 'arranhar', ids: ['arranhador'] },
@@ -73,11 +105,11 @@ Object.assign(A.PETS.laranja.m, QUADROS.gato); Object.assign(A.PETS.caramelo.m, 
 const dentro = (v, a, b) => Math.max(a, Math.min(b, v));
 /** Where the pet goes to use a piece. m: {x: centre, y: base (from the floor line), w, h, z}; s: {W, H, chao}. */
 export function destino(uso, m, esp, s) {
-  const mx = (s.W >> 1) - 12, my = s.H - s.chao - 1, chao = (x, y) => ({ x: Math.round(dentro(x, -mx, mx)), y: Math.round(dentro(y, 2, my)), alto: 0, z: null, virado: false, acao: uso.acao });
+  const mi = 12 - (s.W >> 1), mx = (s.L || s.W) - (s.W >> 1) - 12, my = s.H - s.chao - 1, chao = (x, y) => ({ x: Math.round(dentro(x, mi, mx)), y: Math.round(dentro(y, 2, my)), alto: 0, z: null, virado: false, acao: uso.acao });
   const lado = (folga) => { const dir = m.x + m.w / 2 + folga <= mx ? 1 : -1; return [m.x + dir * (m.w / 2 + folga), dir < 0]; }; // which side has room, and face the piece
   if (uso.acao === 'arranhar' && esp === 'gato') return { ...chao(m.x - 12, m.y + 1), z: m.z + 0.5, virado: true };
   if (uso.acao === 'arranhar' || uso.acao === 'brincar') { const [x, v] = lado(9); return { ...chao(x, Math.max(m.y, 8)), virado: v, acao: 'brincar' }; }
-  if (uso.acao === 'subir') return { ...chao(m.x - (m.w > 50 ? 6 : 0), m.y + 1), alto: uso.alto, z: m.z + 0.5 };
+  if (uso.acao === 'subir') return { ...chao(m.x - (m.w > 50 ? 6 : 0), m.y + 1), alto: Math.round(uso.alto * (m.e || 1)), z: m.z + 0.5 };
   if (uso.acao === 'deitar') return { ...chao(m.x, m.y - (m.h >> 1) + 8), acao: esp === 'coelho' ? 'dormir' : 'rolar' };
   if (uso.acao === 'aquecer') { const [x, v] = lado(6); return { ...chao(x, m.y + 13), virado: v }; }
   const [x, v] = lado(2); return { ...chao(x, Math.max(m.y + 12, 14)), virado: v }; // olhar
@@ -128,61 +160,59 @@ export function figura(i, hora, quadro, min) {
   if (!apagada(i)) return A.sprite(i, hora, quadro, min);
   const k = i + '/' + hora; let s = memo.get(k); if (!s) memo.set(k, s = A.comTroca(APAGADA[i], () => A.ITENS[i].f(hora, 0, min))); return s;
 }
-export const fundura = (c) => { if (c.i === 'pet') return bicho ? bicho.z ?? bicho.y + 16 : c.y + 16; const o = A.ITENS[c.i]?.onde; return o === 'parede' ? -1000 : o === 'tapete' ? -500 : c.y; };
+export const fundura = (c) => bicho ? bicho.z ?? bicho.y + 16 : c.z ?? c.y + 16; // the pet's
 /** The pet's box while it is away from its saved place. */
 export function caixaPet(c, g) {
   const d = app.d();
-  if (vista) { const s = A.pet(d.pet); return { s, x: (g.W >> 1) + dentro(c.x, -(g.W >> 1) + 8, (g.W >> 1) - 8) - (s.width >> 1), y: g.chao + dentro(c.y, 2, g.H - g.chao - 1) - s.height, base: c.y, virado: false }; }
+  if (vista) { const s = A.pet(d.pet); return { s, w: s.width, h: s.height, x: (g.W >> 1) + dentro(c.x, -(g.W >> 1) + 8, g.L - (g.W >> 1) - 8) - (s.width >> 1), y: g.chao + dentro(c.y, 2, g.H - g.chao - 1) - s.height, base: c.y, virado: false }; }
   if (!bicho) return null;
   const q = quadroDe(bicho, especie(d.pet)), s = A.pet(d.pet, q.pose, q.pose === 'sentado' && app.quadro() % 9 === 4);
-  return { s, x: (g.W >> 1) + Math.round(bicho.x) - (s.width >> 1), y: g.chao + Math.round(bicho.y - bicho.alto - q.salto) - s.height, base: bicho.y, virado: q.virado, pose: q.pose };
+  return { s, w: s.width, h: s.height, x: (g.W >> 1) + Math.round(bicho.x) - (s.width >> 1), y: g.chao + Math.round(bicho.y - bicho.alto - q.salto) - s.height, base: bicho.y, virado: q.virado, pose: q.pose };
 }
 
+/* Everything is drawn in room units on canvases with twice the pixels, so half sizes stay crisp. */
 const camada = {}; // fixed parts kept between animation frames
-function papelDe(nome, W, H) { let c = camada[nome]; if (!c) c = camada[nome] = A.tela(W, H); if (c.width !== W || c.height !== H) { c.width = W; c.height = H; } else c.getContext('2d').clearRect(0, 0, W, H); const g = c.getContext('2d'); g.imageSmoothingEnabled = false; return [c, g]; }
-const sombra = (g, b) => { g.fillStyle = '#3a182226'; g.fillRect(b.x + 3, b.y + b.s.height - 2, b.s.width - 4, 3); };
+function papelDe(nome, W, H, k = 2) { let c = camada[nome]; if (!c) c = camada[nome] = A.tela(W * k, H * k); if (c.width !== W * k || c.height !== H * k) { c.width = W * k; c.height = H * k; } const g = c.getContext('2d'); g.setTransform(k, 0, 0, k, 0, 0); g.globalAlpha = 1; g.globalCompositeOperation = 'source-over'; g.clearRect(0, 0, W, H); g.imageSmoothingEnabled = false; return [c, g]; }
+const sombra = (g, b) => { g.fillStyle = '#3a182226'; g.fillRect(b.x + 3, b.y + b.h - 2, b.w - 4, 3); };
 /** Measures every piece once per paint: box, depth, books on its shelves and the light it gives. */
 function preparar(cena) {
-  let livros = cena.livros; const vagas = cena.comodo.filter((c) => A.ITENS[c.i]?.estante).length; if (livros.length > vagas * 48) livros = livros.slice(-vagas * 48);
-  const pecas = [], luz = [];
-  for (const c of cena.comodo.filter((c) => c.i !== 'pet').sort((a, b) => fundura(a) - fundura(b))) {
-    const b = cena.caixa(c), it = A.ITENS[c.i], p = { c, b, z: fundura(c), livros: null };
-    if (it.estante) { const a = b.s.width; p.livros = livros.slice(0, 48); const [, g] = papelDe('conta', a, b.s.height); livros = livros.slice(A.lombadas(g, 0, 0, p.livros)); }
-    if (!apagada(c.i)) { if (it.luz) luz.push([b.x + (b.s.width >> 1), b.y + (c.i === 'lareira' ? 46 : it.luz)]); if (c.i === 'luzinhas') luz.push([b.x + 24, b.y + 8], [b.x + 68, b.y + 8]); }
-    pecas.push(p);
+  let livros = cena.livros, n = 0; const vagas = cena.comodo.filter((c) => A.ITENS[c.i]?.estante).length; if (livros.length > vagas * 48) livros = livros.slice(-vagas * 48);
+  const pecas = ordem(cena.comodo, cena.caixa).filter((p) => p.c.i !== 'pet'), luz = [];
+  for (const p of pecas) {
+    const { c, b } = p, it = A.ITENS[c.i], e = tamanho(c); p.s = b.s;
+    if (it.estante) { const [cv, g] = papelDe('estante' + n++, b.s.width, b.s.height, 1); g.drawImage(b.s, 0, 0); livros = livros.slice(A.lombadas(g, 0, 0, livros.slice(0, 48))); p.s = cv; }
+    if (!apagada(c.i)) { if (it.luz) luz.push([b.x + b.w / 2, b.y + (c.i === 'lareira' ? 46 : it.luz) * e]); if (c.i === 'luzinhas') luz.push([b.x + 24 * e, b.y + 8 * e], [b.x + 68 * e, b.y + 8 * e]); }
   }
   return { pecas, luz, pet: cena.comodo.find((c) => c.i === 'pet') };
 }
-function desenharPeca(g, p, cena) {
-  if (p.z > -500) sombra(g, p.b);
-  g.drawImage(p.b.s, p.b.x, p.b.y); if (p.livros) A.lombadas(g, p.b.x, p.b.y, p.livros);
-  if (cena.edita && cena.escolhido === p.c.i) contorno(g, p.b, '#fffaf0');
-}
-function contorno(g, b, cor) { g.strokeStyle = cor; g.lineWidth = 1; g.setLineDash([3, 2]); g.strokeRect(b.x - 1.5, b.y - 1.5, b.s.width + 3, b.s.height + 3); g.setLineDash([]); }
+function desenharPeca(g, p) { if (p.b.base >= 2 && lugar(p.c.i) !== 'tapete') sombra(g, p.b); g.drawImage(p.s, p.b.x, p.b.y, p.b.w, p.b.h); }
+function contorno(g, b, cor) { g.strokeStyle = cor; g.lineWidth = 1; g.setLineDash([3, 2]); g.strokeRect(b.x - 1.5, b.y - 1.5, b.w + 3, b.h + 3); g.setLineDash([]); }
+let fundoFeito = '';
 function fixas(q, corte) { // behind and in front of the pet
-  const { W, H, chao } = q.geo, [, a] = papelDe('atras', W, H), [, f] = papelDe('frente', W, H); A.fundo(a, W, H, chao, q.cena.parede, q.cena.piso);
-  for (const p of q.pecas) desenharPeca(p.z <= corte ? a : f, p, q.cena);
+  const { W, L, H, chao } = q.geo, [, a] = papelDe('atras', L, H), [, f] = papelDe('frente', L, H), k = [W, L, H, chao, q.cena.parede, q.cena.piso].join();
+  if (k !== fundoFeito) { const [, g] = papelDe('fundo', L, H, 1); A.fundo(g, L, H, chao, q.cena.parede, q.cena.piso, W >> 1); fundoFeito = k; }
+  a.drawImage(camada.fundo, 0, 0); for (const p of q.pecas) desenharPeca(p.z <= corte ? a : f, p);
   q.corte = q.pecas.filter((p) => p.z <= corte).length;
 }
 function noite(q) {
-  const { W, H } = q.geo, h = q.cena.hora; q.escuro = (h >= 18 || h < 6) && !q.cena.edita; if (!q.escuro) return;
-  const [, m] = papelDe('noite', W, H); m.globalCompositeOperation = 'source-over'; m.fillStyle = h >= 20 || h < 6 ? '#1c1440' : '#4a2440'; m.globalAlpha = h >= 20 || h < 6 ? 0.34 : 0.16; m.fillRect(0, 0, W, H); m.globalCompositeOperation = 'destination-out';
-  for (const [x, y] of q.luz) for (const [r, a] of [[46, 0.3], [34, 0.4], [22, 0.6]]) { m.globalAlpha = a; for (let j = -r; j <= r; j += 2) { const l = Math.round(Math.sqrt(r * r - j * j) / 2) * 2; m.fillRect(x - l, y + j, l * 2, 2); } }
+  const { L, H } = q.geo, h = q.cena.hora; q.escuro = h >= 18 || h < 6; if (!q.escuro) return;
+  const [, m] = papelDe('noite', L, H, 1); m.fillStyle = h >= 20 || h < 6 ? '#1c1440' : '#4a2440'; m.globalAlpha = h >= 20 || h < 6 ? 0.34 : 0.16; m.fillRect(0, 0, L, H); m.globalCompositeOperation = 'destination-out';
+  for (const [cx, cy] of q.luz) { const x = Math.round(cx), y = Math.round(cy); for (const [r, a] of [[46, 0.3], [34, 0.4], [22, 0.6]]) { m.globalAlpha = a; for (let j = -r; j <= r; j += 2) { const l = Math.round(Math.sqrt(r * r - j * j) / 2) * 2; m.fillRect(x - l, y + j, l * 2, 2); } } }
   m.globalAlpha = 1; m.globalCompositeOperation = 'source-over';
 }
 const letraZ = (g, x, y, l) => { g.fillRect(x, y, l, 1); for (let i = 1; i < l - 1; i++) g.fillRect(x + l - 1 - i, y + i, 1, 1); g.fillRect(x, y + l - 1, l, 1); };
 /** One frame: the kept layers with the pet in between. */
 function compor() {
-  const q = cenaAgora; if (!q?.cv.isConnected) return; const { W, H, chao } = q.geo, g = q.cv.getContext('2d'); g.imageSmoothingEnabled = false;
+  const q = cenaAgora; if (!q?.cv.isConnected) return; const { W, L, H, chao, cam } = q.geo, g = q.cv.getContext('2d'); g.setTransform(2, 0, 0, 2, -2 * cam, 0); g.imageSmoothingEnabled = false;
   const z = q.pet ? fundura(q.pet) : Infinity; if (q.pecas.filter((p) => p.z <= z).length !== q.corte) fixas(q, z);
-  g.drawImage(camada.atras, 0, 0);
+  g.drawImage(camada.atras, 0, 0, L, H);
   if (q.pet) {
     const b = q.cena.caixa(q.pet); sombra(g, b);
     if (b.virado) { g.save(); g.translate(b.x + b.s.width, b.y); g.scale(-1, 1); g.drawImage(b.s, 0, 0); g.restore(); } else g.drawImage(b.s, b.x, b.y);
   }
-  g.drawImage(camada.frente, 0, 0);
-  if (q.pet && q.cena.edita && q.cena.escolhido === 'pet') contorno(g, q.cena.caixa(q.pet), '#fffaf0');
-  if (q.escuro) g.drawImage(camada.noite, 0, 0);
+  g.drawImage(camada.frente, 0, 0, L, H);
+  if (q.escuro) g.drawImage(camada.noite, 0, 0, L, H);
+  if (q.cena.edita && q.cena.escolhido) { const p = q.cena.comodo.find((c) => c.i === q.cena.escolhido); if (p) { const b = q.cena.caixa(p); contorno(g, b, '#fffaf0'); contorno(g, { x: b.x - 1, y: b.y - 1, w: b.w + 2, h: b.h + 2 }, '#b0402d'); } }
   if (bicho && bicho.fase === 'fim' && (bicho.acao === 'dormir' || bicho.acao === 'subir' || bicho.acao === 'aquecer') && q.pet) {
     const b = q.cena.caixa(q.pet), f = calmo() ? 1 : app.quadro() % 3, x = b.x + (b.virado ? b.s.width - 8 : 5);
     for (const [cor, dy] of [['#3a2733', 1], ['#fffaf0', 0]]) { g.fillStyle = cor; letraZ(g, x, b.y - 5 + dy, 4); if (f > 0) letraZ(g, x + 5, b.y - 11 + dy, 5); if (f > 1) letraZ(g, x + 11, b.y - 18 + dy, 6); }
@@ -191,8 +221,11 @@ function compor() {
   if (ponto) { const x = Math.round((W >> 1) + ponto.x), y = Math.round(chao + ponto.y); g.fillStyle = '#ff2a2a55'; g.fillRect(x - 3, y - 1, 7, 3); g.fillRect(x - 1, y - 3, 3, 7); g.fillStyle = '#ff2a2a'; g.fillRect(x - 1, y - 1, 3, 3); g.fillStyle = '#fff0e8'; g.fillRect(x, y, 1, 1); }
 }
 const marcar = () => { const s = cenaAgora?.cv.parentNode; if (s) { if (!vista) s.classList.toggle('mira', laser); s.dataset.anim = relogio ? '1' : ''; s.dataset.bicho = bicho ? `${bicho.fase},${bicho.acao},${Math.round(bicho.x)},${Math.round(bicho.y)},${Math.round(bicho.alto)}` : ''; s.dataset.apagadas = apagadas.join(' '); } };
+function ajustar(cv, geo) { if (cv.width !== geo.W * 2 || cv.height !== geo.H * 2) { cv.width = geo.W * 2; cv.height = geo.H * 2; } cv.style.width = geo.W * geo.S / geo.k + 'px'; cv.style.height = geo.H * geo.S / geo.k + 'px'; }
+/** Slides the view without drawing the pieces again. */
+export function rolar(cam) { if (cenaAgora) { cenaAgora.geo.cam = cam; compor(); } }
 export function pintar(cv, geo, cena) {
-  const lar = Math.ceil(geo.w / geo.S); if (cv.width !== lar || cv.height !== geo.H) { cv.width = lar; cv.height = geo.H; } cv.style.width = lar * geo.S / geo.k + 'px'; cv.style.height = geo.H * geo.S / geo.k + 'px';
+  ajustar(cv, geo);
   if (cena.edita) parar();
   cenaAgora = { cv, geo, cena, ...preparar(cena) }; fixas(cenaAgora, cenaAgora.pet ? fundura(cenaAgora.pet) : Infinity); noite(cenaAgora);
   if (!cena.edita) sozinho();
@@ -221,7 +254,7 @@ function ir(alvo, corre) {
 }
 function usarPeca(c) {
   const u = usoDe(c.i); if (!u || apagada(c.i) && u.acao === 'aquecer' || !app.d().pet || !acordar()) return false;
-  const g = app.geo(), b = app.caixa(c), m = { x: b.x + (b.s.width >> 1) - (g.W >> 1), y: b.base, w: b.s.width, h: b.s.height, z: fundura(c) };
+  const g = app.geo(), b = app.caixa(c), m = { x: Math.round(b.x + b.w / 2) - (g.W >> 1), y: b.base, w: b.w, h: b.h, e: tamanho(c), z: ordem(app.d().comodo.filter((x) => x.i === 'pet' || A.ITENS[x.i]), app.caixa).find((p) => p.c === c).z };
   ir(destino(u, m, especie(app.d().pet), g)); return true;
 }
 /** Now and then it goes to use something on its own. */
@@ -241,17 +274,20 @@ export function parar() { bicho = null; ponto = null; segurando = false; laser =
 /* ---------- laser ---------- */
 export const botaoLaser = (d) => d.pet && d.itens.includes('laser') ? `<button class="icb laser" data-a="laser" aria-pressed="${laser}" aria-label="Laser">${A.icone('laser')}</button>` : '';
 export function alternaLaser(botao) { laser = !laser; botao.setAttribute('aria-pressed', laser); botao.parentNode.classList.toggle('mira', laser); ponto = null; segurando = false; if (laser) app.avisar('Toque no chão para brincar.'); compor(); }
+export const mirando = () => laser;
 export const noChao = (y) => { const g = app.geo(); return laser && !!g && y >= g.chao; };
 export function mirar(x, y, tipo) {
   if (tipo === 'pointerup' || tipo === 'pointercancel') { segurando = false; if (ponto && !mexendo(bicho)) { if (calmo() || bicho.bote) ponto = null; else { bater(); animar(); } compor(); } return false; }
   if (!laser || tipo === 'pointermove' && !segurando) return false;
   const g = app.geo(); if (tipo === 'pointerdown' && y < g.chao || !acordar()) return false;
-  const mx = (g.W >> 1) - 12; segurando = true; ponto = { x: Math.round(dentro(x - (g.W >> 1), -mx, mx)), y: Math.round(dentro(y - g.chao, 2, g.H - g.chao - 2)) };
+  segurando = true; ponto = { x: Math.round(dentro(x - (g.W >> 1), 12 - (g.W >> 1), g.L - (g.W >> 1) - 12)), y: Math.round(dentro(y - g.chao, 2, g.H - g.chao - 2)) };
   ir({ x: ponto.x, y: ponto.y, alto: 0, z: null, virado: bicho.virado, acao: 'sentar' }, true); compor(); return true;
 }
 
 /* ---------- shop preview: the real room with the piece in it. Nothing is saved ---------- */
 let pisca = 0;
+export const tamanhoVisto = (k) => vista?.k === k ? vista.e : 0;
+export function tamanhoVer(dir) { if (!vista?.c) return; const e = outroTamanho(vista.c, dir, vista.s); if (e) { vista.e = e; vista.medir(); } }
 export function fecharVer() {
   const v = vista; if (!v) return false; vista = null; clearInterval(pisca); pisca = 0; v.obs?.disconnect(); window.removeEventListener('resize', v.medir); v.el.close(); v.el.remove(); return true;
 }
@@ -259,24 +295,24 @@ export function ver(k) {
   fecharVer();
   const c = app.info(k), falta = c.preco - c.moedas, [tipo, nome] = k.includes(':') ? k.split(':') : ['', k], el = document.createElement('dialog');
   el.id = 'ver'; el.setAttribute('aria-label', `Prévia: ${c.nome}`);
-  el.innerHTML = `<div class="ver-sala"><canvas role="img" aria-label="Sua sala com ${c.nome}"></canvas></div><div class="ver-pe"><div><h2>${c.nome}</h2><p class="sub">${tipo === 'parede' ? 'Na parede. ' : tipo === 'piso' ? 'No piso. ' : ''}${falta > 0 ? `Custa ${c.preco}. Faltam ${falta} moedas.` : `Prévia: ainda não é seu.`}</p></div><div class="ver-bts"><button class="b" data-a="verfecha">${A.icone('volta')}Voltar</button><button class="b acao" data-a="pagar" data-v="${k}" ${falta > 0 ? 'disabled' : ''} aria-label="Comprar por ${c.preco} moedas">Comprar ${c.preco}${A.icone('moeda')}</button></div></div>`;
+  el.innerHTML = `<div class="ver-sala"><canvas role="img" aria-label="Sua sala com ${c.nome}"></canvas></div><div class="ver-pe"><div><h2>${c.nome}</h2><p class="sub">${tipo === 'parede' ? 'Na parede. ' : tipo === 'piso' ? 'No piso. ' : ''}${falta > 0 ? `Custa ${c.preco}. Faltam ${falta} moedas.` : `Prévia: ainda não é seu.`}</p></div>${tipo ? '' : `<div class="ver-tam"><button class="b" data-a="vertam" data-v="-1">${A.icone('menos')}Menor</button><button class="b" data-a="vertam" data-v="1">${A.icone('mais')}Maior</button></div>`}<div class="ver-bts"><button class="b" data-a="verfecha">${A.icone('volta')}Voltar</button><button class="b acao" data-a="pagar" data-v="${k}" ${falta > 0 ? 'disabled' : ''} aria-label="Comprar por ${c.preco} moedas">Comprar ${c.preco}${A.icone('moeda')}</button></div></div>`;
   document.body.append(el); el.addEventListener('cancel', (e) => { e.preventDefault(); fecharVer(); }); el.showModal();
   const cv = el.querySelector('canvas'), base = A.tela(1, 1); let alvo = null, aceso = true;
-  const marca = () => { const g = cv.getContext('2d'); g.drawImage(base, 0, 0); if (alvo && aceso) { contorno(g, alvo, '#fffaf0'); contorno(g, { s: { width: alvo.s.width + 2, height: alvo.s.height + 2 }, x: alvo.x - 1, y: alvo.y - 1 }, '#b0402d'); } };
+  const marca = () => { const g = cv.getContext('2d'); g.setTransform(1, 0, 0, 1, 0, 0); g.drawImage(base, 0, 0); g.setTransform(2, 0, 0, 2, 0, 0); if (alvo && aceso) { contorno(g, alvo, '#fffaf0'); contorno(g, { x: alvo.x - 1, y: alvo.y - 1, w: alvo.w + 2, h: alvo.h + 2 }, '#b0402d'); } };
   const medirVer = () => {
     const geo = app.medir(el.querySelector('.ver-sala')); if (!geo) return;
     app.simular(k, () => {
       const antes = cenaAgora, cena = app.cena(geo); alvo = null;
-      pintarPrevia(cv, geo, cena); const id = tipo === 'pet' ? 'pet' : tipo ? '' : nome, p = cena.comodo.find((x) => x.i === id); if (p) alvo = cena.caixa(p);
+      const id = tipo === 'pet' ? 'pet' : tipo ? '' : nome, p = cena.comodo.find((x) => x.i === id);
+      if (p) { const b = cena.caixa(p); if (!tipo) { vista.c = { ...p }; vista.s = b.s; for (const x of el.querySelectorAll('[data-a=vertam]')) x.disabled = !outroTamanho(p, +x.dataset.v, b.s); } geo.cam = verCaixa(b, geo); alvo = { ...b, x: b.x - geo.cam }; } pintarPrevia(cv, geo, cena);
       base.width = cv.width; base.height = cv.height; base.getContext('2d').drawImage(cv, 0, 0); cenaAgora = antes;
-    });
+    }, vista.e);
     el.dataset.alvo = alvo ? `${alvo.x},${alvo.y}` : ''; marca();
   };
-  vista = { el, medir: medirVer }; medirVer(); window.addEventListener('resize', medirVer);
+  vista = { el, k, e: 0, medir: medirVer }; medirVer(); window.addEventListener('resize', medirVer);
   if (!calmo()) pisca = setInterval(() => { if (!document.hidden) { aceso = !aceso; marca(); } }, 550);
 }
-function pintarPrevia(cv, geo, cena) {
-  const lar = Math.ceil(geo.w / geo.S); cv.width = lar; cv.height = geo.H; cv.style.width = lar * geo.S / geo.k + 'px'; cv.style.height = geo.H * geo.S / geo.k + 'px';
-  cenaAgora = { cv, geo, cena, ...preparar(cena) }; fixas(cenaAgora, cenaAgora.pet ? fundura(cenaAgora.pet) : Infinity); noite(cenaAgora); composta(cenaAgora);
-}
-function composta(q) { const g = q.cv.getContext('2d'); g.imageSmoothingEnabled = false; g.drawImage(camada.atras, 0, 0); if (q.pet) { const b = q.cena.caixa(q.pet); sombra(g, b); g.drawImage(b.s, b.x, b.y); } g.drawImage(camada.frente, 0, 0); if (q.escuro) g.drawImage(camada.noite, 0, 0); }
+/** View position that shows the whole box, moving as little as possible. */
+export const verCaixa = (b, g) => Math.round(dentro(dentro(g.cam, b.x + b.w + 14 - g.W, b.x - 14), 0, g.L - g.W));
+function pintarPrevia(cv, geo, cena) { ajustar(cv, geo); cenaAgora = { cv, geo, cena, ...preparar(cena) }; fixas(cenaAgora, cenaAgora.pet ? fundura(cenaAgora.pet) : Infinity); noite(cenaAgora); composta(cenaAgora); }
+function composta(q) { const { L, H, cam } = q.geo, g = q.cv.getContext('2d'); g.setTransform(2, 0, 0, 2, -2 * cam, 0); g.imageSmoothingEnabled = false; g.drawImage(camada.atras, 0, 0, L, H); if (q.pet) { const b = q.cena.caixa(q.pet); sombra(g, b); g.drawImage(b.s, b.x, b.y); } g.drawImage(camada.frente, 0, 0, L, H); if (q.escuro) g.drawImage(camada.noite, 0, 0, L, H); }

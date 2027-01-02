@@ -151,9 +151,9 @@ export function lombadas(g, x0, y0, livros) { // returns how many were drawn
   for (const ny of NICHO.y) { let x = NICHO.x + 2, fim = NICHO.x + NICHO.l - 1; while (i < livros.length && x + larg(livros[i]) <= fim) { const b = livros[i], h = hash(b.titulo), l = larg(b), a = 11 + h % 4, c = corLivro(b), y = y0 + 1 + ny + NICHO.a - a, X0 = x0 + 1 + x; g.fillStyle = c; g.fillRect(X0, y, l, a); g.fillStyle = tom(c, 0.3); g.fillRect(X0, y, 1, a); g.fillStyle = tom(c, -0.35); g.fillRect(X0 + l - 1, y, 1, a); g.fillStyle = h % 3 ? tom(c, 0.6) : '#e0b55a'; g.fillRect(X0, y + 2 + h % 2, l, 1); if (h % 2) g.fillRect(X0, y + a - 3, l, 1); x += l; i++; } }
   return i;
 }
-export function fundo(g, W, Hh, chao, parede, piso) {
+export function fundo(g, W, Hh, chao, parede, piso, cx = W >> 1) {
   const p = PAREDES[parede] || PAREDES.creme, f = PISOS[piso] || PISOS.tabua, r = (x, y, l, a, c) => { g.fillStyle = c; g.fillRect(x, y, l, a); }, k = tom(p.c, 0.3), s = tom(p.c, -0.1);
-  r(0, 0, W, chao, p.c); const cx = W >> 1;
+  r(0, 0, W, chao, p.c);
   for (let x = cx % 16 - 16; x < W; x += 16) for (let y = chao % 16 - 16; y < chao; y += 16) {
     if (p.p === 'listra' && !(y >> 4)) r(x, 0, 6, chao, k); if (p.p === 'bola') { r(x + 3, y + 3, 2, 2, k); r(x + 11, y + 11, 2, 2, k); } if (p.p === 'folha') { r(x + 4, y + 4, 1, 5, s); r(x + 2, y + 4, 2, 2, s); r(x + 5, y + 6, 2, 2, s); r(x + 12, y + 12, 1, 4, s); r(x + 13, y + 12, 2, 2, s); }
     if (p.p === 'coracao') { r(x + 3, y + 3, 2, 2, s); r(x + 6, y + 3, 2, 2, s); r(x + 3, y + 5, 5, 1, s); r(x + 4, y + 6, 3, 1, s); r(x + 5, y + 7, 1, 1, s); r(x + 12, y + 12, 2, 2, k); } if (p.p === 'onda') { r(x, y + 5, 4, 1, k); r(x + 4, y + 4, 4, 1, k); r(x + 8, y + 5, 4, 1, k); r(x + 12, y + 6, 4, 1, k); r(x + 4, y + 13, 4, 1, s); r(x + 8, y + 12, 4, 1, s); } if (p.p === 'neve') { r(x + 4, y + 2, 1, 5, k); r(x + 2, y + 4, 5, 1, k); r(x + 12, y + 11, 1, 1, k); r(x + 11, y + 12, 3, 1, k); r(x + 12, y + 13, 1, 1, k); }
@@ -202,6 +202,10 @@ const I = {
   loja: ['............', '.aaaaaaaaaa.', 'aa.aa.aa.aa.', 'aa.aa.aa.aaa', 'aa.aa.aa.aaa', '.a..a..a..a.', '.aaaaaaaaaa.', '.a...aaaaaa.', '.a...aa..aa.', '.a...aa..aa.', '.aaaaaa..aa.', '............'],
   grafico: ['............', '.........aaa', '.........aaa', '.....aaa.aaa', '.....aaa.aaa', '.....aaa.aaa', '.aaa.aaa.aaa', '.aaa.aaa.aaa', '.aaa.aaa.aaa', '.aaa.aaa.aaa', '............', 'aaaaaaaaaaaa'],
   ajustes: ['.....aa.....', '.aa.aaaa.aa.', '.aaaaaaaaaa.', '..aaaaaaaa..', '.aaaa..aaaa.', 'aaaa....aaaa', 'aaaa....aaaa', '.aaaa..aaaa.', '..aaaaaaaa..', '.aaaaaaaaaa.', '.aa.aaaa.aa.', '.....aa.....'],
+  frente: ['............', '.....aa.....', '....aaaa....', '...aaaaaa...', '..aaaaaaaa..', '.....aa.....', '.....aa.....', '.....aa.....', '.....aa.....', '............', '.aaaaaaaaaa.', '............'],
+  atras: ['............', '.aaaaaaaaaa.', '............', '.....aa.....', '.....aa.....', '.....aa.....', '.....aa.....', '..aaaaaaaa..', '...aaaaaa...', '....aaaa....', '.....aa.....', '............'],
+  menos: ['............', '............', '............', '............', '.aaaaaaaaaa.', '.aaaaaaaaaa.', '.aaaaaaaaaa.', '.aaaaaaaaaa.', '............', '............', '............', '............'],
+  ampliar: ['aaaaaaaaaaaa', 'a....a.....a', 'a....a.....a', 'a....a..a..a', 'a....a..aa.a', 'a....aaaaaaa', 'a....aaaaaaa', 'a....a..aa.a', 'a....a..a..a', 'a....a.....a', 'a....a.....a', 'aaaaaaaaaaaa'],
   play: ['............', '..aa........', '..aaaa......', '..aaaaaa....', '..aaaaaaaa..', '..aaaaaaaaa.', '..aaaaaaaaa.', '..aaaaaaaa..', '..aaaaaa....', '..aaaa......', '..aa........', '............'],
   pausa: ['............', '..aaa..aaa..', '..aaa..aaa..', '..aaa..aaa..', '..aaa..aaa..', '..aaa..aaa..', '..aaa..aaa..', '..aaa..aaa..', '..aaa..aaa..', '..aaa..aaa..', '..aaa..aaa..', '............'],
   certo: ['............', '............', '..........aa', '.........aaa', '........aaa.', 'aa.....aaa..', 'aaa...aaa...', '.aaa.aaa....', '..aaaaa.....', '...aaa......', '....a.......', '............'],

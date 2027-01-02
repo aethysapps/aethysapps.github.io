@@ -1,7 +1,7 @@
 // Ratings, reviews and replies, shown in the book sheet. Reading needs no account; writing asks for one and for a nickname.
 import { chave, achar, dia } from './dados.js';
 const K = 'bookpaw-apelido', MOTIVOS = [['ofensa', 'Ofensa ou ódio'], ['improprio', 'Conteúdo impróprio'], ['spoiler', 'Spoiler sem aviso'], ['spam', 'Propaganda'], ['outro', 'Outro motivo']];
-const ERROS = { rede: 'Sem conexão agora.', limite: 'Muitas vezes seguidas. Espere um minuto.', dia: 'Você já publicou muito hoje. Continue amanhã.', link: 'Links não são permitidos.', apelido: 'Use de 3 a 20 letras ou números.', usado: 'Esse apelido não está disponível.', ninguem: 'Não achei ninguém com esse apelido.', vazia: 'Essa conta ainda não guardou nada no servidor.', valor: 'Escolha de 1 a 10.000 moedas.', sumiu: 'Isso não está mais aqui.', suspenso: 'Sua conta não pode publicar. Fale com aethysapps@gmail.com.', retirada: 'Sua opinião sobre este livro foi retirada por quebrar as regras.' };
+const ERROS = { rede: 'Sem conexão agora.', limite: 'Muitas vezes seguidas. Espere um minuto.', dia: 'Você já publicou muito hoje. Continue amanhã.', link: 'Links não são permitidos.', apelido: 'Use de 3 a 20 letras ou números.', usado: 'Esse apelido já é de outra pessoa. Escolha outro.', ninguem: 'Não achei ninguém com esse apelido.', vazia: 'Essa conta ainda não guardou nada no servidor.', valor: 'Escolha de 1 a 10.000 moedas.', sumiu: 'Isso não está mais aqui.', suspenso: 'Sua conta não pode publicar. Fale com aethysapps@gmail.com.', retirada: 'Sua opinião sobre este livro foi retirada por quebrar as regras.' };
 export const temChave = (b) => /^[a-z0-9 ]+\|[a-z0-9]*$/.test(chave(b)) && chave(b).length <= 200;
 
 /** x: what the sheets need from app.js. Returns the actions and forms to plug in. */
@@ -49,7 +49,7 @@ export function criar(x) {
   return {
     acoes: {
       presente, darpresente: async (v, el) => { const f = el.form, apelido = f.elements.apelido.value.trim(), moedas = +f.elements.moedas.value.replace(/\D/g, ''); if (!apelido) return avisar('Escreva o apelido.'); if (!(moedas >= 1 && moedas <= 10000)) return avisar(ERROS.valor); const k = apelido + '|' + moedas; if (pres?.k !== k) pres = { k, id: [...crypto.getRandomValues(new Uint8Array(12))].map((y) => y.toString(16).padStart(2, '0')).join('') };
-        if (await tentar(async () => { const p = await C.pede('POST', '/presente', { id: pres.id, apelido, moedas }); avisar(`${n1(p.moedas)} ${p.moedas === 1 ? 'moeda' : 'moedas'} para ${p.apelido}.`); }, el)) { pres = null; if (f.isConnected) f.reset(); } },
+        if (await tentar(async () => { const p = await C.pede('POST', '/presente', { id: pres.id, apelido, moedas }); if (p.apelido === eu().apelido) { await C.sincronizar(); ganhou(); return; } avisar(`${n1(p.moedas)} ${p.moedas === 1 ? 'moeda' : 'moedas'} para ${p.apelido}.`); }, el)) { pres = null; if (f.isConnected) f.reset(); } },
       opinioes: () => opinioes(), opinar: () => podeEscrever(escrever), mudaapelido: () => { depois = comunidade; telaApelido(); }, comunidade, moderar,
       maisop: async (v, el) => { await tentar(async () => { const m = await C.pede('GET', rota(r.lista.length)); const tem = new Set(r.lista.map((o) => o.id)); r.lista.push(...m.lista.filter((o) => !tem.has(o.id))); r.mais = m.mais && m.lista.length > 0; const y = $('#folha').scrollTop; pinta(); $('#folha').scrollTop = y; }, el); },
       spoiler: (id) => { acha(id).aberto = true; const y = $('#folha').scrollTop; pinta(); $('#folha').scrollTop = y; },

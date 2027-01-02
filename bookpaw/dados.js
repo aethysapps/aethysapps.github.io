@@ -37,11 +37,28 @@ export function buscar(cat, q, max = 30) {
     .map((b) => [b, (norm(b.titulo).startsWith(t) ? 0 : norm(b.original).startsWith(t) ? 1 : 2) + b.n / 100]).sort((a, b) => a[1] - b[1]).slice(0, max).map((x) => x[0]);
 }
 
+/* ---- order of the shelf ---- */
+export const ORDENS = { data: 'Data de leitura', minha: 'Minha ordem', titulo: 'Título', autor: 'Autor', colecao: 'Coleção', ano: 'Lançamento', nota: 'Nota', paginas: 'Páginas' };
+const lugarDe = (b) => b.pos ?? b.criado;
+export function ordenar(livros, ordem) {
+  const k = indice(catalogo).k, l = livros.map((b) => { const c = k.get(chave(b)) || {}; return { b, t: norm(b.titulo), a: norm(b.autor), serie: norm(b.serie || c.serie), n: b.n || c.n || 0, ano: b.ano || c.ano || 0 }; });
+  const txt = (x, y) => x < y ? -1 : x > y ? 1 : 0, titulo = (x, y) => txt(x.t, y.t), serie = (x, y) => !x.serie - !y.serie || txt(x.serie, y.serie) || x.n - y.n, data = (x, y) => txt(y.b.fim || '', x.b.fim || '') || y.b.criado - x.b.criado;
+  const f = { data, minha: (x, y) => lugarDe(y.b) - lugarDe(x.b), titulo, autor: (x, y) => txt(x.a, y.a) || serie(x, y) || titulo(x, y), colecao: (x, y) => serie(x, y) || titulo(x, y), ano: (x, y) => y.ano - x.ano || titulo(x, y), nota: (x, y) => y.b.nota - x.b.nota || data(x, y), paginas: (x, y) => y.b.paginas - x.b.paginas || titulo(x, y) }[ordem] || data;
+  return l.sort(f).map((x) => x.b);
+}
+/** Moves a book to just before another one of the list (or to the end). Normally only the moved book changes. */
+export function mover(lista, b, antesDe) {
+  const l = lista.filter((x) => x !== b), i = antesDe ? l.indexOf(antesDe) : l.length, a = l[i - 1], p = l[i]; if (!l.length || i < 0) return;
+  const v = !a ? lugarDe(p) + 1000 : !p ? lugarDe(a) - 1000 : (lugarDe(a) + lugarDe(p)) / 2;
+  if ((!a || v < lugarDe(a)) && (!p || v > lugarDe(p))) { b.pos = v; return; }
+  l.splice(i, 0, b); const topo = Math.max(...l.map(lugarDe)); l.forEach((x, n) => { x.pos = topo - n * 1000; }); // several with the same place: number them all
+}
+
 const INICIAIS = 60;
 export const novo = () => ({
   v: 1, livros: [], sessoes: [], timer: null, moedas: INICIAIS, folgas: 1, diasFolga: [], premios: {}, conquistas: {},
   metas: { minutos: 20, livros: 12 }, itens: ['estante-carvalho', 'janela', 'sofa-creme', 'luminaria'], comodo: null, parede: 'creme', piso: 'tabua',
-  pets: [], pet: '', nomePet: '', inicio: '', ajustes: { tema: 'auto', som: true, pct: false }, backup: 0, sinc: { dev: Math.random().toString(36).slice(2, 12), livros: {}, fora: {}, alias: {}, perfil: {}, cart: {} },
+  desejos: [], ordem: 'data', pets: [], pet: '', nomePet: '', inicio: '', ajustes: { tema: 'auto', som: true, pct: false }, backup: 0, sinc: { dev: Math.random().toString(36).slice(2, 12), livros: {}, fora: {}, alias: {}, perfil: {}, cart: {} },
 });
 let cont = 0;
 export const id = () => Date.now().toString(36) + (cont++ % 1296).toString(36).padStart(2, '0');
@@ -304,24 +321,24 @@ export function restaurar(txt) {
 }
 export function limpar(x) {
   const b = novo(), d = { ...b, ...x }, s = (v, n = 300) => typeof v === 'string' ? v.slice(0, n) : '', num = (v) => Number.isFinite(+v) ? Math.max(0, +v) : 0, lista = (v) => Array.isArray(v) ? v.filter((i) => typeof i === 'string') : [], obj = (v, p) => v && typeof v === 'object' && !Array.isArray(v) ? v : p;
-  d.livros = (Array.isArray(d.livros) ? d.livros : []).filter((l) => l && s(l.id) && s(l.titulo)).map((l) => ({ ...l, id: s(l.id, 40).replace(/[^\w-]/g, ''), titulo: s(l.titulo), autor: s(l.autor), genero: GENEROS.includes(l.genero) ? l.genero : 'Outro', temas: lista(l.temas), serie: s(l.serie), n: num(l.n), paginas: num(l.paginas), pagina: num(l.pagina), modo: l.modo === 'pct' ? 'pct' : '', pct: Math.min(100, Math.round(num(l.pct))), nota: Math.min(5, num(l.nota)), capa: num(l.capa), img: /^data:image\/(png|webp|jpeg);base64,[\w+/=]+$/.test(l.img) ? l.img : '', cor: /^#[0-9a-f]{6}$/i.test(l.cor) ? l.cor : '', estado: ESTADOS[l.estado] ? l.estado : 'quero', fim: s(l.fim, 10) }));
+  d.livros = (Array.isArray(d.livros) ? d.livros : []).filter((l) => l && s(l.id) && s(l.titulo)).map((l) => ({ ...l, id: s(l.id, 40).replace(/[^\w-]/g, ''), titulo: s(l.titulo), autor: s(l.autor), genero: GENEROS.includes(l.genero) ? l.genero : 'Outro', temas: lista(l.temas), serie: s(l.serie), n: num(l.n), paginas: num(l.paginas), pagina: num(l.pagina), modo: l.modo === 'pct' ? 'pct' : '', pct: Math.min(100, Math.round(num(l.pct))), nota: Math.min(5, num(l.nota)), capa: num(l.capa), img: /^data:image\/(png|webp|jpeg);base64,[\w+/=]+$/.test(l.img) ? l.img : '', cor: /^#[0-9a-f]{6}$/i.test(l.cor) ? l.cor : '', estado: ESTADOS[l.estado] ? l.estado : 'quero', fim: s(l.fim, 10) })); for (const l of d.livros) if (!Number.isFinite(l.pos)) delete l.pos;
   const ids = new Set(d.livros.map((l) => l.id));
   d.sessoes = (Array.isArray(d.sessoes) ? d.sessoes : []).filter((e) => e && /^\d{4}-\d\d-\d\d$/.test(e.dia)).map((e) => ({ id: s(e.id, 40), livro: s(e.livro, 40), dia: e.dia, t: num(e.t), seg: num(e.seg), pag: num(e.pag), ...(num(e.pc) ? { pc: num(e.pc) } : {}) }));
   d.timer = d.timer && ids.has(d.timer.livro) ? { livro: d.timer.livro, inicio: num(d.timer.inicio), desde: num(d.timer.desde), soma: num(d.timer.soma) } : null;
-  d.moedas = num(d.moedas); d.folgas = Math.min(3, num(d.folgas)); d.diasFolga = lista(d.diasFolga); d.itens = lista(d.itens); d.pets = lista(d.pets); d.pet = s(d.pet); d.nomePet = s(d.nomePet, 20);
+  d.moedas = num(d.moedas); d.folgas = Math.min(3, num(d.folgas)); d.diasFolga = lista(d.diasFolga); d.itens = lista(d.itens); d.desejos = [...new Set(lista(d.desejos))].slice(0, 400); d.ordem = ORDENS[d.ordem] ? d.ordem : 'data'; d.pets = lista(d.pets); d.pet = s(d.pet); d.nomePet = s(d.nomePet, 20);
   d.premios = obj(d.premios, {}); d.conquistas = obj(d.conquistas, {}); const m = obj(d.metas, b.metas); d.metas = { minutos: Math.min(600, num(m.minutos)) || 20, livros: Math.min(999, num(m.livros)) || 12 };
   d.ajustes = { tema: ['auto', 'claro', 'escuro'].includes(d.ajustes?.tema) ? d.ajustes.tema : 'auto', som: d.ajustes?.som !== false, pct: d.ajustes?.pct === true };
   const z = obj(x.sinc, {}), nums = (o) => Object.fromEntries(Object.entries(obj(o, {})).filter(([k, v]) => k !== '__proto__' && Number.isFinite(v)));
   d.sinc = { dev: s(z.dev, 20) || b.sinc.dev, livros: nums(z.livros), fora: nums(z.fora), alias: Object.fromEntries(Object.entries(obj(z.alias, {})).filter(([k, v]) => k !== '__proto__' && typeof v === 'string')), perfil: nums(z.perfil), cart: Object.fromEntries(Object.entries(obj(z.cart, {})).filter(([k, v]) => k !== '__proto__' && Array.isArray(v) && v.length === 2 && v.every(Number.isFinite))) };
   if (!Object.keys(d.sinc.cart).length && d.moedas !== INICIAIS) d.sinc.cart[d.sinc.dev] = [d.moedas - INICIAIS, 1]; // saves from before the account existed
-  d.comodo = Array.isArray(d.comodo) ? d.comodo.filter((c) => c && s(c.i)).map((c) => ({ i: s(c.i, 40), x: Math.round(+c.x) || 0, y: Math.round(+c.y) || 0 })) : null;
+  d.comodo = Array.isArray(d.comodo) ? d.comodo.filter((c) => c && s(c.i)).map((c) => ({ i: s(c.i, 40), x: Math.round(+c.x) || 0, y: Math.round(+c.y) || 0, ...([0.5, 0.75, 1, 1.25, 1.5, 2].includes(c.e) ? { e: c.e } : {}), ...(Number.isFinite(c.z) ? { z: c.z } : {}) })) : null;
   return d;
 }
 
 /* ---- account: joining what two devices did (the server only keeps the text) ----
  * d.sinc: when each book and room setting last changed here, what was removed (fora), books that turned out to be
  * the same one (alias) and coins per device (cart: [balance, changes]), so that nothing earned or spent is lost. */
-const PERFIL = ['metas', 'comodo', 'parede', 'piso', 'pet', 'nomePet', 'folgas'];
+const PERFIL = ['metas', 'comodo', 'parede', 'piso', 'pet', 'nomePet', 'folgas', 'desejos', 'ordem'];
 const copia = (x) => JSON.parse(JSON.stringify(x)); // old WebViews have no structuredClone
 const semCapa = ({ img, cor, ...b }) => JSON.stringify(b);
 export const retrato = (d) => ({ livros: new Map(d.livros.map((b) => [b.id, { t: semCapa(b), img: b.img, cor: b.cor }])), sessoes: d.sessoes.map((s) => s.id), conquistas: new Set(Object.keys(d.conquistas)), moedas: d.moedas, perfil: Object.fromEntries(PERFIL.map((k) => [k, JSON.stringify(d[k])])) });
