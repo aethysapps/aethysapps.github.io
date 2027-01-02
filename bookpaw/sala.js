@@ -42,12 +42,13 @@ export const USOS = [
   { acao: 'subir', alto: 14, re: /^sofa-/ },
   { acao: 'subir', alto: 15, re: /^poltrona/ },
   { acao: 'subir', alto: 9, re: /^pufe/ },
-  { acao: 'subir', alto: 5, ids: ['cama-pet'] },
-  { acao: 'subir', alto: 13, ids: ['caixao'] },
+  { acao: 'subir', alto: 5, re: /^cama-pet/ },
+  { acao: 'subir', alto: 13, ids: ['caixao', 'trono-galhos'] },
   { acao: 'subir', alto: 10, ids: ['rede'] },
   { acao: 'aquecer', ids: ['lareira', 'fogueira'] },
   { acao: 'olhar', ids: ['aquario', 'galinha', 'vitrola', 'gramofone', 'videogame', 'robo'] },
   { acao: 'olhar', re: /^janela/ },
+  { acao: 'brincar', ids: ['luva-beisebol', 'moto-floresta', 'patins-neon', 'mini-trirreme'] },
   { acao: 'brincar', ids: ['bola-basquete', 'urso', 'polvo', 'balao', 'barco-papel', 'raposa', 'picape', 'esfera-alada', 'gato-sorte', 'aviao', 'dinossauro', 'carneiro', 'porquinho'] },
   { acao: 'olhar', ids: ['piano-cauda', 'disco-estrela', 'radio', 'violao', 'lira', 'fonte', 'expresso', 'coruja', 'corvo', 'dragao', 'moinho', 'casa-passaro'] },
 ];
@@ -81,6 +82,7 @@ export const APAGADA = {
   'arvore-natal': cores(enfeites),
   vulcao: (cor, y) => (cor === '#e0602a' || cor === '#f5c04c') ? (y < 9 ? '' : '#5a3a34') : cor,
 };
+for (const [i, it] of Object.entries(A.ITENS)) if (it.apagar) APAGADA[i] = cores(it.apagar);
 export const alternar = (l, i) => l.includes(i) ? l.filter((x) => x !== i) : [...l, i];
 
 /* ---------- pet frames, drawn facing left (same palette letters as arte.js) ---------- */
@@ -244,6 +246,7 @@ export function interacao(i) {
   if (item?.estante) return 'estante';
   if (item?.cortina) return 'cortina';
   if (APAGADA[i]) return 'luz';
+  if (item?.efeito) return item.efeito;
   return reacoes.find(([, re]) => re.test(i))?.[0] || 'brilho';
 }
 let efeito = null;

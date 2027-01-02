@@ -367,25 +367,22 @@ export function ovos(g) {
   }
 }
 
-export function esfera(g) {
-  const {o,r,p,m} = g;
-  for (const d of [-1,1]) {
-    for(let i=0;i<5;i++) {
-      const n = 18-i*2;
-      for(let j=0;j<=n;j++) {
-        const x = 27+d*(8+j), y = 14+i*3-Math.round(j*0.58+j*j/110);
-        r(x,y,1,3,'#76879b'); r(x,y,1,2,j<4?'#b1cad2':'#edf3ef'); p(x,y,'#ffffff');
+export function esfera({ r, o, p }) {
+  // Narrow feathers stay distinct even at the default half scale.
+  for (const lado of [-1, 1]) {
+    for (let i = 0; i < 3; i++) {
+      for (let j = 0; j < 10 - i * 2; j++) {
+        const x = 13 + lado * (4 + j), y = 6 + 2 * i - Math.round(j * .67);
+        r(x, y, 1, 3, '#687793'); r(x, y, 1, 2, '#b0ceda'); p(x, y, '#fffdf4');
       }
     }
   }
-  o(27,20,10,10,bronze); o(27,19,9,9,ouro); o(25,16,6,5,'#ffd85a');
-  for(const d of [-1,1]) {
-    linha(g,bronze,27+d*9,16,27+d*4,21,27+d*4,26);
-    linha(g,luz,27+d*9,15,27+d*3,21,27+d*3,26);
-    r(27+d*8,18,1,4,bronze);
+  o(13, 10, 4, 4, bronze); o(13, 9, 4, 4, ouro);
+  o(12, 8, 2, 2, '#ffdf66'); r(11, 7, 2, 2, '#fff7ca');
+  r(13, 11, 1, 3, bronze);
+  for (const lado of [-1, 1]) {
+    p(13 + lado, 11, luz); p(13 + lado * 2, 10, luz); p(13 + lado * 3, 9, luz);
   }
-  m(25,18,['..h..','.hgh.','hgagh','.aga.','..a..'],{h:luz,g:ouro,a:bronze});
-  brilho(g,23,14); brilho(g,44,6,creme);
 }
 
 export function velas(g, q) {

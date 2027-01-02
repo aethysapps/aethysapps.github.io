@@ -21,11 +21,16 @@ export const colecaoDe = (k) => Object.keys(COLECOES).find((c) => COLECOES[c].it
 import { MAIS, NOVAS } from './temas2.js';
 for (const [k, l] of Object.entries(MAIS)) COLECOES[k].itens.push(...l);
 Object.assign(COLECOES, NOVAS);
+import { AMBIENTES } from './ambientes.js';
 import { SAGAS, REVESTIMENTOS } from './sagas.js';
 Object.assign(COLECOES, SAGAS);
 COLECOES.mitos.itens.push('pinheiro-colina', 'colar-contas', 'doces-azuis', 'escudo-ondas', 'tapete-mare');
 for (const [tema, tipos] of Object.entries(REVESTIMENTOS)) {
   for (const tipo of Object.keys(tipos)) COLECOES[tema].fundos.push(tipo + ':' + tema);
+}
+for (const [tema, a] of Object.entries(AMBIENTES)) {
+  COLECOES[tema].itens.push(...Object.keys(a.itens));
+  COLECOES[tema].fundos.push('parede:' + a.id, 'piso:' + a.id);
 }
 const ouro = '#e0b04c', ferro = '#5d5a6b', mad = '#96603f', esc = '#6d3a2c';
 export function itensTema({ J, moldura, tom }) {
@@ -85,7 +90,7 @@ export function itensTema({ J, moldura, tom }) {
   S('anel-veludo', 'Anel no veludo', 140, () => J(43, 31, arte.anel));
   S('mapa-montanha', 'Mapa e chave da montanha', 120, () => J(54, 41, arte.mapa), par);
   S('ninho-dragoes', 'Três ovos de dragão', 240, () => J(51, 34, arte.ovos));
-  S('esfera-alada', 'Esfera dourada com asas', 120, () => J(55, 31, arte.esfera), par);
+  S('esfera-alada', 'Esfera dourada com asas', 120, () => J(27, 15, arte.esfera), { ...par, miniatura: 1.5 });
   S('velas-flutuantes', 'Velas flutuantes', 110, (t, q) => J(53, 35, g => arte.velas(g, q)), { ...par, anima: 1, luz: 14 });
   S('expresso', 'Expresso a vapor', 180, () => J(60, 41, arte.expresso));
   S('relogio-bolso', 'Relógio de bolso', 90, () => J(50, 46, arte.relogio), par);

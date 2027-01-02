@@ -124,7 +124,7 @@ tela.addEventListener('click', (e) => { if (!e.target.matches('.sala canvas') ||
 const ABAS = [['casa', 'casa', 'Início'], ['estante', 'estante', 'Estante'], ['livros', 'lupa', 'Livros'], ['loja', 'loja', 'Loja'], ['numeros', 'grafico', 'Números']];
 function ir(a) { Sala.fecharVer(); Sala.parar(); aba = a; edita = false; escolhido = ''; desenhar(); tela.scrollTop = 0; }
 function desenhar() { for (const k of pend.keys()) if (!folha.querySelector(`[data-c="${k}"]`)) pend.delete(k); $('#abas').innerHTML = ABAS.map(([k, i, n]) => `<button data-a="ir" data-v="${k}" ${aba === k ? 'aria-current="page"' : ''}>${ic(i)}${n}</button>`).join(''); tela.innerHTML = { casa, estante, livros, loja: lojaTela, numeros }[aba](); figuras(tela); ligarCapas(tela); document.body.classList.toggle('edita', edita); if (aba === 'casa') pintar(); if (edita) ferramentas(); }
-function figuras(r) { r.querySelectorAll('[data-fig]').forEach((e) => { const k = e.dataset.fig, teto = e.closest('.bandeja') ? [60, 52] : [84, 66], c = k.startsWith('pet:') ? A.pet(k.slice(4)) : A.ITENS[k].f(21, 0, 10), n = A.tela(c.width, c.height); n.getContext('2d').drawImage(c, 0, 0); const z = Math.min(3, Math.max(1, Math.floor(Math.min(teto[0] / c.width, teto[1] / c.height) * 2) / 2)); n.style.width = c.width * z + 'px'; n.setAttribute('aria-hidden', 'true'); e.append(n); }); r.querySelectorAll('[data-fundo]').forEach((c) => { const [t, k] = c.dataset.fundo.split(':'); A.fundo(c.getContext('2d'), c.width, c.height, t === 'parede' ? 44 : 0, t === 'parede' ? k : 'creme', t === 'piso' ? k : 'tabua'); }); }
+function figuras(r) { r.querySelectorAll('[data-fig]').forEach((e) => { const k = e.dataset.fig, teto = e.closest('.bandeja') ? [60, 52] : [84, 66], c = k.startsWith('pet:') ? A.pet(k.slice(4)) : A.ITENS[k].f(21, 0, 10), n = A.tela(c.width, c.height); n.getContext('2d').drawImage(c, 0, 0); const z = Math.min(A.ITENS[k]?.miniatura || 3, Math.max(1, Math.floor(Math.min(teto[0] / c.width, teto[1] / c.height) * 2) / 2)); n.style.width = c.width * z + 'px'; n.setAttribute('aria-hidden', 'true'); e.append(n); }); r.querySelectorAll('[data-fundo]').forEach((c) => { const [t, k] = c.dataset.fundo.split(':'); A.fundo(c.getContext('2d'), c.width, c.height, t === 'parede' ? 44 : 0, t === 'parede' ? k : 'creme', t === 'piso' ? k : 'tabua'); }); }
 const atual = () => livro(d.timer?.livro) || d.livros.filter((b) => b.estado === 'lendo').sort((a, b) => ultima(b) - ultima(a))[0], ultima = (b) => Math.max(b.aberto || 0, b.criado || 0, ...d.sessoes.filter((s) => s.livro === b.id).map((s) => s.t));
 function casa() {
   const o = D.ofensiva(d), b = atual(), m = D.porDia(d)[D.dia()], feito = Math.floor((m?.seg || 0) / 60);
@@ -192,7 +192,14 @@ function resultado() {
   return `<div class="chips" data-rola="top">${Object.entries(TOPS).map(([k, x]) => chip('top', k, x[0], top === k)).join('')}</div><div class="chips" data-rola="genero">${D.GENEROS.map((x) => chip('genero', x, x, genero === x)).join('')}</div><p class="sub">${vazio || (voce ? 'Pelo gênero, pelo tema e pela nota do que você leu.' : TOPS[top][1])}</p>${l.length ? L(l.slice(0, quantos), (x) => `<span class="por">${x.por ? `${x.serie ? 'Continua' : 'Porque você leu'} ${esc(x.por.titulo)}` : voce ? '' : `${l.indexOf(x) + 1}º`}</span>`) : '<p class="ficha">Nenhum livro desse gênero nesta lista.</p>'}${l.length > quantos ? `<button class="b" data-a="vermais">${ic('mais')}Ver mais</button>` : ''}`;
 }
 /** Someone who read a book of that world pays half in its collection. */
-const leuTema = (c) => T.COLECOES[c] && T.casa(T.COLECOES[c], d.livros, D.norm), metade = (k, p) => leuTema(T.colecaoDe(k)) ? p / 2 : p;
+const leuTema = (c) => T.COLECOES[c] && T.casa(T.COLECOES[c], d.livros, D.norm);
+function metade(k, preco, descontos) {
+  const tema = T.colecaoDe(k);
+  if (!tema) return preco;
+  if (!descontos) return leuTema(tema) ? preco / 2 : preco;
+  if (!descontos.has(tema)) descontos.set(tema, !!leuTema(tema));
+  return descontos.get(tema) ? preco / 2 : preco;
+}
 function temasTela(bt) {
   const c = T.COLECOES[colecao];
   if (!c) return `<div class="grade temas">${Object.entries(T.COLECOES).map(([k, v]) => [k, v, leuTema(k)]).sort((a, b) => !!b[2] - !!a[2]).map(([k, v, l]) => { const n = [...v.itens, ...v.fundos], m = n.filter((x) => d.itens.includes(x)).length; return `<button class="item" data-a="colecao" data-v="${k}"><span class="fig"><span data-fig="${v.itens[0]}"></span></span><span>${v.nome}</span><span class="por px">${l ? 'Metade do preço' : m ? `${m} de ${n.length}` : `${n.length} itens`}</span></button>`; }).join('')}</div>`;
@@ -202,7 +209,7 @@ const nomesLoja = () => ({ laser: Sala.LASER.nome, ampliar: 'Ampliar a sala', ..
 const figura = (k) => k === 'folga' || k === 'laser' || k === 'ampliar' ? ic(k, 'g') : /^(parede|piso):/.test(k) ? `<canvas class="amostra" width="64" height="56" data-fundo="${k}"></canvas>` : `<span data-fig="${k}"></span>`;
 function achadosLoja(bt) {
   const l = Etq.buscarItens(ql, nomesLoja(), T.COLECOES, T.colecaoDe, D.norm);
-  return l.length ? `<p class="sub" role="status">${l.length} ${l.length === 1 ? 'item' : 'itens'}</p><div class="grade">${l.map((k) => { const c = compra(k); return bt(k, c.nome, c.preco, c.tem, figura(k)); }).join('')}</div>` : '<p class="ficha">Nenhum item para essa busca. Tente o nome do livro, da saga ou do objeto.</p>';
+  return l.length ? `<p class="sub" role="status">${l.length} ${l.length === 1 ? 'item' : 'itens'}</p>${cartoes(bt, l)}` : '<p class="ficha">Nenhum item para essa busca. Tente o nome do livro, da saga ou do objeto.</p>';
 }
 const etiquetas = (k) => { const l = Etq.tagsDe(k, T.colecaoDe(k)); return l.length ? `<div><p class="sub" style="margin-bottom:6px">Combina com</p><div class="chips quebra">${l.map((x) => `<button class="chip" data-a="tag" data-v="${esc(x)}">${esc(x)}</button>`).join('')}</div></div>` : ''; };
 /** Furniture, wallpaper, floors and pets not owned yet can be seen in the room before buying. */
@@ -210,7 +217,14 @@ const temPrevia = (k, tem) => !tem && k !== 'folga' && k !== 'laser' && k !== 'a
 const comOlho = (k, nome, tem, h) => temPrevia(k, tem) ? `<div class="cartao">${h}<button class="ver" data-a="ver" data-v="${k}" aria-label="Ver ${nome} na sala">${ic('olho')}Ver</button></div>` : h;
 function pintaLoja() { const r = $('#loja'); if (!r) return; const n = document.createElement('div'); n.innerHTML = lojaTela(); r.innerHTML = n.querySelector('#loja').innerHTML; figuras(r); }
 const existe = (k) => { const [t, x] = k.split(':'); return !!(t === 'parede' ? A.PAREDES[x] : t === 'piso' ? A.PISOS[x] : t === 'pet' ? A.PETS[x] : A.ITENS[k] || k === 'laser'); };
-const cartoes = (bt, l) => `<div class="grade">${l.map((k) => { const c = compra(k); return bt(k, c.nome, c.preco, c.tem, figura(k)); }).join('')}</div>`;
+function cartoes(bt, l) {
+  // One bookshelf scan per theme, scoped to this render so the next purchase always gets a fresh price.
+  const descontos = new Map();
+  return `<div class="grade">${l.map(k => {
+    const c = compra(k, descontos);
+    return bt(k, c.nome, c.preco, c.tem, figura(k));
+  }).join('')}</div>`;
+}
 function desejosTela(bt) {
   const l = d.desejos.filter((k) => existe(k) && !compra(k).tem).reverse(), soma = l.reduce((n, k) => n + compra(k).preco, 0), f = soma - d.moedas;
   return l.length ? `<p class="sub">${n1(l.length)} ${l.length === 1 ? 'item' : 'itens'}, ${n1(soma)} moedas. ${f > 0 ? `Faltam ${n1(f)}.` : 'Você já pode comprar tudo.'}</p>${cartoes(bt, l)}` : '<p class="ficha">Nenhum desejo ainda. Abra um item da loja e toque em Quero este.</p>';
@@ -500,10 +514,10 @@ tela.addEventListener('input', (e) => { if (e.target.id === 'ql') { ql = e.targe
 
 /* ---------- actions ---------- */
 const num = (v, mx = 99999) => { const n = parseInt(String(v).replace(/\D/g, '')); return Number.isFinite(n) ? Math.min(mx, n) : null; };
-function compra(k) {
+function compra(k, descontos) {
   if (k === 'laser') return { ...Sala.LASER, tem: d.itens.includes(k) };
   if (k === 'ampliar') { const { compradas: n } = Sala.ampliacoes(d); return { nome: 'Ampliar a sala', preco: Sala.AMPLIAR[n] || 0, tem: n >= Sala.AMPLIAR.length }; }
-  let nome, preco, tem; if (k === 'folga') { nome = 'Dia de folga'; preco = 90; tem = d.folgas >= 3; } else if (k.startsWith('pet:')) { nome = A.PETS[k.slice(4)].nome; preco = A.PRECO_PET; tem = d.pets.includes(k.slice(4)); } else if (k.includes(':')) { const [t, x] = k.split(':'), v = (t === 'parede' ? A.PAREDES : A.PISOS)[x]; nome = v.nome; preco = metade(k, v.preco); tem = !preco || d.itens.includes(k); } else { nome = A.ITENS[k].nome; preco = metade(k, A.ITENS[k].preco); tem = d.itens.includes(k); } return { nome, preco, tem };
+  let nome, preco, tem; if (k === 'folga') { nome = 'Dia de folga'; preco = 90; tem = d.folgas >= 3; } else if (k.startsWith('pet:')) { nome = A.PETS[k.slice(4)].nome; preco = A.PRECO_PET; tem = d.pets.includes(k.slice(4)); } else if (k.includes(':')) { const [t, x] = k.split(':'), v = (t === 'parede' ? A.PAREDES : A.PISOS)[x]; nome = v.nome; preco = metade(k, v.preco, descontos); tem = !preco || d.itens.includes(k); } else { nome = A.ITENS[k].nome; preco = metade(k, A.ITENS[k].preco, descontos); tem = d.itens.includes(k); } return { nome, preco, tem };
 }
 function usar(k, e = 0) { if (A.ITENS[k]?.exclusivo && !d.itens.includes(k)) return; if (k.startsWith('pet:')) d.pet = k.slice(4); else if (k.includes(':')) { const [t, x] = k.split(':'); d[t] = x; } else if (k !== 'folga' && k !== 'laser' && k !== 'ampliar' && !d.comodo.some((c) => c.i === k)) por(k, e); // the laser is a toy, never furniture
   arrumar(); salvar(); }
