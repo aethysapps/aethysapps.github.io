@@ -1,3 +1,5 @@
+import { REVESTIMENTOS, estampa, ladrilhos } from './sagas.js';
+import { itensSagas } from './objetos.js';
 import { reliquias } from './reliquias.js';
 // Pixel art drawn by code. Every sprite is a small canvas with an automatic outline in a darker tone of its own colour.
 import { itensTema } from './temas.js'; import { itensMais } from './temas2.js';
@@ -55,7 +57,7 @@ function tapete(c, d, listras) { return spr(listras ? 84 : 74, listras ? 28 : 30
 
 const J = (w, h, f) => spr(w, h, f);
 const moldura = (w, h, f, c = '#b8794a') => spr(w, h, (g) => { g.r(0, 0, w, h, c); g.r(0, 0, w, 1, tom(c, 0.3)); g.r(0, 0, 1, h, tom(c, 0.3)); g.r(0, h - 1, w, 1, tom(c, -0.3)); f(g); });
-function janela(tecido, t) { // t = hour
+function janela(tecido, t, fechada) { // t = hour
   const ceu = t >= 6 && t < 8 ? ['#e9b8a0', '#f3d9b1'] : t >= 8 && t < 17 ? ['#8fc4d8', '#bfe0e2'] : t >= 17 && t < 19 ? ['#d98a72', '#efc08a'] : ['#232a52', '#333c6b'], noite = t >= 19 || t < 6;
   return spr(62, 62, (g) => {
     const m = '#9a5f3e'; g.r(9, 5, 44, 52, m); g.r(9, 5, 44, 1, tom(m, 0.3)); g.r(12, 8, 38, 46, ceu[0]); g.r(12, 34, 38, 20, ceu[1]);
@@ -64,6 +66,16 @@ function janela(tecido, t) { // t = hour
     const mo = noite ? '#1d3a3f' : '#6f9a6a'; g.o(20, 56, 12, 8, mo); g.o(42, 57, 13, 7, tom(mo, -0.15)); g.r(9, 54, 44, 3, m); g.r(5, 57, 52, 3, tom(m, 0.15)); g.r(5, 59, 52, 1, tom(m, -0.25));
     g.r(30, 8, 2, 46, m); g.r(12, 30, 38, 2, m); g.r(50, 8, 1, 46, tom(m, -0.25));
     g.r(0, 1, 62, 2, '#6d3a2c'); g.r(0, 0, 2, 4, '#6d3a2c'); g.r(60, 0, 2, 4, '#6d3a2c');
+    if (fechada) {
+      for (const x of [3, 31]) {
+        g.r(x, 2, 28, 57, tecido);
+        for (let i = 0; i < 28; i += 7) {
+          g.r(x + i, 3, 2, 54, tom(tecido, -0.18)); g.r(x + i + 3, 4, 2, 52, tom(tecido, 0.24));
+          g.r(x + i, 57, 7, 2, tom(tecido, -0.26)); g.r(x + i + 2, 58, 4, 2, tecido);
+        }
+      }
+      g.r(30, 3, 1, 56, tom(tecido, -0.36)); return;
+    }
     for (const x of [3, 48]) { g.r(x, 2, 11, 57, tecido); for (const i of [2, 6, 9]) g.r(x + i, 4, 1, 54, tom(tecido, -0.14)); g.r(x + 4, 4, 1, 50, tom(tecido, 0.4)); g.r(x, 57, 11, 2, tom(tecido, -0.2)); }
   });
 }
@@ -93,8 +105,8 @@ export const ITENS = {
   arranhador: { nome: 'Arranhador', preco: 110, f: () => J(34, 58, (g) => { const c = '#d9c3a0', s = '#b08a62'; g.r(4, 0, 22, 4, c); g.r(4, 0, 22, 1, tom(c, 0.4)); g.r(4, 4, 22, 2, tom(c, -0.2)); g.r(12, 6, 6, 46, s); for (let y = 7; y < 52; y += 2) g.r(12, y, 6, 1, tom(s, -0.2)); g.r(14, 26, 20, 4, c); g.r(14, 30, 20, 2, tom(c, -0.2)); g.r(30, 32, 1, 6, '#6d3a2c'); g.o(30, 40, 2, 2, '#d9573f'); g.r(0, 52, 34, 4, c); g.r(0, 56, 34, 2, tom(c, -0.25)); }) },
   'pilha-livros': { nome: 'Pilha de livros', preco: 40, f: () => J(24, 22, (g) => { [['#5b8fa8', 1, 22], ['#d3a03e', 3, 19], ['#8a5a86', 0, 21], ['#6f8f5f', 4, 17], ['#c96f5a', 2, 20]].forEach(([c, x, l], i) => { const y = 18 - i * 4; g.r(x, y, l, 4, c); g.r(x, y, l, 1, tom(c, 0.35)); g.r(x + l - 3, y + 1, 3, 2, '#f3ead7'); g.r(x + 3, y + 1, 1, 3, tom(c, -0.3)); }); }) },
   'cama-pet': { nome: 'Caminha', preco: 60, f: () => J(36, 14, (g) => { const c = '#8a6a94'; g.o(18, 7, 17, 6, c); g.o(18, 5, 13, 3, '#efe0c8'); g.r(4, 11, 28, 2, tom(c, -0.22)); }) },
-  janela: { nome: 'Janela', preco: 0, onde: 'parede', f: (t) => janela('#efe2c4', t) },
-  'janela-azul': { nome: 'Janela de cortina azul', preco: 140, onde: 'parede', f: (t) => janela('#7fa6b5', t) },
+  janela: { nome: 'Janela', preco: 0, onde: 'parede', cortina: true, f: (t, q, m, fechada) => janela('#efe2c4', t, fechada) },
+  'janela-azul': { nome: 'Janela de cortina azul', preco: 140, onde: 'parede', cortina: true, f: (t, q, m, fechada) => janela('#7fa6b5', t, fechada) },
   'quadro-gato': { nome: 'Retrato do gato', preco: 60, onde: 'parede', f: () => moldura(24, 28, (g) => { g.r(3, 3, 18, 22, '#5b8f8a'); g.o(12, 17, 5, 5, '#332a3a'); g.r(7, 9, 3, 4, '#332a3a'); g.r(15, 9, 3, 4, '#332a3a'); g.p(10, 16, '#f0cf7e'); g.p(14, 16, '#f0cf7e'); g.r(6, 22, 13, 3, '#332a3a'); }, '#d3a03e') },
   'quadro-mar': { nome: 'Quadro do mar', preco: 60, onde: 'parede', f: () => moldura(36, 24, (g) => { g.r(3, 3, 30, 18, '#f0c9a0'); g.o(24, 11, 4, 4, '#d9573f'); g.r(3, 12, 30, 9, '#4f7f96'); for (const [x, y] of [[6, 14], [15, 16], [24, 14], [10, 19], [22, 18]]) g.r(x, y, 5, 1, '#a5cbd6'); }, '#7b4a35') },
   relogio: { nome: 'Relógio', preco: 90, onde: 'parede', hora: 1, f: (t, q, min = 0) => J(23, 23, (g) => { g.o(11, 11, 11, 11, '#96603f'); g.o(11, 11, 8, 8, '#f6eedb'); for (const [x, y] of [[11, 4], [11, 18], [4, 11], [18, 11]]) g.p(x, y, '#6d3a2c'); const m = (a, l, c) => { for (let i = 0; i <= l; i++) g.p(11 + Math.round(Math.sin(a) * i), 11 - Math.round(Math.cos(a) * i), c); }; m((t % 12 + min / 60) / 12 * 6.283, 4, '#332a3a'); m(min / 60 * 6.283, 6, '#d9573f'); }) },
@@ -102,7 +114,7 @@ export const ITENS = {
   prateleira: { nome: 'Prateleira com plantas', preco: 80, onde: 'parede', f: () => J(44, 26, (g) => { const c = madeira.carvalho; g.r(0, 18, 44, 3, c); g.r(0, 18, 44, 1, tom(c, 0.3)); g.r(5, 21, 2, 4, tom(c, -0.3)); g.r(37, 21, 2, 4, tom(c, -0.3)); vaso(g, 4, 11, 9, 7, '#d8d0c4'); for (const [x, y] of [[3, 6], [6, 3], [10, 5], [8, 8], [12, 8]]) g.r(x, y, 3, 4, '#6f9a58'); g.r(18, 6, 4, 12, '#5b8fa8'); g.r(22, 8, 3, 10, '#d3a03e'); g.r(25, 5, 4, 13, '#8a5a86'); vaso(g, 32, 12, 8, 6, '#c96f4a'); g.r(34, 7, 4, 5, '#8fae6a'); g.r(40, 14, 2, 9, '#8fae6a'); }) },
   mapa: { nome: 'Mapa', preco: 90, onde: 'parede', f: () => moldura(40, 30, (g) => { g.r(3, 3, 34, 24, '#ecd9ae'); g.r(7, 7, 11, 9, '#a9bf86'); g.r(10, 15, 6, 7, '#a9bf86'); g.r(22, 6, 12, 8, '#a9bf86'); g.r(25, 14, 7, 7, '#a9bf86'); for (let i = 0; i < 9; i++) if (i % 3 !== 2) g.p(13 + i * 2, 18 - (i % 5 > 2 ? 1 : 0), '#d9573f'); g.r(30, 17, 3, 1, '#d9573f'); g.r(31, 16, 1, 3, '#d9573f'); }, '#7b4a35') },
 };
-for (const [k, v] of Object.entries({ ...reliquias({ J, moldura, tom }), ...itensTema({ J, moldura, tom }), ...itensMais({ J, moldura, tom, madeira, estante, sofa, poltrona, tapete, janela }) })) { ITENS[k] = v; if (v.anima) ANIMA.add(k); }
+for (const [k, v] of Object.entries({ ...reliquias({ J, moldura, tom }), ...itensTema({ J, moldura, tom }), ...itensMais({ J, moldura, tom, madeira, estante, sofa, poltrona, tapete, janela }), ...itensSagas({ J, moldura, tom }) })) { ITENS[k] = v; if (v.anima) ANIMA.add(k); }
 export const PAREDES = {
   creme: { nome: 'Creme', preco: 0, c: '#efe1c6' }, lilas: { nome: 'Lilás listrado', preco: 90, c: '#d9c8dc', p: 'listra' }, salvia: { nome: 'Sálvia', preco: 90, c: '#c3cfae', p: 'folha' }, azul: { nome: 'Azul estrelado', preco: 120, c: '#5d6f95', p: 'estrela' }, rosa: { nome: 'Rosa de bolinha', preco: 90, c: '#eebfb4', p: 'bola' }, tijolo: { nome: 'Tijolinho', preco: 140, c: '#c98a70', p: 'tijolo' },
   castelo: { nome: 'Pedra de castelo', preco: 140, c: '#a7a3ad', p: 'tijolo' }, noite: { nome: 'Noite roxa', preco: 120, c: '#4b4674', p: 'estrela' },
@@ -110,6 +122,11 @@ export const PAREDES = {
   amarelo: { nome: 'Amarelo listrado', preco: 90, c: '#ecd08a', p: 'listra' }, menta: { nome: 'Menta de bolinha', preco: 90, c: '#b8d8c4', p: 'bola' }, vinho: { nome: 'Vinho de folhas', preco: 120, c: '#8f5560', p: 'folha' }, cinza: { nome: 'Cinza liso', preco: 60, c: '#c4c2c6' },
 };
 export const PISOS = { tabua: { nome: 'Tábua clara', preco: 0, c: '#d2a679' }, escuro: { nome: 'Tábua escura', preco: 90, c: '#8d5b42' }, xadrez: { nome: 'Xadrez', preco: 120, c: '#e6dcc8', p: 'xadrez' }, carpete: { nome: 'Carpete azul', preco: 90, c: '#8aa5ae', p: 'liso' }, ladrilho: { nome: 'Ladrilho de barro', preco: 120, c: '#c98563', p: 'xadrez' }, tacos: { nome: 'Tacos antigos', preco: 130, c: '#a5683f', p: 'taco' }, grama: { nome: 'Gramado', preco: 120, c: '#86ab69', p: 'grama' }, cinza: { nome: 'Tábua cinza', preco: 90, c: '#a9a4a2' }, rosado: { nome: 'Xadrez rosado', preco: 120, c: '#eed2cc', p: 'xadrez' }, carmim: { nome: 'Carpete carmim', preco: 90, c: '#a85a5e', p: 'liso' } };
+for (const [tema, { parede, piso }] of Object.entries(REVESTIMENTOS)) {
+  if (parede) PAREDES[tema] = parede;
+  if (piso) PISOS[tema] = piso;
+}
+
 
 /* ---------- pets ---------- */
 const GATO = { sentado: ['..b.......b.....', '..bb.....bb.....', '..bpb...bpb.....', '..bbbdbdbbb.....', '.bbbbdbdbbbb....', '.bbbbbbbbbbb....', '.bbebbbbbebb....', '.bbebbbbbebb..b.', '.bbbwwnwwbbb.bb.', '..bbwwwwwbb..bd.', '...bbbbbbb...bb.', '..bbbwwwbbb..bd.', '..bbwwwwwbb.bb..', '.bbbwwwwwbbbbb..', '.bdbwwwwwbdbb...', '.bbbbwwwbbbb....', '.bbwbbbbbwbb....', '.bwwwbbbwwwb....'],
@@ -155,6 +172,7 @@ export function fundo(g, W, Hh, chao, parede, piso, cx = W >> 1) {
   const p = PAREDES[parede] || PAREDES.creme, f = PISOS[piso] || PISOS.tabua, r = (x, y, l, a, c) => { g.fillStyle = c; g.fillRect(x, y, l, a); }, k = tom(p.c, 0.3), s = tom(p.c, -0.1);
   r(0, 0, W, chao, p.c);
   for (let x = cx % 16 - 16; x < W; x += 16) for (let y = chao % 16 - 16; y < chao; y += 16) {
+    estampa(r, p.p, x, y, k, s);
     if (p.p === 'listra' && !(y >> 4)) r(x, 0, 6, chao, k); if (p.p === 'bola') { r(x + 3, y + 3, 2, 2, k); r(x + 11, y + 11, 2, 2, k); } if (p.p === 'folha') { r(x + 4, y + 4, 1, 5, s); r(x + 2, y + 4, 2, 2, s); r(x + 5, y + 6, 2, 2, s); r(x + 12, y + 12, 1, 4, s); r(x + 13, y + 12, 2, 2, s); }
     if (p.p === 'coracao') { r(x + 3, y + 3, 2, 2, s); r(x + 6, y + 3, 2, 2, s); r(x + 3, y + 5, 5, 1, s); r(x + 4, y + 6, 3, 1, s); r(x + 5, y + 7, 1, 1, s); r(x + 12, y + 12, 2, 2, k); } if (p.p === 'onda') { r(x, y + 5, 4, 1, k); r(x + 4, y + 4, 4, 1, k); r(x + 8, y + 5, 4, 1, k); r(x + 12, y + 6, 4, 1, k); r(x + 4, y + 13, 4, 1, s); r(x + 8, y + 12, 4, 1, s); } if (p.p === 'neve') { r(x + 4, y + 2, 1, 5, k); r(x + 2, y + 4, 5, 1, k); r(x + 12, y + 11, 1, 1, k); r(x + 11, y + 12, 3, 1, k); r(x + 12, y + 13, 1, 1, k); }
     if (p.p === 'estrela') { r(x + 4, y + 3, 1, 3, '#e8d9a0'); r(x + 3, y + 4, 3, 1, '#e8d9a0'); r(x + 12, y + 11, 1, 1, k); } if (p.p === 'tijolo') { r(x, y, 16, 1, s); r(x, y + 8, 16, 1, s); r(x, y, 1, 8, s); r(x + 8, y + 8, 1, 8, s); r(x + 2, y + 2, 4, 1, k); }
@@ -162,6 +180,7 @@ export function fundo(g, W, Hh, chao, parede, piso, cx = W >> 1) {
   if (!p.p) for (let x = cx % 24 - 24; x < W; x += 24) r(x, 0, 1, chao, s);
   r(0, chao - 7, W, 7, tom(p.c, 0.55)); r(0, chao - 7, W, 1, tom(p.c, -0.18)); r(0, chao - 1, W, 1, tom(f.c, -0.4));
   r(0, chao, W, Hh - chao, f.c); const e = tom(f.c, -0.14), l = tom(f.c, 0.16);
+  ladrilhos(r, f.p, W, Hh, chao, cx, l, e);
   if (!f.p) for (let y = chao, j = 0, a = 7; y < Hh; y += a, j++, a = Math.min(16, a + 1)) { r(0, y, W, 1, e); r(0, y + 1, W, 1, l); for (let x = (cx + j * 37) % 58 - 58; x < W; x += 58) r(x, y, 1, a, e); }
   if (f.p === 'xadrez') for (let y = chao, j = 0, a = 7; y < Hh; y += a, j++, a = Math.min(14, a + 1)) for (let x = (cx % 32) - 32 + (j % 2) * 16; x < W; x += 32) r(x, y, 16, a, tom(f.c, -0.4));
   if (f.p === 'liso') for (let y = chao + 4; y < Hh; y += 6) for (let x = (y % 4) * 3; x < W; x += 12) r(x, y, 2, 1, l);

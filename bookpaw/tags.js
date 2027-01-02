@@ -1,5 +1,10 @@
 // Books and sagas each shop item goes with. Used by the shop search and shown on the item. An item gets the tags of its collection plus its own.
 const DA_COLECAO = {
+  acotar: ['ACOTAR', 'Corte de espinhos e rosas', 'Velaris', 'Maasverso', 'Sarah J. Maas'],
+  tog: ['TOG', 'Trono de vidro', 'Terrasen', 'Maasverso', 'Sarah J. Maas'],
+  crescente: ['Cidade da Lua Crescente', 'Crescent City', 'Lunathion', 'Maasverso', 'Sarah J. Maas'],
+  vilao: ['Assistente do Vilão', 'Aprendiz do Vilão', 'Hannah Nicole Maehrer'],
+  crepusculo: ['Crepúsculo', 'Twilight', 'Forks', 'Stephenie Meyer'],
   magia: ['Harry Potter', 'Escola de magia'], fadas: ['Corte de espinhos e rosas', 'Trono de vidro', 'O príncipe cruel'], dragoes: ['Fantasia épica'], mitos: ['Percy Jackson', 'Mitologia grega'], arena: ['Jogos vorazes', 'Distopia'],
   misterio: ['Sherlock Holmes', 'Agatha Christie', 'Mistério'], terror: ['Stephen King', 'Terror'], espaco: ['Ficção científica', 'O guia do mochileiro das galáxias'], principe: ['O pequeno príncipe'], sertao: ['Torto arado', 'Literatura brasileira'], baile: ['Bridgerton', 'Orgulho e preconceito'], clube: ['Mangá'],
   gelo: ['Quebrando o gelo', 'Amores improváveis', 'Romance esportivo'], amor: ['Colleen Hoover', 'Ali Hazelwood', 'Romance'], mar: ['Vinte mil léguas submarinas', 'Moby Dick', 'A ilha do tesouro'], biblioteca: ['A biblioteca da meia-noite', 'A sombra do vento', 'Clássicos'], habitos: ['Hábitos atômicos', 'Autoajuda'], natal: ['Um conto de Natal', 'Natal'], dino: ['Jurassic Park', 'Viagem ao centro da Terra'], fazenda: ['Anne de Green Gables', 'O jardim secreto'],
@@ -36,11 +41,13 @@ export const tagsDe = (k, colecao = '') => [...new Set([...(DA_COLECAO[colecao] 
 export const itensComTag = Object.keys(DO_ITEM);
 /** Items whose name, collection or tag has every word typed. `nomes`: { id: name }; `cols`: COLECOES. Exact tags first, then names. */
 export function buscarItens(q, nomes, cols, colecaoDe, norm) {
-  const t = norm(q), ps = t.split(' ').filter(Boolean); if (!ps.length) return [];
+  const t = norm(q).replace(/\bmaas verso\b/g, 'maasverso').replace(/\bhp\b/g, 'harry potter'), ps = t.split(' ').filter(Boolean); if (!ps.length) return [];
   // a whole book title we have no tag for still finds its collection: "coroa da meia noite" has none, "harry potter e o calice" does
   const porLivro = t.length > 3 ? Object.keys(cols).filter((c) => new RegExp(`\\b(${cols[c].re.source})\\b`).test(t)) : [];
   return Object.entries(nomes).map(([k, nome]) => {
     const c = colecaoDe(k), tags = tagsDe(k, c).map(norm), n = norm(nome), tem = (s) => ps.every((p) => s.includes(p));
+    const tipo = k.startsWith('piso:') ? 'piso' : k.startsWith('parede:') ? 'papel de parede' : '';
+    if (ps.length > 1 && tem([tipo, n, ...tags].join(' '))) return [k, tem(n) ? 0 : 0.5];
     return [k, tem(n) ? 0 : (DA_COLECAO[c] || []).some((x) => norm(x) === t) ? 0.5 : tags.some((x) => x === t) ? 1 : tags.some((x) => tem(x) || (x.length > 5 && ` ${t} `.includes(` ${x} `))) ? 2 : c && tem(norm(cols[c].nome)) ? 3 : porLivro.includes(c) ? 4 : 9];
   }).filter((x) => x[1] < 9).sort((a, b) => a[1] - b[1]).map((x) => x[0]);
 }

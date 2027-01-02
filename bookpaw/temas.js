@@ -21,6 +21,12 @@ export const colecaoDe = (k) => Object.keys(COLECOES).find((c) => COLECOES[c].it
 import { MAIS, NOVAS } from './temas2.js';
 for (const [k, l] of Object.entries(MAIS)) COLECOES[k].itens.push(...l);
 Object.assign(COLECOES, NOVAS);
+import { SAGAS, REVESTIMENTOS } from './sagas.js';
+Object.assign(COLECOES, SAGAS);
+COLECOES.mitos.itens.push('pinheiro-colina', 'colar-contas', 'doces-azuis', 'escudo-ondas', 'tapete-mare');
+for (const [tema, tipos] of Object.entries(REVESTIMENTOS)) {
+  for (const tipo of Object.keys(tipos)) COLECOES[tema].fundos.push(tipo + ':' + tema);
+}
 const ouro = '#e0b04c', ferro = '#5d5a6b', mad = '#96603f', esc = '#6d3a2c';
 export function itensTema({ J, moldura, tom }) {
   const I = {}, S = (k, nome, preco, f, x = {}) => { I[k] = { nome, preco, f, ...x }; }, par = { onde: 'parede' };
