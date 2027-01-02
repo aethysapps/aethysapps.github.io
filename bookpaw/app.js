@@ -1,4 +1,5 @@
-import * as D from './dados.js'; import * as A from './arte.js'; import { LISTAS, CONTADOS } from './catalogo.js'; import * as C from './conta.js'; import * as T from './temas.js'; import * as Etq from './tags.js'; import * as Op from './opinioes.js'; import { BOOKTOK } from './booktok.js';
+import { agruparCapa, arteDaCapa } from './variantes.js';
+import * as D from './dados.js'; import * as A from './arte.js'; import { LISTAS, CONTADOS, CAPAS_OL } from './catalogo.js'; import * as C from './conta.js'; import * as T from './temas.js'; import * as Etq from './tags.js'; import * as Op from './opinioes.js'; import { BOOKTOK } from './booktok.js';
 import * as Sala from './sala.js';
 const $ = (s, r = document) => r.querySelector(s), esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]), ic = A.icone;
 const cat = D.catalogo, calmo = matchMedia('(prefers-reduced-motion: reduce)'), CHAVE = 'bookpaw';
@@ -29,16 +30,53 @@ const fotos = new Map(); let fila = Promise.resolve();
 const carregar = (u) => new Promise((ok, no) => { const i = new Image(); i.crossOrigin = 'anonymous'; const t = setTimeout(() => { i.src = ''; no(Error('tempo')); }, 15000); i.onload = () => { clearTimeout(t); ok(i); }; i.onerror = () => { clearTimeout(t); no(Error('capa')); }; i.src = u; });
 /** Four covers at a time, last asked first: what is on screen now goes ahead of what was scrolled past. */
 const esperaCapa = []; let baixando = 0;
-function proximaCapa() { while (baixando < 4 && esperaCapa.length) { const [c, ok, no] = esperaCapa.pop(); baixando++; carregar(`https://covers.openlibrary.org/b/id/${c}-M.jpg`).then(A.capaDeFoto).then(ok, no).finally(() => { baixando--; proximaCapa(); }); } }
+async function capaRemota(c) {
+  for (const tamanho of ['M', 'S']) {
+    try {
+      const img = await carregar(`https://covers.openlibrary.org/b/id/${c}-${tamanho}.jpg?default=false`);
+      if (img.width >= 16 && img.height >= 20) return A.capaDeFoto(img);
+    } catch { if (!navigator.onLine) break; }
+  }
+  throw Error('Capa indisponível');
+}
+function proximaCapa() {
+  while (baixando < 4 && esperaCapa.length) {
+    const [c, ok, no] = esperaCapa.pop();
+    baixando++;
+    capaRemota(c).then(ok, no).finally(() => { baixando--; proximaCapa(); });
+  }
+}
 function baixar(c) {
   // Os IDs da Open Library e os ISBNs de 13 dígitos das capas locais não se sobrepõem.
-  if (c >= 1e12) return import('./capas-br.js').then(({ CAPAS }) => {
+  if (c >= 1e12 || CAPAS_OL.has(c)) return import('./capas-br.js').then(({ CAPAS }) => {
     if (!CAPAS[c]) throw Error('Capa indisponível');
     return CAPAS[c];
   });
   if (!fotos.has(c)) { const p = new Promise((ok, no) => esperaCapa.push([c, ok, no])); fotos.set(c, p); p.catch(() => fotos.delete(c)); queueMicrotask(proximaCapa); } return fotos.get(c); }
 const pend = new Map(); let np = 0;
-const olho = new IntersectionObserver((es) => es.forEach((e) => { if (!e.isIntersecting) return; olho.unobserve(e.target); const b = pend.get(e.target.dataset.c); pend.delete(e.target.dataset.c); if (!b) return; const g = e.target.getContext('2d'), por = (u) => carregar(u).then((i) => g.drawImage(i, 0, 0)); g.drawImage(A.capaFeita(b), 0, 0); if (b.img) por(b.img).catch(() => {}); else if (b.capa) baixar(b.capa).then((r) => por(r.url)).catch(() => {}); }));
+const olho = new IntersectionObserver(es => es.forEach(async ({ target: canvas, isIntersecting }) => {
+  if (!isIntersecting) return;
+  olho.unobserve(canvas);
+  const b = pend.get(canvas.dataset.c);
+  pend.delete(canvas.dataset.c);
+  if (!b || !canvas.isConnected) return;
+  const g = canvas.getContext('2d');
+  g.drawImage(A.capaFeita(b), 0, 0);
+  if (!b.capa && !b.img) return;
+  try {
+    const img = await carregar(b.img || (await baixar(b.capa)).url);
+    if (!canvas.isConnected) return;
+    g.drawImage(img, 0, 0);
+    agruparCapa(canvas, true);
+  } catch {
+    if (canvas.closest('.versao-capa')) {
+      const aviso = document.createElement('span');
+      aviso.className = 'sub sem-foto';
+      aviso.textContent = navigator.onLine ? 'Capa indisponível' : 'Sem rede';
+      canvas.replaceWith(aviso);
+    }
+  }
+}));
 const capa = (b, cls = '') => { const k = 'c' + np++; pend.set(k, b); return `<canvas class="capa ${cls}" width="32" height="48" data-c="${k}" aria-hidden="true"></canvas>`; };
 const ligarCapas = (r) => r.querySelectorAll('canvas[data-c]').forEach((c) => olho.observe(c));
 /** Keeps the pixel cover of the books in the library, so the shelf works offline. */
@@ -368,10 +406,10 @@ const fechar = () => { if (folha.open) folha.close(); }; const cab = (t, sub = '
 folha.addEventListener('cancel', (e) => { if (folha.dataset.fixa) e.preventDefault(); }); leitura.addEventListener('cancel', (e) => { e.preventDefault(); sairLeitura(); }); folha.addEventListener('click', (e) => { if (e.target === folha && !folha.dataset.fixa) { const r = folha.getBoundingClientRect(); if (e.clientY < r.top || e.clientX < r.left || e.clientX > r.right) fechar(); } });
 const estrelas = (n) => `<div class="estrelas" role="group" aria-label="Sua nota">${[1, 2, 3, 4, 5].map((i) => `<button type="button" class="${i <= n ? 'on' : ''}" data-a="nota" data-v="${i}" aria-label="${i} de 5" aria-pressed="${i === n}">${ic('estrela')}</button>`).join('')}</div>`;
 let aberto = null, previaDe = null;
-const fichaAudio = b => b.formato === 'A' ? `<br>Audiolivro${b.duracao ? ' · ' + tempo(b.duracao * 60) : ''}${b.narrador ? '<br>Narração de ' + esc(b.narrador) : ''}` : '';
+const fichaEdicao = b => b.nomeEdicao ? `<br>${esc(b.nomeEdicao)}` : b.formato === 'A' ? `<br>Audiolivro${b.duracao ? ' · ' + tempo(b.duracao * 60) : ''}${b.narrador ? '<br>Narração de ' + esc(b.narrador) : ''}` : '';
 function verLivro(b) {
   aberto = b; previaDe = null; const s = d.sessoes.filter((x) => x.livro === b.id), f = b.estado === 'lendo' ? D.falta(d, b) : 0, seg = s.reduce((a, x) => a + x.seg, 0);
-  abrir(`${cab(esc(b.titulo), `${esc(b.autor)}${b.autor ? '<br>' : ''}${esc(b.genero)}${fichaAudio(b)}${seg ? `<br>${tempo(seg)} de leitura` : ''}${f ? `<br>faltam uns ${tempo(f * 60)}` : ''}`, capa(b, 'g'))}
+  abrir(`${cab(esc(b.titulo), `${esc(b.autor)}${b.autor ? '<br>' : ''}${esc(b.genero)}${fichaEdicao(b)}${seg ? `<br>${tempo(seg)} de leitura` : ''}${f ? `<br>faltam uns ${tempo(f * 60)}` : ''}`, capa(b, 'g'))}
   <div class="chips quebra">${Object.entries(D.ESTADOS).map(([k, n]) => `<button class="chip" data-a="estado" data-v="${k}" aria-pressed="${b.estado === k}">${n}</button>`).join('')}</div>${b.estado === 'lido' ? estrelas(b.nota) : ''}
   ${b.estado === 'lendo' ? `<button class="b acao largo" data-a="ler" data-v="${b.id}">${ic('play')}${b.formato === 'A' ? 'Cronometrar escuta' : 'Ler agora'}</button><button class="b largo" data-a="manual" data-v="${b.id}">Registrar sem timer</button>` : ''}
   <div class="dois">${b.formato === 'A' ? `<label class="campo">Duração (min)<input inputmode="numeric" maxlength="5" data-campo="duracao" placeholder="Opcional" value="${b.duracao || ''}"></label>` : `<label class="campo">Páginas<input inputmode="numeric" data-campo="paginas" value="${b.paginas || ''}"></label>`}${b.estado === 'lido' ? `<label class="campo">Terminado em<input type="date" data-campo="fim" max="${D.dia()}" value="${b.fim}"></label>` : b.modo === 'pct' ? `<label class="campo">${b.formato === 'A' ? 'Ouvi' : 'Lido'} até (%)<input inputmode="numeric" maxlength="3" data-campo="pct" value="${b.pct || ''}"></label>` : `<label class="campo">Página atual<input inputmode="numeric" data-campo="pagina" value="${b.pagina || ''}"></label>`}</div>${b.estado === 'lido' ? '' : modos(b)}${btEdicao(b)}<label class="campo">Gênero<select data-campo="genero">${D.GENEROS.map((g) => `<option ${g === b.genero ? 'selected' : ''}>${g}</option>`).join('')}</select></label>
@@ -386,25 +424,34 @@ async function edicoes(filtro = '') {
   lista = D.lerEdicoes(edic[i]);
   const nome = { br: 'Brasil', pt: 'Português', en: 'Inglês' }, formato = { B: 'Impresso', E: 'E-book', A: 'Audiolivro' };
   const atual = D.edicaoAtual(b, lista);
-  const grupos = [['', 'Todas'], ['A', 'Áudio'], ['br', 'Brasil'], ['E', 'E-book'], ['pt', 'Outras em português'], ['en', 'Inglês']];
-  const inclui = (e, k) => !k || e.de === k || e.formato === k;
+  const grupos = [['', 'Todas'], ['br', 'Brasil'], ['en', 'Inglês'], ['adulto', 'Edição adulta'], ['A', 'Áudio'], ['E', 'E-book'], ['pt', 'Outras em português']];
+  const inclui = (e, k) => !k || e.de === k || e.formato === k || (k === 'adulto' && e.colecao.startsWith('Edição adulta'));
   const filtros = grupos.filter(([k]) => lista.some(e => inclui(e, k)));
+  const semFoto = [];
   const opcoes = lista.map((e, j) => {
     if (!inclui(e, filtro)) return '';
     const ficha = [nome[e.de], formato[e.formato], esc(e.editora), e.ano || ''].filter(Boolean).join(' · ');
     const paginas = e.formato === 'A' ? (e.duracao ? tempo(e.duracao * 60) : 'Audiolivro') : e.paginas ? n1(e.paginas) + ' páginas' : 'Manter páginas atuais';
-    return `<button class="linha" data-a="edicao" data-v="${j}" ${j === atual ? 'aria-current="true"' : ''}>
-      ${capa({ ...b, img: '', cor: '', capa: e.capa })}<span><h3>${paginas}</h3><span class="sub">${ficha}</span>
+    const botao = `<button class="linha" data-ficha="${esc([ficha,paginas,e.isbn,e.narrador,e.colecao].join('|'))}" data-a="edicao" data-v="${j}" ${j === atual ? 'aria-current="true"' : ''}>
+      ${e.capa ? capa({ ...b, img: '', cor: '', capa: e.capa }) : ''}<span><h3>${paginas}</h3>
+      ${e.colecao ? `<span class="por">${esc(e.colecao)}</span><br>` : ''}<span class="sub">${ficha}</span>
       ${e.narrador ? `<br><span class="sub">Narração de ${esc(e.narrador)}</span>` : ''}
-      ${e.isbn ? `<br><span class="sub">ISBN ${esc(e.isbn)}</span>` : ''}${e.capa ? '' : '<span class="por">Sem capa</span>'}</span>
+      ${e.isbn ? `<br><span class="sub">ISBN ${esc(e.isbn)}</span>` : ''}</span>
       ${j === atual ? ic('certo') : ''}</button>`;
+    if (!e.capa) { semFoto.push(botao); return ''; }
+    return `<div class="versao-capa" data-arte="${arteDaCapa(e.capa)}">${botao}</div>`;
   }).join('');
   abrir(`${cab('Qual é a sua edição?', esc(cat[i]?.titulo || b.titulo))}
     ${filtros.length > 1 ? `<div class="chips quebra" role="group" aria-label="Filtrar edições">${filtros.map(([k,n]) => `<button class="chip" data-a="filtrarEdicoes" data-v="${k}" aria-pressed="${k === filtro}">${n}</button>`).join('')}</div>` : ''}
-    ${lista.length ? `<div class="lista">${opcoes}</div>` : '<p class="ficha">Não achei outras edições deste livro.</p>'}
-    <button class="b largo" data-a="formatoLivre">${b.formato === 'A' ? 'Voltar ao texto' : lista.some(e => e.formato === 'A') ? 'Cadastrar outro áudio' : 'Usar como audiolivro'}</button>
-    <p class="sub">Na estante, você pode ajustar as páginas ou a duração e usar uma foto da capa. Ouça no seu app de áudio e registre o progresso aqui.</p>
+    ${lista.length ? `<div class="lista edicoes">${opcoes}</div>` : '<p class="ficha">Não achei outras edições deste livro.</p>'}
+    ${semFoto.length ? `<details class="sem-capa" ${opcoes ? '' : 'open'}><summary>Sem capa cadastrada (${semFoto.length})</summary>${semFoto.join('')}</details>` : ''}
+    ${!filtro || filtro === 'A' ? `<button class="b largo" data-a="formatoLivre">${b.formato === 'A' ? 'Voltar ao texto' : lista.some(e => e.formato === 'A') ? 'Cadastrar outro áudio' : 'Usar como audiolivro'}</button>
+    <p class="sub">Na estante, você pode ajustar as páginas ou a duração e usar uma foto da capa. Ouça no seu app de áudio e registre o progresso aqui.</p>` : ''}
     <button class="b largo" data-a="voltaLivro">${ic('volta')}Voltar</button>`);
+  for (const canvas of folha.querySelectorAll('.versao-capa canvas')) {
+    agruparCapa(canvas);
+    if (!canvas.isConnected) { olho.unobserve(canvas); pend.delete(canvas.dataset.c); }
+  }
 }
 function escolherEdicao(e) {
   if (previaDe) return previa(D.trocarEdicao({ ...previaDe }, e));
@@ -414,7 +461,7 @@ function escolherEdicao(e) {
   desenhar();
   verLivro(aberto);
 }
-function previa(b) { const j = D.achar(d, b); if (j) return verLivro(j); previaDe = b; aberto = null; abrir(`${cab(esc(b.titulo), `${esc(b.autor)}<br>${esc(b.genero || '')}${fichaAudio(b)}${b.ano ? ` · ${b.ano}` : ''}${b.paginas ? ` · ${b.paginas} páginas` : ''}${b.serie ? `<br>${esc(b.serie)}, livro ${b.n}` : ''}`, capa(b, 'g'))}${popTabela(b)}<div class="acoes"><button class="b acao largo" data-a="guardar" data-v="lendo">${b.formato === 'A' ? 'Estou ouvindo' : 'Estou lendo'}</button><div class="dois"><button class="b" data-a="guardar" data-v="quero">Quero ler</button><button class="b" data-a="guardar" data-v="lido">Já li</button></div>${btEdicao(b)}</div>`); }
+function previa(b) { const j = D.achar(d, b); if (j) return verLivro(j); previaDe = b; aberto = null; abrir(`${cab(esc(b.titulo), `${esc(b.autor)}<br>${esc(b.genero || '')}${fichaEdicao(b)}${b.ano ? ` · ${b.ano}` : ''}${b.paginas ? ` · ${b.paginas} páginas` : ''}${b.serie ? `<br>${esc(b.serie)}, livro ${b.n}` : ''}`, capa(b, 'g'))}${popTabela(b)}<div class="acoes"><button class="b acao largo" data-a="guardar" data-v="lendo">${b.formato === 'A' ? 'Estou ouvindo' : 'Estou lendo'}</button><div class="dois"><button class="b" data-a="guardar" data-v="quero">Quero ler</button><button class="b" data-a="guardar" data-v="lido">Já li</button></div>${btEdicao(b)}</div>`); }
 function criar() { const isbn = /^[\dxX\s-]{10,17}$/.test(q.trim()); abrir(`${cab('Criar livro')}<form id="novo" class="acoes" style="gap:12px"><label class="campo">Título<input name="titulo" required maxlength="200" value="${isbn ? '' : esc(q.trim())}"></label><label class="campo">Autor<input name="autor" maxlength="120"></label><div class="dois"><label class="campo">Páginas<input name="paginas" inputmode="numeric" maxlength="5"></label><label class="campo">Gênero<select name="genero">${D.GENEROS.map((g) => `<option ${g === 'Outro' ? 'selected' : ''}>${g}</option>`).join('')}</select></label></div><button class="b acao largo">Continuar</button></form>`); }
 
 /* ---------- reading ---------- */

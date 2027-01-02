@@ -66,6 +66,7 @@ export const id = () => Date.now().toString(36) + (cont++ % 1296).toString(36).p
 export function porLivro(d, e) {
   const b = { id: id(), titulo: e.titulo.trim(), autor: (e.autor || '').trim(), paginas: +e.paginas || 0, genero: e.genero || 'Outro', temas: e.temas || [], serie: e.serie || '', n: e.n || 0, capa: e.capa || 0, img: e.img || '', cor: e.cor || '', estado: e.estado || 'quero', pagina: 0, modo: d.ajustes.pct ? 'pct' : '', pct: 0, nota: e.nota || 0, criado: Date.now(), fim: '' };
   if (e.isbn) b.isbn = e.isbn;
+  if (e.nomeEdicao) b.nomeEdicao = e.nomeEdicao;
   if (e.formato === 'A') {
     b.paginas = e.paginasPapel || 0;
     trocarEdicao(b, e);
@@ -237,8 +238,8 @@ export function falta(d, b) {
 /** Line of this book in the catalogue, or -1. */
 export const posicao = (cat, b) => { const c = indice(cat).k.get(chave(b)); return c ? cat.indexOf(c) : -1; };
 export const lerEdicoes = (l) => l ? l.split('|').map((e) => {
-  const [de, editora, ano, paginas, capa, isbn = '', formato = '', narrador = '', duracao = ''] = e.split('~');
-  return { de, editora, ano: +ano || 0, paginas: +paginas || 0, capa: +capa || 0, isbn, formato, narrador, duracao: +duracao || 0 };
+  const [de, editora, ano, paginas, capa, isbn = '', formato = '', narrador = '', duracao = '', colecao = ''] = e.split('~');
+  return { de, editora, ano: +ano || 0, paginas: +paginas || 0, capa: +capa || 0, isbn, formato, narrador, duracao: +duracao || 0, colecao };
 }) : [];
 export function edicaoAtual(b, lista) {
   const i = b.isbn ? lista.findIndex((e) => e.isbn === b.isbn) : -1;
@@ -265,6 +266,7 @@ export function trocarEdicao(b, e) {
     if (c?.traduzido && norm(b.titulo) === norm(c.original)) b.titulo = c.titulo;
   }
   if (e.isbn) b.isbn = e.isbn; else delete b.isbn;
+  if (e.colecao) b.nomeEdicao = e.colecao; else delete b.nomeEdicao;
   if (e.capa && e.capa !== b.capa) { b.capa = e.capa; b.img = ''; b.cor = ''; }
   if (e.formato === 'A') {
     if (!audio) {

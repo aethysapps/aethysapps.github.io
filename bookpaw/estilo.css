@@ -100,3 +100,11 @@ dialog { border: 0; padding: 0; color: inherit; background: none; max-width: non
 .grupo[hidden], .grupo .presente[hidden] { display: none; }
 #folha:has(#busca-premio) { height: calc(100% - max(24px, env(safe-area-inset-top))); align-content: start; }
 #busca-premio::placeholder { color: var(--tinta2); opacity: 1; }
+
+/* Uma imagem por grupo. A lista interna mantém o ISBN de cada edição. */
+.versao-capa { border-bottom: 2px solid var(--linha); overflow-wrap: anywhere; }
+.versao-capa > .linha { border: 0; }
+.versao-capa summary, .sem-capa summary { min-height: 48px; padding: 12px 4px; cursor: pointer; }
+.versao-capa details, .sem-capa { padding: 0 10px; background: var(--ficha); }
+.versao-capa details .linha, .sem-capa .linha { grid-template-columns: minmax(0,1fr) auto; min-height: 56px; }
+.sem-foto { max-width: 64px; overflow-wrap: anywhere; }
